@@ -335,7 +335,7 @@ BAD_DATA = {  # ошибки или дубли в источнике
 
 def load_rankings():
     out = []
-    for fn in ("rankings_markets.json", "rankings.json"):
+    for fn in ("rankings_stocks.json", "rankings_markets.json", "rankings.json"):
         p = os.path.join(BANK, fn)
         if not os.path.exists(p):
             continue
@@ -358,7 +358,7 @@ def load_rankings():
 
 
 def kind_of(r):
-    return {"companies": "company", "billionaires": "person"}.get(r["block"], "country")
+    return {"companies": "company", "stocks": "company", "billionaires": "person"}.get(r["block"], "country")
 
 
 def is_asc(r):
@@ -443,7 +443,9 @@ def pick(rankings, st):
     Блок не как у двух прошлых роликов, тема не повторяется 14 дней, рейтинг 90 дней."""
     now = dt.datetime.now(dt.timezone.utc)
     # 13.11: ролики «миллиардеры по отраслям» Instagram отклоняет при загрузке (3 из 4, ProcessingFailedError), в Reels не берём
-    allv = [r for r in variants(rankings) if not r["id"].startswith("bil_ind_") and r["block"] not in SKIP_BLOCKS]
+    # 30.11: компании возвращены (просьба Александра: самые дорогие, прибыльные, работодатели, лидеры стран),
+    # кроме рейтингов по отраслям: страховщики, ритейл, нефтегаз набирали 42-68 просмотров
+    allv = [r for r in variants(rankings) if not r["id"].startswith(("bil_ind_", "mkt_sector_", "cmp_mkt_sector_"))]
     order = {r["id"]: i for i, r in enumerate(allv)}
     by_id = {r["id"]: r for r in allv}
     recent, near = set(), set()
@@ -461,9 +463,17 @@ def pick(rankings, st):
     # Сильные темы: блок «бывший СССР» или крючок начинается со страны бывшего СССР («Узбекистан: экономика выросла...»).
     # Рейтинги, где Россия просто есть в списке (картофель, яблоки), сюда не входят.
     pool = [r for r in pool if r["fmt"] in FORMATS]
-    cis_pool = [r for r in pool if r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES]
-    if cis_pool:
-        pool = cis_pool
+    # 30.11: ролики по кругу из трёх: страны бывшего СССР, деньги и компании (акции за 10-20 лет, самые дорогие
+    # компании, миллиардеры), снова страны бывшего СССР. Если в нужной группе пусто, берём из всего запаса.
+    auto0 = [p for p in st["posted"] if p.get("block") != "manual"]
+    if len(auto0) % 3 == 1:
+        grp = [r for r in pool if r["block"] in ("stocks", "companies", "billionaires")]
+        stk = [r for r in grp if r["block"] == "stocks"]
+        grp = stk if stk and (len(auto0) // 3) % 2 == 0 else grp  # через раз именно акции
+    else:
+        grp = [r for r in pool if r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES]
+    if grp:
+        pool = grp
     auto = [p for p in st["posted"] if p.get("block") != "manual"]
     last_blocks = {p["block"] for p in auto[-2:]}
     n = len(auto)
@@ -552,6 +562,8 @@ def sub_line(r):
         i = r["id"].removeprefix("cmp_")
         m = next((v for k, v in METRIC if k in i), "")
         return f"{m} · {r['source']} · {r.get('note', '')}".lstrip(" ·")
+    if r["block"] == "stocks":
+        return f"$1 000 в {r['start']} году · с учётом дивидендов · {r['source']}"
     return f"{r['source']} · {r['year']} год"
 
 
@@ -562,6 +574,8 @@ def kicker(r):
 
 
 QUESTIONS = {
+    "stocks": ["Какую компанию вы бы купили 10 лет назад?", "Кто вырастет сильнее за следующие 10 лет?",
+               "Какая компания удивила в этом списке?"],
     "companies": ["Какую компанию вы ожидали увидеть выше?", "Кто будет №1 через пять лет?",
                   "Кого не хватает в этом списке?"],
     "billionaires": ["Кто из списка удивил?", "Кто поднимется выше через пять лет?",
@@ -569,6 +583,7 @@ QUESTIONS = {
 }
 Q_DEFAULT = ["Какая страна удивила?", "Где ваша страна в этом рейтинге?", "Что удивило в этом списке?"]
 TAGS = {
+    "stocks": ["акции", "инвестиции", "фондовыйрынок", "компании", "финансы"],
     "companies": ["акции", "компании", "капитализация", "фондовыйрынок", "бизнес"],
     "billionaires": ["миллиардеры", "forbes", "богатство", "бизнес", "успех"],
     "economy": ["экономика", "мироваяэкономика", "ввп", "макроэкономика"],

@@ -4,7 +4,7 @@
 пересчитываются в доллары по курсу Yahoo на те же даты. Компании и их названия: bank/raw_markets/cmc_all.csv.
 Выход: bank/rankings_stocks.json (тип line, блок stocks) и bank/stocks_log.txt.
 Запуск: GitHub Actions, workflow build-stocks (по понедельникам и при изменении скрипта)."""
-import csv, json, os, sys, time, datetime as dt
+import csv, html, json, os, re, sys, time, datetime as dt
 import yfinance as yf
 
 BANK = "bank"
@@ -74,8 +74,19 @@ def cur_of(sym):
     return "USD"
 
 
+SHORT = {"GOOGL": "Google", "GOOG": "Google", "META": "Meta", "MCD": "McDonald's", "LULU": "Lululemon", "PEP": "PepsiCo",
+         "DECK": "Deckers", "UNH": "UnitedHealth", "BRK-B": "Berkshire Hathaway", "CMG": "Chipotle", "UPS": "UPS",
+         "LOW": "Lowe's", "UAL": "United Airlines", "HD": "Home Depot", "JPM": "JPMorgan", "XOM": "ExxonMobil",
+         "KO": "Coca-Cola", "PG": "Procter & Gamble", "WMT": "Walmart", "TM": "Toyota", "F": "Ford", "GM": "General Motors"}
+
+
 def name_of(sym):
-    n = BY_SYM.get(sym, {}).get("Name", sym)
+    """Короткое имя: без юрформы и скобок, известные бренды как их знают."""
+    if sym in SHORT:
+        return SHORT[sym]
+    n = html.unescape(BY_SYM.get(sym, {}).get("Name", sym)).replace("\n", " ")
+    n = re.sub(r"\s*\(.*?\)", "", n).strip()
+    n = re.sub(r"\s+(Inc\.?|Corporation|Corp\.?|Holdings|Holding|Group|plc|PLC|AG|SE|SA|S\.A\.|N\.V\.|Ltd\.?|Limited|Companies|Company|AB|A/S|ON)$", "", n)
     return RU_NAMES.get(n, n)
 
 
