@@ -431,6 +431,8 @@ def topic(r):
     b = r["id"]
     for pre in ("cmp_", "race_", "rad_", "tbl_", "col_", "one_", "dyr_", "slp_", "line_"):
         b = b.removeprefix(pre)
+    if r["block"] == "stocks" and b.rsplit("_", 1)[-1] in ("10", "15", "20"):
+        return b.rsplit("_", 1)[0]  # «лидеры США» за 10, 15 и 20 лет одна тема: один лидер, NVIDIA
     if r["block"] == "agro":
         tail = b.rsplit("_", 1)[-1]
         if tail.isdigit():
@@ -655,7 +657,7 @@ def end_card(im, d, a):
     d.rectangle([LX + 80, 860, W - LX - 80, 862], fill=hexa(C["blush"], a))
     im.alpha_composite(fade(ICON["tg_end"], a), ((W - 96) // 2, 930))
     d.text((W / 2, 1110), "@osnovafin", font=F(96, 600), fill=hexa(C["bone"], a), anchor="mm")
-    d.text((W / 2, 1200), "Полная таблица по всем странам", font=F(40, 400), fill=hexa(C["blush"], a), anchor="mm")
+    d.text((W / 2, 1200), "Полная таблица в Telegram", font=F(40, 400), fill=hexa(C["blush"], a), anchor="mm")
     d.text((W / 2, 1256), "и новости рынков 24/7 в Telegram", font=F(40, 400), fill=hexa(C["blush"], a), anchor="mm")
 
 
@@ -1700,7 +1702,7 @@ def tags_for(r, lead):
 
 
 CTA_TOP = "Экономика в графиках, выпуск №{}. Подписывайтесь: новый график каждый день."
-CTA_TEXT = "Полная таблица по всем странам и новости рынков 24/7 в Telegram @osnovafin, ссылка в профиле."  # 28.11: таблица ролика уже уходит в канал постом #рейтинг
+CTA_TEXT = "Полная таблица и новости рынков 24/7 в Telegram @osnovafin, ссылка в профиле."  # 28.11: таблица ролика уже уходит в канал постом #рейтинг
 
 
 def caption(r, n):
