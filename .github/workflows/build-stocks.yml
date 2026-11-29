@@ -1,0 +1,25 @@
+name: build-stocks
+# Банк «Акции»: во что превратились $1 000 за 10, 15 и 20 лет (Yahoo Finance). С 30.11.2026.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/build_stocks.py"]
+  schedule:
+    - cron: "53 3 * * 1"   # по понедельникам 07:53 по Дубаю, после build-markets
+permissions:
+  contents: write
+concurrency: { group: build-stocks, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance
+      - run: python scripts/build_stocks.py
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add bank/rankings_stocks.json bank/stocks_log.txt; git commit -m "bank: stocks [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
