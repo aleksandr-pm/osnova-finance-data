@@ -1,16 +1,15 @@
-threads: mkt_country_cap_kz (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/644434144e52/bank/cards_markets/mkt_country_cap_kz.jpg
+threads: duel_fi_res_totl_cd_ch_ru_in (money, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0c4697266098/bank/covers/duel_fi_res_totl_cd_ch_ru_in.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0c4697266098/bank/cards/duel_fi_res_totl_cd_ch_ru_in.jpg
 ---
-Самые дорогие компании Казахстана, ноябрь 2026:
-1. 🇰🇿 Kaspi.kz · $16,1 млрд
-2. 🇰🇿 Казатомпром · $14,5 млрд
-3. 🇰🇿 Freedom Holding · $9,9 млрд
-4. 🇰🇿 Халык Банк · $8,5 млрд
-5. 🇰🇿 Эйр Астана · $499 млн
-№1: Kaspi.kz, $16,1 млрд.
+Резервы: Швейцария, Россия, Индия, 2000-2024:
+1. 🇨🇭 Швейцария · $909 млрд, в 17 раз
+2. 🇮🇳 Индия · $643 млрд, в 15,7 раза
+3. 🇷🇺 Россия · $608 млрд, в 22 раза
+Россия: резервы выросли в 22 раза с 2000 года.
 Больше в Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18141366994650802
-Опубликовано: 18253581409311714. Осталось новых рейтингов: 153
-exit=0 2026-11-29T06:24:01Z
+Threads: с картинкой
+Ответ со ссылкой: 18198856378392421
+Опубликовано: 18101211044447089. Осталось новых рейтингов: 152
+exit=0 2026-11-29T17:22:15Z
