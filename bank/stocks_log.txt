@@ -1,7 +1,28 @@
   US top 10: NVIDIA в 57 раз, AMD в 37 раз, Micron Technology в 30 раз, Arista Networks в 29 раз, Tesla в 28 раз
-  US worst 10: American Airlines −72%, Kraft Heinz −52%, Campbell's −43%, Carnival −38%, Nike −15%
   US top 15: NVIDIA в 475 раз, Tesla в 210 раз, Broadcom в 152 раза, Micron Technology в 105 раз, AMD в 79 раз
   US top 20: NVIDIA в 267 раз, Netflix в 165 раз, Apple в 141 раз, Amazon в 129 раз, Mastercard в 75 раз
+  дуэль 20: Apple $141 402, Microsoft $23 527
+  дуэль 20: NVIDIA $266 725, AMD $20 862, Intel $4 742
+  дуэль 20: Coca-Cola $7 352, PepsiCo $4 156
+  дуэль 20: Chipotle $32 737, McDonald's $10 998, Starbucks $8 425
+  дуэль ['NFLX', 'DIS', 'PARA'] мало данных
+  дуэль 15: Tesla $210 084, Toyota $4 685, Ford $2 333
+  дуэль 20: Amazon $128 799, Walmart $12 861, Target $5 040
+  дуэль 10: Mastercard $6 849, Visa $5 907, PayPal $1 515
+  дуэль 10: Google $7 006, Meta $5 519
+  дуэль 20: JPMorgan $11 118, Goldman Sachs $5 634, Bank of America $1 374
+  дуэль 20: Chevron $6 252, ExxonMobil $4 154, Shell $3 661
+  дуэль 20: Costco $31 299, Walmart $12 861
+  дуэль 20: Microsoft $23 527, Oracle $7 901, IBM $5 018
+  дуэль 20: General Electric $2 876, Boeing $2 606
+  дуэль 20: Eli Lilly $46 644, Novo Nordisk $14 851, Pfizer $2 794
+  дуэль 20: TSMC $60 248, Intel $4 742
+  дуэль 20: Home Depot $14 925, Lowe's $10 839
+  дуэль 20: FedEx $4 426, UPS $2 983
+  дуэль ['MAR', 'HLT', 'ABNB'] мало данных
+  дуэль 15: Delta Air Lines $12 263, United Airlines $5 728, American Airlines $2 680
+  дуэль 15: Deckers $6 903, Lululemon $2 315, Nike $1 901
+  US worst 10: American Airlines −72%, Kraft Heinz −52%, Campbell's −43%, Carnival −38%, Nike −15%
   Japan 10: Advantest в 45 раз, Tokyo Electron в 11 раз, Recruit в 8,3 раза, Itōchū Shōji в 7,4 раза, Hitachi в 7,2 раза
   Germany 10: RWE в 6,7 раза, Deutsche Börse в 5,3 раза, Munich RE в 5,1 раза, Commerzbank в 5,1 раза, Allianz в 5 раза
   United Kingdom 10: Rolls-Royce в 6,1 раза, Linde в 5,3 раза, NatWest в 4,8 раза, AstraZeneca в 4,4 раза, Rio Tinto в 4,2 раза
@@ -51,25 +72,4 @@
   Indonesia 20: Indoritel в 127 раз, Barito Pacific в 8,8 раза, Bank Central Asia в 8,6 раза, Bank Mega в 8,4 раза, Indofood CBP в 7,3 раза
   Hong Kong 20: Techtronic Industries в 18 раз, Orient Overseas Container Line в 17 раз, Lenovo в 11 раз, Hong Kong Exchanges & Clearing в 7,4 раза, CK Infrastructure в 6,6 раза
   Singapore 20: Sembcorp в 10 раз, OCBC Bank в 9,6 раза, DBS в 9,2 раза, Singapore Exchange в 8,7 раза, Flex в 8,1 раза
-  дуэль 20: Apple $141 402, Microsoft $23 527
-  дуэль 20: NVIDIA $266 725, AMD $20 862, Intel $4 742
-  дуэль 20: Coca-Cola $7 352, PepsiCo $4 156
-  дуэль 20: Chipotle $32 737, McDonald's $10 998, Starbucks $8 425
-  дуэль ['NFLX', 'DIS', 'PARA'] мало данных
-  дуэль 15: Tesla $210 084, Toyota $4 685, Ford $2 333
-  дуэль 20: Amazon $128 799, Walmart $12 861, Target $5 040
-  дуэль 10: Mastercard $6 849, Visa $5 907, PayPal $1 515
-  дуэль 10: Google $7 006, Meta $5 519
-  дуэль 20: JPMorgan $11 118, Goldman Sachs $5 634, Bank of America $1 374
-  дуэль 20: Chevron $6 252, ExxonMobil $4 154, Shell $3 661
-  дуэль 20: Costco $31 299, Walmart $12 861
-  дуэль 20: Microsoft $23 527, Oracle $7 901, IBM $5 018
-  дуэль 20: General Electric $2 876, Boeing $2 606
-  дуэль 20: Eli Lilly $46 644, Novo Nordisk $14 851, Pfizer $2 794
-  дуэль 20: TSMC $60 248, Intel $4 742
-  дуэль 20: Home Depot $14 925, Lowe's $10 839
-  дуэль 20: FedEx $4 426, UPS $2 983
-  дуэль ['MAR', 'HLT', 'ABNB'] мало данных
-  дуэль 15: Delta Air Lines $12 263, United Airlines $5 728, American Airlines $2 680
-  дуэль 15: Deckers $6 903, Lululemon $2 315, Nike $1 901
 Итого: 68
