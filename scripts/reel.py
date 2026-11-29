@@ -456,16 +456,27 @@ def pick(rankings, st):
     pool = [r for r in allv if r["id"] not in recent and topic(r) not in near]
     if not pool:
         return None
+    # 30.11: лайки и комментарии в Instagram почти только у роликов со странами бывшего СССР
+    # (Узбекистан 37 и 8 лайков, Швейцария 10, Россия 7, остальные 0-1). Пока есть такие темы, берём только их.
+    # Сильные темы: блок «бывший СССР» или крючок начинается со страны бывшего СССР («Узбекистан: экономика выросла...»).
+    # Рейтинги, где Россия просто есть в списке (картофель, яблоки), сюда не входят.
+    pool = [r for r in pool if r["fmt"] in FORMATS]
+    cis_pool = [r for r in pool if r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES]
+    if cis_pool:
+        pool = cis_pool
     auto = [p for p in st["posted"] if p.get("block") != "manual"]
     last_blocks = {p["block"] for p in auto[-2:]}
     n = len(auto)
-    fp = []
+    fp, first = [], []
     for j in range(len(FORMATS)):
         fp = [r for r in pool if r["fmt"] == FORMATS[(n + j) % len(FORMATS)]]
+        first = first or fp
         fresh = [r for r in fp if r["block"] not in last_blocks]
         if fresh:
             fp = fresh
             break
+    else:
+        fp = first  # все темы из одного блока: берём ближайший вид ролика, блок может повториться
     cand = fp
     for k in range(len(ORDER)):
         c = [r for r in fp if r["block"] == ORDER[(n + k) % len(ORDER)]]
