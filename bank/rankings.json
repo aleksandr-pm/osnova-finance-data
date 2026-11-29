@@ -1463,10 +1463,10 @@
   "card": "cards/wdi_bx_klt_dinv_cd_wd_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8081967,
+   "pixabay_id": 4474168,
    "query": "new york skyline",
-   "page": "https://pixabay.com/photos/park-little-island-usa-architecture-8081967/",
-   "author": "Paphop"
+   "page": "https://pixabay.com/photos/road-pedestrian-nyc-new-york-city-4474168/",
+   "author": "bohdanchreptak"
   },
   "cover": "covers/wdi_bx_klt_dinv_cd_wd_desc.jpg"
  },
@@ -31122,10 +31122,10 @@
   "card": "cards/line_agro_prod_267.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 10571316,
+   "pixabay_id": 6007847,
    "query": "sunflower field",
-   "page": "https://pixabay.com/photos/sunflowers-sunflower-field-field-10571316/",
-   "author": "tphananh"
+   "page": "https://pixabay.com/photos/sunflowers-field-sunset-sun-6007847/",
+   "author": "phfilipposarci"
   },
   "cover": "covers/line_agro_prod_267.jpg"
  },
@@ -38143,10 +38143,10 @@
   "card": "cards/fao_exp_268.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6007847,
+   "pixabay_id": 8980921,
    "query": "sunflower field",
-   "page": "https://pixabay.com/photos/sunflowers-field-sunset-sun-6007847/",
-   "author": "phfilipposarci"
+   "page": "https://pixabay.com/photos/sunflowers-yellow-flowers-sunset-8980921/",
+   "author": "niki_emmert"
   },
   "cover": "covers/fao_exp_268.jpg"
  },
@@ -40458,10 +40458,10 @@
   "card": "cards/fao_imp_268.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8980921,
+   "pixabay_id": 10571316,
    "query": "sunflower field",
-   "page": "https://pixabay.com/photos/sunflowers-yellow-flowers-sunset-8980921/",
-   "author": "niki_emmert"
+   "page": "https://pixabay.com/photos/sunflowers-sunflower-field-field-10571316/",
+   "author": "tphananh"
   },
   "cover": "covers/fao_imp_268.jpg"
  },
@@ -41674,10 +41674,10 @@
   "card": "cards/share_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2549245,
+   "pixabay_id": 194840,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/wheat-field-wheat-field-barley-2549245/",
-   "author": "KaiPilger"
+   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
+   "author": "Alois_Wonaschuetz"
   },
   "cover": "covers/share_exp_15.jpg"
  },
@@ -42034,10 +42034,10 @@
   "card": "cards/share_exp_31.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6576362,
+   "pixabay_id": 2389023,
    "query": "rice paddy",
-   "page": "https://pixabay.com/photos/mountain-field-terraces-paddy-soil-6576362/",
-   "author": "Oliver_Nguyen"
+   "page": "https://pixabay.com/photos/rice-terraces-sunset-mountains-2389023/",
+   "author": "Kanenori"
   },
   "cover": "covers/share_exp_31.jpg"
  },
@@ -42214,10 +42214,10 @@
   "card": "cards/share_exp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5134440,
+   "pixabay_id": 964324,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/field-plantation-agriculture-leaves-5134440/",
-   "author": "die9ov"
+   "page": "https://pixabay.com/photos/soy-hairs-pods-end-of-summer-964324/",
+   "author": "jcesar2015"
   },
   "cover": "covers/share_exp_236.jpg"
  },
@@ -97095,15 +97095,7 @@
   "duel": true,
   "threads": "Китай: ВВП на человека вырос в 14,3 раза с 2000 года.\n\nВвп на человека: Китай и Казахстан · 2000-2025\n1. 🇰🇿 Казахстан · $14 692, рост в 12,5 раза\n2. 🇨🇳 Китай · $13 862, рост в 14,3 раза\n\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
   "threads_len": 302,
-  "card": "cards/duel_ny_gdp_pcap_cd_cn_kz.png",
-  "photo": {
-   "source": "Pixabay",
-   "pixabay_id": 6579053,
-   "query": "shanghai skyline",
-   "page": "https://pixabay.com/photos/shanghai-bund-skyline-skyscrapers-6579053/",
-   "author": "Media_Breeze"
-  },
-  "cover": "covers/duel_ny_gdp_pcap_cd_cn_kz.jpg"
+  "card": "cards/duel_ny_gdp_pcap_cd_cn_kz.png"
  },
  {
   "id": "duel_ny_gdp_pcap_cd_ge_uz",
@@ -97847,15 +97839,7 @@
   "duel": true,
   "threads": "Грузия: ВВП на человека вырос в 12,9 раза с 2000 года.\n\nВвп на человека: Грузия и Узбекистан · 2000-2025\n1. 🇬🇪 Грузия · $9 692, рост в 12,9 раза\n2. 🇺🇿 Узбекистан · $3 968, рост в 7,1 раза\n\nКто удивил в этом списке?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
   "threads_len": 297,
-  "card": "cards/duel_ny_gdp_pcap_cd_ge_uz.png",
-  "photo": {
-   "source": "Pixabay",
-   "pixabay_id": 2386965,
-   "query": "tbilisi city",
-   "page": "https://pixabay.com/photos/tbilisi-ropeway-georgia-cable-city-2386965/",
-   "author": "katarzynajavaheri0"
-  },
-  "cover": "covers/duel_ny_gdp_pcap_cd_ge_uz.jpg"
+  "card": "cards/duel_ny_gdp_pcap_cd_ge_uz.png"
  },
  {
   "id": "duel_ne_exp_gnfs_cd_kz_uz_az",
@@ -98910,15 +98894,7 @@
   "duel": true,
   "threads": "Азербайджан обогнал Узбекистан в 2005 году.\n\nЭкспорт: Казахстан, Узбекистан, Азербайджан · 2000-2024\n1. 🇰🇿 Казахстан · $92,1 млрд, рост в 8,9 раза\n2. 🇦🇿 Азербайджан · $34,1 млрд, рост в 16,1 раза\n3. 🇺🇿 Узбекистан · $26,2 млрд, рост в 7,7 раза\n\nКого не хватает в топе, по-вашему?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
   "threads_len": 361,
-  "card": "cards/duel_ne_exp_gnfs_cd_kz_uz_az.png",
-  "photo": {
-   "source": "Pixabay",
-   "pixabay_id": 4881190,
-   "query": "baku city",
-   "page": "https://pixabay.com/photos/fireworks-baku-night-azerbaijan-4881190/",
-   "author": "faiknagiyev"
-  },
-  "cover": "covers/duel_ne_exp_gnfs_cd_kz_uz_az.jpg"
+  "card": "cards/duel_ne_exp_gnfs_cd_kz_uz_az.png"
  },
  {
   "id": "duel_fi_res_totl_cd_kz_uz_az",
@@ -99548,10 +99524,10 @@
   "card": "cards/duel_fi_res_totl_cd_kz_uz_az.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2430052,
+   "pixabay_id": 2801876,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430052/",
-   "author": "hamiltonleen"
+   "page": "https://pixabay.com/photos/gold-bullion-wealth-finance-2801876/",
+   "author": "mwewering"
   },
   "cover": "covers/duel_fi_res_totl_cd_kz_uz_az.jpg"
  },
@@ -102738,14 +102714,6 @@
   "duel": true,
   "threads": "Китай обогнал Японию в 2007 году.\n\nКапитализация фондового рынка: США, Китай, Япония · 2003-2025\n1. 🇺🇸 США · $68,9 трлн, рост в 4,8 раза\n2. 🇨🇳 Китай · $15,5 трлн, рост в 30,2 раза\n3. 🇯🇵 Япония · $7,6 трлн, рост в 2,6 раза\n\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
   "threads_len": 338,
-  "card": "cards/duel_cm_mkt_lcap_cd_us_cn_jp.png",
-  "photo": {
-   "source": "Pixabay",
-   "pixabay_id": 1863880,
-   "query": "stock exchange trading",
-   "page": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
-   "author": "3844328"
-  },
-  "cover": "covers/duel_cm_mkt_lcap_cd_us_cn_jp.jpg"
+  "card": "cards/duel_cm_mkt_lcap_cd_us_cn_jp.png"
  }
 ]
