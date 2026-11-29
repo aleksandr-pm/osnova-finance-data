@@ -1,15 +1,16 @@
-threads: duel_ny_gdp_mktp_cd_ru_br_ca (economy, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e57ad8c89c85/bank/covers/duel_ny_gdp_mktp_cd_ru_br_ca.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e57ad8c89c85/bank/cards/duel_ny_gdp_mktp_cd_ru_br_ca.jpg
+threads: mkt_country_cap_kz (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/644434144e52/bank/cards_markets/mkt_country_cap_kz.jpg
 ---
-Ввп: Россия, Бразилия, Канада, 2000-2025:
-1. 🇷🇺 Россия · $2,6 трлн, в 9,9 раза
-2. 🇨🇦 Канада · $2,3 трлн, в 3,1 раза
-3. 🇧🇷 Бразилия · $2,3 трлн, в 3,5 раза
-Россия обогнала Канаду в 2008 году.
+Самые дорогие компании Казахстана, ноябрь 2026:
+1. 🇰🇿 Kaspi.kz · $16,1 млрд
+2. 🇰🇿 Казатомпром · $14,5 млрд
+3. 🇰🇿 Freedom Holding · $9,9 млрд
+4. 🇰🇿 Халык Банк · $8,5 млрд
+5. 🇰🇿 Эйр Астана · $499 млн
+№1: Kaspi.kz, $16,1 млрд.
 Больше в Telegram @osnovafin
 ---
 Threads: текстом
-Ответ со ссылкой: 18080505194448826
-Опубликовано: 18648602368045823. Осталось новых рейтингов: 154
-exit=0 2026-11-28T17:21:37Z
+Ответ со ссылкой: 18141366994650802
+Опубликовано: 18253581409311714. Осталось новых рейтингов: 153
+exit=0 2026-11-29T06:24:01Z
