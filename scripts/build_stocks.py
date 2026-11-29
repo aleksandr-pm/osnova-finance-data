@@ -272,13 +272,15 @@ def duels(out):
 
 
 def main():
+    # Порядок = приоритет в Reels при прочих равных: узнаваемые компании раньше лидеров других стран
     out = []
     for n in (10, 15, 20):
         us_leaders(n, out)
+    duels(out)
+    for n in (10, 15, 20):
         us_losers(n, out)
     countries(10, out)
     countries(20, out)
-    duels(out)
     json.dump(out, open(f"{BANK}/rankings_stocks.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log(f"Итого: {len(out)}")
     open(f"{BANK}/stocks_log.txt", "w", encoding="utf-8").write("\n".join(LOG) + "\n")
