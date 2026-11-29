@@ -1,0 +1,42 @@
+{
+ "ticker": "NGI.AE",
+ "name": "National General Insurance Co. (P.J.S.C.)",
+ "currency": "AED",
+ "sector": "Financial Services",
+ "industry": "Insurance - Diversified",
+ "summary": "National General Insurance Co. (P.J.S.C.) engages in underwriting various classes of life and general insurance, and reinsurance businesses in the United Arab Emirates. The company operates through two segments, Insurance and Investments. It offers medical, motor, travel, personal accident, home, life, and yachts insurance products for individuals. The company also provides corporate insurance products, including property insurance solutions, such as fire and allied perils, property all risks, business interruption, office multi cover, and hotel comprehensive, as well as terrorism, sabotage, and political violence; marine insurance products, including marine cargo, marine hull and machinery, builder's risk, and yachts; and engineering insurance products comprising project, installed machinery, and consequential loss. In addition, it offers general accident insurance products comprising money, fidelity guarantee, personal accident, bankers blanket bond, and jewelers block; motor fleet; onshore and offshore insurance products; liability insurance products, including third-party liability, professional indemnity insurance, directors officers liability, and workmen's compensation insurance; group medical, group travel, credit, computer crime, and cancellation of events insurance products; and reinsurance products. The company was incorporated in 1980 and is headquartered in Dubai, the United Arab Emirates.",
+ "market_cap": 981449600,
+ "price": 5.95,
+ "dividend_yield": 7.56,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 690217617.0,
+  "2024": 626535431.0,
+  "2023": 448806977.0,
+  "2022": 340288626.0
+ },
+ "net_income": {
+  "2025": 119186339.0,
+  "2024": 127499700.0,
+  "2023": 74878991.0,
+  "2022": 60537056.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2021": 6802450.0
+ },
+ "cash": {
+  "2025": 24463009.0,
+  "2024": 43818855.0,
+  "2023": 67175024.0,
+  "2022": 125062439.0
+ },
+ "equity": {
+  "2025": 693895478.0,
+  "2024": 644625086.0,
+  "2023": 573460902.0,
+  "2022": 538728381.0
+ }
+}

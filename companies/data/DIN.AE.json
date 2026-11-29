@@ -1,0 +1,45 @@
+{
+ "ticker": "DIN.AE",
+ "name": "Dubai Insurance Company (P.S.C.)",
+ "currency": "AED",
+ "sector": "Financial Services",
+ "industry": "Insurance - Diversified",
+ "summary": "Dubai Insurance Company (P.S.C.), together with its subsidiaries, provides various insurance products for individuals and corporates in the United Arab Emirates. It operates in two segments, Life and Medical, and Motor and General. The company offers motor, marine cargo, fire, engineering, general accident, and fleet insurance; and corporate insurance, such as digital assets insurance, motor fleet insurance, group medical insurance, group life insurance, property insurance, group personal accidents insurance, liability insurance, engineering insurance, workmen's compensation insurance, professional indemnity insurance, medical malpractice insurance, directors and officers liability insurance, and cyber insurance. Further, it engages in human resources consultancy and management consulting activities; call centre, BPO, and IT services provision; and operation of customer care centres, as well as invests in investment securities and properties. Dubai Insurance Company (P.S.C.) was incorporated in 1970 and is headquartered in Dubai, the United Arab Emirates.",
+ "market_cap": 1900000000,
+ "price": 19.0,
+ "dividend_yield": 5.26,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1411483000.0,
+  "2024": 1247667000.0,
+  "2023": 892399000.0,
+  "2022": 412433000.0
+ },
+ "net_income": {
+  "2025": 190650000.0,
+  "2024": 132302000.0,
+  "2023": 141890000.0,
+  "2022": 84828000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 44579000.0,
+  "2024": 39043000.0,
+  "2023": 0.0,
+  "2022": 0.0
+ },
+ "cash": {
+  "2025": 1205677000.0,
+  "2024": 868226000.0,
+  "2023": 558149000.0,
+  "2022": 311725000.0
+ },
+ "equity": {
+  "2025": 1172126000.0,
+  "2024": 937630000.0,
+  "2023": 790565000.0,
+  "2022": 644124000.0
+ }
+}

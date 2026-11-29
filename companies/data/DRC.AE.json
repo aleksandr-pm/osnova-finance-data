@@ -1,0 +1,55 @@
+{
+ "ticker": "DRC.AE",
+ "name": "Dubai Refreshment (P.J.S.C.)",
+ "currency": "AED",
+ "sector": "Consumer Defensive",
+ "industry": "Beverages - Non-Alcoholic",
+ "summary": "Dubai Refreshment (P.J.S.C.) operates as a food and beverage manufacturing and distribution company in the United Arab Emirates and internationally. The company offers carbonated drinks under the Pepsi, Mountain Dew, Mirinda, 7UP, Sting, ROCKSTAR, Evervess, Britvic, and Shani brand names; non-carbonated drinks under the Lipton, Aquafina, Mathieu Teisseire, Robinsons, and Gatorade brand names; and water products under the Aquafina brand name, as well as confectionary products under the Edita and Snack Time brand names. It exports its products. The company was incorporated in 1959 and is headquartered in Dubai, the United Arab Emirates.",
+ "market_cap": 2520000000,
+ "price": 28.0,
+ "dividend_yield": 3.93,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 877200000.0,
+  "2024": 817985000.0,
+  "2023": 803068000.0,
+  "2022": 752173000.0
+ },
+ "net_income": {
+  "2025": 157873000.0,
+  "2024": 135828000.0,
+  "2023": 361775000.0,
+  "2022": 101450000.0
+ },
+ "operating_income": {
+  "2025": 153822000.0,
+  "2024": 122574000.0,
+  "2023": 112061000.0,
+  "2022": 100347000.0
+ },
+ "ebitda": {
+  "2025": 235085000.0,
+  "2024": 208369000.0,
+  "2023": 421338000.0,
+  "2022": 166265000.0
+ },
+ "total_debt": {
+  "2025": 105303000.0,
+  "2024": 84514000.0,
+  "2023": 89516000.0,
+  "2022": 101102000.0
+ },
+ "cash": {
+  "2025": 497726000.0,
+  "2024": 444300000.0,
+  "2023": 557714000.0,
+  "2022": 254331000.0
+ },
+ "equity": {
+  "2025": 1155336000.0,
+  "2024": 1066626000.0,
+  "2023": 1253429000.0,
+  "2022": 975347000.0
+ }
+}

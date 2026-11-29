@@ -1,0 +1,55 @@
+{
+ "ticker": "GOLF",
+ "name": "Acushnet Holdings Corp.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Leisure",
+ "summary": "Acushnet Holdings Corp. designs, develops, manufactures, and distributes golf products in the United States, Europe, the Middle East, Asia, Africa, Japan, Korea, and internationally. It operates through three segments: Titleist Golf Equipment, FootJoy Golf Wear, and Golf Wear. The company offers golf equipment comprising golf clubs, such as drivers, fairways, hybrids, and iron, as well as wedges; and golf bags, headwear, and golf gloves under the Titleist, Vokey Design, and Scotty Cameron brands. It provides golf shoes, gloves, travel hear, golf outerwear, men's and women's golf apparel under the FootJoy brands; golf gear products, including golf bags, headwear, accessories; golf travel bags, luggage and other travel products under the Club Glove brand; and luxury leather golf goods under the Links & Kings brand. In addition, the company offers ski, golf, and lifestyle apparel under the KJUS brand. It sells its products through on-course golf shops and golf specialty retailers, as well as through representatives, other retailers, and online. Acushnet Holdings Corp. was formerly known as Alexandria Holdings Corp. and changed its name to Acushnet Holdings Corp. in March 2016. The company was founded in 1910 and is headquartered in Fairhaven, Massachusetts. Acushnet Holdings Corp. operates as a subsidiary of Misto Holdings Corp.",
+ "market_cap": 4846388224,
+ "price": 84.72,
+ "dividend_yield": 1.2,
+ "employees": 7300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2558730000.0,
+  "2024": 2457091000.0,
+  "2023": 2381995000.0,
+  "2022": 2270336000.0
+ },
+ "net_income": {
+  "2025": 188545000.0,
+  "2024": 214298000.0,
+  "2023": 198429000.0,
+  "2022": 199278000.0
+ },
+ "operating_income": {
+  "2025": 299428000.0,
+  "2024": 304262000.0,
+  "2023": 285305000.0,
+  "2022": 281533000.0
+ },
+ "ebitda": {
+  "2025": 354225000.0,
+  "2024": 360266000.0,
+  "2023": 336586000.0,
+  "2022": 315153000.0
+ },
+ "total_debt": {
+  "2025": 942910000.0,
+  "2024": 763963000.0,
+  "2023": 701167000.0,
+  "2022": 567845000.0
+ },
+ "cash": {
+  "2025": 50088000.0,
+  "2024": 53059000.0,
+  "2023": 65435000.0,
+  "2022": 58904000.0
+ },
+ "equity": {
+  "2025": 783566000.0,
+  "2024": 765247000.0,
+  "2023": 864235000.0,
+  "2022": 939056000.0
+ }
+}

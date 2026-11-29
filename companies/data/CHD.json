@@ -1,0 +1,55 @@
+{
+ "ticker": "CHD",
+ "name": "Church & Dwight Co., Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "Church & Dwight Co., Inc. develops, manufactures, and markets household, personal care, and specialty products. It operates in three segments: Consumer Domestic, Consumer International, and Specialty Products Division. The company offers baking soda, cat litters, laundry detergents, carpet deodorizers, and other baking soda-based products under the ARM & HAMMER brand; stain removers, cleaning solutions, laundry detergents, and bleach alternatives under the OXICLEAN brand; dry shampoos under the BATISTE brand; water flossers under the WATERPIK brand; oral care products under the THERABREATH brand; acne treatment products under the HERO brand; hand sanitizers under the TOUCHLAND brand; and condoms, lubricants, and vibrators under the TROJAN brand. It also provides home pregnancy and ovulation test kits under the FIRST RESPONSE brand; depilatories under the NAIR; oral analgesics under the ORAJEL brand; laundry detergents under the XTRA brand; and cold shortening and relief products under the ZICAM brand. In addition, the company's specialty products include animal and food productivity products, such as ARM & HAMMER baking soda as a feed additive to help dairy cow; BIO-CHLOR and FERMENTEN used to reduce health issues associated with calving, as well as needed protein; CELMANAX refined functional carbohydrate, a yeast-based prebiotic; and CERTILLUS a probiotics products used in the poultry, dairy, beef, and swine industries. Additionally, it offers sodium bicarbonate; and cleanin",
+ "market_cap": 26581929984,
+ "price": 112.62,
+ "dividend_yield": 1.09,
+ "employees": 5550,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6203200000.0,
+  "2024": 6107100000.0,
+  "2023": 5867900000.0,
+  "2022": 5375600000.0
+ },
+ "net_income": {
+  "2025": 736800000.0,
+  "2024": 585300000.0,
+  "2023": 755600000.0,
+  "2022": 413900000.0
+ },
+ "operating_income": {
+  "2025": 1077600000.0,
+  "2024": 1164200000.0,
+  "2023": 1057400000.0,
+  "2022": 1008800000.0
+ },
+ "ebitda": {
+  "2025": 1299500000.0,
+  "2024": 1090400000.0,
+  "2023": 1303500000.0,
+  "2022": 831900000.0
+ },
+ "total_debt": {
+  "2025": 2205100000.0,
+  "2024": 2204600000.0,
+  "2023": 2406000000.0,
+  "2022": 2673500000.0
+ },
+ "cash": {
+  "2025": 409000000.0,
+  "2024": 964100000.0,
+  "2023": 344500000.0,
+  "2022": 270300000.0
+ },
+ "equity": {
+  "2025": 4002200000.0,
+  "2024": 4360800000.0,
+  "2023": 3855400000.0,
+  "2022": 3489900000.0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "ticker": "DECK",
+ "name": "Deckers Outdoor Corporation",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Footwear & Accessories",
+ "summary": "Deckers Outdoor Corporation, together with its subsidiaries, designs, markets, and distributes footwear, apparel, and accessories for casual lifestyle use and high-performance activities in the United States and internationally. The company offers footwear, apparel, and accessories under the UGG brand; footwear, such as running, trail, hiking, fitness, and lifestyle shoes, as well as apparel and accessories under the HOKA brand; and sandals, shoes, and boots under the Teva brand name. It also provides a casual footwear fashion line under the Koolaburra brand name; and footwear products under the AHNU brand name. The company sells its products through domestic and international retailers, international distributors, and directly to its consumers through its direct-to-consumer business, which includes e-commerce websites and retail stores. Deckers Outdoor Corporation was founded in 1973 and is headquartered in Goleta, California.",
+ "market_cap": 11604750336,
+ "price": 86.94,
+ "dividend_yield": 0.0,
+ "employees": 6000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 5472296000.0,
+  "2025": 4985612000.0,
+  "2024": 4287763000.0,
+  "2023": 3627286000.0
+ },
+ "net_income": {
+  "2026": 1024071000.0,
+  "2025": 966091000.0,
+  "2024": 759563000.0,
+  "2023": 516822000.0
+ },
+ "operating_income": {
+  "2026": 1262903000.0,
+  "2025": 1179092000.0,
+  "2024": 927514000.0,
+  "2023": 652751000.0
+ },
+ "ebitda": {
+  "2026": 1404659000.0,
+  "2025": 1316169000.0,
+  "2024": 1039092000.0,
+  "2023": 716869000.0
+ },
+ "total_debt": {
+  "2026": 375194000.0,
+  "2025": 276975000.0,
+  "2024": 266879000.0,
+  "2023": 246488000.0
+ },
+ "cash": {
+  "2026": 1907249000.0,
+  "2025": 1889188000.0,
+  "2024": 1502051000.0,
+  "2023": 981795000.0
+ },
+ "equity": {
+  "2026": 2499638000.0,
+  "2025": 2513013000.0,
+  "2024": 2107468000.0,
+  "2023": 1765733000.0
+ }
+}

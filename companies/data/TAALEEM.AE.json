@@ -1,0 +1,55 @@
+{
+ "ticker": "TAALEEM.AE",
+ "name": "Taaleem Holdings PJSC",
+ "currency": "AED",
+ "sector": "Consumer Defensive",
+ "industry": "Education & Training Services",
+ "summary": "Taaleem Holdings PJSC provides and invests in education services in the United Arab Emirates. It engages in the development and operation of K-12 schools and other supporting activities. The company also offers licensing, administrative and technical services for structuring, developing, managing and operating schools. In addition, it is involved in the investment and management of educational and commercial enterprises, as well as general trading activities. The company was founded in 2003 and is based in Dubai, the United Arab Emirates.",
+ "market_cap": 3136596992,
+ "price": 3.14,
+ "dividend_yield": 3.82,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 1258911050.0,
+  "2024": 909522010.0,
+  "2023": 792084276.0,
+  "2022": 613922065.0
+ },
+ "net_income": {
+  "2026": 127199385.0,
+  "2025": 163034806.0,
+  "2024": 138001982.0,
+  "2023": 117338593.0
+ },
+ "operating_income": {
+  "2026": 230147967.0,
+  "2025": 190369477.0,
+  "2024": 170430779.0,
+  "2023": 114161578.0
+ },
+ "ebitda": {
+  "2026": 342492892.0,
+  "2025": 332164506.0,
+  "2024": 301450242.0,
+  "2023": 229411455.0
+ },
+ "total_debt": {
+  "2026": 1943802397.0,
+  "2024": 449062408.0,
+  "2023": 286196621.0,
+  "2022": 571570441.0
+ },
+ "cash": {
+  "2026": 360347324.0,
+  "2024": 373965479.0,
+  "2023": 227544412.0,
+  "2022": 243150477.0
+ },
+ "equity": {
+  "2026": 1752508336.0,
+  "2025": 1778531641.0,
+  "2024": 1713482494.0,
+  "2023": 1671404184.0
+ }
+}

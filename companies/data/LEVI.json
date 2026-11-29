@@ -1,0 +1,55 @@
+{
+ "ticker": "LEVI",
+ "name": "Levi Strauss & Co.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Manufacturing",
+ "summary": "Levi Strauss & Co. designs, markets, and sells apparels and related accessories for men, women, and children in the United States and internationally. The company offers jeans, casual and dress pants, activewears, tops, shorts, skirts, dresses, jumpsuits, shirts, sweaters, jackets, footwear, and related accessories under the Levi's, Levi Strauss Signature, Denizen, and Beyond Yoga brands. It sells its products through third-party retailers, such as department stores, specialty retailers, third-party e-commerce sites, and franchisees; and directly to consumers through company-operated mainline and outlet stores, company-operated e-commerce sites, and select shop-in-shops located in department stores and other third-party retail locations. The company also operates brand-dedicated stores and shop-in-shops. Levi Strauss & Co. was founded in 1853 and is headquartered in San Francisco, California.",
+ "market_cap": 9467868160,
+ "price": 24.69,
+ "dividend_yield": 2.59,
+ "employees": 19000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6282000000.0,
+  "2024": 6032000000.0,
+  "2023": 5842100000.0,
+  "2022": 6168600000.0
+ },
+ "net_income": {
+  "2025": 578100000.0,
+  "2024": 210600000.0,
+  "2023": 249600000.0,
+  "2022": 569100000.0
+ },
+ "operating_income": {
+  "2025": 704600000.0,
+  "2024": 565200000.0,
+  "2023": 464900000.0,
+  "2022": 667200000.0
+ },
+ "ebitda": {
+  "2025": 888900000.0,
+  "2024": 452600000.0,
+  "2023": 477500000.0,
+  "2022": 834200000.0
+ },
+ "total_debt": {
+  "2025": 2305500000.0,
+  "2024": 2189900000.0,
+  "2023": 2180500000.0,
+  "2022": 2091000000.0
+ },
+ "cash": {
+  "2025": 757900000.0,
+  "2024": 690000000.0,
+  "2023": 398800000.0,
+  "2022": 429600000.0
+ },
+ "equity": {
+  "2025": 2278600000.0,
+  "2024": 1970500000.0,
+  "2023": 2046400000.0,
+  "2022": 1903700000.0
+ }
+}

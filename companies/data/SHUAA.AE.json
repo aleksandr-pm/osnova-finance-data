@@ -1,0 +1,55 @@
+{
+ "ticker": "SHUAA.AE",
+ "name": "SHUAA Capital PSC",
+ "currency": "AED",
+ "sector": "Financial Services",
+ "industry": "Asset Management",
+ "summary": "SHUAA Capital PSC, together with its subsidiaries, provides various investment and financial services in the United Arab Emirates and the Gulf Cooperation Council markets. The company operates in three segments: Asset Management, Investment banking, and Corporate. Its Asset Management segment manages real estate funds and projects; and investment portfolios and funds in regional equities, fixed income, and credit markets. This segment offers investment solutions to clients. The Investment Banking segment provides corporate finance, and mergers and acquisitions advisory services; transaction services; private placements; public offerings of equity and debt securities; and structured and other products, as well as creates market liquidity OTC fixed income products. Its Corporate segment manages principal investments, non-core assets, corporate developments, treasury, and other shared services. It offers investment advisory and management, project management, financial, securities trading, consultancy, and development management services; and is involved in commercial and real estate investment activities, and establishment and management of enterprises. The company was founded in 1979 and is headquartered in Dubai, the United Arab Emirates.",
+ "market_cap": 779371840,
+ "price": 0.213,
+ "dividend_yield": 0.0,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 81951000.0,
+  "2024": 88850000.0,
+  "2023": 161418000.0,
+  "2022": 286349000.0
+ },
+ "net_income": {
+  "2025": 156481000.0,
+  "2024": -273598000.0,
+  "2023": -906644000.0,
+  "2022": -135204000.0
+ },
+ "operating_income": {
+  "2025": -45023000.0,
+  "2024": -99258000.0,
+  "2023": -17172000.0,
+  "2022": 23957000.0
+ },
+ "ebitda": {
+  "2025": 207729000.0,
+  "2024": -220864000.0,
+  "2023": -1024237000.0,
+  "2022": 147681000.0
+ },
+ "total_debt": {
+  "2025": 328931000.0,
+  "2024": 870239000.0,
+  "2023": 885156000.0,
+  "2022": 1239614000.0
+ },
+ "cash": {
+  "2025": 48854000.0,
+  "2024": 41926000.0,
+  "2023": 26093000.0,
+  "2022": 62901000.0
+ },
+ "equity": {
+  "2025": 580895000.0,
+  "2024": 60208000.0,
+  "2023": 344204000.0,
+  "2022": 1247033000.0
+ }
+}

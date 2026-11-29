@@ -1,0 +1,55 @@
+{
+ "ticker": "TXRH",
+ "name": "Texas Roadhouse, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "Texas Roadhouse, Inc., together with its subsidiaries, operates casual dining restaurants in the United States and internationally. It operates through Texas Roadhouse, Bubba's 33, and Others segments. The company's restaurants offer seasoned and aged steaks, ribs, seafood, chicken, pork chops, pulled pork, and vegetable plates, as well as an assortment of hamburgers, salads, and sandwiches; and pizza, wings, and various appetizers and dinner entrées. The company also operates and franchises restaurants under the Texas Roadhouse, Bubba's 33, and Jaggers brands. Texas Roadhouse, Inc. was founded in 1993 and is based in Louisville, Kentucky.",
+ "market_cap": 12298194944,
+ "price": 187.4,
+ "dividend_yield": 1.6,
+ "employees": 101000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5878075000.0,
+  "2024": 5373332000.0,
+  "2023": 4631672000.0,
+  "2022": 4014919000.0
+ },
+ "net_income": {
+  "2025": 405554000.0,
+  "2024": 433592000.0,
+  "2023": 304876000.0,
+  "2022": 269818000.0
+ },
+ "operating_income": {
+  "2025": 475089000.0,
+  "2024": 517745000.0,
+  "2023": 354264000.0,
+  "2022": 321797000.0
+ },
+ "ebitda": {
+  "2025": 681729000.0,
+  "2024": 695902000.0,
+  "2023": 507466000.0,
+  "2022": 459034000.0
+ },
+ "total_debt": {
+  "2025": 974023000.0,
+  "2024": 854472000.0,
+  "2023": 770887000.0,
+  "2022": 753364000.0
+ },
+ "cash": {
+  "2025": 134709000.0,
+  "2024": 245225000.0,
+  "2023": 104246000.0,
+  "2022": 173861000.0
+ },
+ "equity": {
+  "2025": 1460820000.0,
+  "2024": 1358347000.0,
+  "2023": 1141662000.0,
+  "2022": 1012638000.0
+ }
+}

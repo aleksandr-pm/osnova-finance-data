@@ -1,0 +1,37 @@
+{
+ "ticker": "ALEC.AE",
+ "name": "ALEC Holdings PJSC",
+ "currency": "AED",
+ "sector": "Industrials",
+ "industry": "Engineering & Construction",
+ "summary": "ALEC Holdings PJSC operates as a construction company in the United Arab Emirates. It is involved in engineering and construction contracting related to building construction and infrastructure developments, earth and civil works, industrial process plants, mechanical, electrical, marine engineering, structural steelwork and process piping, shutdown and turnaround, and services in process plants and building maintenance. The company also engages in general contracting works for marine, onshore and offshore industrial, oil and gas, commercial projects, and scaffold installation works; investment and establishing, and managing industrial projects; modular fabrication and assembly; and software consultancy, developer, and service provider activities. It is involved in electromechanical works, projects contracting, and sub sewage networks and homes connection contracting; main water networks contracting works; renting and operational leasing of machine tools, engines and turbines, cranes, and lorries; scaffold and work platforms; renting of cranes with operators; steel fabrication works; and manufacture of carpentry products and crafts needed for construction workers. The company also engages in aluminum installation works; machining and forming of metals and glass plates installation works; corrosion and oxidation resistant services, fire resistant painting works, and removing corrosion of metals; metal prefabricated buildings manufacturing; alternative energy equipment installa",
+ "market_cap": 6824999936,
+ "price": 1.365,
+ "dividend_yield": 5.13,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12603996000.0
+ },
+ "net_income": {
+  "2025": 686202000.0
+ },
+ "operating_income": {
+  "2025": 838454000.0,
+  "2024": 466639000.0,
+  "2023": 314872000.0,
+  "2022": 204453000.0
+ },
+ "ebitda": {
+  "2025": 1149750000.0
+ },
+ "total_debt": {
+  "2025": 937205000.0
+ },
+ "cash": {
+  "2025": 1537346000.0
+ },
+ "equity": {
+  "2025": 1394110000.0
+ }
+}

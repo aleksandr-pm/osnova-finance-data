@@ -1,0 +1,45 @@
+{
+ "ticker": "AJMANBANK.AE",
+ "name": "Ajman Bank PJSC",
+ "currency": "AED",
+ "sector": "Financial Services",
+ "industry": "Banks - Regional",
+ "summary": "Ajman Bank PJSC provides various banking products and services for individuals, businesses, and government institutions in the United Arab Emirates. It operates through Consumer Banking, Wholesale Banking, and Treasury segments. The company offers salary, current, savings, 2 in 1, young, deposit, and payroll accounts; property, personal, and auto finance, and house mortgages; credit and debit cards; syndication and underwriting; business banking services; and internet, phone, mobile, and SMS banking services; ATM/CCDM; and digital wallet and e-statement services. It also provides Islamic investment fund; project finance; IPO and share finance; mutual funds and private equity; secured and Islamic; corporate and commercial banking, including long term, working capital, letter of guarantee, term finance, real estate finance, and trade finance services; letters of credit; and wealth management and export/import finance services. In addition, the company is involved in the activities of dealing room, related money market, and foreign exchange transactions with other banks and financial institutions; and leasing of commercial and residential properties, as well as treasury and capital markets, foreign exchange, asset management, derivatives, and capital market business. Further, it undertakes banking, financing, and investing activities through various Islamic financing and investment products, such as Murabaha, Ijarah, Mudaraba, Musharaka, Wakala, and Sukuk. Ajman Bank PJSC was fo",
+ "market_cap": 3836276992,
+ "price": 1.41,
+ "dividend_yield": 6.51,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 894878000.0,
+  "2024": 736207000.0,
+  "2023": 858637000.0,
+  "2022": 646111000.0
+ },
+ "net_income": {
+  "2025": 500038000.0,
+  "2024": 400650000.0,
+  "2023": -390359000.0,
+  "2022": 162066000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 1833200000.0,
+  "2024": 12446000.0,
+  "2023": 10010000.0,
+  "2022": 8196000.0
+ },
+ "cash": {
+  "2025": 10754112000.0,
+  "2024": 5655145000.0,
+  "2023": 6861888000.0,
+  "2022": 4747082000.0
+ },
+ "equity": {
+  "2025": 3472251000.0,
+  "2024": 3111810000.0,
+  "2023": 2674952000.0,
+  "2022": 2515077000.0
+ }
+}

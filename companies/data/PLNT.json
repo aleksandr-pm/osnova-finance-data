@@ -1,0 +1,55 @@
+{
+ "ticker": "PLNT",
+ "name": "Planet Fitness, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Leisure",
+ "summary": "Planet Fitness, Inc., together with its subsidiaries, franchises and operates fitness centers under the Planet Fitness brand. The company operates through three segments: Franchise, Corporate-Owned Clubs, and Equipment. The Franchise segment includes operations related to the franchising business in the United States, Puerto Rico, Canada, Panama, Mexico and Australia. The Corporate-owned clubs segment includes operations with corporate-owned clubs in the United States, Canada, Portugal, and Spain. The Equipment segment includes the sale of equipment to franchisee-owned clubs; and the sale of fitness equipment to franchisee-owned clubs in the United States, Canada, and Mexico. Planet Fitness, Inc. was founded in 1992 and is headquartered in Hampton, New Hampshire.",
+ "market_cap": 4360772608,
+ "price": 58.48,
+ "dividend_yield": 0.0,
+ "employees": 4393,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1324144000.0,
+  "2024": 1181654000.0,
+  "2023": 1071326000.0,
+  "2022": 936772000.0
+ },
+ "net_income": {
+  "2025": 219104000.0,
+  "2024": 172042000.0,
+  "2023": 138313000.0,
+  "2022": 99402000.0
+ },
+ "operating_income": {
+  "2025": 394677000.0,
+  "2024": 324198000.0,
+  "2023": 272864000.0,
+  "2022": 230078000.0
+ },
+ "ebitda": {
+  "2025": 573007000.0,
+  "2024": 507111000.0,
+  "2023": 443530000.0,
+  "2022": 374088000.0
+ },
+ "total_debt": {
+  "2025": 2901374000.0,
+  "2024": 2575853000.0,
+  "2023": 2365213000.0,
+  "2022": 2340724000.0
+ },
+ "cash": {
+  "2025": 345652000.0,
+  "2024": 293150000.0,
+  "2023": 275842000.0,
+  "2022": 409840000.0
+ },
+ "equity": {
+  "2025": -482777000.0,
+  "2024": -215380000.0,
+  "2023": -115649000.0,
+  "2022": -199012000.0
+ }
+}

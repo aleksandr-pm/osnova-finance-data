@@ -1,0 +1,55 @@
+{
+ "ticker": "MKC",
+ "name": "McCormick & Company, Incorporated",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "McCormick & Company, Incorporated manufactures, markets, and distributes herbs, spices, seasoning mixes, condiments, and other flavorful products to the food industry. It operates in two segments, Consumer and Flavor Solutions. The Consumer segment offers spices, herbs, and seasonings, as well as condiments, sauces, and desserts. This segment markets its products under the McCormick, French's, Frank's RedHot, Lawry's, Cholula Hot Sauce, Club House, Gourmet Garden, and OLD BAY brands in the Americas; Ducros, Schwartz, Kamis, LA Drogheria, and Vahiné brands in Europe, the Middle East, and Africa; and McCormick and DaQiao brands in the Asia/Pacific (APAC), as well as desserts under the Aeroplane brand; and packaged chilled herbs under the Gourmet Garden brand. Its authentic regional brands include Zatarain's, Stubb's, Thai Kitchen, and Simply Asia. The company also supplies its products under private labels. This segment serves retailers, including grocery, mass merchandise, warehouse clubs, discount and drug stores, and e-commerce retailers directly and indirectly through distributors and wholesale foodservice suppliers. The Flavor Solutions segment offers seasoning blends, spices, herbs, condiments, coating systems, and compound flavors to multinational food manufacturers and foodservice customers. It serves foodservice customers directly and indirectly through distributors. The company was founded in 1889 and is headquartered in Hunt Valley, Maryland.",
+ "market_cap": 13361741824,
+ "price": 49.66,
+ "dividend_yield": 4.11,
+ "employees": 14100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6840300000.0,
+  "2024": 6723700000.0,
+  "2023": 6662200000.0,
+  "2022": 6350500000.0
+ },
+ "net_income": {
+  "2025": 789400000.0,
+  "2024": 788500000.0,
+  "2023": 680600000.0,
+  "2022": 682000000.0
+ },
+ "operating_income": {
+  "2025": 1091900000.0,
+  "2024": 1069800000.0,
+  "2023": 1024200000.0,
+  "2022": 917400000.0
+ },
+ "ebitda": {
+  "2025": 1340500000.0,
+  "2024": 1316500000.0,
+  "2023": 1206200000.0,
+  "2022": 1162500000.0
+ },
+ "total_debt": {
+  "2025": 4164000000.0,
+  "2024": 4508500000.0,
+  "2023": 4591300000.0,
+  "2022": 5325700000.0
+ },
+ "cash": {
+  "2025": 95900000.0,
+  "2024": 186100000.0,
+  "2023": 166600000.0,
+  "2022": 334000000.0
+ },
+ "equity": {
+  "2025": 5736500000.0,
+  "2024": 5291000000.0,
+  "2023": 5060700000.0,
+  "2022": 4680500000.0
+ }
+}

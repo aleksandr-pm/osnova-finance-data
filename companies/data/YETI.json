@@ -1,0 +1,55 @@
+{
+ "ticker": "YETI",
+ "name": "YETI Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Leisure",
+ "summary": "YETI Holdings, Inc. designs, retails, and distributes outdoor products under the YETI brand name in the United States, Canada, Australia, New Zealand, Europe, and Japan. It offers hard coolers, including the YETI Tundra, YETI Roadie, YETI V Series hard coolers, YETI TANK ice bucket, and YETI Silo 6G water cooler, as well as related accessories comprising locks, dry baskets, beverage holders, and dividers. The company also provides soft cooler bags, such as under the Hopper collection and Daytrip collection; duffel bags, backpacks, luggage, and packing cubes comprising the Panga collection, Crossroads collection, Camino Caryall, SideKick Dry gear case, Cayo collection, and Ranchero collection; cargo and storage solutions that include the LoadOut GoBox, LoadOut bucket, and LoadOut swivel seat names; and outdoor living products, which consist of Trailhead camp chair, Lowlands blanket, Boomer dog bowls, Hondo beach chair, can crusher, and the YETI Fire Pit. In addition, it offers bottles and jugs under the Rambler, Yonder, and Silo collections; cups, mugs, and tumblers under the Rambler collection; Rambler products, including tableware, coffeeware, barware, and containers, as well as insulated bowls and food jars, ceramic-lined mugs and stackable cups, French presses, pitchers, wine chillers, wine tumblers, the beverage bucket, colsters, and cocktail shakers; and cookware. Further, the company provides apparel, such as hats, shirts, and sweatshirts, as well as ice substitutes and",
+ "market_cap": 2791427840,
+ "price": 38.38,
+ "dividend_yield": 0.0,
+ "employees": 1390,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1868494000.0,
+  "2024": 1829873000.0,
+  "2023": 1658713000.0,
+  "2022": 1595222000.0
+ },
+ "net_income": {
+  "2025": 165387000.0,
+  "2024": 175689000.0,
+  "2023": 169885000.0,
+  "2022": 89693000.0
+ },
+ "operating_income": {
+  "2025": 213557000.0,
+  "2024": 245376000.0,
+  "2023": 225458000.0,
+  "2022": 126361000.0
+ },
+ "ebitda": {
+  "2025": 274956000.0,
+  "2024": 293508000.0,
+  "2023": 273322000.0,
+  "2022": 160490000.0
+ },
+ "total_debt": {
+  "2025": 228462000.0,
+  "2024": 172503000.0,
+  "2023": 176113000.0,
+  "2022": 164077000.0
+ },
+ "cash": {
+  "2025": 188342000.0,
+  "2024": 358795000.0,
+  "2023": 438960000.0,
+  "2022": 234741000.0
+ },
+ "equity": {
+  "2025": 650276000.0,
+  "2024": 740107000.0,
+  "2023": 723610000.0,
+  "2022": 526477000.0
+ }
+}

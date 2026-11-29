@@ -1,0 +1,55 @@
+{
+ "ticker": "HRL",
+ "name": "Hormel Foods Corporation",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "Hormel Foods Corporation develops, processes, and distributes various meat, nut, and other food products to foodservice, convenience stores, and commercial customers in the United States and internationally. It operates through three segments: Retail, Foodservice, and International. The company provides perishable products, including fresh meats, frozen items, refrigerated meal solutions, bacon, sausages, hams, guacamole, and other items that require refrigeration, as well as shelf-stable products, such as canned luncheon meats, nut butters, snack nuts, chili, shelf-stable microwaveable meals, hash, stews, tortillas, salsas, tortilla chips, and other items that do not require refrigeration. It sells its products under the HORMEL, ALWAYS TENDER, APPLEGATE, AUSTIN BLUES, BACON 1, BLACK LABEL, BREAD READY, BURKE, CAFÉ H, CERATTI, CHI-CHI'S, COLUMBUS, COMPLEATS, CORN NUTS, CURE 81, DAN'S PRIZE, DI LUSSO, DINTY MOORE, DON MIGUEL, DOÑA MARIA, EMBASA, FAST N EASY, FIRE BRAISED, FONTANINI, HERDEZ, HORMEL GATHERINGS, HOUSE OF TSANG, JENNIE-O, JUSTIN'S, LA VICTORIA, LAYOUT, LLOYD'S, MARY KITCHEN, MR. PEANUT, NATURAL CHOICE, NUT-RITION, OLD SMOKEHOUSE, OVEN READY, PILLOW PACK, PLANTERS, ROSA GRANDE, SADLER'S SMOKEHOUSE, SKIPPY, SPAM, SQUARE TABLE, SPECIAL RECIPE, VALLEY FRESH, and WHOLLY brands through sales personnel, independent brokers, and distributors. The company was formerly known as Geo. A. Hormel & Company and changed its name to Hormel Foods Corporation in January 1995. Horme",
+ "market_cap": 12503969792,
+ "price": 22.72,
+ "dividend_yield": 5.19,
+ "employees": 20000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12106160000.0,
+  "2024": 11920797000.0,
+  "2023": 12110010000.0,
+  "2022": 12458806000.0
+ },
+ "net_income": {
+  "2025": 478197000.0,
+  "2024": 805038000.0,
+  "2023": 793572000.0,
+  "2022": 999987000.0
+ },
+ "operating_income": {
+  "2025": 895192000.0,
+  "2024": 1016844000.0,
+  "2023": 1057674000.0,
+  "2022": 1285421000.0
+ },
+ "ebitda": {
+  "2025": 1005388000.0,
+  "2024": 1374084000.0,
+  "2023": 1340185000.0,
+  "2022": 1576503000.0
+ },
+ "total_debt": {
+  "2025": 2857424000.0,
+  "2024": 2858757000.0,
+  "2023": 3309248000.0,
+  "2022": 3299345000.0
+ },
+ "cash": {
+  "2025": 670679000.0,
+  "2024": 741881000.0,
+  "2023": 736532000.0,
+  "2022": 982107000.0
+ },
+ "equity": {
+  "2025": 7901171000.0,
+  "2024": 7993420000.0,
+  "2023": 7734885000.0,
+  "2022": 7535284000.0
+ }
+}

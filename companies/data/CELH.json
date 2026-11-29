@@ -1,0 +1,55 @@
+{
+ "ticker": "CELH",
+ "name": "Celsius Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Beverages - Non-Alcoholic",
+ "summary": "Celsius Holdings, Inc. develops, processes, manufactures, markets, sells, and distributes functional energy drinks in the United States, North America, Europe, the Asia Pacific, and internationally. The company offers CELSIUS ESSENTIALS, a functional energy drink formulated with aminos; and CELSIUS Hydration, a line of zero-sugar hydration powders featuring electrolytes in various fruit-forward flavors, as well as ready-to-drink energy beverages, on-the-go powder and hydration sticks, and nutrition and wellness products under CELSIUS, Alani Nu, and Rockstar brand names. It distributes its products through direct-to-store delivery, independent distributors, supermarkets, convenience stores, drug stores, nutritional stores, food service providers, and mass merchants, as well as natural food stores, fitness centers, mass market retailers, vitamin specialty stores, club stores, gyms, and e-commerce platforms. The company was formerly known as Vector Ventures, Inc. and changed its name to Celsius Holdings, Inc. in January 2007. Celsius Holdings, Inc. was founded in 2004 and is headquartered in Boca Raton, Florida.",
+ "market_cap": 7569305600,
+ "price": 30.21,
+ "dividend_yield": 0.0,
+ "employees": 1497,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2515269000.0,
+  "2024": 1355630000.0,
+  "2023": 1318014000.0,
+  "2022": 653604000.0
+ },
+ "net_income": {
+  "2025": 63837000.0,
+  "2024": 107457000.0,
+  "2023": 181991000.0,
+  "2022": -198808000.0
+ },
+ "operating_income": {
+  "2025": 468523000.0,
+  "2024": 155728000.0,
+  "2023": 266366000.0,
+  "2022": -157801000.0
+ },
+ "ebitda": {
+  "2025": 203461000.0,
+  "2024": 202324000.0,
+  "2023": 294975000.0,
+  "2022": -155884000.0
+ },
+ "total_debt": {
+  "2025": 669926000.0,
+  "2024": 20250000.0,
+  "2023": 2187000.0,
+  "2022": 1219000.0
+ },
+ "cash": {
+  "2025": 398866000.0,
+  "2024": 890190000.0,
+  "2023": 755981000.0,
+  "2022": 614159000.0
+ },
+ "equity": {
+  "2025": 2941442000.0,
+  "2024": 1224417000.0,
+  "2023": 1088528000.0,
+  "2022": 864579000.0
+ }
+}
