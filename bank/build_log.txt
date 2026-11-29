@@ -219,10 +219,6 @@ FAO TCL: строк после фильтра 55124
   duel_ny_gdp_pcap_pp_cd_ru_tr_pl: 2000-2025, Россия обогнала Турцию в 2005 году
   duel_cm_mkt_lcap_cd_us_cn_jp: 2003-2025, Китай обогнал Японию в 2007 году
 Итого рейтингов: 162
-  фото duel_ny_gdp_pcap_cd_cn_kz: нет подходящего по запросу «shanghai skyline»
-  фото duel_ny_gdp_pcap_cd_ge_uz: нет подходящего по запросу «tbilisi city»
-  фото duel_ne_exp_gnfs_cd_kz_uz_az: нет подходящего по запросу «baku city»
-  фото duel_cm_mkt_lcap_cd_us_cn_jp: нет подходящего по запросу «stock exchange trading»
-Обложки: 158 из 162
+Обложки: 162 из 162
 По блокам: agro 92, cis 30, economy 29, money 11
-exit=0 2026-11-29T20:19:21Z
+exit=0 2026-11-29T20:25:46Z
