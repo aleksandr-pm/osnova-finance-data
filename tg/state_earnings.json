@@ -6478,6 +6478,16 @@
    "cap": 250.18378546666665,
    "name": "TRX Gold Corp (Pre-Reincorporation)",
    "ind": "Metals & Mining"
+  },
+  "BOSC": {
+   "cap": 31.46821203203661,
+   "name": "BOS Better Online Solutions Ltd",
+   "ind": "Communications"
+  },
+  "HMR": {
+   "cap": 86.12831758677687,
+   "name": "Heidmar Maritime Holdings Corp",
+   "ind": "Energy"
   }
  },
  "earn_done": [
