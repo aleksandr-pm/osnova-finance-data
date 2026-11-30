@@ -1,11 +1,5 @@
 [
  {
-  "id": "report-copart",
-  "t": 1795333419,
-  "caption": "📊 <b>Copart: 32 цента прибыли с доллара на битых машинах</b>\n\nCopart продаёт на онлайн-аукционах битые и списанные машины, в основном от страховых компаний\n\nВыручка: $4,67 млрд, без изменений за год, +21% за три года\nЧистая прибыль: $1,48 млрд, −4%\n\nИз каждого доллара выручки в прибыли остаются 32 цента\n\n<b>Выручка · чистая прибыль по годам</b>\n2023: $3,87 млрд · $1,24 млрд\n2024: $4,24 млрд · $1,36 млрд\n2025: $4,65 млрд · $1,55 млрд\n2026: $4,67 млрд · $1,48 млрд\n\n#разбор",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/copart.jpg"
- },
- {
   "id": "reel-col_duel_fi_res_totl_cd_ch_ru_in",
   "t": 1795339924,
   "caption": "📈 <b>Россия: резервы выросли в 22 раза с 2000 года</b>\n\n<b>Резервы: Швейцария, Россия, Индия, 2024 год и рост с 2000</b>\n1. 🇨🇭 Швейцария: $909 млрд, рост в 17 раз\n2. 🇮🇳 Индия: $643 млрд, рост в 15,7 раза\n3. 🇷🇺 Россия: $608 млрд, рост в 22 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2024.\n#рейтинг",
@@ -118,5 +112,11 @@
   "t": 1796049467,
   "caption": "📈 <b>Россия обогнала Канаду в 2008 году</b>\n\n<b>Ввп: Россия, Бразилия, Канада, 2025 год и рост с 2000</b>\n1. 🇷🇺 Россия: $2,6 трлн, рост в 9,9 раза\n2. 🇨🇦 Канада: $2,3 трлн, рост в 3,1 раза\n3. 🇧🇷 Бразилия: $2,3 трлн, рост в 3,5 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_ru_br_ca.jpg"
+ },
+ {
+  "id": "report-drc",
+  "t": 1796056190,
+  "caption": "📊 <b>Dubai Refreshment: Pepsi в ОАЭ разливает местная компания</b>\n\nDubai Refreshment разливает и развозит по ОАЭ Pepsi, 7UP, Mirinda и Mountain Dew\n\nВыручка: 877 млн AED, +7% за год, +17% за три года\nЧистая прибыль: 158 млн AED, +16%\n\nИз каждого дирхама выручки в прибыли остаются 18 филсов\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: 752 млн AED · 101 млн AED\n2023: 803 млн AED · 362 млн AED\n2024: 818 млн AED · 136 млн AED\n2025: 877 млн AED · 158 млн AED\n\n#разбор",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/drc.jpg"
  }
 ]
