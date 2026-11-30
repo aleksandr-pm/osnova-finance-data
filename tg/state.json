@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "MU",
   "MSTR",
   "HOOD",
   "CRM",
@@ -19,7 +18,8 @@
   "ORCL",
   "MU",
   "SI=F",
-  "SHOP"
+  "SHOP",
+  "DELL"
  ],
  "alerts": {
   "MU:up": "2026-11-27"
