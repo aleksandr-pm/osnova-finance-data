@@ -1,15 +1,21 @@
-threads: duel_fi_res_totl_cd_ch_ru_in (money, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0c4697266098/bank/covers/duel_fi_res_totl_cd_ch_ru_in.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0c4697266098/bank/cards/duel_fi_res_totl_cd_ch_ru_in.jpg
+threads: mkt_country_cap_za (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0e3788e0a168/bank/cards_markets/mkt_country_cap_za.jpg
 ---
-Резервы: Швейцария, Россия, Индия, 2000-2024:
-1. 🇨🇭 Швейцария · $909 млрд, в 17 раз
-2. 🇮🇳 Индия · $643 млрд, в 15,7 раза
-3. 🇷🇺 Россия · $608 млрд, в 22 раза
-Россия: резервы выросли в 22 раза с 2000 года.
+Самые дорогие компании ЮАР, ноябрь 2026:
+1. 🇿🇦 AngloGold Ashanti · $41,5 млрд
+2. 🇿🇦 Gold Fields · $32,2 млрд
+3. 🇿🇦 Capitec Bank · $31,3 млрд
+4. 🇿🇦 FirstRand · $28,6 млрд
+5. 🇿🇦 Standard Bank Group · $27,3 млрд
+6. 🇿🇦 Naspers · $27,2 млрд
+7. 🇿🇦 MTN Group · $23,9 млрд
+8. 🇿🇦 Vodacom · $20,1 млрд
+9. 🇿🇦 Shoprite · $10,8 млрд
+10. 🇿🇦 Discovery · $10,4 млрд
+№1: AngloGold Ashanti, $41,5 млрд.
 Больше в Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 18198856378392421
-Опубликовано: 18101211044447089. Осталось новых рейтингов: 152
-exit=0 2026-11-29T17:22:15Z
+Threads: текстом
+Ответ со ссылкой: 18203119516391278
+Опубликовано: 18149800567605586. Осталось новых рейтингов: 162
+exit=0 2026-11-30T06:52:28Z
