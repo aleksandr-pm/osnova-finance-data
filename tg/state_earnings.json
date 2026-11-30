@@ -6473,6 +6473,11 @@
    "cap": 186.05,
    "name": "X Financial",
    "ind": "Financial Services"
+  },
+  "TRX": {
+   "cap": 250.18378546666665,
+   "name": "TRX Gold Corp (Pre-Reincorporation)",
+   "ind": "Metals & Mining"
   }
  },
  "earn_done": [
