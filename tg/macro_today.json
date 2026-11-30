@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "id": "2026-11-30-CAD-GDP m/m",
+  "t": 1796045400,
+  "country": "CAD",
+  "flag": "🇨🇦",
+  "title": "GDP m/m",
+  "name_ru": "ВВП, м/м",
+  "forecast": "-0.1%",
+  "previous": "0.0%",
+  "forecast_ru": "−0,1%",
+  "previous_ru": "0,0%"
+ }
+]
