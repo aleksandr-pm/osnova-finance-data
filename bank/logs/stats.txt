@@ -1,21 +1,19 @@
-Threads @osnova_finance {"views": 498, "likes": 1, "replies": 1, "reposts": 0, "followers_count": 7}
-  постов за 7 дней: 27, просмотров по постам: 442, медиана: 8
-     192  Ввп на человека: Узбекистан, Киргизия, Таджикистан, 2000-202
+Threads @osnova_finance {"views": 426, "likes": 2, "replies": 1, "reposts": 0, "followers_count": 7}
+  постов за 7 дней: 23, просмотров по постам: 303, медиана: 7
+     120  Резервы: Швейцария, Россия, Индия, 2000-2024: 1. 🇨🇭 Швейцари
       44  Ввп на человека: ОАЭ и Саудовская Аравия, 2000-2024: 1. 🇦🇪 О
-      34  Mattel выпускает Barbie, Hot Wheels и Fisher-Price  Выручка:
-      21  Tabreed охлаждает здания централизованно через сети труб в О
-      16  Lululemon начинала с леггинсов для йоги, сейчас продаёт спор
-Threads @osnova_report {"views": 219, "likes": 0, "replies": 0, "reposts": 0, "followers_count": 82}
-  постов за 7 дней: 2, просмотров по постам: 137, медиана: 75
-      75  Copart продаёт на онлайн-аукционах битые и списанные машины,
-      62  Cintas сдаёт компаниям в аренду униформу, коврики и обслужив
-Instagram @osnova_finance {"id": "17841410889815757", "followers_count": 31, "media_count": 142}
+      17  Lululemon начинала с леггинсов для йоги, сейчас продаёт спор
+      15  Экспорт: Вьетнам и Таиланд, 2000-2025: 1. 🇻🇳 Вьетнам · $506 
+      15  Duolingo зарабатывает на подписках Super и Max, бесплатная в
+Threads @osnova_report {"views": 94, "likes": 0, "replies": 0, "reposts": 0, "followers_count": 82}
+  постов за 7 дней: 0, просмотров по постам: 0, медиана: 0
+Instagram @osnova_finance {"id": "17841410889815757", "followers_count": 43, "media_count": 150}
   публикаций за 7 дней: 21, просмотров: 0
+       0 REELS  Украина: производство соевых бобов выросло в 103 р {"ошибка": "(#10) Application does not have permission for this action"}
+       0 FEED   №1: Алексей Мордашов с семьёй, $36,9 млрд.  Самые  {"ошибка": "(#10) Application does not have permission for this action"}
+       0 REELS  Узбекистан: переводы мигрантов выросли в 20,6 раза {"ошибка": "(#10) Application does not have permission for this action"}
+       0 REELS  Швейцария: резервы выросли в 18,7 раза с 2005 года {"ошибка": "(#10) Application does not have permission for this action"}
+       0 FEED   Индия обогнала Китай в 2021 году.  Население: Кита {"ошибка": "(#10) Application does not have permission for this action"}
+       0 REELS  Россия: ВВП на человека вырос в 9,9 раза с 2000 го {"ошибка": "(#10) Application does not have permission for this action"}
        0 REELS  Узбекистан: экономика выросла в 10,3 раза с 2005 г {"ошибка": "(#10) Application does not have permission for this action"}
        0 FEED   №1: Ли Джэён, $23,4 млрд.  Самые богатые люди Южно {"ошибка": "(#10) Application does not have permission for this action"}
-       0 REELS  Пять стран дают 61% мирового экспорта какао-бобов. {"ошибка": "(#10) Application does not have permission for this action"}
-       0 REELS  Крупнейшие экономики мира по ВВП: №1 США, $30,8 тр {"ошибка": "(#10) Application does not have permission for this action"}
-       0 FEED   Вьетнам обогнал Таиланд в 2020 году.  Экспорт: Вье {"ошибка": "(#10) Application does not have permission for this action"}
-       0 REELS  Китай обогнал Японию в 2006 году.  Экономика в гра {"ошибка": "(#10) Application does not have permission for this action"}
-       0 REELS  Камбоджа: производство риса выросло в 3,5 раза с 2 {"ошибка": "(#10) Application does not have permission for this action"}
-       0 FEED   Вьетнам обогнал Таиланд в 2020 году.  Экспорт: Вье {"ошибка": "(#10) Application does not have permission for this action"}
