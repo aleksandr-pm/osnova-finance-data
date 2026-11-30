@@ -6488,6 +6488,26 @@
    "cap": 86.12831758677687,
    "name": "Heidmar Maritime Holdings Corp",
    "ind": "Energy"
+  },
+  "CANG": {
+   "cap": 58.66141334751774,
+   "name": "Cango Inc",
+   "ind": "Technology"
+  },
+  "NNE": {
+   "cap": 512.280258077922,
+   "name": "NANO Nuclear Energy Inc.",
+   "ind": "Electrical Equipment"
+  },
+  "PXS": {
+   "cap": 50.4790785603272,
+   "name": "Pyxis Tankers Inc",
+   "ind": "Marine"
+  },
+  "RBRK": {
+   "cap": 23402.59756159989,
+   "name": "Rubrik, Inc.",
+   "ind": "Technology"
   }
  },
  "earn_done": [
