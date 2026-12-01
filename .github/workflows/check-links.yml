@@ -13,3 +13,22 @@ jobs:
           echo "== links"; curl -s -H "x-key: $KEY" $U/links | python3 -m json.tool
           echo "== tgcheck"; curl -s -H "x-key: $KEY" $U/tgcheck | python3 -m json.tool
           echo "== status"; curl -s -H "x-key: $KEY" $U/status | python3 -c "import json,sys;d=json.load(sys.stdin);print(json.dumps({k:v for k,v in d.items() if not isinstance(v,(list,dict)) or k in ('counts','day','posted_24h','by_topic')},ensure_ascii=False,indent=1)[:3000])"
+          echo "== telegram"; curl -sL https://t.me/s/osnovafin | python3 -c "
+          import sys,re,html
+          t=sys.stdin.read()
+          print(re.findall(r'counter_value\">([^<]+)</span> <span class=\"counter_type\">([^<]+)',t))
+          posts=re.findall(r'<time datetime=\"([^\"]+)\".*?</time>',t)
+          views=re.findall(r'tgme_widget_message_views\">([^<]+)<',t)
+          print(len(views),'постов на странице; просмотры:',views)
+          "
+          echo "== youtube"; curl -sL -H 'Accept-Language: ru' https://www.youtube.com/@osnovafin/shorts | python3 -c "
+          import sys,re
+          t=sys.stdin.read()
+          print(re.findall(r'([0-9,.]+\s*(?:тыс\.\s*)?подписчик[а-я]*|[0-9.,K]+ subscribers)',t)[:3])
+          print(re.findall(r'\"accessibilityText\":\"([^\"]{0,140})\"',t)[:40])
+          "
+          echo "== tiktok"; curl -sL -A 'Mozilla/5.0' https://www.tiktok.com/@osnovafinance | python3 -c "
+          import sys,re
+          t=sys.stdin.read()
+          print(re.findall(r'\"followerCount\":(\d+)',t)[:1], re.findall(r'\"videoCount\":(\d+)',t)[:1], re.findall(r'\"heartCount\":(\d+)',t)[:1])
+          "
