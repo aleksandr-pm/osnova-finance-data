@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-11-25-CRWD-d",
-  "caption": "⚡️🔻 <b>CrowdStrike</b> (CRWD) −6,25% за день, $197,68\n\n#алерт",
-  "t": 1795620936
- },
- {
   "id": "alert-2026-11-25-COIN-d",
   "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −5,12% за день, $97,11\n\n#алерт",
   "t": 1795620936
@@ -161,5 +156,11 @@
   "caption": "🗓 <b>Экономический календарь на 1 декабря</b>\n\nГлавных событий нет, на графике второстепенные\n\nВремя по Дубаю · #календарь",
   "t": 1796105957,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-01.png"
+ },
+ {
+  "id": "chart-2026-12-01-CRWD",
+  "caption": "📊 Акции <b>CrowdStrike</b> выросли на 8,31% за день\nЗа полгода: +20,30%, цена $235,24\n\n#графикдня",
+  "t": 1796134356,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-01-CRWD.png"
  }
 ]

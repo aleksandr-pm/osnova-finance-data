@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "HOOD",
   "CRM",
   "INTU",
   "UNH",
@@ -19,7 +18,8 @@
   "SI=F",
   "SHOP",
   "DELL",
-  "PANW"
+  "PANW",
+  "CRWD"
  ],
  "alerts": {
   "PANW:up": "2026-11-30",
