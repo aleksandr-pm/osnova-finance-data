@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-11-25-GOOGL-d",
-  "caption": "⚡️🔻 <b>Alphabet</b> (GOOGL) −5,14% за день, $264,72\n\n#алерт",
-  "t": 1795624974
- },
- {
   "id": "alert-2026-11-25-HOOD-d",
   "caption": "⚡️🔻 <b>Robinhood</b> (HOOD) −6,40% за день, $61,45\n\n#алерт",
   "t": 1795624974
@@ -163,5 +158,11 @@
   "id": "alert-2026-12-01-DELL-u",
   "caption": "⚡️🔺 <b>Dell</b> (DELL) +7,48% за день, $352,98\n\n#алерт",
   "t": 1796159034
+ },
+ {
+  "id": "evening-2026-12-01",
+  "caption": "📈 <b>Итоги дня 1 декабря</b>\n\nS&P 500 +0,81%, Nasdaq +1,31%, Dow Jones +0,22%\nНефть Brent −3,83%, Золото −0,92%\n\n#итогидня",
+  "t": 1796165933,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-01.png"
  }
 ]

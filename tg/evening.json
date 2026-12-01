@@ -1,0 +1,115 @@
+{
+ "day": "2026-12-01",
+ "label": "1 декабря",
+ "wd": "вторник",
+ "t": 1796165933,
+ "rows": [
+  {
+   "t": "^GSPC",
+   "name": "S&P 500",
+   "flag": "🇺🇸",
+   "value": "7 404",
+   "chg": 0.81,
+   "grp": "idx"
+  },
+  {
+   "t": "^IXIC",
+   "name": "Nasdaq",
+   "flag": "🇺🇸",
+   "value": "24 800",
+   "chg": 1.31,
+   "grp": "idx"
+  },
+  {
+   "t": "^DJI",
+   "name": "Dow Jones",
+   "flag": "🇺🇸",
+   "value": "50 935",
+   "chg": 0.22,
+   "grp": "idx"
+  },
+  {
+   "t": "^GDAXI",
+   "name": "DAX",
+   "flag": "🇩🇪",
+   "value": "25 559",
+   "chg": 0.73,
+   "grp": "idx"
+  },
+  {
+   "t": "^FTSE",
+   "name": "FTSE 100",
+   "flag": "🇬🇧",
+   "value": "10 785",
+   "chg": 0.84,
+   "grp": "idx"
+  },
+  {
+   "t": "^N225",
+   "name": "Nikkei 225",
+   "flag": "🇯🇵",
+   "value": "60 071",
+   "chg": 2.32,
+   "grp": "idx"
+  },
+  {
+   "t": "^HSI",
+   "name": "Hang Seng",
+   "flag": "🇭🇰",
+   "value": "22 902",
+   "chg": 0.92,
+   "grp": "idx"
+  },
+  {
+   "t": "000001.SS",
+   "name": "Шанхай",
+   "flag": "🇨🇳",
+   "value": "3 674",
+   "chg": 1.89,
+   "grp": "idx"
+  },
+  {
+   "t": "BZ=F",
+   "name": "Нефть Brent",
+   "value": "$92",
+   "chg": -3.83,
+   "grp": "com"
+  },
+  {
+   "t": "GC=F",
+   "name": "Золото",
+   "value": "$3 632",
+   "chg": -0.92,
+   "grp": "com"
+  },
+  {
+   "t": "SI=F",
+   "name": "Серебро",
+   "value": "$43,38",
+   "chg": 1.08,
+   "grp": "com"
+  },
+  {
+   "t": "HG=F",
+   "name": "Медь",
+   "value": "$5,59",
+   "chg": 2.41,
+   "grp": "com"
+  },
+  {
+   "t": "BTC-USD",
+   "name": "Биткоин",
+   "value": "$59 790",
+   "chg": 0.43,
+   "grp": "oth"
+  },
+  {
+   "t": "^TNX",
+   "name": "UST 10 лет",
+   "value": "5,05%",
+   "chg": 0.131,
+   "bp": 13,
+   "grp": "oth"
+  }
+ ]
+}
