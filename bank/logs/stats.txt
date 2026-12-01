@@ -1,19 +1,22 @@
-Threads @osnova_finance {"views": 426, "likes": 2, "replies": 1, "reposts": 0, "followers_count": 7}
-  постов за 7 дней: 23, просмотров по постам: 303, медиана: 7
-     120  Резервы: Швейцария, Россия, Индия, 2000-2024: 1. 🇨🇭 Швейцари
-      44  Ввп на человека: ОАЭ и Саудовская Аравия, 2000-2024: 1. 🇦🇪 О
-      17  Lululemon начинала с леггинсов для йоги, сейчас продаёт спор
-      15  Экспорт: Вьетнам и Таиланд, 2000-2025: 1. 🇻🇳 Вьетнам · $506 
-      15  Duolingo зарабатывает на подписках Super и Max, бесплатная в
-Threads @osnova_report {"views": 94, "likes": 0, "replies": 0, "reposts": 0, "followers_count": 82}
-  постов за 7 дней: 0, просмотров по постам: 0, медиана: 0
-Instagram @osnova_finance {"id": "17841410889815757", "followers_count": 43, "media_count": 150}
-  публикаций за 7 дней: 21, просмотров: 0
+Threads @osnova_finance {"views": 364, "likes": 3, "replies": 1, "reposts": 0, "followers_count": 7}
+  постов за 7 дней: 21, просмотров по постам: 293, медиана: 7
+     129  Резервы: Швейцария, Россия, Индия, 2000-2024: 1. 🇨🇭 Швейцари
+      45  Ввп на человека: ОАЭ и Саудовская Аравия, 2000-2024: 1. 🇦🇪 О
+      16  Duolingo зарабатывает на подписках Super и Max, бесплатная в
+      11  Резервы: Китай и Япония, 2000-2025: 1. 🇨🇳 Китай · $3,7 трлн,
+      10  Население: Китай и Индия, 2000-2025: 1. 🇮🇳 Индия · 1,5 млрд 
+Threads @osnova_report {"views": 177, "likes": 0, "replies": 1, "reposts": 0, "followers_count": 82}
+  постов за 7 дней: 3, просмотров по постам: 127, медиана: 17
+      94  Celsius продаёт энергетики без сахара. В 2025 году купила бр
+      17  Dubai Refreshment разливает и развозит по ОАЭ Pepsi, 7UP, Mi
+      16  Levi Strauss шьёт джинсы с 1853 года. Кроме Levi's у компани
+Instagram @osnova_finance {"id": "17841410889815757", "followers_count": 47, "media_count": 155}
+  публикаций за 7 дней: 23, просмотров: 0
+       0 REELS  Крупнейшие производители подсолнечника: №1 Россия, {"ошибка": "(#10) Application does not have permission for this action"}
+       0 REELS  Киргизия: резервы выросли в 14 раз с 2005 года.  Э {"ошибка": "(#10) Application does not have permission for this action"}
+       0 REELS  NVIDIA: $1 000 за 10 лет превратились в $57 383.   {"ошибка": "(#10) Application does not have permission for this action"}
+       0 REELS  Россия обогнала Канаду в 2008 году.  Экономика в г {"ошибка": "(#10) Application does not have permission for this action"}
+       0 REELS  Армения: экспорт вырос в 10,5 раза с 2005 года.  Э {"ошибка": "(#10) Application does not have permission for this action"}
        0 REELS  Украина: производство соевых бобов выросло в 103 р {"ошибка": "(#10) Application does not have permission for this action"}
        0 FEED   №1: Алексей Мордашов с семьёй, $36,9 млрд.  Самые  {"ошибка": "(#10) Application does not have permission for this action"}
        0 REELS  Узбекистан: переводы мигрантов выросли в 20,6 раза {"ошибка": "(#10) Application does not have permission for this action"}
-       0 REELS  Швейцария: резервы выросли в 18,7 раза с 2005 года {"ошибка": "(#10) Application does not have permission for this action"}
-       0 FEED   Индия обогнала Китай в 2021 году.  Население: Кита {"ошибка": "(#10) Application does not have permission for this action"}
-       0 REELS  Россия: ВВП на человека вырос в 9,9 раза с 2000 го {"ошибка": "(#10) Application does not have permission for this action"}
-       0 REELS  Узбекистан: экономика выросла в 10,3 раза с 2005 г {"ошибка": "(#10) Application does not have permission for this action"}
-       0 FEED   №1: Ли Джэён, $23,4 млрд.  Самые богатые люди Южно {"ошибка": "(#10) Application does not have permission for this action"}
