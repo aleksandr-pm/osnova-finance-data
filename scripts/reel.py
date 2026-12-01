@@ -17,6 +17,7 @@ import html
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -440,6 +441,13 @@ def topic(r):
     return b
 
 
+def slot_now():
+    """Рубрика по времени запуска (Дубай). Опоздание GitHub до полутора часов рубрику не меняет."""
+    h = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4))
+    m = h.hour * 60 + h.minute
+    return "world" if m < 11 * 60 + 30 else "markets" if m < 14 * 60 + 30 else "stocks" if m < 17 * 60 + 30 else "insiders" if m < 20 * 60 + 30 else "cis"
+
+
 def pick(rankings, st):
     """Вид ролика по кругу (рейтинг, линии, рейтинг, сравнение, рейтинг, гонка, рейтинг, доли).
     Блок не как у двух прошлых роликов, тема не повторяется 14 дней, рейтинг 90 дней."""
@@ -467,15 +475,25 @@ def pick(rankings, st):
     pool = [r for r in pool if r["fmt"] in FORMATS]
     # 30.11: ролики по кругу из трёх: страны бывшего СССР, деньги и компании (акции за 10-20 лет, самые дорогие
     # компании, миллиардеры), снова страны бывшего СССР. Если в нужной группе пусто, берём из всего запаса.
-    # 01.12: рубрика привязана ко времени выхода, а не к счётчику: сетка профиля предсказуема.
-    # 12:47 «Рынки за день» (после торгов США) или страны бывшего СССР, 17:13 акции и компании, 20:17 страны бывшего СССР.
-    dxb = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)
-    if 15 <= dxb.hour < 19:
+    # 01.12: 5 роликов в день, у каждого времени своя рубрика (просьба Александра: не только экономика СНГ,
+    # больше финансовой темы). Время по Дубаю:
+    # 08:47 мировая экономика, сначала сравнения с Россией; 12:47 «Рынки за день» (или мир); 15:47 акции и компании;
+    # 18:47 «Инсайдеры за сутки» (или сырьё и еда); 21:47 страны бывшего СССР.
+    slot = slot_now()
+    is_cis = lambda r: r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES  # noqa: E731
+    if slot in ("world", "markets"):
+        grp = [r for r in pool if r["block"] in ("economy", "money") and r["fmt"] in ("line", "columns", "race", "bignum", "slope", "table", "radial", "donutyr")]
+        ru = [r for r in grp if any(x.get("name") in ("Россия", "США") for x in r.get("series", []))]
+        ru1 = [r for r in ru if any(x.get("name") == "Россия" for x in r.get("series", []))]
+        grp = ru1 or ru or grp or [r for r in pool if r["block"] in ("economy", "money")]
+    elif slot == "stocks":
         grp = [r for r in pool if r["block"] in ("stocks", "companies", "billionaires")]
         stk = [r for r in grp if r["block"] == "stocks"]
-        grp = stk if stk and dxb.timetuple().tm_yday % 2 == 0 else grp  # через день именно акции
+        grp = stk if stk and dt.datetime.now(dt.timezone.utc).timetuple().tm_yday % 2 == 0 else grp  # через день именно акции
+    elif slot == "insiders":
+        grp = [r for r in pool if r["block"] == "agro"]
     else:
-        grp = [r for r in pool if r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES]
+        grp = [r for r in pool if is_cis(r)]
     if grp:
         pool = grp
     auto = [p for p in st["posted"] if p.get("block") != "manual"]
@@ -501,7 +519,7 @@ def pick(rankings, st):
 
     def score(r):
         b = r["id"].removeprefix("cmp_").removeprefix("race_").removeprefix("line_")
-        return (0 if cis_hit(r) else 1, next((v for k, v in pri.items() if b.startswith(k)), 3), order[r["id"]])
+        return (0 if (cis_hit(r) or slot != "cis") else 1, next((v for k, v in pri.items() if b.startswith(k)), 3), order[r["id"]])
     return min(cand, key=score)
 
 
@@ -1825,6 +1843,93 @@ def make_frames_markets(r):
     return total, frame
 
 
+# ---------- «Инсайдеры за сутки» ----------
+# 01.12: сделки руководителей компаний из отчётов SEC это то, чем канал отличается от других. Данные берутся из поста
+# «Инсайдеры за сутки: топ продаж» (16:00 по Дубаю, будни), числа там собраны из форм 4 без ИИ.
+def insiders_reel(st, max_age_h=8):
+    try:
+        from tg_dump import dump
+        now = dt.datetime.now(dt.timezone.utc)
+        post = next((m for m in reversed(dump(5)) if m["text"].startswith("🔍 Инсайдеры за сутки")), None)
+    except Exception as e:  # noqa: BLE001
+        log(f"Сводка инсайдеров не прочитана: {e!r}")
+        return None
+    if not post:
+        return None
+    at = dt.datetime.fromisoformat(post["t"]).replace(tzinfo=dt.timezone.utc)
+    rid = "ins_day_" + (at + dt.timedelta(hours=4)).date().isoformat()
+    if now - at > dt.timedelta(hours=max_age_h) or any(p["id"] == rid for p in st["posted"]):
+        return None
+    rows = []
+    for l in post["text"].split("\n"):
+        m = re.match(r"^\d+\.\s+(.+?)\s+\(([A-Z.\-]+)\):\s+(.+?),\s+\$([\d\s,]+)\s+(млн|млрд|тыс\.)(\s+·\s+по плану)?", l.strip())
+        if not m:
+            continue
+        v = float(m.group(4).replace(" ", "").replace(NB, "").replace(",", ".")) * {"млн": 1e6, "млрд": 1e9, "тыс.": 1e3}[m.group(5)]
+        name = re.sub(r"\s+(/De/|Holdings|Co|Inc|Corp)\b.*$", "", m.group(1)).strip()
+        rows.append({"name": name, "ticker": m.group(2), "role": m.group(3), "text": f"${m.group(4).strip()} {m.group(5)}", "value": v, "plan": bool(m.group(6))})
+    tot = re.search(r"Всего продаж: (\d+) на (\$[\d\s,]+ (?:млн|млрд))", post["text"])
+    if len(rows) < 3:
+        return None
+    d = (at + dt.timedelta(hours=4)).date()
+    months = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+    return {"id": rid, "block": "insiders", "fmt": "insiders", "label": f"{d.day} {months[d.month - 1]}", "rows": rows[:5],
+            "total": (tot.group(1), tot.group(2)) if tot else None, "source_full": "SEC, отчёты по форме 4"}
+
+
+def make_frames_insiders(r):
+    rows = r["rows"]
+    n = len(rows)
+    PER = 1.6
+    T_ROWS, T_HOLD = int((1.0 + n * PER) * FPS), int(3.5 * FPS)
+    total = T_ROWS + T_HOLD + T_END
+    kick = f"СДЕЛКИ ИНСАЙДЕРОВ · {r['label'].upper()}"
+    vmax = max(x["value"] for x in rows)
+    src = f"Источник: {r['source_full']}."
+    sub = "Инсайдеры: руководители и директора. О сделках со своими акциями они обязаны сообщать в SEC"
+
+    def frame(f):
+        im = Image.new("RGBA", (W, H), C["bone"])
+        d = ImageDraw.Draw(im)
+        if f < T_ROWS + T_HOLD:
+            y = simple_head(d, kick, "Инсайдеры за сутки:", "кто из руководителей продал акции", sub) + 6
+            rh = min(170, (BOTTOM - 150 - y) / n)
+            for i, x in enumerate(rows):
+                t0 = (1.0 + i * PER) * FPS
+                if f < t0:
+                    continue
+                u = ease((f - t0) / (0.6 * FPS))
+                ry = y + i * rh
+                d.text((LX, ry + 14), f"{x['name']} ({x['ticker']})", font=fit(d, f"{x['name']} ({x['ticker']})", 44, 600, 600), fill=C["ink"])
+                d.text((LX, ry + 70), x["role"] + (" · продажа по плану" if x["plan"] else ""), font=F(30, 400), fill=C["smoke"])
+                d.text((W - LX, ry + 14), x["text"], font=F(48, 600), fill=C["ink"], anchor="ra")
+                bw = (W - 2 * LX) * x["value"] / vmax * u
+                d.rectangle([LX, ry + rh - 34, W - LX, ry + rh - 22], fill=C["line"])
+                d.rectangle([LX, ry + rh - 34, LX + bw, ry + rh - 22], fill=C["graphite"])
+            if f >= T_ROWS and r["total"]:
+                punch_box(d, ease((f - T_ROWS) / 8), ["Всего продаж инсайдеров за сутки", f"{r['total'][0]} на {r['total'][1]}"], y=BOTTOM - 130)
+        else:
+            simple_head(d, kick, "Инсайдеры за сутки:", "кто из руководителей продал акции", None)
+            end_card(im, d, ease((f - (total - T_END)) / 6))
+        chrome(im, d, f, total, src)
+        return im.convert("RGB")
+    return total, frame
+
+
+def caption_insiders(r, n):
+    top = r["rows"][0]
+    rows = "\n".join(f"{i + 1}. {x['name']} ({x['ticker']}): {x['role']}, {x['text']}" + (", по плану" if x["plan"] else "") for i, x in enumerate(r["rows"]))
+    parts = [f"Инсайдеры за сутки, {r['label']}: {top['role']} {top['name']} продал акций на {top['text']}.",
+             "Инсайдеры это руководители и директора компаний. О каждой сделке со своими акциями они обязаны сообщать в SEC. «По плану» значит, что продажа назначена заранее.",
+             "Топ продаж:\n" + rows]
+    if r["total"]:
+        parts.append(f"Всего продаж за сутки: {r['total'][0]} на {r['total'][1]}.")
+    parts += ["Сделки инсайдеров выходят в Telegram @osnovafin каждый день, там же главное на рынках утром и вечером. Ссылка в профиле.",
+              f"Источник: {r['source_full']}. Не индивидуальная инвестиционная рекомендация.",
+              "#инсайдеры #акции #инвестиции #финансы #биржа #фондовыйрынок #sec #компании"]
+    return "\n\n".join(parts).replace(NB, " ")
+
+
 def caption_markets(r, n):
     rows = "\n".join(f"{x['name']}: {x['value']} ({mkt_change(x)})" for x in r["rows"])
     parts = [f"Рынки за день, {r['label']}: {mkt_hook(r)}.", "Итоги торгов:\n" + rows]
@@ -1853,6 +1958,8 @@ CTA_TEXT = "В Telegram @osnovafin утром и вечером главное �
 def caption(r, n):
     if r["fmt"] == "markets":
         return caption_markets(r, n)
+    if r["fmt"] == "insiders":
+        return caption_insiders(r, n)
     if r["fmt"] == "bars":
         return caption_bars(r, n)
     q = (QUESTIONS.get(r["block"]) or Q_DEFAULT)[n % 3]
@@ -1888,15 +1995,17 @@ def tracks():
 
 
 def render(r, out, n, theme=None):
-    mk = r.get("fmt") == "markets"
-    EPISODE.update(n=n + 1, l1=f"Итоги торгов · {r['label']}" if mk else None, l2="Рынки за день" if mk else None,
-                   end=["Утром и вечером:", "главное на рынках в 6 строк", "Итоги дня и новости рынков уже там"] if mk else None)
-    theme = {"markets": "light", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
+    mk, ins = r.get("fmt") == "markets", r.get("fmt") == "insiders"
+    EPISODE.update(n=n + 1, l1=f"Итоги торгов · {r['label']}" if mk else f"Отчёты SEC · {r['label']}" if ins else None,
+                   l2="Рынки за день" if mk else "Сделки инсайдеров" if ins else None,
+                   end=["Утром и вечером:", "главное на рынках в 6 строк", "Итоги дня и новости рынков уже там"] if mk
+                   else ["Каждый день:", "сделки инсайдеров из отчётов SEC", "и главное на рынках утром и вечером"] if ins else None)
+    theme = {"markets": "light", "insiders": "dark", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
     set_theme(theme or ("dark" if n % 5 in (1, 3) else "light"))
     total, frame = {"bars": make_frames, "line": make_frames_line2, "donut": make_frames_donut,
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
-                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets}[r.get("fmt", "bars")](r)
+                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders}[r.get("fmt", "bars")](r)
     dur = total / FPS
     music = tracks()[n % len(tracks())]
     log(f"Рендер {r['id']}: {dur:.1f} с, тема {'dark' if C['bone'] == DARK['bone'] else 'light'}, музыка {os.path.basename(music)}")
@@ -2071,14 +2180,19 @@ def main():
     auto = [p for p in st["posted"] if p.get("block") != "manual" and p.get("post") != "failed"]
     if auto and not dry and not want and "--force" not in args:
         gap = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(auto[-1]["at"])
-        if gap < dt.timedelta(minutes=150):  # GitHub иногда запускает расписание с опозданием
+        if gap < dt.timedelta(minutes=100):  # 01.12: ролики идут каждые 3 часа  # GitHub иногда запускает расписание с опозданием
             log(f"Пропуск: прошлый ролик вышел {int(gap.total_seconds() // 60)} мин назад")
             return 0
     if want == "markets":  # ручной запуск: --id markets
         r = markets_reel(st, max_age_h=10 ** 6) or None
+    elif want == "insiders":
+        r = insiders_reel(st, max_age_h=10 ** 6) or None
+    elif want:
+        r = next((x for x in variants(rankings) if x["id"] == want), None)
     else:
-        # 01.12: после торгового дня США первый ролик дня это «Рынки за день»
-        r = next((x for x in variants(rankings) if x["id"] == want), None) if want else (markets_reel(st) or pick(rankings, st))
+        # 01.12: в 12:47 «Рынки за день» (после торгового дня США), в 18:47 «Инсайдеры за сутки» (в будни), иначе рубрика по времени
+        sl = slot_now()
+        r = (markets_reel(st) if sl == "markets" else insiders_reel(st) if sl == "insiders" else None) or pick(rankings, st)
     if not r:
         log("Нет рейтинга для ролика: " + (f"{want} не найден" if want else "все публиковались за 90 дней"))
         return 1
@@ -2099,7 +2213,7 @@ def main():
                 return 1
     cap = caption(r, n)
     log(f"reels: {r['id']} ({r['block']}, {r['fmt']})\n---\n{cap}\n---")
-    if r["fmt"] != "markets":
+    if r["fmt"] not in ("markets", "insiders"):
         log("Telegram:\n" + tg_caption(r) + "\n---")
     token = os.environ.get("IG_TOKEN", "")
     if dry or not token:
@@ -2139,7 +2253,7 @@ def main():
     save_state(st)
     log(f"Опубликовано: {pid}")
     try:
-        if r["fmt"] != "markets":  # итоги дня в канале уже есть
+        if r["fmt"] not in ("markets", "insiders"):  # итоги дня и сводка инсайдеров в канале уже есть
             queue_telegram(r)
     except Exception as e:  # noqa: BLE001  зеркало в Telegram не должно ломать публикацию
         log(f"Пост в Telegram не поставлен: {e!r}")
