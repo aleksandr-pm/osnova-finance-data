@@ -6523,6 +6523,26 @@
    "cap": 1959.93,
    "name": "Vestis Corporation",
    "ind": "Commercial Services & Supplies"
+  },
+  "AMBR": {
+   "cap": 67.404865,
+   "name": "Amber International Holding Ltd",
+   "ind": "Media"
+  },
+  "CTRN": {
+   "cap": 355.4272255434343,
+   "name": "Citi Trends Inc",
+   "ind": "Retail"
+  },
+  "CHA": {
+   "cap": 2044.982906,
+   "name": "Chagee Holdings Ltd",
+   "ind": "Hotels, Restaurants & Leisure"
+  },
+  "NAT": {
+   "cap": 1380.614278123077,
+   "name": "Nordic American Tankers Limited",
+   "ind": "Energy"
   }
  },
  "earn_done": [
