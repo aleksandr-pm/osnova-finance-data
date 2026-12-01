@@ -516,7 +516,7 @@ def alerts():
             continue
         name = names.get(t) or NAMES.get(t, t)
         what = f"Индекс <b>{name}</b>" if is_idx else f"<b>{name}</b> ({t})"
-        arrow = "🔻" if c < 0 else "🚀"
+        arrow = "🔻" if c < 0 else "🔺"  # 01.12: без ракеты, лента без хайпа
         cap = f"⚡️{arrow} {what} {pct(c)} за день, {('' if is_idx else '$')}{price(p)}\n\n#алерт"
         if push_out(f"alert-{today}-{t.replace('^', '')}-{'d' if c < 0 else 'u'}", None, cap):
             sent[key] = today
