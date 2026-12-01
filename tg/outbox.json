@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-11-25-SNOW-d",
-  "caption": "⚡️🔻 <b>Snowflake</b> (SNOW) −5,75% за день, $255,5\n\n#алерт",
-  "t": 1795620936
- },
- {
   "id": "alert-2026-11-25-TSM-d",
   "caption": "⚡️🔻 <b>TSMC</b> (TSM) −6,52% за день, $326,44\n\n#алерт",
   "t": 1795620936
@@ -162,5 +157,11 @@
   "id": "alert-2026-12-01-SMCI-u",
   "caption": "⚡️🚀 <b>Super Micro</b> (SMCI) +7,88% за день, $25,66\n\n#алерт",
   "t": 1796144395
+ },
+ {
+  "id": "chart-2026-12-01-HOOD",
+  "caption": "📊 Акции <b>Robinhood</b> выросли на 7,90% за день\nЗа полгода: −17,56%, цена $74,79\n\n#графикдня",
+  "t": 1796150482,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-01-HOOD.png"
  }
 ]

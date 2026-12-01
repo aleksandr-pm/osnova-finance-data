@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "CRM",
   "INTU",
   "UNH",
   "PANW",
@@ -19,7 +18,8 @@
   "SHOP",
   "DELL",
   "PANW",
-  "CRWD"
+  "CRWD",
+  "HOOD"
  ],
  "alerts": {
   "COIN:up": "2026-12-01",
