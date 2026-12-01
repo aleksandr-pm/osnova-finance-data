@@ -472,6 +472,7 @@ def pick(rankings, st):
     # (Узбекистан 37 и 8 лайков, Швейцария 10, Россия 7, остальные 0-1). Пока есть такие темы, берём только их.
     # Сильные темы: блок «бывший СССР» или крючок начинается со страны бывшего СССР («Узбекистан: экономика выросла...»).
     # Рейтинги, где Россия просто есть в списке (картофель, яблоки), сюда не входят.
+    pool_all = pool
     pool = [r for r in pool if r["fmt"] in FORMATS]
     # 30.11: ролики по кругу из трёх: страны бывшего СССР, деньги и компании (акции за 10-20 лет, самые дорогие
     # компании, миллиардеры), снова страны бывшего СССР. Если в нужной группе пусто, берём из всего запаса.
@@ -480,6 +481,17 @@ def pick(rankings, st):
     # 08:47 мировая экономика, сначала сравнения с Россией; 12:47 «Рынки за день» (или мир); 15:47 акции и компании;
     # 18:47 «Инсайдеры за сутки» (или сырьё и еда); 21:47 страны бывшего СССР.
     slot = slot_now()
+    # 01.12 (вечер): рейтинги с логотипами возвращены (просьба Александра: самые прибыльные и убыточные компании, самые
+    # богатые люди мира, США, России). Их Instagram отклонял 08-14.11, до ограничения битрейта; при отказе сработает замена.
+    # 15:47: по дням акции ($1 000 за 10 лет) / компании / миллиардеры. 18:47 без сводки инсайдеров: миллиардеры или компании.
+    tops = [r for r in pool_all if r["fmt"] == "bars" and r["block"] in ("companies", "billionaires")]
+    yday = dt.datetime.now(dt.timezone.utc).timetuple().tm_yday
+    want_block = {"stocks": ["stocks", "companies", "billionaires"][yday % 3], "insiders": ["billionaires", "companies"][yday % 2]}.get(slot)
+    if want_block in ("companies", "billionaires"):
+        c = [r for r in tops if r["block"] == want_block] or tops
+        if c:
+            home = ("_world", "_us", "_ru", "_kz")  # сначала мир, США, Россия, Казахстан
+            return min(c, key=lambda r: (0 if r["id"].endswith(home) or "_world_" in r["id"] else 1, order[r["id"]]))
     is_cis = lambda r: r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES  # noqa: E731
     if slot in ("world", "markets"):
         grp = [r for r in pool if r["block"] in ("economy", "money") and r["fmt"] in ("line", "columns", "race", "bignum", "slope", "table", "radial", "donutyr")]
