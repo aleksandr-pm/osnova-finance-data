@@ -207,9 +207,11 @@ def evening():
     y = 290
     y = section(d, y, "Индексы")
     lines = []
+    rows = []  # 01.12: те же цифры в tg/evening.json, из них собирается ролик «Рынки за день»
     for t, name, fl in INDICES:
         if t in data:
             p, c, _ = last_change(data[t])
+            rows.append({"t": t, "name": name, "flag": fl, "value": price(p), "chg": round(c, 2), "grp": "idx"})
             y = row(d, y, name, price(p), c, flag=fl)
             if t in ("^GSPC", "^IXIC", "^DJI"):
                 lines.append(f"{name} {pct(c)}")
@@ -219,6 +221,7 @@ def evening():
     for t, name, _ in COMMOD:
         if t in data:
             p, c, _ = last_change(data[t])
+            rows.append({"t": t, "name": name, "value": "$" + price(p), "chg": round(c, 2), "grp": "com"})
             y = row(d, y, name, "$" + price(p), c)
             if t in ("BZ=F", "GC=F"):
                 com.append(f"{name} {pct(c)}")
@@ -229,11 +232,16 @@ def evening():
             p, c, dv = last_change(data[t])
             if unit == "%":
                 bp = round(dv * 100)
+                rows.append({"t": t, "name": name, "value": num(p, 2) + "%", "chg": round(dv, 3), "bp": bp, "grp": "oth"})
                 y = row(d, y, name, num(p, 2) + "%", dv, change_txt=(("+" if bp > 0 else MINUS if bp < 0 else "") + f"{abs(bp)} б.п."))
             else:
+                rows.append({"t": t, "name": name, "value": "$" + price(p), "chg": round(c, 2), "grp": "oth"})
                 y = row(d, y, name, "$" + price(p), c)
     footer(d, "Yahoo Finance, цены закрытия")
     os.makedirs("tg/img", exist_ok=True)
+    if os.environ.get("DRY_RUN") != "yes" and len(rows) >= 6:
+        json.dump({"day": us_day.isoformat(), "label": day_ru(us_day), "wd": WD[us_day.weekday()], "t": int(time.time()), "rows": rows},
+                  open("tg/evening.json", "w"), ensure_ascii=False, indent=1)
     item = f"evening-{us_day.isoformat()}"
     path = f"tg/img/{item}.png"
     im.save(path)
@@ -424,7 +432,10 @@ def chart():
     half = (float(hist.iloc[-1]) / float(hist.iloc[0]) - 1) * 100
     name = NAMES.get(pick, pick)
     tick = "" if pick in ("BTC-USD", "GC=F", "BZ=F", "SI=F") or name == pick else f" ({pick})"
-    im, d = canvas(name + tick, f"Цена за 6 месяцев · за день {pct(c)}, за полгода {pct(half)}")
+    bar = data[pick].index[-1]
+    bar_day = dt.date(bar.year, bar.month, bar.day)
+    when = "за день" if bar_day >= dt.datetime.now(ZoneInfo("America/New_York")).date() else f"за {day_ru(bar_day)}"
+    im, d = canvas(name + tick, f"Цена за 6 месяцев · {when} {pct(c)}, за полгода {pct(half)}")
     # линия
     x0, x1, y0, y1 = M, W - M - 120, 330, H - 260
     vals = [float(v) for v in hist.values]
@@ -466,9 +477,9 @@ def chart():
     im.save(path)
     word = "выросла" if c > 0 else "упала"
     if pick in ("BTC-USD", "GC=F", "BZ=F", "SI=F"):
-        head = f"<b>{name}</b> {pct(c)} за день"
+        head = f"<b>{name}</b> {pct(c)} {when}"
     else:
-        head = f"Акции <b>{name}</b> {'выросли' if c > 0 else 'упали'} на {pct(abs(c)).lstrip('+')} за день"
+        head = f"Акции <b>{name}</b> {'выросли' if c > 0 else 'упали'} на {pct(abs(c)).lstrip('+')} {when}"
     cap = f"📊 {head}\nЗа полгода: {pct(half)}, цена ${price(vals[-1])}\n\n#графикдня"
     ok = push_out(item, path, cap)
     st["chart_used"] = (used + [pick])[-20:]

@@ -189,7 +189,7 @@ def threads_short(r):
             tail = ", ".join(f"{c['name']} на {c['rank']}-м" for c in out[:2]) + " месте."
     elif kind == "donut":
         tail = f"Остальной мир: {r['rest']:.0f}%."
-    lines += [tail, "Больше в Telegram @osnovafin"]
+    lines += [tail, "Главное на рынках утром и вечером: Telegram @osnovafin"]
     text = "\n".join(lines)
     if len(text) > 500 and kind == "line":  # лимит Threads: оставляем только изменение
         rows = [f"{rk}. {fl} {nm} · {v.split(', ', 1)[1] if ', ' in v else v}"
@@ -370,7 +370,7 @@ def main():
         log("Threads: " + ("с картинкой" if with_img else "текстом"))
         pid = post_threads(token, text, images(r) if with_img else [])
         try:  # 11.11: первым ответом ссылка-приглашение в Telegram (код th), один клик до канала
-            rid = post_threads(token, "Рынки 24/7 и разборы компаний в Telegram: https://t.me/+sUoaHcDSC5NjNTQ6", [], reply_to=pid)
+            rid = post_threads(token, "Полная таблица и главное на рынках утром и вечером в Telegram: https://t.me/+sUoaHcDSC5NjNTQ6", [], reply_to=pid)
             log(f"Ответ со ссылкой: {rid}")
         except Exception as e:  # noqa: BLE001
             log(f"Ответ со ссылкой не вышел: {e}")

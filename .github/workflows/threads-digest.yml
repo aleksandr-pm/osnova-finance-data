@@ -1,0 +1,34 @@
+name: threads-digest
+# Сводка из Telegram-канала в Threads: утром «Главное за ночь» в @osnova_finance, вечером «Главное за день» в @osnova_report.
+# Время в cron по UTC, Дубай = UTC+4. Сводки в канале выходят в 08:30 и 21:00 по Дубаю.
+on:
+  schedule:
+    - cron: "52 4 * * *"    # 08:52 по Дубаю, morning
+    - cron: "22 17 * * *"   # 21:22 по Дубаю, evening
+  workflow_dispatch:
+    inputs:
+      mode: { description: "morning или evening", default: "morning" }
+      dry_run: { description: "yes = только показать текст", default: "yes" }
+permissions:
+  contents: write
+concurrency: { group: threads-digest, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow requests
+      - env:
+          THREADS_TOKEN_REPORT: ${{ secrets.THREADS_TOKEN_REPORT }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          M="${{ github.event.inputs.mode }}"
+          case "${{ github.event.schedule }}" in "22 17 * * *") M=evening;; esac
+          python scripts/threads_digest.py ${M:-morning}
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add bank/state_digest.json 2>/dev/null || true
+          git commit -m "threads: сводка [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

@@ -566,7 +566,7 @@ def make_duel(code, block, what, unit, isos, by_year, start=2000):
                        "start": pts[0][0], "value": pts[-1][1], "text": fmt_value(pts[-1][1], unit),
                        "growth": growth_text(ratio) if ratio > 1 else ""})
     names = " и ".join(x["name"] for x in series) if len(series) == 2 else ", ".join(x["name"] for x in series)
-    title = f"{what.capitalize()}: {names}"
+    title = f"{what[:1].upper() + what[1:]}: {names}"  # capitalize() превращал «ВВП» в «Ввп»
     # обгон: пара (a, b), где b был ниже a в начале и выше в конце
     hook, hl = None, None
     for a in series:

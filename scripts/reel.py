@@ -633,16 +633,27 @@ ROWH = 1490
 # 21.11: подписчиков на площадках почти нет (YouTube 24, TikTok 10 при 18 тыс. и 5 тыс. просмотров), а ролики звали
 # только в Telegram на «сделки инсайдеров», хотя смотрят графики экономики стран. Теперь серия с номером выпуска и
 # призыв подписаться там, где смотрят; Telegram в финальном кадре как канал новостей рынков.
-EPISODE = {"n": 0}
+# 01.12: цель роликов подписчики Telegram. За 10 дней с плашкой «подписывайтесь» Instagram вырос с 21 до 47, YouTube с 24 до 32,
+# Telegram остался на 6: его в ролике видели только 3 секунды в конце. Теперь плашка каждые 8 секунд на 3 секунды
+# показывает Telegram с конкретным обещанием (сводка утром и вечером), финальный кадр целиком про Telegram.
+EPISODE = {"n": 0, "l1": None, "l2": None, "end": None}
+TG_L1 = "Главное на рынках утром и вечером"
+TG_L2 = "Telegram @osnovafin"
 
 
 def chrome(im, d, n, total, src):
     d.rectangle([0, 0, int(W * n / (total - 1)), 8], fill=C["graphite"])
     y0, y1 = TOP_CTA
     d.rectangle([LX, y0, W - LX, y1], fill=C["graphite"])
-    im.alpha_composite(ICON["ring_cta"], (LX + 26, (y0 + y1) // 2 - 36))
-    d.text((LX + 122, y0 + 42), f"Выпуск №{EPISODE['n']} · подписывайтесь", font=F(32, 500), fill=C["blush"], anchor="lm")
-    d.text((LX + 122, y0 + 96), "Экономика в графиках", font=F(58, 600), fill=C["bone"], anchor="lm")
+    if (n / FPS) % 8 >= 5:
+        im.alpha_composite(ICON["tg_cta"], (LX + 26, (y0 + y1) // 2 - 36))
+        l1, l2 = TG_L1, TG_L2
+    else:
+        im.alpha_composite(ICON["ring_cta"], (LX + 26, (y0 + y1) // 2 - 36))
+        l1 = EPISODE["l1"] or f"Выпуск №{EPISODE['n']} · подписывайтесь"
+        l2 = EPISODE["l2"] or "Экономика в графиках"
+    d.text((LX + 122, y0 + 42), l1, font=fit(d, l1, 32, 500, W - 2 * LX - 150), fill=C["blush"], anchor="lm")
+    d.text((LX + 122, y0 + 96), l2, font=fit(d, l2, 58, 600, W - 2 * LX - 150), fill=C["bone"], anchor="lm")
     ff = F(22, 400)
     d.text((LX, SRC_Y2), src, font=ff, fill=C["smoke"])
     d.text((LX, SRC_Y2 + 28), "Не индивидуальная инвестиционная рекомендация.", font=ff, fill=C["smoke"])
@@ -651,14 +662,16 @@ def chrome(im, d, n, total, src):
 def end_card(im, d, a):
     d.rectangle([0, TOP_CTA[1] + 10, W, BOTTOM], fill=hexa(C["bone"], a))
     d.rectangle([LX, TOP_CTA[1] + 40, W - LX, BOTTOM], fill=hexa(C["graphite"], a))
-    d.text((W / 2, 520), "Подписывайтесь", font=F(96, 600), fill=hexa(C["bone"], a), anchor="mm")
-    for i, l in enumerate(["новый график об экономике", "стран каждый день"]):
-        d.text((W / 2, 640 + i * 66), l, font=F(48, 400), fill=hexa(C["blush"], a), anchor="mm")
-    d.rectangle([LX + 80, 860, W - LX - 80, 862], fill=hexa(C["blush"], a))
-    im.alpha_composite(fade(ICON["tg_end"], a), ((W - 96) // 2, 930))
-    d.text((W / 2, 1110), "@osnovafin", font=F(96, 600), fill=hexa(C["bone"], a), anchor="mm")
-    d.text((W / 2, 1200), "Полная таблица в Telegram", font=F(40, 400), fill=hexa(C["blush"], a), anchor="mm")
-    d.text((W / 2, 1256), "и новости рынков 24/7 в Telegram", font=F(40, 400), fill=hexa(C["blush"], a), anchor="mm")
+    im.alpha_composite(fade(ICON["tg_huge"], a), ((W - 220) // 2, 400))
+    d.text((W / 2, 720), "@osnovafin", font=F(124, 600), fill=hexa(C["bone"], a), anchor="mm")
+    d.text((W / 2, 818), "канал в Telegram", font=F(44, 400), fill=hexa(C["blush"], a), anchor="mm")
+    d.rectangle([LX + 80, 900, W - LX - 80, 902], fill=hexa(C["blush"], a))
+    lines = EPISODE["end"] or ["Утром и вечером:", "главное на рынках в 6 строк", "Полная таблица этого выпуска уже там"]
+    for i, l in enumerate(lines[:3]):
+        big = i < 2
+        d.text((W / 2, 990 + i * 78 + (30 if i == 2 else 0)), l, font=fit(d, l, 52 if big else 38, 600 if big else 400, W - 2 * LX - 80),
+               fill=hexa(C["bone"] if big else C["blush"], a), anchor="mm")
+    d.text((W / 2, 1380), "Ссылка в профиле", font=F(38, 500), fill=hexa(C["blush"], a), anchor="mm")
 
 
 def draw_header(d, r, kick=None, sub=None, title=None):
@@ -1691,6 +1704,136 @@ def make_frames_race(r):
 
 
 # ---------- подписи ----------
+# ---------- «Рынки за день» ----------
+# 01.12: соцсети смотрят графики экономики, а Telegram про новости рынков, и зритель не видел, что его там ждёт.
+# Этот ролик показывает сам продукт канала: итоги торгов и три главные новости из утренней сводки. Данные пишет
+# scripts/market.py в tg/evening.json (вторник-суббота, 01:20 по Дубаю), новости берутся из поста «Главное за ночь».
+EVENING = os.path.join(ROOT, "tg", "evening.json")
+RISE, FALL = "#2F5D4E", "#C4432F"
+MKT_NAMES = {"^GSPC": "S&P 500", "^IXIC": "Nasdaq", "^DJI": "Dow Jones", "^GDAXI": "Германия, DAX", "^N225": "Япония, Nikkei",
+             "^HSI": "Гонконг, Hang Seng", "BZ=F": "Нефть Brent", "GC=F": "Золото", "SI=F": "Серебро", "BTC-USD": "Биткоин", "^TNX": "Доходность UST 10 лет"}
+MKT_ORDER = ["^GSPC", "^IXIC", "^DJI", "^GDAXI", "^N225", "^HSI", "BZ=F", "GC=F", "BTC-USD", "^TNX"]
+
+
+def pct_ru(v, d=2):
+    return ("+" if v > 0 else "−" if v < 0 else "") + f"{abs(v):.{d}f}".replace(".", ",") + "%"
+
+
+def digest_lines():
+    """Три первые строки свежей сводки «Главное за ночь» из открытого канала. Нет сводки: ролик выходит без этого экрана."""
+    try:
+        from tg_dump import dump
+        now = dt.datetime.now(dt.timezone.utc)
+        for m in reversed(dump(4)):
+            if not m["text"].startswith("☀️ Главное за ночь"):
+                continue
+            if now - dt.datetime.fromisoformat(m["t"]).replace(tzinfo=dt.timezone.utc) > dt.timedelta(hours=30):
+                return []
+            return [l.lstrip("• ").strip() for l in m["text"].split("\n") if l.strip().startswith("•")][:3]
+    except Exception as e:  # noqa: BLE001
+        log(f"Сводка из Telegram не прочитана: {e!r}")
+    return []
+
+
+def markets_reel(st, max_age_h=17):
+    """Ролик по итогам вчерашних торгов, если данные свежие и такого ролика ещё не было."""
+    if not os.path.exists(EVENING):
+        return None
+    ev = json.load(open(EVENING, encoding="utf-8"))
+    rid = "mkt_day_" + ev["day"]
+    if time.time() - ev.get("t", 0) > max_age_h * 3600 or any(p["id"] == rid for p in st["posted"]):
+        return None
+    by = {x["t"]: x for x in ev["rows"]}
+    rows = [dict(by[t], name=MKT_NAMES[t]) for t in MKT_ORDER if t in by]
+    if len(rows) < 6:
+        return None
+    return {"id": rid, "block": "markets", "fmt": "markets", "label": ev["label"], "wd": ev.get("wd", ""), "rows": rows,
+            "news": digest_lines(), "source_full": "Yahoo Finance, цены закрытия"}
+
+
+def mkt_change(x):
+    if "bp" in x:
+        return ("+" if x["bp"] > 0 else "−" if x["bp"] < 0 else "") + f"{abs(x['bp'])} б.п."
+    return pct_ru(x["chg"])
+
+
+def mkt_hook(r):
+    """Самое сильное движение дня и S&P 500: «Нефть Brent −7,76%, S&P 500 +0,65%»."""
+    rows = [x for x in r["rows"] if "bp" not in x]
+    top = max(rows, key=lambda x: abs(x["chg"]))
+    sp = next((x for x in rows if x["t"] == "^GSPC"), rows[0])
+    parts = [f"{top['name']} {pct_ru(top['chg'])}"] + ([f"{sp['name']} {pct_ru(sp['chg'])}"] if sp is not top else [])
+    return ", ".join(parts)
+
+
+def make_frames_markets(r):
+    rows, news = r["rows"], r["news"]
+    n = len(rows)
+    PER = 0.75
+    T_ROWS, T_HOLD = int((0.6 + n * PER) * FPS), int(3.0 * FPS)
+    T_NEWS = int((2.4 * len(news) + 2.0) * FPS) if news else 0
+    total = T_ROWS + T_HOLD + T_NEWS + T_END
+    kick = f"ИТОГИ ТОРГОВ · {r['label'].upper()}"
+    top = max((x for x in rows if "bp" not in x), key=lambda x: abs(x["chg"]))
+    vmax = max(abs(x["chg"]) for x in rows if "bp" not in x) or 1
+    src = f"Источник: {r['source_full']}."
+
+    def frame(f):
+        im = Image.new("RGBA", (W, H), C["bone"])
+        d = ImageDraw.Draw(im)
+        if f < T_ROWS + T_HOLD:
+            y = simple_head(d, kick, "Рынки за день", mkt_hook(r), None)
+            rh = min(96, (BOTTOM - 150 - y) / n)
+            for i, x in enumerate(rows):
+                t0 = (0.6 + i * PER) * FPS
+                if f < t0:
+                    continue
+                u = ease((f - t0) / (0.5 * FPS))
+                ry = y + i * rh
+                colr = C["smoke"] if x["chg"] == 0 else (RISE if x["chg"] > 0 else FALL)
+                d.line([LX, ry + rh - 1, W - LX, ry + rh - 1], fill=C["line"], width=2)
+                d.text((LX, ry + rh / 2), x["name"], font=fit(d, x["name"], 40, 500, 430), fill=C["ink"], anchor="lm")
+                d.text((W - LX - 250, ry + rh / 2), x["value"], font=F(36, 400), fill=C["smoke"], anchor="rm")
+                d.text((W - LX, ry + rh / 2 - 6), mkt_change(x), font=F(44, 600), fill=colr, anchor="rm")
+                if "bp" not in x:  # полоска под изменением: длина по размеру движения
+                    bw = 220 * min(1, abs(x["chg"]) / vmax) * u
+                    d.rectangle([W - LX - bw, ry + rh - 14, W - LX, ry + rh - 8], fill=colr)
+            if f >= T_ROWS:
+                a = ease((f - T_ROWS) / 8)
+                punch_box(d, a, ["Сильнее всего за день", f"{top['name']} {pct_ru(top['chg'])}"], y=BOTTOM - 130)
+        elif f < T_ROWS + T_HOLD + T_NEWS:
+            g = f - T_ROWS - T_HOLD
+            y = simple_head(d, kick, "Главное за ночь", "три новости из ленты @osnovafin", None) + 10
+            fn = F(42, 500)
+            for i, t in enumerate(news):
+                t0 = (0.3 + i * 2.4) * FPS
+                if g < t0:
+                    break
+                d.rectangle([LX, y + 8, LX + 10, y + 46], fill=C["graphite"])
+                lines = wrap(d, t, fn, W - 2 * LX - 40)[:5]
+                for l in lines:
+                    d.text((LX + 40, y), l, font=fn, fill=C["ink"])
+                    y += 56
+                y += 44
+        else:
+            simple_head(d, kick, "Рынки за день", mkt_hook(r), None)
+            end_card(im, d, ease((f - (total - T_END)) / 6))
+        chrome(im, d, f, total, src)
+        return im.convert("RGB")
+    return total, frame
+
+
+def caption_markets(r, n):
+    rows = "\n".join(f"{x['name']}: {x['value']} ({mkt_change(x)})" for x in r["rows"])
+    parts = [f"Рынки за день, {r['label']}: {mkt_hook(r)}.", "Итоги торгов:\n" + rows]
+    if r["news"]:
+        parts.append("Главное за ночь:\n" + "\n".join("• " + t for t in r["news"]))
+    parts += ["Такая сводка выходит в Telegram @osnovafin каждое утро и вечер, между ними новости рынков без повторов. Ссылка в профиле.",
+              f"Источник: {r['source_full']}. Не индивидуальная инвестиционная рекомендация.",
+              "#рынки #акции #инвестиции #финансы #биржа #нефть #золото #биткоин #экономика"]
+    return "\n\n".join(parts).replace(NB, " ")
+
+
 def tags_for(r, lead):
     tags, seen = [], set()
     for t in TAGS.get(r["block"], []) + [lead] + TAG_BASE:
@@ -1701,11 +1844,13 @@ def tags_for(r, lead):
     return " ".join(tags[:12])
 
 
-CTA_TOP = "Экономика в графиках, выпуск №{}. Подписывайтесь: новый график каждый день."
-CTA_TEXT = "Полная таблица и новости рынков 24/7 в Telegram @osnovafin, ссылка в профиле."  # 28.11: таблица ролика уже уходит в канал постом #рейтинг
+CTA_TOP = "Экономика в графиках, выпуск №{}. Подписывайтесь: новые выпуски каждый день."
+CTA_TEXT = "В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле."  # 01.12: конкретное обещание вместо «новости 24/7»
 
 
 def caption(r, n):
+    if r["fmt"] == "markets":
+        return caption_markets(r, n)
     if r["fmt"] == "bars":
         return caption_bars(r, n)
     q = (QUESTIONS.get(r["block"]) or Q_DEFAULT)[n % 3]
@@ -1741,13 +1886,15 @@ def tracks():
 
 
 def render(r, out, n, theme=None):
-    EPISODE["n"] = n + 1
-    theme = {"line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
+    mk = r.get("fmt") == "markets"
+    EPISODE.update(n=n + 1, l1=f"Итоги торгов · {r['label']}" if mk else None, l2="Рынки за день" if mk else None,
+                   end=["Утром и вечером:", "главное на рынках в 6 строк", "Итоги дня и новости рынков уже там"] if mk else None)
+    theme = {"markets": "light", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
     set_theme(theme or ("dark" if n % 5 in (1, 3) else "light"))
     total, frame = {"bars": make_frames, "line": make_frames_line2, "donut": make_frames_donut,
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
-                    "donutyr": make_frames_donutyr, "slope": make_frames_slope}[r.get("fmt", "bars")](r)
+                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets}[r.get("fmt", "bars")](r)
     dur = total / FPS
     music = tracks()[n % len(tracks())]
     log(f"Рендер {r['id']}: {dur:.1f} с, тема {'dark' if C['bone'] == DARK['bone'] else 'light'}, музыка {os.path.basename(music)}")
@@ -1925,7 +2072,11 @@ def main():
         if gap < dt.timedelta(minutes=150):  # GitHub иногда запускает расписание с опозданием
             log(f"Пропуск: прошлый ролик вышел {int(gap.total_seconds() // 60)} мин назад")
             return 0
-    r = next((x for x in variants(rankings) if x["id"] == want), None) if want else pick(rankings, st)
+    if want == "markets":  # ручной запуск: --id markets
+        r = markets_reel(st, max_age_h=10 ** 6) or None
+    else:
+        # 01.12: после торгового дня США первый ролик дня это «Рынки за день»
+        r = next((x for x in variants(rankings) if x["id"] == want), None) if want else (markets_reel(st) or pick(rankings, st))
     if not r:
         log("Нет рейтинга для ролика: " + (f"{want} не найден" if want else "все публиковались за 90 дней"))
         return 1
@@ -1946,7 +2097,8 @@ def main():
                 return 1
     cap = caption(r, n)
     log(f"reels: {r['id']} ({r['block']}, {r['fmt']})\n---\n{cap}\n---")
-    log("Telegram:\n" + tg_caption(r) + "\n---")
+    if r["fmt"] != "markets":
+        log("Telegram:\n" + tg_caption(r) + "\n---")
     token = os.environ.get("IG_TOKEN", "")
     if dry or not token:
         log("Публикации нет: " + ("dry-run" if dry else "токен не задан"))
@@ -1985,7 +2137,8 @@ def main():
     save_state(st)
     log(f"Опубликовано: {pid}")
     try:
-        queue_telegram(r)
+        if r["fmt"] != "markets":  # итоги дня в канале уже есть
+            queue_telegram(r)
     except Exception as e:  # noqa: BLE001  зеркало в Telegram не должно ломать публикацию
         log(f"Пост в Telegram не поставлен: {e!r}")
     return 0
