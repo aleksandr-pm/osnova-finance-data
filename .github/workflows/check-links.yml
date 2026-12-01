@@ -1,0 +1,15 @@
+name: check-links
+# Ручная проверка: вступления по ссылкам-приглашениям и состояние ленты (без публикаций)
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: links and status
+        env:
+          KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          U=https://osnova-finance-feed.maximenko-aleksander-p.workers.dev
+          echo "== links"; curl -s -H "x-key: $KEY" $U/links | python3 -m json.tool
+          echo "== tgcheck"; curl -s -H "x-key: $KEY" $U/tgcheck | python3 -m json.tool
+          echo "== status"; curl -s -H "x-key: $KEY" $U/status | python3 -c "import json,sys;d=json.load(sys.stdin);print(json.dumps({k:v for k,v in d.items() if not isinstance(v,(list,dict)) or k in ('counts','day','posted_24h','by_topic')},ensure_ascii=False,indent=1)[:3000])"
