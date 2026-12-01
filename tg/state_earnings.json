@@ -6508,6 +6508,16 @@
    "cap": 23402.59756159989,
    "name": "Rubrik, Inc.",
    "ind": "Technology"
+  },
+  "CPRT": {
+   "cap": 29597.77748397741,
+   "name": "Copart Inc",
+   "ind": "Commercial Services & Supplies"
+  },
+  "NIO": {
+   "cap": 6757.201528990079,
+   "name": "NIO Inc.",
+   "ind": "Automobiles"
   }
  },
  "earn_done": [
