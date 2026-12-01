@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-11-25-MU-d",
-  "caption": "⚡️🔻 <b>Micron</b> (MU) −10,28% за день, $565,05\n\n#алерт",
-  "t": 1795620936
- },
- {
   "id": "alert-2026-11-25-CRWD-d",
   "caption": "⚡️🔻 <b>CrowdStrike</b> (CRWD) −6,25% за день, $197,68\n\n#алерт",
   "t": 1795620936
@@ -160,5 +155,11 @@
   "caption": "📈 <b>Итоги дня 30 ноября</b>\n\nS&P 500 +0,65%, Nasdaq +1,45%, Dow Jones +0,10%\nНефть Brent −7,76%, Золото +0,37%\n\n#итогидня",
   "t": 1796077479,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-11-30.png"
+ },
+ {
+  "id": "calendar-2026-12-01",
+  "caption": "🗓 <b>Экономический календарь на 1 декабря</b>\n\nГлавных событий нет, на графике второстепенные\n\nВремя по Дубаю · #календарь",
+  "t": 1796105957,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-01.png"
  }
 ]
