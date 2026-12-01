@@ -146,10 +146,10 @@ def stat_slide(s,c,n,N):
     if s.get("note"):
         fn,nl=wrapfit(d,s["note"],PW-160,34,3,24,400); nh=len(nl)*fn.size*1.3+40
     if s.get("rows"):
-        R=s["rows"]; y+=50; vmax=max(abs(r[1]) for r in R); rh=min(170,(PH-150-nh-y)/len(R)); bh=rh*0.52; x0=80+320; xm=PW-80-230
+        R=s["rows"]; y+=50; vmax=max(abs(r[1]) for r in R); rh=min(170,(PH-150-nh-y)/len(R)); bh=rh*0.52; lw=min(470,max(240,max(tw(d,r_[0],font(500,32)) for r_ in R))); x0=80+lw+24; xm=PW-80-200
         fz=int(min(46,max(30,rh*0.36)))
         for lab,v,txt,hl_ in R:
-            d.text((80,y+bh/2),lab,font=fit(d,lab,305,fz,20,500),fill=INK,anchor="lm")
+            d.text((80,y+bh/2),lab,font=fit(d,lab,lw,min(fz,40),22,500),fill=INK,anchor="lm")
             bw=max(6,(xm-x0)*abs(v)/vmax); col=BRICK if v<0 else (NAVY if hl_ else SAND)
             d.rectangle([x0,y,x0+bw,y+bh],fill=col); d.text((x0+bw+16,y+bh/2),txt,font=fit(d,txt,PW-80-(x0+bw+16),fz+4,24),fill=BRICK if v<0 else (NAVY if hl_ else INK),anchor="lm"); y+=rh
     else:
