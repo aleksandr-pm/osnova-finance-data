@@ -9,9 +9,10 @@ jobs:
         env:
           KEY: ${{ secrets.ADMIN_KEY }}
         run: |
+          set +e
           U=https://osnova-finance-feed.maximenko-aleksander-p.workers.dev
-          echo "== links"; curl -s -H "x-key: $KEY" $U/links | python3 -m json.tool
-          echo "== tgcheck"; curl -s -H "x-key: $KEY" $U/tgcheck | python3 -m json.tool
+          echo "== links"; echo "key set: ${#KEY}"; curl -s -H "x-key: $KEY" $U/links | head -c 3000; echo
+          echo "== tgcheck"; curl -s -H "x-key: $KEY" $U/tgcheck | head -c 1500; echo
           echo "== status"; curl -s -H "x-key: $KEY" $U/status | python3 -c "import json,sys;d=json.load(sys.stdin);print(json.dumps({k:v for k,v in d.items() if not isinstance(v,(list,dict)) or k in ('counts','day','posted_24h','by_topic')},ensure_ascii=False,indent=1)[:3000])"
           echo "== telegram"; curl -sL https://t.me/s/osnovafin | python3 -c "
           import sys,re,html
