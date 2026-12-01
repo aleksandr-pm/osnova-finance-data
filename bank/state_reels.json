@@ -547,6 +547,14 @@
    "at": "2026-12-01T15:20:24.518808+00:00",
    "post": "17892602409476226",
    "music": "leberch-dark-documentary-628700.mp3"
+  },
+  {
+   "id": "mkt_world_earn",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-01T17:37:15.993771+00:00",
+   "post": "18130897864924560",
+   "music": "mixkit-driving-ambition-32.mp3"
   }
  ]
 }
