@@ -6,7 +6,7 @@
 
 Правила (из опыта OSNOVA Finance, Instagram_autopublish_guide.md):
   * публикация только если есть файл property/LIVE и не наступила пауза property/pause_until.txt;
-  * 3 Reels в день (09:11, 15:41, 21:11 по Дубаю); Reels не чаще раза в 2,5 ч, пост раз в 20 ч;
+  * 2 карусели (09:11, 17:11) и 2 Reels (12:11, 20:41) в день по Дубаю; не чаще раза в 2,5 ч на слот;
   * любая ошибка на шаге media_publish = ролик помечается использованным, повторно не отправляется;
   * отказ Instagram в обработке ролика = ролик помечается failed, в этом же запуске одна замена следующим.
 """
@@ -15,6 +15,7 @@ import requests
 
 IG = "https://graph.facebook.com/v25.0"
 USERNAME = "osnova.property"
+SLOT_OF = {"reel": "reel", "post": "post", "carousel": "post"}
 BUSINESS_ID = "167573054295268"  # бизнес-портфолио «Александр Максименко», как в scripts/publish.py
 HERE = os.path.dirname(os.path.abspath(__file__))
 QUEUE, STATE = os.path.join(HERE, "queue.json"), os.path.join(HERE, "state.json")
@@ -173,6 +174,37 @@ def publish_post(tok, uid, item):
         raise PublishStepError(str(e))
 
 
+def publish_carousel(tok, uid, item):
+    repo, sha = os.environ.get("GITHUB_REPOSITORY", "aleksandr-pm/osnova-finance-data"), os.environ.get("GITHUB_SHA", "main")
+    kids = []
+    for f in item["files"]:
+        url = f"https://raw.githubusercontent.com/{repo}/{sha}/property/{f}"
+        c = check(requests.post(f"{IG}/{uid}/media", data={"image_url": url, "is_carousel_item": "true", "access_token": tok}, timeout=60), "слайд карусели")
+        for _ in range(18):
+            s = check(requests.get(f"{IG}/{c['id']}", params={"fields": "status_code", "access_token": tok}, timeout=30), "статус слайда")
+            if s.get("status_code") == "FINISHED":
+                break
+            if s.get("status_code") in ("ERROR", "EXPIRED"):
+                raise ProcessingError(f"слайд не обработан: {s}")
+            time.sleep(4)
+        kids.append(c["id"])
+    c = check(requests.post(f"{IG}/{uid}/media", data={"media_type": "CAROUSEL", "children": ",".join(kids), "caption": item["caption"], "access_token": tok}, timeout=60), "контейнер карусели")
+    cid = c["id"]
+    log(f"Карусель {cid}, слайдов {len(kids)}")
+    for _ in range(18):
+        time.sleep(5)
+        s = check(requests.get(f"{IG}/{cid}", params={"fields": "status_code", "access_token": tok}, timeout=30), "статус")
+        if s.get("status_code") == "FINISHED":
+            break
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            raise ProcessingError(f"обработка не прошла: {s}")
+    try:
+        r = requests.post(f"{IG}/{uid}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
+        return check(r, "media_publish")["id"]
+    except Exception as e:  # noqa: BLE001
+        raise PublishStepError(str(e))
+
+
 class ProcessingError(RuntimeError):
     pass
 
@@ -196,7 +228,7 @@ def main():
         log(f"Сегодня набор времени {today_set}, этот запуск из набора {cron_set}: пропуск")
         return 0
     used = {p["id"] for p in st["posted"]}
-    todo = [q for q in queue if q["id"] not in used and q.get("type", "reel") == slot]
+    todo = [q for q in queue if q["id"] not in used and SLOT_OF.get(q.get("type", "reel"), "reel") == slot]
     log(f"Слот {slot}: в очереди {len(todo)} из {len(queue)}; LIVE={'да' if os.path.exists(LIVE) else 'нет'}")
     if not todo:
         log("Очередь пуста: нужны новые ролики")
@@ -204,15 +236,15 @@ def main():
     if paused():
         log("Пауза до", open(PAUSE).read().strip())
         return 0
-    kind = {q["id"]: q.get("type", "reel") for q in queue}
+    kind = {q["id"]: SLOT_OF.get(q.get("type", "reel"), "reel") for q in queue}
     real = [p for p in st["posted"] if p.get("post") not in ("failed",) and kind.get(p["id"], "reel") == slot]
     if real and not dry and "--force" not in args:
         gap = now() - dt.datetime.fromisoformat(real[-1]["at"])
-        if gap < dt.timedelta(hours=2.5 if slot == "reel" else 20):
+        if gap < dt.timedelta(hours=2.5):
             log(f"Пропуск: прошлый ролик {int(gap.total_seconds() // 3600)} ч назад")
             return 0
     item = todo[0]
-    log(f"Следующий: {item['id']} ({item['file']})\n---\n{item['caption']}\n---")
+    log(f"Следующий: {item['id']} ({item.get('file') or item.get('files')})\n---\n{item['caption']}\n---")
     if dry:
         log("Без публикации: " + ("dry-run" if "--dry-run" in args else "нет файла property/LIVE"))
         return 0
@@ -222,7 +254,7 @@ def main():
     uid = os.environ.get("IG_USER_ID_PROP") or open(ID_FILE).read().strip()
     for attempt in range(2):
         try:
-            pid = (publish_post if item.get("type") == "post" else publish_reel)(tok, uid, item)
+            pid = {"post": publish_post, "carousel": publish_carousel}.get(item.get("type"), publish_reel)(tok, uid, item)
             st["posted"].append({"id": item["id"], "at": now().isoformat(), "post": pid, "type": item.get("type", "reel"),
                                  "dubai_time": (now() + dt.timedelta(hours=4)).strftime("%H:%M"), "timeset": cron_set or "manual"})
             save_state(st)
