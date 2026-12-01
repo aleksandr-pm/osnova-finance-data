@@ -467,11 +467,13 @@ def pick(rankings, st):
     pool = [r for r in pool if r["fmt"] in FORMATS]
     # 30.11: ролики по кругу из трёх: страны бывшего СССР, деньги и компании (акции за 10-20 лет, самые дорогие
     # компании, миллиардеры), снова страны бывшего СССР. Если в нужной группе пусто, берём из всего запаса.
-    auto0 = [p for p in st["posted"] if p.get("block") != "manual"]
-    if len(auto0) % 3 == 1:
+    # 01.12: рубрика привязана ко времени выхода, а не к счётчику: сетка профиля предсказуема.
+    # 12:47 «Рынки за день» (после торгов США) или страны бывшего СССР, 17:13 акции и компании, 20:17 страны бывшего СССР.
+    dxb = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)
+    if 15 <= dxb.hour < 19:
         grp = [r for r in pool if r["block"] in ("stocks", "companies", "billionaires")]
         stk = [r for r in grp if r["block"] == "stocks"]
-        grp = stk if stk and (len(auto0) // 3) % 2 == 0 else grp  # через раз именно акции
+        grp = stk if stk and dxb.timetuple().tm_yday % 2 == 0 else grp  # через день именно акции
     else:
         grp = [r for r in pool if r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES]
     if grp:
