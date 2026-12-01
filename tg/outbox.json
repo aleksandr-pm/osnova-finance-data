@@ -1,15 +1,5 @@
 [
  {
-  "id": "alert-2026-11-25-COIN-d",
-  "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −5,12% за день, $97,11\n\n#алерт",
-  "t": 1795620936
- },
- {
-  "id": "alert-2026-11-25-MSTR-d",
-  "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −7,88% за день, $71,44\n\n#алерт",
-  "t": 1795620936
- },
- {
   "id": "alert-2026-11-25-ARM-d",
   "caption": "⚡️🔻 <b>Arm</b> (ARM) −8,28% за день, $148,18\n\n#алерт",
   "t": 1795620936
@@ -162,5 +152,15 @@
   "caption": "📊 Акции <b>CrowdStrike</b> выросли на 8,31% за день\nЗа полгода: +20,30%, цена $235,24\n\n#графикдня",
   "t": 1796134356,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-01-CRWD.png"
+ },
+ {
+  "id": "alert-2026-12-01-COIN-u",
+  "caption": "⚡️🚀 <b>Coinbase</b> (COIN) +8,22% за день, $112,46\n\n#алерт",
+  "t": 1796137473
+ },
+ {
+  "id": "alert-2026-12-01-MSTR-u",
+  "caption": "⚡️🚀 <b>Strategy</b> (MSTR) +7,50% за день, $85,52\n\n#алерт",
+  "t": 1796137473
  }
 ]
