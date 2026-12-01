@@ -1,4 +1,5 @@
-// OSNOVA Finance · лента v2.7 (01.12.2026): повторы сюжетов отсекаются кодом и выпускающим редактором (36 часов), около 50 постов в сутки вместо 100, без мелких компаний и REIT, «Главное за день» в 21:00
+// OSNOVA Finance · лента v2.8 (01.12.2026): открытая страница /pub/stats со счётчиками вступлений и кликов по источникам (без ключа, только числа)
+// v2.7 (01.12.2026): повторы сюжетов отсекаются кодом и выпускающим редактором (36 часов), около 50 постов в сутки вместо 100, без мелких компаний и REIT, «Главное за день» в 21:00
 // v2.6 (11.11.2026): разборы компаний из tg/outbox_report.json (#разбор)
 // v2.5 (07.11.2026): приоритет геоэкономика, рынок США, мировые рынки; крипта не больше 10 в сутки; макроданные сразу после выхода (#макро); инсайдеры сводкой в 16:00, отдельно только покупки и сделки от $50 млн
 // v2.4 (07.11.2026): ссылки с отслеживанием /go, вступления по источникам, описание и закреп, «Главное за ночь»; v2.3 (06.11.2026): отчёты только карточкой Finnhub; v2.2: Sonnet без принудительного tool_choice, рыночные посты из GitHub; v2.1: без недвижимости, проверка на английский текст
@@ -131,6 +132,8 @@ export default {
     }
     const go = url.pathname.match(/^\/go\/([a-z]+)$/);
     if (go) return await goLink(env, go[1]);
+    // v2.8: счётчики конверсии без ключа (только числа, без ссылок-приглашений): их каждый день забирает GitHub (scripts/conversion.py)
+    if (url.pathname === '/pub/stats') { await ensureSchema(env); return json(await pubStats(env)); }
     if (!env.ADMIN_KEY || (url.searchParams.get('key') || req.headers.get('x-key')) !== env.ADMIN_KEY) {
       return new Response('OSNOVA Finance feed', { status: 200 });
     }
@@ -809,7 +812,23 @@ async function linkStats(env) {
   return out;
 }
 
-const CHANNEL_DESCRIPTION = 'Рынки 24/7 на русском: геоэкономика, рынок США, мировые рынки. Макроданные сразу после выхода, отчёты компаний, сделки инсайдеров, календарь и итоги дня. Не является инвестиционной рекомендацией.';
+async function pubStats(env) {
+  const now = Date.now();
+  const out = { t: new Date(now).toISOString(), version: 'v2.8', sources: {} };
+  for (const src of Object.keys(LINKS)) {
+    out.sources[src] = { clicks: Number(await meta(env, 'clicks_' + src) || 0), joins: Number(await meta(env, 'joins_' + src) || 0) };
+  }
+  out.organic_joins = Number(await meta(env, 'joins_organic') || 0);
+  const { results } = await env.DB.prepare(`SELECT k, v FROM meta WHERE k LIKE 'joins_all_%' OR k LIKE 'leaves_%' ORDER BY k DESC LIMIT 60`).all();
+  out.by_day = Object.fromEntries(results.map(r => [r.k, Number(r.v)]));
+  const m = env.BOT_TOKEN ? await tg(env, 'getChatMemberCount', { chat_id: target(env) }) : null;
+  out.members = m && m.ok ? m.result : null;
+  out.joins_checked_min_ago = Math.round((now - Number(await meta(env, 'joins_t') || 0)) / 60000);
+  out.posted_24h = (await env.DB.prepare(`SELECT COUNT(*) AS n FROM items WHERE status='posted' AND posted > ?`).bind(now - 86_400_000).first()).n;
+  return out;
+}
+
+const CHANNEL_DESCRIPTION ='Рынки 24/7 на русском: геоэкономика, рынок США, мировые рынки. Макроданные сразу после выхода, отчёты компаний, сделки инсайдеров, календарь и итоги дня. Не является инвестиционной рекомендацией.';
 const PINNED = `📌 <b>OSNOVA Finance: рынки 24/7 на русском</b>
 
 Что выходит каждый день (время по Дубаю):
@@ -1518,7 +1537,7 @@ async function status(env) {
     .map(r => ({ cik: r.k.slice(4), ...JSON.parse(r.v) }));
   const posted24 = (await env.DB.prepare(`SELECT COUNT(*) AS n FROM items WHERE status='posted' AND posted > ?`).bind(day).first()).n;
   return {
-    version: 'v2.7 01.12.2026', dubai_hour: dubaiHour(now), target: target(env), alert: env.ALERT_CHAT || null,
+    version: 'v2.8 01.12.2026', dubai_hour: dubaiHour(now), target: target(env), alert: env.ALERT_CHAT || null,
     posted_24h: posted24, day_cap: Number(env.DAY_CAP || CFG.dayCap), gap_min: Number(env.GAP_MIN || CFG.minGapMin),
     last_post_min_ago: (await meta(env, 'last_post')) ? Math.round((now - Number(await meta(env, 'last_post'))) / 60000) : null,
     counts_24h: counts, mix_24h: mix, sources, queue, posted, bad_numbers: bad, rejected: rej,

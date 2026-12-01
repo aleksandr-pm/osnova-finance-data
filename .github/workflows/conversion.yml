@@ -1,0 +1,29 @@
+name: conversion
+# Ежедневный замер конверсии в Telegram: подписчики по площадкам, вступления и клики по ссылкам. Пишет bank/logs/conversion.csv.
+on:
+  schedule:
+    - cron: "40 5 * * *"   # 09:40 по Дубаю
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: conversion, cancel-in-progress: false }
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          STATS_URL: https://osnova-finance-feed.maximenko-aleksander-p.workers.dev/pub/stats
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_TOKEN_REPORT: ${{ secrets.THREADS_TOKEN_REPORT }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python scripts/conversion.py
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add bank/logs/conversion.csv bank/logs/conversion.txt
+          git commit -m "conversion: замер [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
