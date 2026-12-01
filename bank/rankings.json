@@ -662,10 +662,10 @@
   "card": "cards/wdi_sl_uem_totl_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8650941,
+   "pixabay_id": 1368797,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
-   "author": "LoboStudioHamburg"
+   "page": "https://pixabay.com/photos/thunder-lightning-city-panorama-1368797/",
+   "author": "Boboshow"
   },
   "cover": "covers/wdi_sl_uem_totl_zs_desc.jpg"
  },
@@ -934,10 +934,10 @@
   "card": "cards/wdi_ny_gns_ictr_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1368797,
+   "pixabay_id": 8650941,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/thunder-lightning-city-panorama-1368797/",
-   "author": "Boboshow"
+   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
+   "author": "LoboStudioHamburg"
   },
   "cover": "covers/wdi_ny_gns_ictr_zs_desc.jpg"
  },
@@ -1332,10 +1332,10 @@
   "card": "cards/wdi_cm_mkt_lcap_cd_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1863880,
+   "pixabay_id": 1853262,
    "query": "stock exchange trading",
-   "page": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
-   "author": "3844328"
+   "page": "https://pixabay.com/photos/blur-chart-computer-data-finance-1853262/",
+   "author": "Pexels"
   },
   "cover": "covers/wdi_cm_mkt_lcap_cd_desc.jpg"
  },
@@ -37889,10 +37889,10 @@
   "card": "cards/fao_exp_667.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1850217,
+   "pixabay_id": 5419527,
    "query": "tea plantation",
-   "page": "https://pixabay.com/photos/tea-plantation-plantation-field-1850217/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/hill-green-nature-mountain-5419527/",
+   "author": "Oliver_Nguyen"
   },
   "cover": "covers/fao_exp_667.jpg"
  },
@@ -39671,10 +39671,10 @@
   "card": "cards/fao_imp_44.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6374781,
+   "pixabay_id": 8793923,
    "query": "barley field",
-   "page": "https://pixabay.com/photos/field-wheats-grains-agriculture-6374781/",
-   "author": "Ylanite"
+   "page": "https://pixabay.com/photos/cornfield-grain-agriculture-8793923/",
+   "author": "alandsmann"
   },
   "cover": "covers/fao_imp_44.jpg"
  },
@@ -40062,10 +40062,10 @@
   "card": "cards/fao_imp_661.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2427493,
+   "pixabay_id": 3995995,
    "query": "cocoa beans",
-   "page": "https://pixabay.com/photos/cocoa-beans-food-chocolate-brown-2427493/",
-   "author": "5671698"
+   "page": "https://pixabay.com/photos/cacao-cocoa-chocolate-food-3995995/",
+   "author": "allybally4b"
   },
   "cover": "covers/fao_imp_661.jpg"
  },
@@ -40194,10 +40194,10 @@
   "card": "cards/fao_imp_667.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5419527,
+   "pixabay_id": 1850217,
    "query": "tea plantation",
-   "page": "https://pixabay.com/photos/hill-green-nature-mountain-5419527/",
-   "author": "Oliver_Nguyen"
+   "page": "https://pixabay.com/photos/tea-plantation-plantation-field-1850217/",
+   "author": "Pexels"
   },
   "cover": "covers/fao_imp_667.jpg"
  },
@@ -40699,15 +40699,7 @@
   "hook_text": "Италия покупает больше всех оливкового масла: $3,3 млрд",
   "threads": "Италия покупает больше всех оливкового масла: $3,3 млрд.\n\nКрупнейшие импортёры оливкового масла · 2024\n1. 🇮🇹 Италия · $3,3 млрд\n2. 🇺🇸 США · $3,3 млрд\n3. 🇪🇸 Испания · $1,6 млрд\n4. 🇫🇷 Франция · $1 млрд\n5. 🇧🇷 Бразилия · $787 млн\n\nРоссия на 20-м месте.\nКого не хватает в топе, по-вашему?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nFAOSTAT · #данные",
   "threads_len": 363,
-  "card": "cards/fao_imp_261.png",
-  "photo": {
-   "source": "Pixabay",
-   "pixabay_id": 4253749,
-   "query": "olive grove",
-   "page": "https://pixabay.com/photos/olive-trees-trees-olive-grove-4253749/",
-   "author": "Peggychoucair"
-  },
-  "cover": "covers/fao_imp_261.jpg"
+  "card": "cards/fao_imp_261.png"
  },
  {
   "id": "fao_imp_564",
@@ -40831,15 +40823,7 @@
   "hook_text": "США покупает больше всех вина: $7,1 млрд",
   "threads": "США покупает больше всех вина: $7,1 млрд.\n\nКрупнейшие импортёры вина · 2024\n1. 🇺🇸 США · $7,1 млрд\n2. 🇬🇧 Великобритания · $5 млрд\n3. 🇩🇪 Германия · $2,7 млрд\n4. 🇨🇦 Канада · $2 млрд\n5. 🇯🇵 Япония · $1,6 млрд\n\nРоссия на 11-м месте, Беларусь на 42-м, Казахстан на 53-м.\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nFAOSTAT · #данные",
   "threads_len": 376,
-  "card": "cards/fao_imp_564.png",
-  "photo": {
-   "source": "Pixabay",
-   "pixabay_id": 5002663,
-   "query": "wine cellar barrels",
-   "page": "https://pixabay.com/photos/barrel-wine-wood-wine-house-5002663/",
-   "author": "DesignDrawArtes"
-  },
-  "cover": "covers/fao_imp_564.jpg"
+  "card": "cards/fao_imp_564.png"
  },
  {
   "id": "fao_imp_486",
@@ -40966,10 +40950,10 @@
   "card": "cards/fao_imp_486.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8216891,
+   "pixabay_id": 4900892,
    "query": "banana plantation",
-   "page": "https://pixabay.com/photos/bananas-fruit-unripe-plant-organic-8216891/",
-   "author": "oljamu"
+   "page": "https://pixabay.com/photos/martinique-caribbean-island-france-4900892/",
+   "author": "falco"
   },
   "cover": "covers/fao_imp_486.jpg"
  },
@@ -41674,10 +41658,10 @@
   "card": "cards/share_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 194840,
+   "pixabay_id": 9363974,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
-   "author": "Alois_Wonaschuetz"
+   "page": "https://pixabay.com/photos/grasshopper-insect-wheat-field-9363974/",
+   "author": "jonathansautter"
   },
   "cover": "covers/share_exp_15.jpg"
  },
@@ -42574,10 +42558,10 @@
   "card": "cards/share_exp_661.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2475758,
+   "pixabay_id": 2427493,
    "query": "cocoa beans",
-   "page": "https://pixabay.com/photos/chocolate-cocoa-beans-cocoa-sweets-2475758/",
-   "author": "summa"
+   "page": "https://pixabay.com/photos/cocoa-beans-food-chocolate-brown-2427493/",
+   "author": "5671698"
   },
   "cover": "covers/share_exp_661.jpg"
  },
@@ -43294,10 +43278,10 @@
   "card": "cards/share_exp_564.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 20421,
+   "pixabay_id": 5002663,
    "query": "wine cellar barrels",
-   "page": "https://pixabay.com/photos/barrel-beer-beverage-brown-20421/",
-   "author": "PublicDomainPictures"
+   "page": "https://pixabay.com/photos/barrel-wine-wood-wine-house-5002663/",
+   "author": "DesignDrawArtes"
   },
   "cover": "covers/share_exp_564.jpg"
  },
@@ -43474,10 +43458,10 @@
   "card": "cards/share_exp_486.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 404536,
+   "pixabay_id": 8216891,
    "query": "banana plantation",
-   "page": "https://pixabay.com/photos/bananas-banana-trees-404536/",
-   "author": "Kulischreiber"
+   "page": "https://pixabay.com/photos/bananas-fruit-unripe-plant-organic-8216891/",
+   "author": "oljamu"
   },
   "cover": "covers/share_exp_486.jpg"
  },
@@ -53924,10 +53908,10 @@
   "card": "cards/line_money_bx_trf_pwkr_cd_dt.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5382542,
+   "pixabay_id": 2696234,
    "query": "money transfer",
-   "page": "https://pixabay.com/photos/money-rupiah-currency-financial-5382542/",
-   "author": "Ekoanug"
+   "page": "https://pixabay.com/photos/clock-money-growth-grow-time-2696234/",
+   "author": "nattanan23"
   },
   "cover": "covers/line_money_bx_trf_pwkr_cd_dt.jpg"
  },
@@ -56495,9 +56479,9 @@
   "card": "cards/line_cis_ny_gdp_pcap_cd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4580848,
+   "pixabay_id": 4580844,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580848/",
+   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580844/",
    "author": "falco"
   },
   "cover": "covers/line_cis_ny_gdp_pcap_cd.jpg"
@@ -58969,9 +58953,9 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4580845,
+   "pixabay_id": 4580848,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580845/",
+   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580848/",
    "author": "falco"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd.jpg"
@@ -61443,10 +61427,10 @@
   "card": "cards/line_cis_bx_trf_pwkr_cd_dt.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 7881948,
+   "pixabay_id": 5382542,
    "query": "money transfer",
-   "page": "https://pixabay.com/photos/money-cash-dollars-finance-7881948/",
-   "author": "Barta4"
+   "page": "https://pixabay.com/photos/money-rupiah-currency-financial-5382542/",
+   "author": "Ekoanug"
   },
   "cover": "covers/line_cis_bx_trf_pwkr_cd_dt.jpg"
  },
@@ -63917,10 +63901,10 @@
   "card": "cards/line_cis_fi_res_totl_cd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3409725,
+   "pixabay_id": 2496344,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/cryptocurrency-concept-blockchain-3409725/",
-   "author": "WorldSpectrum"
+   "page": "https://pixabay.com/photos/gold-is-money-gold-bars-gold-shop-2496344/",
+   "author": "hamiltonleen"
   },
   "cover": "covers/line_cis_fi_res_totl_cd.jpg"
  },
@@ -71533,10 +71517,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 196522,
+   "pixabay_id": 4580845,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/tashkent-independence-square-196522/",
-   "author": "LoggaWiggler"
+   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580845/",
+   "author": "falco"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd.jpg"
  },
@@ -74007,10 +73991,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4580837,
+   "pixabay_id": 196522,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580837/",
-   "author": "falco"
+   "page": "https://pixabay.com/photos/tashkent-independence-square-196522/",
+   "author": "LoggaWiggler"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd.jpg"
  },
@@ -75507,10 +75491,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_jp_cn.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 7094961,
+   "pixabay_id": 673087,
    "query": "shanghai skyline",
-   "page": "https://pixabay.com/photos/china-city-shanghai-bund-7094961/",
-   "author": "Media_Breeze"
+   "page": "https://pixabay.com/photos/buildings-illuminated-city-673087/",
+   "author": "hbieser"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_jp_cn.jpg"
  },
@@ -81429,10 +81413,10 @@
   "card": "cards/duel_ny_gdp_pcap_cd_ru_cn.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 673087,
+   "pixabay_id": 7094961,
    "query": "shanghai skyline",
-   "page": "https://pixabay.com/photos/buildings-illuminated-city-673087/",
-   "author": "hbieser"
+   "page": "https://pixabay.com/photos/china-city-shanghai-bund-7094961/",
+   "author": "Media_Breeze"
   },
   "cover": "covers/duel_ny_gdp_pcap_cd_ru_cn.jpg"
  },
@@ -89934,10 +89918,10 @@
   "card": "cards/duel_fi_res_totl_cd_cn_jp.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4722600,
+   "pixabay_id": 3409725,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-bars-bullion-wallpaper-gold-4722600/",
-   "author": "flaart"
+   "page": "https://pixabay.com/photos/cryptocurrency-concept-blockchain-3409725/",
+   "author": "WorldSpectrum"
   },
   "cover": "covers/duel_fi_res_totl_cd_cn_jp.jpg"
  },
@@ -91001,10 +90985,10 @@
   "card": "cards/duel_fi_res_totl_cd_ch_ru_in.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2020767,
+   "pixabay_id": 4722600,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-is-money-gold-business-luxury-2020767/",
-   "author": "Global_Intergold"
+   "page": "https://pixabay.com/photos/gold-bars-bullion-wallpaper-gold-4722600/",
+   "author": "flaart"
   },
   "cover": "covers/duel_fi_res_totl_cd_ch_ru_in.jpg"
  },
@@ -93388,10 +93372,10 @@
   "card": "cards/duel_bx_trf_pwkr_cd_dt_uz_tj_kg.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 941246,
+   "pixabay_id": 7881948,
    "query": "money transfer",
-   "page": "https://pixabay.com/photos/bank-notes-dollar-us-dollars-usd-941246/",
-   "author": "TBIT"
+   "page": "https://pixabay.com/photos/money-cash-dollars-finance-7881948/",
+   "author": "Barta4"
   },
   "cover": "covers/duel_bx_trf_pwkr_cd_dt_uz_tj_kg.jpg"
  },
@@ -94140,9 +94124,9 @@
   "card": "cards/duel_ny_gdp_mktp_cd_by_uz.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 196500,
+   "pixabay_id": 196524,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/tashkent-monument-earthquake-196500/",
+   "page": "https://pixabay.com/photos/tashkent-independence-square-196524/",
    "author": "LoggaWiggler"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_by_uz.jpg"
@@ -97098,10 +97082,10 @@
   "card": "cards/duel_ny_gdp_pcap_cd_cn_kz.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6579053,
+   "pixabay_id": 6189641,
    "query": "shanghai skyline",
-   "page": "https://pixabay.com/photos/shanghai-bund-skyline-skyscrapers-6579053/",
-   "author": "Media_Breeze"
+   "page": "https://pixabay.com/photos/skyscrapers-buildings-skyline-6189641/",
+   "author": "aKasakow"
   },
   "cover": "covers/duel_ny_gdp_pcap_cd_cn_kz.jpg"
  },
@@ -98913,10 +98897,10 @@
   "card": "cards/duel_ne_exp_gnfs_cd_kz_uz_az.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4881190,
+   "pixabay_id": 92689,
    "query": "baku city",
-   "page": "https://pixabay.com/photos/fireworks-baku-night-azerbaijan-4881190/",
-   "author": "faiknagiyev"
+   "page": "https://pixabay.com/photos/baku-azerbaijan-night-evening-city-92689/",
+   "author": "12019"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_kz_uz_az.jpg"
  },
@@ -99548,10 +99532,10 @@
   "card": "cards/duel_fi_res_totl_cd_kz_uz_az.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2430052,
+   "pixabay_id": 2020767,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430052/",
-   "author": "hamiltonleen"
+   "page": "https://pixabay.com/photos/gold-is-money-gold-business-luxury-2020767/",
+   "author": "Global_Intergold"
   },
   "cover": "covers/duel_fi_res_totl_cd_kz_uz_az.jpg"
  },
@@ -100651,10 +100635,10 @@
   "card": "cards/duel_sp_pop_totl_uz_kz_az.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 196524,
+   "pixabay_id": 4580837,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/tashkent-independence-square-196524/",
-   "author": "LoggaWiggler"
+   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580837/",
+   "author": "falco"
   },
   "cover": "covers/duel_sp_pop_totl_uz_kz_az.jpg"
  },
@@ -102741,10 +102725,10 @@
   "card": "cards/duel_cm_mkt_lcap_cd_us_cn_jp.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1853262,
+   "pixabay_id": 1863880,
    "query": "stock exchange trading",
-   "page": "https://pixabay.com/photos/blur-chart-computer-data-finance-1853262/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
+   "author": "3844328"
   },
   "cover": "covers/duel_cm_mkt_lcap_cd_us_cn_jp.jpg"
  },
@@ -104939,10 +104923,10 @@
   "card": "cards/duel_ny_gdp_mktp_pp_cd_us_cn_in.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6189641,
+   "pixabay_id": 6579053,
    "query": "shanghai skyline",
-   "page": "https://pixabay.com/photos/skyscrapers-buildings-skyline-6189641/",
-   "author": "aKasakow"
+   "page": "https://pixabay.com/photos/shanghai-bund-skyline-skyscrapers-6579053/",
+   "author": "Media_Breeze"
   },
   "cover": "covers/duel_ny_gdp_mktp_pp_cd_us_cn_in.jpg"
  },
@@ -106023,7 +106007,7 @@
   "cis": [],
   "hook": [
    [
-    "Великобритания обогнала Франция:",
+    "Великобритания обогнала Францию:",
     false
    ],
    [
@@ -106031,9 +106015,9 @@
     true
    ]
   ],
-  "hook_text": "Великобритания обогнала Франция в 2003 году",
+  "hook_text": "Великобритания обогнала Францию в 2003 году",
   "duel": true,
-  "threads": "Великобритания обогнала Франция в 2003 году.\n\nВВП по паритету: Россия, Франция, Великобритания · 2000-2025\n1. 🇷🇺 Россия · $7,2 трлн, рост в 7,2 раза\n2. 🇬🇧 Великобритания · $4,5 трлн, рост в 2,9 раза\n3. 🇫🇷 Франция · $4,4 трлн, рост в 2,8 раза\n\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
+  "threads": "Великобритания обогнала Францию в 2003 году.\n\nВВП по паритету: Россия, Франция, Великобритания · 2000-2025\n1. 🇷🇺 Россия · $7,2 трлн, рост в 7,2 раза\n2. 🇬🇧 Великобритания · $4,5 трлн, рост в 2,9 раза\n3. 🇫🇷 Франция · $4,4 трлн, рост в 2,8 раза\n\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
   "threads_len": 358,
   "card": "cards/duel_ny_gdp_mktp_pp_cd_ru_fr_gb.png",
   "photo": {
@@ -106790,10 +106774,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4304023,
+   "pixabay_id": 2210335,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-skyscraper-moscow-4304023/",
-   "author": "Sunriseforever"
+   "page": "https://pixabay.com/photos/moscow-city-moscow-russia-city-2210335/",
+   "author": "joneybrain"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_us.jpg"
  },
@@ -107893,10 +107877,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_de_fr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2210335,
+   "pixabay_id": 1483524,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-moscow-russia-city-2210335/",
-   "author": "joneybrain"
+   "page": "https://pixabay.com/photos/moscow-cathedral-mosque-prospekt-mira-1483524/",
+   "author": "xusenru"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg"
  },
@@ -108992,10 +108976,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_cn_br.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1483524,
+   "pixabay_id": 4304023,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-cathedral-mosque-prospekt-mira-1483524/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/moscow-city-skyscraper-moscow-4304023/",
+   "author": "Sunriseforever"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg"
  },
@@ -110847,10 +110831,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_de_fr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1741759,
+   "pixabay_id": 6571901,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
+   "author": "soultrain"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_de_fr.jpg"
  },
@@ -111931,7 +111915,7 @@
   "cis": [],
   "hook": [
    [
-    "Россия обогнала Испания:",
+    "Россия обогнала Испанию:",
     false
    ],
    [
@@ -111939,17 +111923,17 @@
     true
    ]
   ],
-  "hook_text": "Россия обогнала Испания в 2008 году",
+  "hook_text": "Россия обогнала Испанию в 2008 году",
   "duel": true,
-  "threads": "Россия обогнала Испания в 2008 году.\n\nВВП: Россия, Италия, Испания · 2000-2025\n1. 🇷🇺 Россия · $2,6 трлн, рост в 9,9 раза\n2. 🇮🇹 Италия · $2,6 трлн, рост в 2,2 раза\n3. 🇪🇸 Испания · $1,9 трлн, рост в 3,2 раза\n\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
+  "threads": "Россия обогнала Испанию в 2008 году.\n\nВВП: Россия, Италия, Испания · 2000-2025\n1. 🇷🇺 Россия · $2,6 трлн, рост в 9,9 раза\n2. 🇮🇹 Италия · $2,6 трлн, рост в 2,2 раза\n3. 🇪🇸 Испания · $1,9 трлн, рост в 3,2 раза\n\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
   "threads_len": 322,
   "card": "cards/duel_ny_gdp_mktp_cd_ru_it_es.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2352080,
+   "pixabay_id": 1741759,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
-   "author": "Evgeny_Ovchinnikov"
+   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
+   "author": "xusenru"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_it_es.jpg"
  },
@@ -113045,10 +113029,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_in_kr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6571901,
+   "pixabay_id": 3227572,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
-   "author": "soultrain"
+   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
+   "author": "8370633"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_in_kr.jpg"
  },
@@ -113773,10 +113757,10 @@
   "card": "cards/duel_ne_exp_gnfs_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3227572,
+   "pixabay_id": 2352080,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
-   "author": "8370633"
+   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
+   "author": "Evgeny_Ovchinnikov"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_ru_us.jpg"
  },
@@ -115501,7 +115485,7 @@
   "cis": [],
   "hook": [
    [
-    "ОАЭ обогнал Саудовскую Аравию:",
+    "ОАЭ обогнали Саудовскую Аравию:",
     false
    ],
    [
@@ -115509,17 +115493,17 @@
     true
    ]
   ],
-  "hook_text": "ОАЭ обогнал Саудовскую Аравию в 2013 году",
+  "hook_text": "ОАЭ обогнали Саудовскую Аравию в 2013 году",
   "duel": true,
-  "threads": "ОАЭ обогнал Саудовскую Аравию в 2013 году.\n\nЭкспорт: Россия, Саудовская Аравия, ОАЭ · 2001-2023\n1. 🇦🇪 ОАЭ · $558 млрд, рост в 11 раз\n2. 🇷🇺 Россия · $466 млрд, рост в 4,1 раза\n3. 🇸🇦 Саудовская Аравия · $375 млрд, рост в 5,1 раза\n\nКто удивил в этом списке?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
-  "threads_len": 337,
+  "threads": "ОАЭ обогнали Саудовскую Аравию в 2013 году.\n\nЭкспорт: Россия, Саудовская Аравия, ОАЭ · 2001-2023\n1. 🇦🇪 ОАЭ · $558 млрд, рост в 11 раз\n2. 🇷🇺 Россия · $466 млрд, рост в 4,1 раза\n3. 🇸🇦 Саудовская Аравия · $375 млрд, рост в 5,1 раза\n\nКто удивил в этом списке?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
+  "threads_len": 338,
   "card": "cards/duel_ne_exp_gnfs_cd_ru_sa_ae.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4792152,
+   "pixabay_id": 8414844,
    "query": "dubai skyline",
-   "page": "https://pixabay.com/photos/ferris-wheel-landscape-dubai-u-a-e-4792152/",
-   "author": "analogicus"
+   "page": "https://pixabay.com/photos/futuristic-city-buildings-8414844/",
+   "author": "dubaioffplan_"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_ru_sa_ae.jpg"
  },
@@ -116244,9 +116228,9 @@
   "card": "cards/duel_fi_res_totl_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2430051,
+   "pixabay_id": 2430052,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430051/",
+   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430052/",
    "author": "hamiltonleen"
   },
   "cover": "covers/duel_fi_res_totl_cd_ru_us.jpg"
@@ -117304,15 +117288,7 @@
   "duel": true,
   "threads": "Россия обогнала Южную Корею в 2006 году.\n\nРезервы: Россия, Саудовская Аравия, Южная Корея · 2000-2024\n1. 🇷🇺 Россия · $608 млрд, рост в 22 раза\n2. 🇸🇦 Саудовская Аравия · $464 млрд, рост в 22,3 раза\n3. 🇰🇷 Южная Корея · $418 млрд, рост в 4,3 раза\n\nКто поднимется выше через 5 лет?\n\nРынки и данные 24/7 в Telegram @osnovafin, ссылка в профиле.\nWorld Bank · #данные",
   "threads_len": 360,
-  "card": "cards/duel_fi_res_totl_cd_ru_sa_kr.png",
-  "photo": {
-   "source": "Pixabay",
-   "pixabay_id": 4212214,
-   "query": "gold bars",
-   "page": "https://pixabay.com/photos/vulture-gold-money-coins-business-4212214/",
-   "author": "Darkmoon_Art"
-  },
-  "cover": "covers/duel_fi_res_totl_cd_ru_sa_kr.jpg"
+  "card": "cards/duel_fi_res_totl_cd_ru_sa_kr.png"
  },
  {
   "id": "duel_sp_pop_totl_ru_us",
@@ -118059,10 +118035,10 @@
   "card": "cards/duel_sp_pop_totl_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4474168,
+   "pixabay_id": 6556065,
    "query": "new york skyline",
-   "page": "https://pixabay.com/photos/road-pedestrian-nyc-new-york-city-4474168/",
-   "author": "bohdanchreptak"
+   "page": "https://pixabay.com/photos/buildings-road-street-park-6556065/",
+   "author": "Javaistan"
   },
   "cover": "covers/duel_sp_pop_totl_ru_us.jpg"
  },
