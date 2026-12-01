@@ -1,15 +1,21 @@
-threads: duel_fi_res_totl_cd_kz_uz_az (cis, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/565d18c41394/bank/covers/duel_fi_res_totl_cd_kz_uz_az.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/565d18c41394/bank/cards/duel_fi_res_totl_cd_kz_uz_az.jpg
+threads: mkt_sector_retail (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4a441cc17798/bank/cards_markets/mkt_sector_retail.jpg
 ---
-Резервы: Казахстан, Узбекистан, Азербайджан, 2013-2025:
-1. 🇰🇿 Казахстан · $66,1 млрд, в 2,7 раза
-2. 🇺🇿 Узбекистан · $66 млрд, в 2,9 раза
-3. 🇦🇿 Азербайджан · $13,6 млрд, −11%
-Узбекистан: резервы выросли в 2,9 раза с 2013 года.
+Крупнейшие ритейлеры по капитализации, ноябрь 2026:
+1. 🇺🇸 Amazon · $2,7 трлн
+2. 🇺🇸 Walmart · $1,1 трлн
+3. 🇺🇸 Costco · $486 млрд
+4. 🇺🇸 Home Depot · $361 млрд
+5. 🇨🇳 Alibaba · $223 млрд
+6. 🇪🇸 Inditex · $199 млрд
+7. 🇯🇵 Fast Retailing · $163 млрд
+8. 🇺🇸 TJX Companies · $158 млрд
+9. 🇺🇸 Lowe's Companies · $133 млрд
+10. 🇺🇸 CVS Health · $106 млрд
+№1: Amazon, $2,7 трлн.
 Больше в Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18087068981527266
-Опубликовано: 18138733825677019. Осталось новых рейтингов: 161
-exit=0 2026-11-30T17:32:28Z
+Threads: с картинкой
+Ответ со ссылкой: 17976704460159935
+Опубликовано: 18489287146117244. Осталось новых рейтингов: 160
+exit=0 2026-12-01T07:47:22Z
