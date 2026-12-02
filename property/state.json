@@ -331,6 +331,14 @@
    "type": "reel",
    "dubai_time": "16:43",
    "timeset": "manual"
+  },
+  {
+   "id": "ltc_15y",
+   "at": "2026-12-02T07:24:29.137896+00:00",
+   "post": "18072626873788670",
+   "type": "carousel",
+   "dubai_time": "11:24",
+   "timeset": "manual"
   }
  ]
 }
