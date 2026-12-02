@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-11-25-SMCI-d",
-  "caption": "⚡️🔻 <b>Super Micro</b> (SMCI) −5,61% за день, $21,35\n\n#алерт",
-  "t": 1795624974
- },
- {
   "id": "chart-2026-11-25-AMAT",
   "caption": "📊 Акции <b>Applied Materials</b> упали на 7,90% за день\nЗа полгода: −34,34%, цена $298,67\n\n#графикдня",
   "t": 1795627884,
@@ -165,5 +160,11 @@
   "caption": "🗓 <b>Экономический календарь на 2 декабря</b>\n\nГлавное:\n04:30 🇦🇺 ВВП, кв/кв\n11:30 🇨🇭 Инфляция (CPI), м/м\n\nВремя по Дубаю · #календарь",
   "t": 1796191747,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-02.png"
+ },
+ {
+  "id": "chart-2026-12-02-AMD",
+  "caption": "📊 Акции <b>AMD</b> выросли на 8,40% за 1 декабря\nЗа полгода: −11,09%, цена $463,7\n\n#графикдня",
+  "t": 1796221068,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-02-AMD.png"
  }
 ]

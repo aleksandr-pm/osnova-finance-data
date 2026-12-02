@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "INTU",
   "UNH",
   "PANW",
   "PDD",
@@ -19,7 +18,8 @@
   "DELL",
   "PANW",
   "CRWD",
-  "HOOD"
+  "HOOD",
+  "AMD"
  ],
  "alerts": {
   "COIN:up": "2026-12-01",
