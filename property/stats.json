@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T21:45:30.019432+00:00",
- "followers": 0,
+ "at": "2026-12-02T21:46:26.082963+00:00",
+ "followers": 1,
  "media": [
   {
    "id": "p_yield_ranking",
@@ -481,6 +481,54 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DgNIbAMTIr0/"
+  },
+  {
+   "id": "ltc_15y",
+   "post": "18072626873788670",
+   "type": "carousel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "11:24",
+   "at": "2026-12-02T07:24:29.137896+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgcAtZtjauo/"
+  },
+  {
+   "id": "lt_saba",
+   "post": "18115806119190636",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "14:38",
+   "at": "2026-12-02T10:38:09.685629+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DgcW1NizT1P/"
+  },
+  {
+   "id": "c_rose_fell",
+   "post": "18140230153735594",
+   "type": "carousel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "19:24",
+   "at": "2026-12-02T15:24:35.539062+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dgc3p2vk8Hc/"
+  },
+  {
+   "id": "mc_pop",
+   "post": "18117098390606902",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "22:30",
+   "at": "2026-12-02T18:30:32.847297+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DgdM4o7O-fJ/"
   }
  ],
  "notes": [
