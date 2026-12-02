@@ -49,6 +49,15 @@ jobs:
         run: |
           mkdir -p bank/logs
           ARGS=""
+          # рубрику задаёт cron, а не часы: GitHub опаздывает на 2-3 часа
+          case "${{ github.event.schedule }}" in
+            "47 4 * * *") export REEL_SLOT=world;;
+            "47 8 * * *") export REEL_SLOT=markets;;
+            "47 11 * * *") export REEL_SLOT=stocks;;
+            "47 14 * * *") export REEL_SLOT=insiders;;
+            "47 17 * * *") export REEL_SLOT=cis;;
+          esac
+          echo "slot=${REEL_SLOT:-по часам}"
           if [ "${{ inputs.dry_run }}" = "yes" ]; then ARGS="--dry-run"; fi
           if [ -n "${{ inputs.id }}" ]; then ARGS="$ARGS --id ${{ inputs.id }}"; fi
           set +e

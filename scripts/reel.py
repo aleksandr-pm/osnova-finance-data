@@ -442,7 +442,10 @@ def topic(r):
 
 
 def slot_now():
-    """Рубрика по времени запуска (Дубай). Опоздание GitHub до полутора часов рубрику не меняет."""
+    """Рубрика ролика. 02.12: GitHub запускает расписание с опозданием 2-3 часа (cron 04:47 UTC сработал в 06:50),
+    поэтому рубрику задаёт сам cron через REEL_SLOT (reels.yml), а не часы. Часы остаются для ручного запуска."""
+    if os.environ.get("REEL_SLOT") in ("world", "markets", "stocks", "insiders", "cis"):
+        return os.environ["REEL_SLOT"]
     h = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4))
     m = h.hour * 60 + h.minute
     return "world" if m < 11 * 60 + 30 else "markets" if m < 14 * 60 + 30 else "stocks" if m < 17 * 60 + 30 else "insiders" if m < 20 * 60 + 30 else "cis"
@@ -2192,7 +2195,7 @@ def main():
     auto = [p for p in st["posted"] if p.get("block") != "manual" and p.get("post") != "failed"]
     if auto and not dry and not want and "--force" not in args:
         gap = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(auto[-1]["at"])
-        if gap < dt.timedelta(minutes=100):  # 01.12: ролики идут каждые 3 часа  # GitHub иногда запускает расписание с опозданием
+        if gap < dt.timedelta(minutes=45):  # 02.12: запуски опаздывают неравномерно, 100 минут срезали бы рубрики  # GitHub иногда запускает расписание с опозданием
             log(f"Пропуск: прошлый ролик вышел {int(gap.total_seconds() // 60)} мин назад")
             return 0
     if want == "markets":  # ручной запуск: --id markets
