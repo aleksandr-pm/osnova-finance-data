@@ -1,25 +1,21 @@
-Слот post: в очереди 75 из 201; LIVE=да
-Следующий: c_rose_fell (['media/c_rose_fell/1.jpg', 'media/c_rose_fell/2.jpg', 'media/c_rose_fell/3.jpg', 'media/c_rose_fell/4.jpg', 'media/c_rose_fell/5.jpg', 'media/c_rose_fell/6.jpg'])
+Слот reel: в очереди 81 из 201; LIVE=да
+Следующий: mc_pop (media/mc_pop.mp4)
 ---
-Dubai office prices in 2026: what rose and what fell.
+The UAE had 4.7 million people in 2005. In 2025 it is 11.5 million.
 
-Ready offices, median price paid per sq ft, 2025 to 2026:
-Motor City +46%
-DIP +24%
-Silicon Oasis +23%
-JLT +21%
-Barsha Heights +21%
-Business Bay +7%
-International City −23%
+2005: 4.66M
+2015: 8.51M
+2020: 9.40M
+2025: 11.51M
 
-Save this for your next negotiation.
+Plus 2.1 million in the last five years alone. That is the demand behind Dubai commercial property.
 
-Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
+Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
-Source: DLD registered sales, office units, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
+Source: World Bank, World Development Indicators. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#uae #dubai #dubaieconomy #dubairealestate #dubaiinvestment
 ---
-Карусель 17927507262242274, слайдов 6
-Опубликовано: c_rose_fell → 18140230153735594
-exit=0 2026-12-02T15:24:35.539762+00:00
+Контейнер 17927547483242274, загрузка 4.2 МБ
+Опубликовано: mc_pop → 18117098390606902
+exit=0 2026-12-02T18:30:32.848289+00:00
