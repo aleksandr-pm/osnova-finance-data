@@ -347,6 +347,14 @@
    "type": "reel",
    "dubai_time": "14:38",
    "timeset": "manual"
+  },
+  {
+   "id": "c_rose_fell",
+   "at": "2026-12-02T15:24:35.539062+00:00",
+   "post": "18140230153735594",
+   "type": "carousel",
+   "dubai_time": "19:24",
+   "timeset": "manual"
   }
  ]
 }
