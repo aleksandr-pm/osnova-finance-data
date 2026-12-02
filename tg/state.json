@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "UNH",
   "PANW",
   "PDD",
   "AMD",
@@ -19,7 +18,8 @@
   "PANW",
   "CRWD",
   "HOOD",
-  "AMD"
+  "AMD",
+  "SI=F"
  ],
  "alerts": {}
 }

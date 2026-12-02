@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-11-25-AMAT",
-  "caption": "📊 Акции <b>Applied Materials</b> упали на 7,90% за день\nЗа полгода: −34,34%, цена $298,67\n\n#графикдня",
-  "t": 1795627884,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-11-25-AMAT.png"
- },
- {
   "id": "evening-2026-11-25",
   "caption": "📈 <b>Итоги дня 25 ноября</b>\n\nS&P 500 −0,25%, Nasdaq −0,62%, Dow Jones +0,33%\nНефть Brent −0,63%, Золото +1,57%\n\n#итогидня",
   "t": 1795644981,
@@ -166,5 +160,11 @@
   "caption": "📊 Акции <b>AMD</b> выросли на 8,40% за 1 декабря\nЗа полгода: −11,09%, цена $463,7\n\n#графикдня",
   "t": 1796221068,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-02-AMD.png"
+ },
+ {
+  "id": "chart-2026-12-02-SIF",
+  "caption": "📊 <b>Серебро</b> +4,50% за день\nЗа полгода: −40,61%, цена $44,72\n\n#графикдня",
+  "t": 1796236698,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-02-SIF.png"
  }
 ]
