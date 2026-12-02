@@ -6600,6 +6600,26 @@
    "cap": 498.4560153223982,
    "name": "Ooma, Inc.",
    "ind": "Technology"
+  },
+  "DCI": {
+   "cap": 9903.813447139079,
+   "name": "Donaldson Company, Inc.",
+   "ind": "Machinery"
+  },
+  "SY": {
+   "cap": 191.167314,
+   "name": "So-Young International Inc",
+   "ind": "Media"
+  },
+  "VFS": {
+   "cap": 7650.28,
+   "name": "VinFast Auto Ltd",
+   "ind": "Automobiles"
+  },
+  "WDH": {
+   "cap": 280.69,
+   "name": "Waterdrop Inc.",
+   "ind": "Insurance"
   }
  },
  "earn_done": [
