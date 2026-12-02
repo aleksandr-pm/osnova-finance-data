@@ -1,21 +1,15 @@
-threads: bil_country_ca (billionaires, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/745c832e42bb/bank/cards_markets/bil_country_ca.jpg
+threads: duel_ny_gdp_pcap_pp_cd_ru_tr_pl (cis, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/627794d57fd8/bank/covers/duel_ny_gdp_pcap_pp_cd_ru_tr_pl.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/627794d57fd8/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_tr_pl.jpg
 ---
-Самые богатые люди Канады, ноябрь 2026:
-1. 🇨🇦 Чанпэн Чжао · $115 млрд
-2. 🇨🇦 Стюарт Хегнер · $24,7 млрд
-3. 🇨🇦 Кристофер Ола · $22,1 млрд
-4. 🇨🇦 Шерри Брайдсон · $12,5 млрд
-5. 🇨🇦 Тоби Лютке · $12,3 млрд
-6. 🇨🇦 Джим Паттисон · $11,8 млрд
-7. 🇨🇦 Джозеф Цай · $11,5 млрд
-8. 🇨🇦 Дэвид Черитон · $10,2 млрд
-9. 🇨🇦 Ален Бушар · $7,8 млрд
-10. 🇨🇦 Daniel Nadler · $7,6 млрд
-№1: Чанпэн Чжао, $115 млрд.
+ВВП на человека по паритету: Россия, Турция, Польша, 2000-2025:
+1. 🇵🇱 Польша · $54 262, в 5,1 раза
+2. 🇷🇺 Россия · $49 568, в 7,3 раза
+3. 🇹🇷 Турция · $45 288, в 4,9 раза
+Россия обогнала Турцию в 2005 году.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 17915042142579315
-Опубликовано: 18103738190408867. Осталось новых рейтингов: 176
-exit=0 2026-12-02T07:46:38Z
+Threads: с картинкой
+Ответ со ссылкой: 18050830331635737
+Опубликовано: 18276642322306880. Осталось новых рейтингов: 175
+exit=0 2026-12-02T18:28:31Z
