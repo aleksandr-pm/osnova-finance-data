@@ -1,5 +1,7 @@
 {
- "earn_seen": {},
+ "earn_seen": {
+  "MRVL-2027Q3": 1796170712
+ },
  "caps": {
   "ACRE": {
    "cap": 188.63578552706554,
@@ -6543,6 +6545,61 @@
    "cap": 1380.614278123077,
    "name": "Nordic American Tankers Limited",
    "ind": "Energy"
+  },
+  "ASAN": {
+   "cap": 2204.982257627369,
+   "name": "Asana, Inc.",
+   "ind": "Technology"
+  },
+  "BOX": {
+   "cap": 6265.9586827246385,
+   "name": "Box Inc",
+   "ind": "Technology"
+  },
+  "CRNC": {
+   "cap": 323.8486516877761,
+   "name": "Cerence Inc.",
+   "ind": "Technology"
+  },
+  "GTLB": {
+   "cap": 7925.162208929251,
+   "name": "GitLab Inc.",
+   "ind": "Technology"
+  },
+  "HQY": {
+   "cap": 7797.570528066259,
+   "name": "HealthEquity, Inc.",
+   "ind": "Health Care"
+  },
+  "MDB": {
+   "cap": 27066.93248355241,
+   "name": "MongoDB, Inc.",
+   "ind": "Technology"
+  },
+  "MRVL": {
+   "cap": 134920.38670618573,
+   "name": "Marvell Technology, Inc.",
+   "ind": "Semiconductors"
+  },
+  "NCNO": {
+   "cap": 2134.8133839388233,
+   "name": "nCino, Inc.",
+   "ind": "Technology"
+  },
+  "NTAP": {
+   "cap": 35304.35156458925,
+   "name": "NetApp Inc",
+   "ind": "Technology"
+  },
+  "OKTA": {
+   "cap": 36062.024883424056,
+   "name": "Okta, Inc.",
+   "ind": "Technology"
+  },
+  "OOMA": {
+   "cap": 498.4560153223982,
+   "name": "Ooma, Inc.",
+   "ind": "Technology"
   }
  },
  "earn_done": [
@@ -6613,6 +6670,7 @@
   "MDT-2027Q2",
   "ADSK-2027Q3",
   "DELL-2027Q3",
-  "DE-2026Q4"
+  "DE-2026Q4",
+  "MRVL-2027Q3"
  ]
 }
