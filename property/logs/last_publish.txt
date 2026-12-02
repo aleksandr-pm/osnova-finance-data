@@ -1,16 +1,13 @@
-Слот post: в очереди 76 из 201; LIVE=да
-Следующий: ltc_15y (['media/ltc_15y/1.jpg', 'media/ltc_15y/2.jpg', 'media/ltc_15y/3.jpg', 'media/ltc_15y/4.jpg', 'media/ltc_15y/5.jpg', 'media/ltc_15y/6.jpg'])
+Слот reel: в очереди 82 из 201; LIVE=да
+Следующий: lt_saba (media/lt_saba.mp4)
 ---
-15 years of Dubai office prices, tower by tower.
+623 to 2,368 AED per sq ft. Saba 1 in JLT is the Dubai office tower that grew most in 15 years.
 
-Saba 1, JLT: +280%
-JBC 2, JLT: +271%
-Almas Tower, JLT: +233%
-One Business Bay: +201%
-Swiss Tower, JLT: +201%
-Median of 65 towers: +57%
+Median price paid 2010-11: 623 AED per sq ft (43 deals)
+Median price paid 2025-26: 2,368 AED per sq ft (22 deals)
+Growth: +280%
 
-Five of the top seven are in JLT.
+65 towers have enough deals on both sides to compare. The median one is up 57%.
 
 Full data by district and building: osnova.property, link in bio. Or comment TOWERS and we will send you the table.
 
@@ -18,6 +15,6 @@ Source: DLD registered office sales, 2010-11 vs 2025-26. Market statistics, not 
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Карусель 17927417268242274, слайдов 6
-Опубликовано: ltc_15y → 18072626873788670
-exit=0 2026-12-02T07:24:29.138887+00:00
+Контейнер 17927444985242274, загрузка 5.1 МБ
+Опубликовано: lt_saba → 18115806119190636
+exit=0 2026-12-02T10:38:09.686765+00:00
