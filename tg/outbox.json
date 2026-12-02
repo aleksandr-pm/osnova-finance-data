@@ -1,11 +1,5 @@
 [
  {
-  "id": "evening-2026-11-25",
-  "caption": "📈 <b>Итоги дня 25 ноября</b>\n\nS&P 500 −0,25%, Nasdaq −0,62%, Dow Jones +0,33%\nНефть Brent −0,63%, Золото +1,57%\n\n#итогидня",
-  "t": 1795644981,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-11-25.png"
- },
- {
   "id": "chart-2026-11-26-ORCL",
   "caption": "📊 Акции <b>Oracle</b> упали на 5,13% за день\nЗа полгода: −46,19%, цена $103,88\n\n#графикдня",
   "t": 1795699626,
@@ -166,5 +160,11 @@
   "caption": "📊 <b>Серебро</b> +4,50% за день\nЗа полгода: −40,61%, цена $44,72\n\n#графикдня",
   "t": 1796236698,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-02-SIF.png"
+ },
+ {
+  "id": "evening-2026-12-02",
+  "caption": "📈 <b>Итоги дня 2 декабря</b>\n\nS&P 500 −0,04%, Nasdaq −0,45%, Dow Jones +0,63%\nНефть Brent −1,88%, Золото +1,61%\n\n#итогидня",
+  "t": 1796252835,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-02.png"
  }
 ]
