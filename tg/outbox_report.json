@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-duel_fi_res_totl_cd_cn_jp",
-  "t": 1795686988,
-  "caption": "📈 <b>Китай обогнал Японию в 2006 году</b>\n\n<b>Резервы: Китай и Япония, 2025 год и рост с 2000</b>\n1. 🇨🇳 Китай: $3,7 трлн, рост в 21,8 раза\n2. 🇯🇵 Япония: $1,4 трлн, рост в 3,8 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_fi_res_totl_cd_cn_jp.jpg"
- },
- {
   "id": "reel-cmp_wdi_ny_gdp_mktp_cd_desc",
   "t": 1795713761,
   "caption": "📈 <b>Крупнейшие экономики мира по ВВП: №1 США, $30,8 трлн</b>\n\n<b>Топ-10</b>\n1. 🇺🇸 США: $30,8 трлн\n2. 🇨🇳 Китай: $19,5 трлн\n3. 🇩🇪 Германия: $5,1 трлн\n4. 🇯🇵 Япония: $4,4 трлн\n5. 🇬🇧 Великобритания: $4 трлн\n6. 🇮🇳 Индия: $4 трлн\n7. 🇫🇷 Франция: $3,4 трлн\n8. 🇷🇺 Россия: $2,6 трлн\n9. 🇮🇹 Италия: $2,6 трлн\n10. 🇨🇦 Канада: $2,3 трлн\n\nИсточник: World Bank, World Development Indicators, 2025 год.\n#рейтинг",
@@ -117,5 +111,11 @@
   "t": 1796194388,
   "caption": "📈 <b>Россия: резервы выросли в 22 раза с 2000 года</b>\n\n<b>Резервы: Россия и США, 2024 год и рост с 2000</b>\n1. 🇺🇸 США: $910 млрд, рост в 7,1 раза\n2. 🇷🇺 Россия: $608 млрд, рост в 22 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2024.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_fi_res_totl_cd_ru_us.jpg"
+ },
+ {
+  "id": "report-wingstop",
+  "t": 1796202083,
+  "caption": "📊 <b>Wingstop: 25 центов прибыли с доллара на крылышках</b>\n\nWingstop продаёт куриные крылышки. Почти все рестораны сети принадлежат франчайзи, компания получает с них отчисления\n\nВыручка: $697 млн, +11% за год, +95% за три года\nЧистая прибыль: $174 млн, +60%\n\nИз каждого доллара выручки в прибыли остаются 25 центов\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: $358 млн · $53 млн\n2023: $460 млн · $70 млн\n2024: $626 млн · $109 млн\n2025: $697 млн · $174 млн\n\n#разбор",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/wingstop.jpg"
  }
 ]
