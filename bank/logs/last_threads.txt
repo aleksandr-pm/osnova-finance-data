@@ -1,14 +1,21 @@
-threads: duel_ny_gdp_pcap_cd_ru_us (economy, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/941ad5867859/bank/covers/duel_ny_gdp_pcap_cd_ru_us.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/941ad5867859/bank/cards/duel_ny_gdp_pcap_cd_ru_us.jpg
+threads: bil_country_ca (billionaires, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/745c832e42bb/bank/cards_markets/bil_country_ca.jpg
 ---
-ВВП на человека: Россия и США, 2000-2025:
-1. 🇺🇸 США · $90 027, в 2,5 раза
-2. 🇷🇺 Россия · $17 547, в 9,9 раза
-Россия: ВВП на человека вырос в 9,9 раза с 2000 года.
+Самые богатые люди Канады, ноябрь 2026:
+1. 🇨🇦 Чанпэн Чжао · $115 млрд
+2. 🇨🇦 Стюарт Хегнер · $24,7 млрд
+3. 🇨🇦 Кристофер Ола · $22,1 млрд
+4. 🇨🇦 Шерри Брайдсон · $12,5 млрд
+5. 🇨🇦 Тоби Лютке · $12,3 млрд
+6. 🇨🇦 Джим Паттисон · $11,8 млрд
+7. 🇨🇦 Джозеф Цай · $11,5 млрд
+8. 🇨🇦 Дэвид Черитон · $10,2 млрд
+9. 🇨🇦 Ален Бушар · $7,8 млрд
+10. 🇨🇦 Daniel Nadler · $7,6 млрд
+№1: Чанпэн Чжао, $115 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
 Threads: текстом
-Ответ со ссылкой: 18068855357510262
-Опубликовано: 18123480377102430. Осталось новых рейтингов: 177
-exit=0 2026-12-01T18:26:51Z
+Ответ со ссылкой: 17915042142579315
+Опубликовано: 18103738190408867. Осталось новых рейтингов: 176
+exit=0 2026-12-02T07:46:38Z
