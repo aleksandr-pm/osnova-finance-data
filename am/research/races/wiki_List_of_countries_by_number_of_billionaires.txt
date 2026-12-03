@@ -1,0 +1,418 @@
+{{Short description|None}}
+[[File:Global billionaires.png|thumb|Countries by their number of billionaires by net worth (USD) in 2017:
+{{Col-begin}}
+{{Col-break}}
+{{legend|#b3b3b3|<small>No data or 0</small>}}
+{{legend|#FF6666|<small>1–5</small>}}
+{{legend|#CC3333|<small>6–10</small>}}
+{{legend|#990033|<small>11–50</small>}}
+{{Col-break}}
+{{legend|#660000|<small>51–100</small>}}
+{{legend|#330000|<small>101–500</small>}}
+{{legend|#000000|<small>>500</small>}}
+{{col-end}}|285x285px]]
+
+This is a '''list of countries by their number of billionaire residents''', based on annual assessments of the [[Net worth#Individuals|net worth]] in [[United States Dollars]] of wealthy individuals worldwide.
+
+== ''Forbes'' ==
+
+{{further|The World's Billionaires}}
+{{sticky header}}
+{| class="wikitable sortable sticky-header-multi"
+|+Billionaires. Per [[Forbes]] (March 2026)
+! rowspan="2" | Rank
+! rowspan="2" | Country/Territory
+! colspan="2" | Billionaires
+! rowspan="2" | Change
+! rowspan="2" | {{abbr|Rate|Billionaires per million people}}
+! rowspan="2" | % of World (2026)
+|-
+!2026
+!2025
+|- class=sorttop
+!
+| '''{{noflag|World}}''' || align="center" |3,428|| align="center" |3,028|| align="center" |+400|| align="center" |0.343|| align="center" |100%
+|- 
+!1 
+|{{flag|United States}}|| align="center" |989|| align="center" |902|| align="center" |+87|| align="center" |2.820|| align="center" |28.85%
+|- 
+!2 
+|{{flag|China}}|| align="center" |539|| align="center" |450|| align="center" |+89|| align="center" |0.288|| align="center" |15.72%
+|- 
+!3 
+|{{flag|India}}|| align="center" |229|| align="center" |205|| align="center" |+24|| align="center" |0.144|| align="center" |6.68%
+|- 
+!4 
+|{{flag|Germany}}|| align="center" |212|| align="center" |171|| align="center" |+41|| align="center" |2.538|| align="center" |6.18%
+|- 
+!5 
+|{{flag|Russia}}|| align="center" |147|| align="center" |140|| align="center" |+7|| align="center" |0.821|| align="center" |4.29%
+|-
+!6
+|{{flag|Italy}}|| align="center" |89|| align="center" |74|| align="center" |+15|| align="center" |1.509|| align="center" |2.60%
+|-
+!7
+|{{flag|Canada}}
+| align="center" |82|| align="center" |76|| align="center" |+6|| align="center" |1.643|| align="center" |2.39%
+|- 
+!8 
+|{{flag|Hong Kong}}
+| align="center" |71|| align="center" |66|| align="center" |+5|| align="center" |8.936|| align="center" |2.07%
+|-
+!9
+|{{flag|Brazil}}|| align="center" |70|| align="center" |56|| align="center" |+14|| align="center" |0.340|| align="center" |2.04%
+|-
+!10
+|{{flag|Taiwan}}
+| align="center" |66|| align="center" |54|| align="center" |+12|| align="center" |2.178|| align="center" |1.93%
+|-
+!11 
+|{{flag|United Kingdom}}
+| align="center" |56|| align="center" |55|| align="center" |+1|| align="center" |0.814|| align="center" |1.63%
+|-
+!12 
+|{{flag|Singapore}}
+| align="center" |55|| align="center" |49|| align="center" |+6|| align="center" |6.591|| align="center" |1.60%
+|-
+!13
+|{{flag|France}}
+| align="center" |51|| align="center" |52|| align="center" |-1|| align="center" |0.775|| align="center" |1.49%
+|-
+!14 
+|{{flag|Sweden}}
+| align="center" |50|| align="center" |45|| align="center" |+5|| align="center" |4.075|| align="center" |1.46%
+|-
+!15
+|{{flag|South Korea}}
+| align="center" |49|| align="center" |36|| align="center" |+13|| align="center" |0.702|| align="center" |1.43%
+|-
+!16 
+|{{flag|Australia}}
+| align="center" |47|| align="center" |47|| align="center" |0|| align="center" |1.790|| align="center" |1.37%
+|- 
+!17 
+|{{flag|Switzerland}}
+| align="center" |45|| align="center" |42|| align="center" |+3|| align="center" |4.591|| align="center" |1.31%
+|-
+!18
+|{{flag|Israel}}
+| align="center" |42|| align="center" |41|| align="center" |+1|| align="center" |3.649|| align="center" |1.23%
+|-
+!19
+|{{flag|Japan}}
+| align="center" |41|| align="center" |41|| align="center" |0|| align="center" |0.331|| align="center" |1.20%
+|-
+!20
+|{{flag|Spain}}
+| align="center" |34|| align="center" |34|| align="center" |0|| align="center" |0.597|| align="center" |0.99%
+|- 
+!21 
+|{{flag|Indonesia}}
+| align="center" |33|| align="center" |33|| align="center" |0|| align="center" |0.125|| align="center" |0.96%
+|-
+!22
+|{{flag|Turkey}}
+| align="center" |32|| align="center" |27|| align="center" |+5|| align="center" |0.316|| align="center" |0.93%
+|- 
+!23 
+|{{flag|Thailand}}
+| align="center" |25|| align="center" |26|| align="center" |-1|| align="center" |0.381|| align="center" |0.73%
+|-
+!24 
+|{{flag|Mexico}}
+| align="center" |22|| align="center" |22|| align="center" |0|| align="center" |0.170|| align="center" |0.64%
+|-
+!25 
+|{{flag|Malaysia}}
+| align="center" |19|| align="center" |17|| align="center" |+2|| align="center" |0.509|| align="center" |0.55%
+|-
+!26
+|{{flag|Norway}}
+| align="center" |17|| align="center" |12|| align="center" |+5|| align="center" |2.162|| align="center" |0.50%
+|-
+!27
+|{{flag|Greece}}
+| align="center" |16|| align="center" |10|| align="center" |+6|| align="center" |0.960|| align="center" |0.47%
+|-
+! rowspan="2" |28
+|{{flag|Philippines}}
+| align="center" |15|| align="center" |16|| align="center" |-1|| align="center" |0.142|| align="center" |0.44%
+|-
+|{{flag|Saudi Arabia}}
+| align="center" |15|| align="center" |0|| align="center" |+15
+|0.405|| align="center" |0.44%
+|-
+!30
+|{{flag|Netherlands}}
+| align="center" |13|| align="center" |14|| align="center" |-1|| align="center" |0.780|| align="center" |0.38%
+|-
+! rowspan="3" |31
+|{{flag|Czech Republic}}
+| align="center" |11|| align="center" |11|| align="center" |0|| align="center" |1.011|| align="center" |0.32%
+|-
+|{{flag|Ireland}}
+| align="center" |11|| align="center" |11|| align="center" |0|| align="center" |2.083|| align="center" |0.32%
+|-
+|{{flag|Belgium}}
+| align="center" |11|| align="center" |10|| align="center" |+1|| align="center" |0.847|| align="center" |0.32%
+|-
+! rowspan="2" |34 
+|{{flag|Cyprus}}
+| align="center" |10|| align="center" |10|| align="center" |0|| align="center" |10.892|| align="center" |0.29%
+|-
+|{{flag|Poland}}
+| align="center" |10|| align="center" |8|| align="center" |+2|| align="center" |0.213|| align="center" |0.29%
+|-
+! rowspan="2" |36
+|{{flag|Austria}}
+| align="center" |9|| align="center" |9|| align="center" |0|| align="center" |0.983|| align="center" |0.26%
+|-
+|{{flag|Denmark}}
+| align="center" |9|| align="center" |9|| align="center" |0|| align="center" |1.510|| align="center" |0.26%
+|-
+! rowspan="3" |38
+|{{flag|Finland}}
+| align="center" |7|| align="center" |7|| align="center" |0|| align="center" |1.256|| align="center" |0.20%
+|-
+|{{flag|South Africa}}
+| align="center" |7|| align="center" |6|| align="center" |+1|| align="center" |0.097|| align="center" |0.20%
+|-
+|{{flag|Ukraine}}
+| align="center" |7|| align="center" |5|| align="center" |+2|| align="center" |0.136|| align="center" |0.20%
+|- 
+! rowspan="5" |41 
+|{{flag|Chile}}
+| align="center" |6|| align="center" |6|| align="center" |0|| align="center" |0.301|| align="center" |0.18%
+|-
+|{{flag|Kazakhstan}}
+| align="center" |6|| align="center" |6|| align="center" |0|| align="center" |0.299|| align="center" |0.18%
+|-
+|{{flag|Lebanon}}
+| align="center" |6|| align="center" |6|| align="center" |0|| align="center" |1.093|| align="center" |0.18%
+|-
+|{{flag|Romania}}
+| align="center" |6|| align="center" |6|| align="center" |0|| align="center" |0.315|| align="center" |0.18%
+|-
+|{{nowrap|{{flag|United Arab Emirates}}}}
+| align="center" |6|| align="center" |4|| align="center" |+2|| align="center" |0.431|| align="center" |0.18%
+|-
+! rowspan="4" |46
+|{{flag|Vietnam}}
+| align="center" |5|| align="center" |6|| align="center" |-1|| align="center" |0.060|| align="center" |0.15%
+|-
+|{{flag|Egypt}}
+| align="center" |5|| align="center" |5|| align="center" |0|| align="center" |0.048|| align="center" |0.15%
+|-
+|{{flag|Argentina}}
+| align="center" |5|| align="center" |5|| align="center" |0|| align="center" |0.107|| align="center" |0.15%
+|-
+|{{flag|New Zealand}}
+| align="center" |5|| align="center" |4|| align="center" |+1|| align="center" |0.754|| align="center" |0.15%
+|-
+! rowspan="3" |50
+|{{flag|Hungary}}
+| align="center" |4|| align="center" |5|| align="center" |-1|| align="center" |0.521|| align="center" |0.12%
+|-
+|{{flag|Colombia}}
+| align="center" |4|| align="center" |4|| align="center" |0|| align="center" |0.076|| align="center" |0.12%
+|-
+|{{flag|Nigeria}}
+| align="center" |4|| align="center" |4|| align="center" |0|| align="center" |0.018|| align="center" |0.12%
+|-
+!53
+|{{flag|Morocco}}
+| align="center" |3|| align="center" |2|| align="center" |+1|| align="center" |0.054|| align="center" |0.09%
+|-
+! rowspan="8" |54
+|{{flag|Monaco}}
+| align="center" |2|| align="center" |3|| align="center" |-1|| align="center" |76.825|| align="center" |0.06%
+|-
+|{{flag|Bulgaria}}
+| align="center" |2|| align="center" |2|| align="center" |0|| align="center" |0.310|| align="center" |0.06%
+|-
+|{{flag|Qatar}}
+| align="center" |2|| align="center" |2|| align="center" |0|| align="center" |0.753|| align="center" |0.06%
+|-
+|{{flag|Oman}}
+| align="center" |2|| align="center" |2|| align="center" |0|| align="center" |0.391|| align="center" |0.06%
+|-
+|{{flag|Slovakia}}
+| align="center" |2|| align="center" |2|| align="center" |0|| align="center" |0.369|| align="center" |0.06%
+|-
+|{{flag|Georgia}}
+| align="center" |2|| align="center" |2|| align="center" |0|| align="center" |0.535|| align="center" |0.06%
+|-
+|{{flag|Estonia}}
+| align="center" |2|| align="center" |1|| align="center" |+1|| align="center" |0.732|| align="center" |0.06%
+|-
+|{{flag|Nepal}}
+| align="center" |2|| align="center" |1|| align="center" |+1|| align="center" |0.034|| align="center" |0.06%
+|-  
+! rowspan="15" |61 
+|{{flag|Portugal}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.096|| align="center" |0.03%
+|-
+|{{flag|Barbados}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |3.734|| align="center" |0.03%
+|-
+|{{nowrap|{{flag|Venezuela}}}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.035|| align="center" |0.03%
+|-
+|{{flag|Algeria}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.022|| align="center" |0.03%
+|-
+|{{flag|Eswatini}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.817|| align="center" |0.03%
+|-
+|{{flag|Guernsey}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |15.602|| align="center" |0.03%
+|-
+|{{flag|Iceland}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |2.519|| align="center" |0.03%
+|-
+|{{flag|Liechtenstein}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |25.174|| align="center" |0.03%
+|-
+|{{flag|Tanzania}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.016|| align="center" |0.03%
+|-
+|{{Flag|Zimbabwe}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.066|| align="center" |0.03%
+|-
+|{{flag|Armenia}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.335|| align="center" |0.03%
+|-
+|{{flag|Belize}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |2.265|| align="center" |0.03%
+|-
+|{{flag|Croatia}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |0.259|| align="center" |0.03%
+|-
+|{{flag|Luxembourg}}
+| align="center" |1|| align="center" |1|| align="center" |0|| align="center" |1.513|| align="center" |0.03%
+|-
+|{{flag|Albania}}
+| align="center" |1|| align="center" |0|| align="center" |+1
+|0.355|| align="center" |0.03%
+|}
+
+== ''Hurun Global Rich List'' ==
+
+{{Sticky header}}
+{| class="wikitable sortable sticky-header" 
+|+ Billionaires. Per [[Rupert Hoogewerf|Hurun]] Global Rich List (2026)<ref name="hurun">{{Cite web |title=Hurun Global 500 |url=https://www.hurun.net/en-US/Rank/HsRankDetails?pagetype=global|access-date=2025-03-27 |website=www.hurun.net}}</ref><ref name="hurun list">{{Cite web |title=Hurun Global Rich List 2026 |url=https://www.hurun.net/en-US/Info/Detail?num=K851WM942LBU|access-date=2025-03-27 |website=www.hurun.net}}</ref><ref>{{Cite web |date=2025-10-28 |title=China minted a new billionaire a day last year, Hurun’s Rich List says |url=https://www.scmp.com/business/article/3330544/rich-list-chinas-billionaire-count-hits-record-stock-markets-surge |access-date=2025-10-31 |website=South China Morning Post |language=en}}</ref>
+! Rank
+! Country/Territory
+! data-sort-type="“number”" |Number of<br>billionaires
+! Major cities of residents
+! % of World
+|-
+!1
+|{{flag|China}}|| align="center" |1,110|| [[Shanghai]], [[Beijing]], [[Shenzhen]], [[Hong Kong]], [[Hangzhou]], [[Guangzhou]], [[Ningbo]]|| align="center" |27.61%
+|-
+!2
+|{{flag|United States}}|| align="center" |1,000||[[New York City]], [[San Francisco]], [[Los Angeles]], [[Palm Beach, Florida|Palm Beach]], [[Dallas]]|| align="center" |24.87%
+|-
+!3
+|{{flag|India}}|| align="center" |308||[[Mumbai]], [[Delhi]], [[Bengaluru]], [[Kolkata]] || align="center" |7.66%
+|- 
+!4
+|{{flag|Germany}}|| align="center" |171|| || align="center" |4.25%
+|- 
+!5
+|{{flag|United Kingdom}}|| align="center" |150||[[London]]|| align="center" |3.73%
+|-
+!6
+|{{flag|Switzerland}}|| align="center" |114|| || align="center" |2.87%
+|-
+!7
+|{{flag|Russia}}|| align="center" |105||[[Moscow]]|| align="center" |2.61%
+|-
+!8
+|{{flag|Brazil}}|| align="center" |77||[[São Paulo]]|| align="center" |1.92%
+|-
+!9
+|{{flag|Canada}}|| align="center" |75|| [[Toronto]], [[Vancouver]], [[Montreal]]|| align="center" |1.87%
+|- 
+!10
+|{{flag|Italy}}|| align="center" |73||[[Milan]]|| align="center" |1.82%
+|-
+!11
+|{{flag|France}}|| align="center" |71||[[Paris]]|| align="center" |1.77%
+|-
+!12
+|{{flag|Australia}}|| align="center" |61|| || align="center" |1.52%
+|-
+!13
+|{{flag|Singapore}}|| align="center" |59||[[Singapore]]|| align="center" |1.47%
+|-
+!14
+|{{flag|Indonesia}}|| align="center" |44||[[Jakarta]]|| align="center" |1.09%
+|-
+!15
+|{{flag|Japan}}|| align="center" |42||[[Tokyo]]|| align="center" |1.04%
+|-
+!16
+|{{flag|Thailand}}|| align="center" |40||[[Bangkok]]|| align="center" |0.99%
+|-
+!17
+|{{flag|South Korea}}|| align="center" |37||[[Seoul]]|| align="center" |0.92%
+|-
+!18
+|{{flag|Sweden}}|| align="center" |35||[[Stockholm]]|| align="center" |0.87%
+|-
+!18
+|{{flag|Turkey}}|| align="center" |35||[[Istanbul]]|| align="center" |0.87%
+|-
+!20
+|{{flag|Spain}}|| align="center" |34|| || align="center" |0.86%
+|-
+!21
+|{{nowrap|{{flag|Israel}}}}|| align="center" |31||[[Tel Aviv]]|| align="center" |0.77%
+|-
+!22
+|{{flag|United Arab Emirates}}|| align="center" |28||[[Dubai]]|| align="center" |0.70%
+|-
+!23
+|{{flag|Mexico}}|| align="center" |27|| || align="center" |0.67%
+|-
+!23
+|{{flag|Monaco}}|| align="center" |27|| || align="center" |0.67%
+|-
+!25
+|{{flag|Saudi Arabia}}|| align="center" |17|| || align="center" |0.42%
+|-
+!26
+|{{flag|Philippines}}|| align="center" |16|| || align="center" |0.40%
+|-
+!26
+|{{flag|Malaysia}}|| align="center" |16|| || align="center" |0.40%
+|-
+!28
+|{{flag|Chile}}|| align="center" |15|| || align="center" |0.37%
+|-
+!28
+|{{flag|Denmark}}|| align="center" |15|| || align="center" |0.37%
+|-
+!30
+|{{flag|Austria}}|| align="center" |14|| || align="center" |0.35%
+|}
+
+== See also ==
+* [[List of cities by number of billionaires]]
+* [[List of countries by number of millionaires]]
+* [[List of countries by share of income of the richest one percent]] 
+* ''[[The World's Billionaires]]''
+* [[Millionaire]]
+* [[List of wealthiest families]]
+
+==References==
+{{reflist}}
+
+{{Population country lists}}
+{{Lists of billionaires}}
+{{Extreme wealth}}
+
+{{DEFAULTSORT:Billionaires}}
+[[Category:Lists of people by wealth]]
+[[Category:Lists of countries by economic indicator]]

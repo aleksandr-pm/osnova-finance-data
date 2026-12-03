@@ -1,0 +1,1723 @@
+{{Short description|none}}<!-- [[WP:SDNONE]] -->
+{{Use dmy dates|date=May 2023}}
+The following is a list of [[publicly traded companies]], <!-- DO NOT BOLD, see [[WP:SBE]] for further guidance -->that have the largest [[market capitalization]] or "market value".<ref>{{Cite news|last=Grocer|first=Stephen|date=5 February 2019|title=Biggest Public Company? Microsoft. Wait, Apple Again. Amazon? No, Back to Microsoft.|language=en-US|work=The New York Times|url=https://www.nytimes.com/2019/02/05/business/dealbook/apple-amazon-microsoft-market-value.html|access-date=20 February 2022|issn=0362-4331|archive-date=20 February 2022|archive-url=https://web.archive.org/web/20220220110633/https://www.nytimes.com/2019/02/05/business/dealbook/apple-amazon-microsoft-market-value.html|url-status=live}}</ref> Most or all of these companies would be categorized as [[megacap stock]]s.
+
+Market capitalization is calculated by multiplying the [[Share (finance)|share]] [[Share price|price]] on a selected day and the number of [[Shares outstanding|outstanding shares]] on that day. The list is expressed in USD billions, using exchange rates from the selected day to convert other currencies.<ref name=":2">{{cite web|url=https://www.ft.com/content/1fda5794-169f-11e5-b07f-00144feabdc0|title=FT 500 2015 Introduction and methodology|work=Financial Times|date=19 June 2015|access-date=20 July 2015|archive-date=2 September 2016|archive-url=https://web.archive.org/web/20160902100616/http://www.ft.com/cms/s/2/1fda5794-169f-11e5-b07f-00144feabdc0.html|url-status=live}}</Ref>
+
+== Trillion-dollar companies ==
+The table below lists all companies that have ever had a market capitalization of $1 trillion or more, their peak value, and the date on which their market cap first exceeded each milestone.<ref name=":3">{{Cite web|title=Companies ranked by Market Cap - CompaniesMarketCap.com|url=https://www.investopedia.com/biggest-companies-in-the-world-by-market-cap-5212784/|access-date=9 December 2021|website=companiesmarketcap.com|language=en-us|archive-date=14 April 2021|archive-url=https://web.archive.org/web/20210414112804/https://www.investopedia.com/biggest-companies-in-the-world-by-market-cap-5212784/|url-status=live}}</ref><Ref>{{cite web|url=https://www.statista.com/statistics/263264/top-companies-in-the-world-by-market-capitalization/|title=Top companies in the world by market capitalization|work=Statista}}</Ref>
+<div style= "overflow-x:auto;">
+{| class="wikitable sortable"
+! rowspan="2" width="80pt" |Company
+! rowspan="2" | Country
+! colspan="2" |Peak value (in billions of dollars)
+! rowspan="2" |Peak value date
+! colspan="5" |When first passed
+! rowspan=2 class="unsortable"|{{Reference column heading}}
+|-
+!Nominal
+!Inflation-<br>adjusted{{Inflation-fn|US-GDP}}
+! width="120pt" |$1&nbsp;trillion
+! width=120pt|$2&nbsp;trillion
+! width=120pt|$3&nbsp;trillion
+! width=120pt|$4&nbsp;trillion
+! width=120pt|$5&nbsp;trillion
+|-
+|[[Nvidia]]
+|{{flagicon|USA}}
+|5,777
+|{{formatnum:{{inflation|US-GDP|5777|2026}}}}
+|{{dts|6 October 2026|abbr=on}}
+|{{dts|30 May 2023|abbr=on}}
+|{{dts|23 February 2024|abbr=on}}
+|{{dts|5 June 2024|abbr=on}}
+|{{dts|9 July 2025|abbr=on}}
+|{{dts|29 October 2025|abbr=on}}
+|<ref name="NVDA-1trillion">{{Cite web |date=30 May 2023 |title=Nvidia hits $1 trillion market cap |url=https://finance.yahoo.com/news/nvidia-touches-1-trillion-market-cap-as-chipmaker-rides-ai-wave-133530381.html |access-date=30 May 2023 |website=[[Yahoo! Finance]] |archive-date=30 May 2023 |archive-url=https://web.archive.org/web/20230530135203/https://finance.yahoo.com/news/nvidia-touches-1-trillion-market-cap-as-chipmaker-rides-ai-wave-133530381.html |url-status=live }}</ref><ref name="NVDA-2trillion">{{Cite web |last=Saul |first=Derek |date=23 February 2024 |title=Nvidia Tops $2 Trillion Market Value For First Time Ever |url=https://www.forbes.com/sites/dereksaul/2024/02/23/nvidia-tops-2-trillion-market-value-for-first-time-ever/ |access-date=23 February 2024 |work=[[Forbes]] |language=en |archive-date=23 February 2024 |archive-url=https://web.archive.org/web/20240223152414/https://www.forbes.com/sites/dereksaul/2024/02/23/nvidia-tops-2-trillion-market-value-for-first-time-ever/ |url-status=live }}</ref><ref name="NVDA 3 trillion">{{cite web |last1=Leswing |first1=Kif |title=Nvidia passes Apple in market cap as second-most valuable public U.S. company |date=5 June 2024 |url=https://www.cnbc.com/2024/06/05/nvidia-passes-apple-in-market-cap.html |publisher=[[CNBC]] |access-date=11 June 2024 |archive-url=https://web.archive.org/web/20240611151019/https://www.cnbc.com/2024/06/05/nvidia-passes-apple-in-market-cap.html |archive-date=11 June 2024 |url-status=live}}</ref><ref name="NVDA=4trillion">{{cite web |last1=Subin |first1=Samantha |last2=Leswing |first2=Kif |title=Nvidia briefly touched $4 trillion market cap for first time |date=9 July 2025 |url=https://www.cnbc.com/2025/07/09/nvidia-4-trillion.html |publisher=[[CNBC]] |access-date=9 July 2025}}</ref><ref>{{Cite web |last=Sethi |first=Vaamanaa |date=2025-10-01 |title=Nvidia share price hits new record high, becomes first company to top $4.5 trillion market cap {{!}} Stock Market News |url=https://www.livemint.com/market/stock-market-news/nvidia-share-price-hits-new-record-high-becomes-first-company-to-top-4-5-trillion-market-cap-11759284729843.html |access-date=2025-10-07 |website=mint |language=en}}</ref><ref>{{Cite web|last=Berkowitz|first=Ben|title=Nvidia becomes the world's first $5 trillion company|url=https://www.axios.com/2025/10/29/nvidia-5-trillion/|access-date=2025-10-29|website=Axios|language=en}}</ref>
+<ref name="NVDA-record-2026">{{Cite web |date=14 May 2026 |title=Nvidia tops $5.5 trillion valuation as stock surges |url=https://finance.yahoo.com/markets/article/nvidia-tops-55-trillion-valuation-as-stock-surges-153749987.html |access-date=7 June 2026 |website=[[Yahoo Finance]] |language=en-US}}
+</Ref>
+|-
+|[[Apple Inc.|Apple]]
+|{{flagicon|US}}
+|5,177
+|{{formatnum:{{inflation|US-GDP|5177|2026}}}}
+|{{dts|11 November 2026|abbr=on}}
+|{{dts|2 August 2018|abbr=on}}
+|{{dts|19 August 2020|abbr=on}}
+|{{dts|3 January 2022|abbr=on}}
+|{{dts|28 October 2025|abbr=on}}
+|{{dts|28 July 2026|abbr=on}}
+
+|<ref name="AAPL-1trillion">{{Cite web|last=Davies|first=Rob|url=https://www.theguardian.com/technology/2018/aug/02/apple-becomes-worlds-first-trillion-dollar-company|title=Apple becomes world's first trillion-dollar company|website=[[TheGuardian.com]]|date=2 August 2018|access-date=3 November 2019|archive-date=28 April 2020|archive-url=https://web.archive.org/web/20200428201743/https://www.theguardian.com/technology/2018/aug/02/apple-becomes-worlds-first-trillion-dollar-company|url-status=live}}</ref><ref name="AAPL-2trillion">{{Cite web|last=Popken|first=Ben|url=https://www.nbcnews.com/business/business-news/apple-now-worth-2-trillion-making-it-most-valuable-company-n1237287|title=Apple just became the first U.S. Company worth $2 trillion|website=[[NBC News]]|date=19 August 2020|access-date=19 August 2020|archive-date=19 August 2020|archive-url=https://web.archive.org/web/20200819155155/https://www.nbcnews.com/business/business-news/apple-now-worth-2-trillion-making-it-most-valuable-company-n1237287|url-status=live}}</ref><ref name="AAPL-3trillion">{{Cite web|last=Smith|first=Zachary Snowdon|url=https://www.forbes.com/sites/zacharysmith/2022/01/03/apple-becomes-1st-company-worth-3-trillion-greater-than-the-gdp-of-the-uk/|title=Apple Becomes 1st Company Worth $3 Trillion|website=[[Forbes]]|access-date=3 January 2022|archive-date=3 January 2022|archive-url=https://web.archive.org/web/20220103220644/https://www.forbes.com/sites/zacharysmith/2022/01/03/apple-becomes-1st-company-worth-3-trillion-greater-than-the-gdp-of-the-uk/amp/|url-status=live}}</ref><ref name="AAPL-record">{{cite news |last1=khan |first1=Nauman |title=Record-Breaking: Apple Just $80B Away from $4 Trillion Market Cap |url=https://finance.yahoo.com/news/apple-hit-4-trillion-valuation-111504478.html |access-date=13 January 2025 |work=[[Yahoo Finance]] |publisher=GuruFocus |date=27 December 2024}}</ref><ref>{{Cite web |last=Howley |first=Daniel |date=28 July 2026 |title=Apple tops $5 trillion market cap, only second company to hit the milestone |url=https://finance.yahoo.com/technology/article/apple-tops-5-trillion-market-cap-only-second-company-to-hit-the-milestone-134013795.html |url-status=live |access-date=28 July 2026 |website=finance.yahoo.com}}</ref><ref>{{Cite web |title=Apple Inc. Common Stock (AAPL), Key Data |url=https://www.nasdaq.com/de/market-activity/stocks/aapl |url-status=live |access-date=29 July 2026 |website=nasdaq.com}}</ref>
+|-
+|[[Alphabet Inc.|Alphabet]]
+|{{flagicon|US}}
+|{{formatnum:4230}}
+|{{formatnum:{{inflation|US-GDP|4230|2026}}}}
+|{{dts|2 February 2026|abbr=on}}
+|{{dts|16 January 2020|abbr=on}}
+|{{dts|8 November 2021|abbr=on}}
+|{{dts|15 September 2025|abbr=on}}
+|{{dts|12 January 2026|abbr=on}}
+|—
+|<ref name="GOOG-1trillion">{{Cite web |last=Elias |first=Jennifer |date=16 January 2020 |title=Alphabet, Google's parent company, hits trillion-dollar market cap for first time |url=https://www.cnbc.com/2020/01/16/alphabet-stock-hits-1-trillion-market-cap-for-first-time.html |publisher=[[CNBC]] |access-date=13 February 2024 |archive-date=30 October 2023 |archive-url=https://web.archive.org/web/20231030093038/https://www.cnbc.com/2020/01/16/alphabet-stock-hits-1-trillion-market-cap-for-first-time.html |url-status=live }}</ref><ref name="GOOG-2trillion">{{Cite news|url=https://finance.yahoo.com/news/google-hits-2-trillion-market-cap-152843213.html|title=Google hits $2 trillion market cap, joining ranks of Microsoft and Apple|last=Howley|first=Daniel|date=8 November 2021|website=[[Yahoo! Finance]]|access-date=8 November 2021|archive-date=8 November 2021|archive-url=https://web.archive.org/web/20211108154003/https://finance.yahoo.com/news/google-hits-2-trillion-market-cap-152843213.html|url-status=live}}</ref><ref name="GOOG-3trillion">{{Cite web |last=Vlastelica |first=Ryan |date=5 September 2025 |title=Alphabet Within Striking Range of $3 Trillion as Key Risk Clears |url=https://finance.yahoo.com/news/alphabet-within-striking-range-3-101002011.html |publisher=[[Bloomberg News]] |via=[[Yahoo News]] |access-date=6 September 2025 |archive-url=https://web.archive.org/web/20250906042330/https://finance.yahoo.com/news/alphabet-within-striking-range-3-101002011.html |archive-date=6 September 2025 |url-status=live}}</Ref><ref name="GOOG-record">{{Cite web |last=Capelouto |first=J.D. |date=13 January 2026 |title=Alphabet Within Striking Range of $3 Trillion as Key Risk Clears |url=https://finance.yahoo.com/news/alphabet-joins-4-trillion-club-223412186.html |publisher=[[Semafor (website)]] |via=[[Yahoo News]] |access-date=13 January 2026 |archive-url=https://web.archive.org/web/20260113100029/https://finance.yahoo.com/news/alphabet-joins-4-trillion-club-223412186.html |archive-date=13 January 2026 |url-status=live}}</Ref>
+|-
+|{{nowrap|[[Microsoft]]}}
+|{{flagicon|US}}
+|{{formatnum:4190}}
+|{{formatnum:{{inflation|US-GDP|4190|2025}}}}
+|{{dts|31 July 2025|abbr=on}}
+|{{dts|25 April 2019|abbr=on}}
+|{{dts|22 June 2021|abbr=on}}
+|{{dts|24 January 2024|abbr=on}}
+|{{dts|31 July 2025|abbr=on}}
+|—
+|<ref name="MSFT-1trillion">{{Cite web |last=Levy |first=Ari |date=25 April 2019 |title=Microsoft hits $1 trillion market cap for the first time as stock jumps on earnings beat |url=https://www.cnbc.com/2019/04/25/microsoft-hits-1-trillion-market-cap-for-the-first-time-on-earnings.html |publisher=[[CNBC]] |access-date=13 February 2024 |archive-date=30 November 2023 |archive-url=https://web.archive.org/web/20231130194116/https://www.cnbc.com/2019/04/25/microsoft-hits-1-trillion-market-cap-for-the-first-time-on-earnings.html |url-status=live }}</ref><ref name="MSFT-2trillion">{{Cite news|url=https://www.bloomberg.com/news/articles/2021-06-22/microsoft-rallies-to-join-apple-in-exclusive-2-trillion-club|title=Microsoft Rises to Join Apple in Exclusive $2 Trillion Club|last1=Vlastelica|first1=Ryan|last2=Bass|first2=Dina|date=22 June 2021|website=[[Bloomberg L.P.]]|access-date=22 June 2021|archive-date=22 June 2021|archive-url=https://web.archive.org/web/20210622213727/https://www.bloomberg.com/news/articles/2021-06-22/microsoft-rallies-to-join-apple-in-exclusive-2-trillion-club|url-status=live}}</ref><ref name="MSFT-3trillion">{{Cite web |last=Oguh |first=Chibuike |date=24 January 2024 |title=Microsoft hits $3 trillion market value, second to Apple |url=https://www.reuters.com/technology/microsoft-hits-3-trillion-market-value-2024-01-24/ |access-date=26 January 2024 |website=[[Reuters]]}}</ref><ref name="MSFT-4trillion-record">{{Cite news |last=Herrera |first=Sebastian |title=Microsoft Just Became the World's Second $4 Trillion Company |url=https://www.wsj.com/tech/ai/microsoft-just-became-the-worlds-second-4-trillion-company-60592a04 |archive-url=https://web.archive.org/web/20250731144826/https://www.wsj.com/tech/ai/microsoft-just-became-the-worlds-second-4-trillion-company-60592a04 |archive-date=2025-07-31 |access-date=2025-07-31 |work=[[The Wall Street Journal]] |url-access=subscription |language=en-US}}</Ref>
+|-
+|{{nowrap|[[Amazon (company)|Amazon]]}}
+|{{flagicon|US}}
+|{{formatnum:3055}}
+|{{formatnum:{{inflation|US-GDP|3055|2026}}}}
+|{{dts|3 August 2026|abbr=on}}
+|{{dts|4 September 2018|abbr=on}}
+|{{dts|26 June 2024|abbr=on}}
+|{{dts|3 August 2026|abbr=on}}
+|—
+|—
+|<ref name="AMZN-1trillion">{{Cite web|url=https://money.cnn.com/2018/09/04/technology/amazon-1-trillion/index.html|title=Amazon is now worth $1,000,000,000,000|last=DePillis|first=Lydia|date=4 September 2018|website=[[CNNMoney]]|access-date=31 January 2020|archive-date=31 January 2020|archive-url=https://web.archive.org/web/20200131221947/https://money.cnn.com/2018/09/04/technology/amazon-1-trillion/index.html|url-status=dead}}</ref><ref name="AMZN-record-date">{{Cite news |last=Liu |first=Evie |date=20 December 2023 |title=Three Magnificent Seven Stocks Hit Record Highs This Past Month. Will the Others Follow? |url=https://www.barrons.com/articles/magnificent-seven-stocks-records-36195b6c |work=[[Barron's]] |access-date=13 February 2024 |archive-date=13 February 2024 |archive-url=https://web.archive.org/web/20240213065853/https://www.barrons.com/articles/magnificent-seven-stocks-records-36195b6c |url-status=live }}</ref><ref name="AMZN-record-mcap">{{Cite web |last=Oberoi |first=Mohit |date=5 February 2025 |title=Alphabet and Amazon.com Approach Mega Milestones |url=https://www.theglobeandmail.com/investing/markets/stocks/META/pressreleases/30781019/amazon-hits-record-highs-ahead-of-q4-earnings-is-amzn-stock-still-a-buy/ |work=Barchart |via=[[The Globe and Mail]] |access-date=6 September 2025 |archive-date=6 September 2025 |archive-url=https://archive.today/20250906043043/https://www.theglobeandmail.com/investing/markets/stocks/META/pressreleases/30781019/amazon-hits-record-highs-ahead-of-q4-earnings-is-amzn-stock-still-a-buy/ |url-status=live }}</Ref><ref>{{Cite web |last=Agarwal |first=Purvi |date=3 August 2026 |title=Amazon enters $3 trillion club as AI, cloud growth power rally |url=https://www.reuters.com/legal/transactional/amazon-enters-3-trillion-club-ai-optimism-sweeps-through-wall-street-2026-08-03/ |url-status=live |website=Reuters}}</ref>
+|-
+|[[Saudi Aramco]]
+|{{Flagicon|Saudi Arabia}}
+|{{formatnum:2520}}
+|{{formatnum:{{inflation|US-GDP|2520|2022}}}}
+|{{dts|10 May 2022|abbr=on}}
+|{{dts|12 December 2018|abbr=on}}
+|{{dts|11 December 2019|abbr=on}}
+|—
+|—
+|—
+|<ref name="Aramco-1trillion">{{Cite web |date=11 December 2019 |title=Saudi Aramco becomes most valuable listed company in history |url=http://www.theguardian.com/business/2019/dec/11/saudi-aramco-shares-soar-as-it-becomes-world-largest-listed-company |access-date=10 December 2022 |website=[[The Guardian]] |language=en |archive-date=13 October 2023 |archive-url=https://web.archive.org/web/20231013153342/https://www.theguardian.com/business/2019/dec/11/saudi-aramco-shares-soar-as-it-becomes-world-largest-listed-company |url-status=live }}</ref><ref name="Aramco-2trillion">{{Cite web |last=Riley |first=Charles |date=12 December 2019 |title=The world has its first $2 trillion company. But for how long? |url=https://www.cnn.com/2019/12/12/investing/saudi-aramco-2-trillion/index.html |access-date=10 December 2022 |website=[[CNN Business]] |language=en |archive-date=12 December 2019 |archive-url=https://web.archive.org/web/20191212140841/https://www.cnn.com/2019/12/12/investing/saudi-aramco-2-trillion/index.html |url-status=live }}</ref><ref name="Aramco-record">{{Cite news |last=Wael |first=Salma |date=10 May 2022 |title=Saudi Aramco briefly becomes world's top-valued company as shares surge |url=https://www.arabnews.com/node/2078926/ajax/aggregate |work=[[Arab News]] |access-date=13 February 2024 |archive-date=13 February 2024 |archive-url=https://web.archive.org/web/20240213065853/https://www.arabnews.com/node/2078926/ajax/aggregate |url-status=live}}</Ref>
+|-
+|[[TSMC]]
+|{{flagicon|Taiwan}}
+|{{formatnum:2240}}
+|{{formatnum:{{inflation|US-GDP|2240|2026}}}}
+|{{dts|17 August 2026|abbr=on}}
+|{{dts|17 October 2024|abbr=on}}
+|{{dts|24 February 2026|abbr=on}}
+|—
+|—
+|—
+|{{refn|group=note|On 8 July 2024, TSMC's [[American depository receipt]] (ADR) shares on the [[New York Stock Exchange]] briefly crossed the $1&nbsp;trillion milestone due to the ratio of ADRs to ordinary shares listed in Taiwan.<ref>{{Cite news |last1=Yu |first1=Jeanny |last2=Yang |first2=Charlotte |last3=Patnaik |first3=Subrat |date=8 July 2024 |title=TSMC Hits $1 Trillion in Market Value on Relentless AI Rally |url=https://www.bloomberg.com/news/articles/2024-07-08/tsmc-shares-soar-to-record-as-hunger-marketing-seen-working |publisher=[[Bloomberg News]] |url-access=subscription}}</ref>}}<ref name="TSM-1trillion">{{cite web |last=Carson |first=Ed |title=Taiwan Semiconductor, AI Chips |url=https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-netflix-intuitive-surgical-buy-signals/ |website=[[Investor's Business Daily]] |date=18 October 2024}}</ref><ref name="TSM-record">{{Cite web |last=Grothaus |first=Michael |date=22 July 2025 |title=TSMC just hit a $1 trillion market cap. These 5 companies could be next |url=https://www.fastcompany.com/91372308/tsmc-just-hit-a-1-trillion-market-cap-these-5-companies-could-be-next |work=[[Fast Company]] |archive-url=https://web.archive.org/web/20250726195734/https://www.fastcompany.com/91372308/tsmc-just-hit-a-1-trillion-market-cap-these-5-companies-could-be-next |archive-date=26 July 2025 |url-status=live}}</ref><ref>{{cite news |title=TSMC (TSM) Market Cap Surges Past $2 Trillion Amid AI Growth |url=https://www.gurufocus.com/news/8648915/tsmc-tsm-market-cap-surges-past-2-trillion-amid-ai-growth |access-date=25 February 2026 |publisher=GuruFocus |date=25 February 2026}}</ref>
+|-
+|[[Meta Platforms|Meta]]
+|{{flagicon|US}}
+|{{formatnum:2180}}
+|{{formatnum:{{inflation|US-GDP|2180|2025}}}}
+|{{dts|15 August 2025|abbr=on}}
+|{{dts|28 June 2021|abbr=on}}
+|{{dts|15 August 2025|abbr=on}}
+|—
+|—
+|—
+|{{refn|group=note|Meta was formerly Facebook Inc. and traded as Facebook, Inc. at the time it first reached a $1tn capitalization.}}<ref name="META-1trillion">{{cite web |date=28 June 2021 |first1=Louise |last1=Moon |first2=Io |last2=Dodds |url=https://www.telegraph.co.uk/business/2021/06/28/facebooks-hits-1-trillion-valuation-antitrust-win/ |title=Facebook joins $1 trillion club after antitrust win |work=[[The Daily Telegraph]] |access-date=13 February 2024 |archive-date=13 February 2024 |archive-url=https://web.archive.org/web/20240213065853/https://www.telegraph.co.uk/business/2021/06/28/facebooks-hits-1-trillion-valuation-antitrust-win/ |url-status=live }}</ref><ref name="META-record">{{Cite news |last=Deffenbaugh |first=Ryan |date=12 August 2025 |title=IBD Stock Of The Day: Meta Nears New Milestone After Post-Earnings Rally |url=https://www.investors.com/research/ibd-stock-of-the-day/meta-stock-zuckerberg-ai-two-trillion/ |work=[[Investor's Business Daily]] |access-date=6 September 2025 |archive-url=https://archive.today/20250906034526/https://www.investors.com/research/ibd-stock-of-the-day/meta-stock-zuckerberg-ai-two-trillion/ |archive-date=6 September 2025 |url-status=live}}</ref>
+|-
+|[[SpaceX]]
+|{{flagicon|USA}}
+|{{formatnum: 2440}}
+|{{formatnum:{{inflation|US-GDP|2440|2026}}}}
+|{{dts|19 June 2026|abbr=on}}
+|{{dts|12 June 2026|abbr=on}}
+|{{dts|12 June 2026|abbr=on}}
+|—
+|—
+|—
+|<ref>{{Cite web |last=Harring |first=Alex |date=2026-06-12 |title=SpaceX market cap tops $2 trillion after shares of Elon Musk's rocket company gain 19% on debut |url=https://www.cnbc.com/2026/06/12/spacex-stock-jumps-2-trillion.html |access-date=2026-06-12 |website=CNBC |language=en}}</ref><ref>{{Cite web |title=SpaceX (SPCX) - Market capitalization |url=https://companiesmarketcap.com/spacex/marketcap/ |access-date=2026-09-22 |website=companiesmarketcap.com |language=en-US}}</ref>
+|-
+|[[Broadcom]]
+|{{flagicon|USA}}
+|{{formatnum: 2001}}
+|{{formatnum:{{inflation|US-GDP|2001|2026}}}}
+|{{dts|25 April 2026|abbr=on}}
+|{{dts|13 December 2024|abbr=on}}
+|{{dts|22 April 2026|abbr=on}}
+|—
+|—
+|—
+|<ref name="AVGO-1trillion">{{cite news |last1=Bajwa |first1=Arsheeya |title=Broadcom hits trillion-dollar valuation on lofty forecasts for AI demand |url=https://www.reuters.com/technology/broadcom-rallies-forecast-booming-ai-chip-demand-2024-12-13/ |access-date=14 December 2024 |publisher=Reuters |date=13 December 2024}}</ref><ref name="AVGO-record">{{Cite news |last1=Kim |first1=Tae |last2=Clark |first2=Adam |date=5 September 2025 |title=Broadcom Stock Soars to New High on CEO's Surprising AI Chip Outlook |url=https://www.barrons.com/articles/broadcom-avgo-earnings-stock-price-4a71f844 |work=[[Barron's]] |url-access=limited |access-date=6 September 2025}}</Ref><ref>{{Cite web |date=2026-04-22 |title=Broadcom just became the sixth company in U.S. history to achieve this feat |url=https://www.morningstar.com/news/marketwatch/20260422332/broadcom-just-became-the-sixth-company-in-us-history-to-achieve-this-feat |access-date=2026-05-16 |website=Morningstar, Inc. |language=en}}</ref>
+|-
+|[[Tesla, Inc.|Tesla]]
+|{{flagicon|USA}}
+|{{formatnum:1707}}
+|{{formatnum:{{inflation|US-GDP|1707|2026}}}}
+|{{dts|30 January 2026|abbr=on}}
+|{{dts|25 October 2021|abbr=on}}
+|—
+|—
+|—
+|—
+|<ref name="TSLA-1trillion">{{Cite web |date=25 October 2021 |title=Tesla breaches $1 trillion market cap |url=https://www.reuters.com/business/autos-transportation/tesla-breaches-1-trillion-market-cap-2021-10-25/ |access-date=25 October 2021 |website=[[Reuters]] |archive-date=25 October 2021 |archive-url=https://web.archive.org/web/20211025172857/https://www.reuters.com/business/autos-transportation/tesla-breaches-1-trillion-market-cap-2021-10-25/ |url-status=live }}</ref><ref name="TSLA-record">{{Cite web |last=Saul |first=Derek |date=17 December 2024 |title=Tesla Stock Earns Another Analyst Upgrade As Elon Musk Celebrates 'Inevitable' New All-Time High |url=https://www.forbes.com/sites/dereksaul/2024/12/17/tesla-stock-earns-another-analyst-upgrade-as-elon-musk-celebrates-inevitable-new-all-time-high/ |work=[[Forbes]] |access-date=19 December 2024 |archive-date=17 December 2024 |archive-url=https://archive.today/20241217185042/https://www.forbes.com/sites/dereksaul/2024/12/17/tesla-stock-earns-another-analyst-upgrade-as-elon-musk-celebrates-inevitable-new-all-time-high/ |url-status=live }}</ref>
+|-
+|[[Berkshire Hathaway]]
+|{{flagicon|USA}}
+|{{formatnum:1192}}
+|{{formatnum:{{inflation|US-GDP|1192|2025}}}}
+|{{dts|3 May 2025|abbr=on}}
+|{{dts|28 August 2024|abbr=on}}
+|—
+|—
+|—
+|—
+|<ref name="BRK-1trillion">{{Cite web |last=Li |first=Yun |date=28 August 2024 |title=Buffett's Berkshire Hathaway hits $1 trillion market value, first U.S. company outside of tech to do so |url=https://www.cnbc.com/2024/08/28/buffetts-berkshire-hathaway-hits-1-trillion-market-value-first-us-company-outside-of-tech-to-do-so.html |access-date=28 August 2024 |publisher=[[CNBC]] |archive-date=28 August 2024 |archive-url=https://web.archive.org/web/20240828141835/https://www.cnbc.com/2024/08/28/buffetts-berkshire-hathaway-hits-1-trillion-market-value-first-us-company-outside-of-tech-to-do-so.html |url-status=live }}</ref><ref name="BRK-record">{{Cite news |last=Bary |first=Andrew |date=17 March 2025 |title=Berkshire Hathaway Stock Hits New High. It's Way Ahead of the S&P 500 This Year. |url=https://www.barrons.com/articles/berkshire-hathaway-stock-price-buffett-d454236a |work=[[Barron's]] |url-access=limited}}</ref>
+|-
+|[[Eli Lilly and Company|Eli Lilly]]
+|{{flagicon|USA}}
+|{{formatnum:1167}}
+|{{formatnum:{{inflation|US-GDP|1167|2026}}}}
+|{{dts|5 February 2026|abbr=on}}
+|{{dts|21 November 2025|abbr=on}}
+|—
+|—
+|—
+|—
+|{{cn|date=June 2026}}
+|-
+|[[Walmart]]
+|{{flagicon|USA}}
+|{{formatnum:1070}}
+|{{formatnum:{{inflation|US-GDP|1070|2026}}}}
+|{{dts|19 May 2026|abbr=on}}
+|{{dts|03 February 2026|abbr=on}}
+|—
+|—
+|—
+|—
+|<ref>{{Cite web |last=Pramuk |first=Jacob |date=2026-02-03 |title=Walmart hits $1 trillion market cap, fueled by growth of e-commerce, new businesses |url=https://www.cnbc.com/2026/02/03/walmart-wmt-hits-1-trillion-market-cap.html |access-date=2026-02-03 |website=CNBC |language=en}}</ref><ref>{{cite web |title=Walmart Inc. (WMT) Stock Price, News, Quote & History - Yahoo Finance |url=https://finance.yahoo.com/quote/WMT/ |website=Yahoo Finance |access-date=12 November 2026}}</ref> 
+|-
+|[[Samsung]]
+|{{flagicon|KR}}
+|{{formatnum:1520}}
+|{{formatnum:{{inflation|US-GDP|1520|2026}}}}
+|{{dts|20 June 2026|abbr=on}}
+|{{dts|26 February 2026|abbr=on}}
+|—
+|—
+|—
+|—
+|{{cn|date=June 2026}}
+|-
+|{{nowrap|[[PetroChina]]}}
+|{{flagicon|CHN}}
+|{{formatnum:1200}}
+|{{formatnum:{{inflation|US-GDP|1200|2007}}}}
+|{{dts|5 November 2007|abbr=on}}
+|{{dts|5 November 2007|abbr=on}}
+|—
+|—
+|—
+|—
+|{{refn|group=note|On 5 November 2007, [[A-share (mainland China)|A shares]] of PetroChina ended their first day of trading after an [[initial public offering|IPO]] on the [[Shanghai Stock Exchange]] yielded a market cap of approximately $1&nbsp;trillion.<ref>{{cite web|url=https://www.theguardian.com/business/2007/nov/06/china|title=PetroChina makes its debut as world's first trillion-dollar firm|first=Graeme|last=Wearden|work=the Guardian|date=6 November 2007}}</ref> Only 4&nbsp;billion A shares were floated during the IPO, another 158&nbsp;billion A shares were still held by [[China National Petroleum Corporation]]. 21.9&nbsp;billion [[H shares]] were already floated on the [[Hong Kong Stock Exchange]].<ref>{{cite web|url=http://news.xinhuanet.com/english/2007-11/05/content_7013704.htm|archive-url=https://web.archive.org/web/20071107131555/http://news.xinhuanet.com/english/2007-11/05/content_7013704.htm|url-status=dead|archive-date=7 November 2007|title=PetroChina opens at 48.6&nbsp;yuan per share in Shanghai debut, up 191%}}</ref> However, market capitalization based on H shares never reached $500&nbsp;billion.<ref>{{cite web|url=https://finance.yahoo.com/news/apple-market-value-hits-600b-151007997.html|title=Apple market value hits $601B|date=10 April 2012|work=Yahoo Finance}}</Ref>}}
+|-
+|[[Micron Technology]]
+|{{flagicon|USA}}
+|{{formatnum:1020}}
+|{{formatnum:{{inflation|US-GDP|1020|2026}}}}
+|{{dts|26 May 2026|abbr=on}}
+|{{dts|26 May 2026|abbr=on}}
+|—
+|—
+|—
+|—
+|<ref name="MU-1trillion">{{Cite web |date=26 May 2026 |title=Micron hits $1 trillion market cap for the first time as stock surges 18% |url=https://www.cnbc.com/2026/05/26/micron-stock-trillion-market-cap.html |access-date=26 May 2026 |publisher=[[CNBC]] }}</ref>
+|-
+|[[SK Hynix]]
+|{{flagicon|KR}}
+|{{formatnum:1280}}
+|{{formatnum:{{inflation|US-GDP|1280|2026}}}}
+|{{dts|20 June 2026|abbr=on}}
+|{{dts|27 May 2026|abbr=on}}
+|—
+|—
+|—
+|—
+|<ref>{{Cite web |date=2026-05-27 |title=Booming AI chip demand helps create two new $1tn club members |url=https://www.yahoo.com/news/articles/booming-ai-chip-demand-helps-021528066.html |access-date=2026-05-27 |website=Yahoo News |language=en-US}}</ref><ref>{{Cite web |title=SK Hynix market capitalisation tops $1 trln |url=https://www.msn.com/en-us/money/markets/sk-hynix-market-capitalisation-tops-1-trln/ar-AA248BsJ |access-date=2026-05-27 |website=MSN |language=en}}</ref><ref>{{Cite web |last=Shan |first=Lee Ying |date=2026-05-27 |title=SK Hynix hits $1 trillion valuation as AI boom lifts South Korean chip stocks |url=https://www.cnbc.com/2026/05/27/sk-hynix-shares-ai-chip-rally-1-trillion.html |access-date=2026-05-27 |website=CNBC |language=en}}</ref>
+|-
+|[[AMD]]
+|{{flagicon|USA}}
+|{{formatnum:1005}}
+|{{formatnum:{{inflation|US-GDP|1005|2026}}}}
+|{{dts|21 September 2026|abbr=on}}
+|{{dts|21 September 2026|abbr=on}}
+|—
+|—
+|—
+|—
+|<ref>{{Cite web |title=Stock Screener |url=https://www.nasdaq.com/market-activity/stocks/screener |archive-url=https://web.archive.org/web/20260921235057/https://www.nasdaq.com/market-activity/stocks/screener |archive-date=2026-09-21 |access-date=2026-09-22 |website=www.nasdaq.com |language=en}}</ref><ref>{{Cite web |title=Advanced Micro Devices, Inc. (AMD) Stock Price, News, Quote & History |url=https://finance.yahoo.com/quote/AMD/ |archive-url=https://web.archive.org/web/20260922000608/https://finance.yahoo.com/quote/AMD/ |archive-date=2026-09-22 |access-date=2026-09-22 |website=Yahoo Finance |language=en}}</ref>
+|-
+|[[Anthropic]]
+|{{flagicon|USA}}
+|1,476
+|1,476
+|{{dts|19 November 2026|abbr=on}}
+|{{dts|19 November 2026|abbr=on}}
+|
+|
+|
+|
+|{{cn|date=June 2026}}
+|}
+</div>
+
+== Publicly traded companies ==
+Only companies with [[free float]] of at least 15% are included, and [[Investment company|investment companies]] are excluded from these lists.<ref name=":2" /> For lists based on ''[[Financial Times]]'' data, the value of unlisted stock classes is excluded. 
+
+'''Note:''' All market capitalization figures are in USD billions.
+
+=== 2026 ===
+This list is up to date {{as of|2026|10|1|lc=on}}. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|+
+!Rank
+! colspan="2" |First quarter
+! colspan="2" |Second quarter
+! colspan="2" |Third quarter
+<!-- ! colspan="2" |Fourth quarter -->
+|-
+|1
+|{{flagicon|United States}}
+|[[Nvidia]]<br>{{decrease}}4,238<ref name=":4">{{Cite web |title=Companies ranked by Market Cap - CompaniesMarketCap.com |url=https://companiesmarketcap.com/ |archive-url=https://web.archive.org/web/20260401060633/https://companiesmarketcap.com/ |archive-date=2026-04-01 |access-date=2026-06-13 |website=companiesmarketcap.com |language=en-US}}</ref>
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}4,846<ref name=":5">{{Cite web |title=Companies ranked by Market Cap - CompaniesMarketCap.com |url=https://companiesmarketcap.com/ |archive-url=https://web.archive.org/web/20260630200702/https://companiesmarketcap.com/ |archive-date=2026-06-30 |access-date=2026-08-04 |website=companiesmarketcap.com |language=en-US}}</ref>
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}5,514<ref name="26Q3">{{Cite web |title=Companies ranked by Market Cap - CompaniesMarketCap.com |url=https://companiesmarketcap.com/ |archive-url=https://web.archive.org/web/20261001044014/https://companiesmarketcap.com/ |archive-date=2026-10-01 |access-date=2026-11-02 |website=companiesmarketcap.com |language=en-US}}</ref>
+|-
+|2
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{decrease}}3,730<ref name=":4" />
+|{{flagicon|United States}}
+|Alphabet<br>{{increase}}4,311<ref name=":5" />
+|{{flagicon|United States}}
+|Apple<br>{{increase}}4,860<ref name="26Q3" />
+|-
+|3
+|{{flagicon|United States}}
+|[[Alphabet Inc.|Alphabet]]<br>{{decrease}}3,470<ref name=":4" />
+|{{flagicon|United States}}
+|Apple<br>{{increase}}4,249<ref name=":5" />
+|{{flagicon|United States}}
+|Alphabet<br>{{decrease}}4,167<ref name="26Q3" />
+|-
+|4
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{decrease}}2,751<ref name=":4" />
+|{{flagicon|United States}}
+|Microsoft<br>{{increase}}2,770<ref name=":5" />
+|{{flagicon|United States}}
+|Microsoft<br>{{increase}}3,808<ref name="26Q3" />
+|-
+|5
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{decrease}}2,235<ref name=":4" />
+|{{flagicon|United States}}
+|Amazon<br>{{increase}}2,563<ref name=":5" />
+|{{flagicon|United States}}
+|Amazon<br>{{increase}}2,687<ref name="26Q3" />
+|-
+|6
+|{{flagicon|Taiwan}}
+|[[TSMC]]<br />{{increase}}1,752<ref name=":4" />
+|{{flagicon|Taiwan}}
+|TSMC<br />{{increase}}2,475<ref name=":5" />
+|{{flagicon|Taiwan}}
+|TSMC<br />{{decrease}}2,366<ref name="26Q3" />
+|-
+|7
+|{{flagicon|United States}}
+|[[Broadcom]]<br />{{decrease}}1,467<ref name=":4" />
+|{{flagicon|United States}}
+|Broadcom<br />{{increase}}1,797<ref name=":5" />
+|{{flagicon|United States}}
+|[[SpaceX]]<br>{{new}}1,987<ref name="26Q3" />
+|-
+|8
+|{{flagicon|United States}}
+|[[Meta Platforms|Meta]]<br>{{decrease}}1,447<ref name=":4" />
+|{{flagicon|United States}}
+|Tesla<br>{{increase}}1,579<ref name=":5" />
+|{{flagicon|United States}}
+|Meta<br>{{increase}}1,847<ref name="26Q3" />
+|-
+|9
+|{{flagicon|United States}}
+|[[Tesla, Inc.|Tesla]]<br>{{decrease}}1,394<ref name=":4" />
+|{{flagicon|United States}}
+|Meta<br>{{decrease}}1,429<ref name=":5" />
+|{{flagicon|United States}}
+|Broadcom<br />{{decrease}}1,676<ref name="26Q3" />
+|-
+|10
+|{{flagicon|United States}}
+|[[Berkshire Hathaway]]<br>{{decrease}}1,033<ref name=":4" />
+|{{flagicon|South Korea}}
+|[[Samsung Electronics|Samsung]]<br>{{increase}}1,416<ref name=":5" />
+|{{flagicon|United States}}
+|[[Tesla, Inc.|Tesla]]<br>{{decrease}}1,401<ref name="26Q3" />
+|}
+
+
+=== 2025 ===
+This list is up to date {{as of|2025|12|31|lc=on}}. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|+
+!Rank
+! colspan="2" |First quarter
+! colspan="2" |Second quarter
+! colspan="2" |Third quarter
+! colspan="2" |Fourth quarter
+|-
+|1
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{decrease}}3,337<ref name="yap" />
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}3,850<ref name="ynv" />
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}4,542<ref name="ynv" />
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}4,638<ref name="ynv" />
+|-
+|2
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{decrease}}2,791<ref name="yms" />
+|{{flagicon|United States}}
+|Microsoft<br>{{increase}}3,700<ref name="yms" />
+|{{flagicon|United States}}
+|Microsoft<br>{{increase}}3,850<ref name="yms" />
+|{{flagicon|United States}}
+|Apple<br>{{increase}}4,057<ref name="yap" />
+|-
+|3
+|{{flagicon|United States}}
+|[[Nvidia]]<br>{{decrease}}2,644<ref name="ynv" />
+|{{flagicon|United States}}
+|Apple<br>{{decrease}}3,060<ref name="yap" />
+|{{flagicon|United States}}
+|Apple<br>{{increase}}3,794<ref name="yap" />
+|{{flagicon|United States}}
+|Alphabet<br>{{increase}}3,802<ref name="ya" />
+|-
+|4
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{decrease}}2,016<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon<br>{{increase}}2,330<ref name="yam" />
+|{{flagicon|United States}}
+|Alphabet<br>{{increase}}2,975<ref name="ya" />
+|{{flagicon|United States}}
+|Microsoft<br>{{decrease}}3,625<ref name="yms" />
+|-
+|5
+|{{flagicon|United States}}
+|[[Alphabet Inc.|Alphabet]]<br>{{decrease}}1,895<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet<br>{{increase}}2,150<ref name="ya" />
+|{{flagicon|United States}}
+|Amazon<br>{{increase}}2,341<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon<br>{{increase}}2,485<ref name="yam" />
+|-
+|6
+|{{flagicon|United States}}
+|[[Meta Platforms|Meta]]<br>{{decrease}}1,460<ref name="yf2" />
+|{{flagicon|United States}}
+|Meta<br>{{increase}}1,860<ref name="yf2" />
+|{{flagicon|United States}}
+|Meta<br>{{decrease}}1,845<ref name="yf2" />
+|{{flagicon|United States}}
+|Meta<br>{{decrease}}1,671<ref name="yf2" />
+|-
+|7
+|{{flagicon|United States}}
+|[[Berkshire Hathaway]]<br>{{increase}}1,140<ref name="yb" />
+|{{flagicon|United States}}
+|Broadcom<br/>{{increase}}1,300<ref name="ybc" />
+|{{flagicon|United States}}
+|Broadcom<br />{{increase}}1,589<ref name="ybc" />
+|{{flagicon|United States}}
+|Broadcom<br />{{increase}}1,669<ref name="ybc" />
+|-
+|8
+|{{flagicon|United States}}
+|[[Tesla, Inc.|Tesla]]<br>{{decrease}}833.529<ref name="yt2" />
+|{{flagicon|Taiwan}}
+|[[TSMC]]<br/>{{increase}}1,170<ref name="TSMC" />
+|{{flagicon|United States}}
+|Tesla<br>{{increase}}1,478<ref name="yt2" />
+|{{flagicon|United States}}
+|Tesla<br>{{increase}}1,580<ref name="yt2" />
+|-
+|9
+|{{flagicon|United States}}
+|[[Broadcom]]<br/>{{decrease}}787.247<ref name="ybc" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{decrease}}1,050<ref name="yb" />
+|{{flagicon|Taiwan}}
+|TSMC<br />{{increase}}1,448<ref name="TSMC" />
+|{{flagicon|Taiwan}}
+|TSMC<br />{{increase}}1,570<ref name="TSMC" />
+|-
+|10
+|{{flagicon|United States}}
+|[[Eli Lilly and Company|Eli Lilly]]<br /> {{increase}}782.95<ref name="eli2023" />
+|{{flagicon|United States}}
+|Tesla<br>{{increase}}1,020<ref name="yt2" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{increase}}1,086<ref name="yb" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{decrease}}1,074<ref name="yb" />
+|}
+
+=== 2024 ===
+Source:<ref name=":3" />
+
+This list is up to date {{as of|2024|12|31|lc=on}}. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|+
+!Rank
+! colspan="2" |First quarter
+
+! colspan="2" |Second quarter
+! colspan="2" |Third quarter
+! colspan="2" |Fourth quarter
+|-
+|1
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{decrease}}3,126<ref name="yms" />
+|{{flagicon|United States}}
+|Apple<br>{{decrease}}3,322<ref name="yms" />
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{decrease}}3,543<ref name="yap" />
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{decrease}}3,785<ref name="yap" />
+|-
+|2
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{increase}}2,648<ref name="yap" />
+|{{flagicon|United States}}
+|Microsoft<br>{{decrease}}3,230<ref name="yap" />
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{increase}}3,198<ref name="yms" />
+|{{flagicon|United States}}
+|Nvidia<br>{{decrease}}3,289<ref name="ynv" />
+|-
+|3
+|{{flagicon|United States}}
+|[[Nvidia]]<br>{{decrease}}2,259<ref name="ynv" />
+|{{flagicon|United States}}
+|Nvidia<br>{{decrease}}3,182<ref name="ynv" />
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}2,979<ref name="ynv" />
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{increase}}3,134<ref name="yms" />
+|-
+|4
+|{{flagicon|United States}}
+|[[Alphabet Inc.|Alphabet]]<br>{{increase}}1,893<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet<br>{{increase}}2,267<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet<br>{{decrease}}2,058<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet<br>{{increase}}2,331<ref name="ya" />
+|-
+|5
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{increase}}1,874<ref name="yam" />
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{increase}}2,011<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon<br>{{decrease}}1,956<ref name="yam" />
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{increase}}2,307<ref name="yam" />
+|-
+|6
+|{{flagicon|United States}}
+|[[Meta Platforms|Meta]]<br>{{increase}}1,238<ref name="yf2" />
+|{{flagicon|United States}}
+|[[Meta Platforms|Meta]]<br>{{increase}}1,279<ref name="yf2" />
+|{{flagicon|United States}}
+|Meta<br>{{increase}}1,448<ref name="yf2" />
+|{{flagicon|United States}}
+|[[Meta Platforms|Meta]]<br>{{increase}}1,478<ref name="yf2" />
+|-
+|7
+|{{flagicon|United States}}
+|[[Berkshire Hathaway]]<br>{{increase}}912.13<ref name="yb" />
+|{{flagicon|Taiwan}}
+|TSMC<br>{{increase}}901.39<ref name="TSMC" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{increase}}993.02<ref name="yb" />
+|{{flagicon|United States}}
+|Tesla<br>{{increase}}1,296<ref name="yt2" />
+|-
+|8
+|{{flagicon|United States}}
+|[[Eli Lilly and Company|Eli Lilly]]<br /> {{increase}}739.66<ref name="eli2023" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{decrease}}879.67<ref name="yb" />
+|{{flagicon|Taiwan}}
+|TSMC<br>{{decrease}}900.67<ref name="TSMC" />
+|{{flagicon|United States}}
+|Broadcom <br /> {{increase}}1,087<ref name="ybc" /> 
+|-
+|9
+|{{flagicon|Taiwan}}
+|[[TSMC]]<br>{{increase}}705.69<ref name="TSMC" />
+|{{flagicon|United States}}
+|Eli Lilly<br /> {{increase}}815.21<ref name="eli2023" />
+|{{flagicon|United States}}
+|[[Tesla, Inc.|Tesla]]<br>{{increase}}835.81<ref name="yt2" />
+|{{flagicon|Taiwan}}
+|TSMC<br>{{increase}}1,024<ref name="TSMC" />
+|-
+|10
+|{{flagicon|United States}}
+|[[Broadcom]] <br /> {{increase}}614.22<ref name="ybc">{{cite web |title=Broadcom Market Cap |url=https://ycharts.com/companies/AVGO/market_cap |website=ycharts.com |access-date=16 April 2024 |archive-date=11 January 2015 |archive-url=https://web.archive.org/web/20150111013524/http://ycharts.com/companies/AVGO/market_cap |url-status=live }}</ref> 
+|{{flagicon|United States}}
+|Broadcom <br /> {{increase}}747.36<ref name="ybc" /> 
+|{{flagicon|United States}}
+|Broadcom <br /> {{increase}}805.67<ref name="ybc" /> 
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{decrease}}978.89<ref name="yb" />
+|}
+
+=== 2023 ===
+This list is up to date as of 31 December 2023. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|+
+!Rank
+! colspan="2" |First quarter
+
+! colspan="2" |Second quarter
+! colspan="2" |Third quarter
+! colspan="2" |Fourth quarter
+|-
+|1
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{increase}}2,609<ref name="yap" />
+|{{flagicon|United States}}
+|Apple Inc.|Apple<br>{{increase}}3,050<ref name="yap" />
+|{{flagicon|United States}}
+|Apple Inc.|Apple<br>{{decrease}}2,677<ref name="yap" />
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{increase}}2,994<ref name="yap" />
+|-
+|2
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{increase}}2,146<ref name="yms" />
+|{{flagicon|United States}}
+|Microsoft<br>{{increase}}2,532<ref name="yms" />
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{decrease}}2,346<ref name="yms" />
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{increase}}2,795<ref name="yms" />
+|-
+|3
+|{{flagicon|United States}}
+|[[Alphabet Inc.|Alphabet]]<br>{{increase}}1,332<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet Inc.|Alphabet<br>{{increase}}1,530<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet Inc.|Alphabet<br>{{increase}}1,662<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet Inc.|Alphabet<br>{{increase}}1,764<ref name="ya" />
+|-
+|4
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{increase}}1,058<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon<br>{{increase}}1,337<ref name="yam" />
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{decrease}}1,312<ref name="yam" />
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{increase}}1,570<ref name="yam" />
+|-
+|5
+|{{flagicon|United States}}
+|[[Nvidia]]<br>{{increase}}686.09<ref name="ynv" />
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}1,044<ref name="ynv" />
+|{{flagicon|United States}}
+|Nvidia<br>{{increase}}1,074<ref name="ynv" />
+|{{flagicon|United States}}
+|[[Nvidia]]<br>{{increase}}1,223<ref name="ynv" />
+|-
+|6
+|{{flagicon|United States}}
+|[[Berkshire Hathaway]]<br>{{decrease}}677.77<ref name="yb" />
+|{{flagicon|United States}}
+|Tesla, Inc.|Tesla<br>{{increase}}829.67<ref name="yt2" />
+|{{flagicon|United States}}
+|Tesla, Inc.|Tesla<br>{{decrease}}794.2<ref name="yt2" />
+|{{flagicon|United States}}
+|Meta Platforms|Meta<br>{{increase}}909<ref name=yf2>{{cite web|title=Facebook Market Cap|url=https://ycharts.com/companies/META/market_cap|website=ycharts.com|access-date=3 October 2022|archive-date=3 October 2022|archive-url=https://web.archive.org/web/20221003202334/https://ycharts.com/companies/META/market_cap|url-status=live}}</ref>
+|-
+|7
+|{{flagicon|United States}}
+|[[Tesla, Inc.|Tesla]]<br>{{increase}}656.42<ref name="yt2" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{increase}}745.01<ref name="yb" />
+|{{flagicon|United States}}
+|Meta Platforms|Meta<br>{{increase}}772.49<ref name="yf2" />
+|{{flagicon|United States}}
+|Tesla, Inc.|Tesla<br>{{decrease}}789.93<ref name="yt2" />
+|-
+|8
+|{{flagicon|United States}}
+|[[Meta Platforms|Meta]]<br>{{increase}}549.48<ref name="yf" />
+|{{flagicon|United States}}
+|Meta Platforms|Meta<br>{{increase}}735.45<ref name="yf" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{increase}}769.26<ref name="yb" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{increase}}783.55<ref name="yb" />
+|-
+|9
+|{{flagicon|Taiwan}}
+|[[TSMC]]<br>{{increase}}482.41<ref name="TSMC" />
+|{{flagicon|Taiwan}}
+|TSMC<br>{{increase}}523.41<ref name="TSMC" />
+|{{flagicon|United States}}
+|[[Eli Lilly and Company|Eli Lilly]]<br /> {{increase}}509.89<ref name=eli2023>{{cite web|title=Eli Lilly Market Cap|url=https://ycharts.com/companies/LLY/market_cap|website=ycharts.com|access-date=9 October 2023|archive-date=4 November 2023|archive-url=https://web.archive.org/web/20231104094308/https://ycharts.com/companies/LLY/market_cap|url-status=live}}</ref> 
+|{{flagicon|United States}}
+|Eli Lilly<br /> {{increase}}553.37<ref name="eli2023" />
+|-
+|10
+|{{flagicon|United States}}
+|[[Visa Inc.|Visa]] <br /> {{increase}}473.87<ref name="visa2022">{{cite web |title=Visa Market Cap |url=https://ycharts.com/companies/V/market_cap |website=ycharts.com |access-date=2 October 2019 |archive-date=2 October 2019 |archive-url=https://web.archive.org/web/20191002224149/https://ycharts.com/companies/V/market_cap |url-status=live }}</ref> 
+|{{flagicon|United States}}
+|Visa <br /> {{increase}}497.37<ref name="visa2022"/>
+|{{flagicon|United States}}
+|Visa <br /> {{decrease}}480.99<ref name="visa2022"/>
+|{{flagicon|Taiwan}}
+|TSMC <br /> {{increase}}539.39<ref name="TSMC" />
+|}
+
+=== 2022 ===
+This list is as of 31 December 2022. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|+
+!Rank
+! colspan="2" |First quarter 
+! colspan="2" |Second quarter
+! colspan="2" |Third quarter
+! colspan="2" |Fourth quarter
+|-
+|1
+|{{flagicon|United States}}
+|[[Apple Inc.|Apple]]<br>{{decrease}}2,850<ref name="yap" />
+|{{flagicon|United States}}
+|Apple<br>{{decrease}}2,212<ref name="yap" />
+|{{flagicon|United States}}
+|Apple<br>{{increase}}2,221<ref name="yap" />
+|{{flagicon|United States}}
+|Apple
+{{decrease}}2,066<ref name="yap" />
+|-
+|2
+|{{flagicon|United States}}
+|[[Microsoft]]<br>{{decrease}}2,311<ref name="yms" />
+|{{flagicon|United States}}
+|Microsoft<br>{{decrease}}1,920<ref name="yms" />
+|{{flagicon|United States}}
+|Microsoft<br>{{decrease}}1,737<ref name="yms" />
+|{{flagicon|United States}}
+|Microsoft
+{{increase}}1,787<ref name="yms" />
+|-
+|3
+|{{flagicon|United States}}
+|[[Alphabet Inc.|Alphabet]]<br>{{decrease}}1,846<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet<br>{{decrease}}1,435<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet<br>{{decrease}}1,254<ref name="ya" />
+|{{flagicon|United States}}
+|Alphabet
+{{decrease}}1,145<ref name="ya" />
+|-
+|4
+|{{flagicon|United States}}
+|[[Amazon (company)|Amazon]]<br>{{decrease}}1,659<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon<br>{{decrease}}1,080<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon<br>{{increase}}1,151<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon
+{{decrease}}856.94<ref name="yam" />
+|-
+|5
+|{{flagicon|United States}}
+|[[Tesla, Inc.|Tesla]]<br>{{increase}}1,114<ref name="yt2" />
+|{{flagicon|United States}}
+|Tesla<br>{{decrease}}697.66<ref name="yt2" />
+|{{flagicon|United States}}
+|Tesla<br>{{increase}}831.15<ref name="yt2" />
+|{{flagicon|United States}}
+|Berkshire Hathaway 
+{{increase}}681.77<ref name="yb" />
+|-
+|6
+|{{flagicon|United States}}
+|[[Berkshire Hathaway]]<br>{{increase}}779.15<ref name="yb" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{decrease}}602.45<ref name="yb" />
+|{{flagicon|United States}}
+|Berkshire Hathaway<br>{{decrease}}596.41<ref name="yb" />
+|{{flagicon|United States}}
+|UnitedHealth
+{{increase}}495.37<ref name=":1" />
+|-
+|7
+|{{flagicon|United States}}
+|[[Nvidia]]<br>{{decrease}}684.88<ref name="ynv" />
+|{{flagicon|United States}}
+|UnitedHealth<br>{{increase}}481.87<ref name=":1" />
+|{{flagicon|United States}}
+|UnitedHealth<br>{{decrease}}472.41<ref name=":1" />
+|{{flagicon|United States}}
+|Johnson & Johnson
+{{increase}}461.84<ref name="yj" />
+|-
+|8
+|{{flagicon|United States}}
+|[[Meta Platforms|Meta]]<br>{{decrease}}605.25<ref name="yf" />
+|{{flagicon|United States}}
+|[[Johnson & Johnson]]<br>{{decrease}}467.09<ref name="yj" />
+|{{flagicon|United States}}
+|Johnson & Johnson<br>{{decrease}}429.5<ref name="yj" />
+|{{flagicon|United States}}
+|ExxonMobil
+{{increase}}454.24<ref>{{Cite web |title=Exxon Mobil Market Cap |url=https://ycharts.com/companies/XOM/market_cap |access-date=1 July 2018 |archive-date=30 September 2019 |archive-url=https://web.archive.org/web/20190930032050/https://ycharts.com/companies/XOM/market_cap |url-status=live }}</ref>
+|-
+|9
+|{{flagicon|Taiwan}}
+|[[TSMC]]<br>{{decrease}}540.67<ref name="TSMC" />
+|{{flagicon|China}}
+|[[Tencent]]<br>{{decrease}}445.99<ref name="yte" />
+|{{flagicon|United States}}
+|Visa <br /> {{increase}}374.38<ref name=visa2022/> 
+|{{flagicon|United States}}
+|Visa
+{{increase}}439.95<ref name="visa2022" />
+|-
+|10
+|{{flagicon|United States}}
+|[[UnitedHealth Group|UnitedHealth]]<br>{{increase}}479.83<ref name=":1">{{Cite web |title=UnitedHealth Group Market Cap |url=https://ycharts.com/companies/UNH/market_cap |access-date=10 April 2022 |website=ycharts.com |archive-date=15 March 2023 |archive-url=https://web.archive.org/web/20230315032732/https://ycharts.com/companies/UNH/market_cap |url-status=live }}</ref>
+<!-- JNJ V TCE WMT JPM-->|{{flagicon|United States}}
+|Meta<br>{{decrease}}436.39<ref name="yf" />
+|{{flagicon|United States}} 
+||Meta<br>{{decrease}}364.65<ref name=meta>{{cite web |title=Meta Platforms Market Cap |url=https://ycharts.com/companies/META/market_cap |access-date=3 October 2022 |archive-date=3 October 2022 |archive-url=https://web.archive.org/web/20221003202334/https://ycharts.com/companies/META/market_cap |url-status=live }}</ref> 
+|{{flagicon|China}}
+|Tencent
+{{increase}}405.09<ref name="yte" />
+|}
+
+=== 2021 ===
+This list is up to date {{as of|2021|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter.
+<section begin="ImportTopPortalCompanies" /><!-- Import section to Portal:Companies. Always keep on the latest table.-->
+{| class="wikitable"
+|-
+! Rank
+! colspan = 2 | First quarter
+! colspan = 2 | Second quarter
+! colspan = 2 | Third quarter
+! colspan = 2 | Fourth quarter
+|-
+| 1 ||{{flagicon|United States}}||[[Apple Inc|Apple]] <br /> {{decrease}}2,050<ref name="yap" />
+| {{flagicon|United States}} ||[[Apple Inc|Apple]]<br /> {{increase}}2,286<ref name="yap" />
+| {{flagicon|United States}} ||[[Apple Inc|Apple]]<br /> {{increase}}2,339<ref name="yap" />
+| {{flagicon|United States}} ||[[Apple Inc|Apple]]<br /> {{increase}}2,913<ref name="yap" />
+|-
+| 2 ||{{flagicon|United States}}||[[Microsoft]] <br /> {{increase}}1,778<ref name="yms" />
+| {{flagicon|United States}}||Microsoft<br /> {{increase}}2,040<ref name="yms" />
+| {{flagicon|United States}}||Microsoft<br /> {{increase}}2,119<ref name="yms" />
+| {{flagicon|United States}}||[[Microsoft]]<br /> {{increase}}2,525<ref name="yms" />
+|-
+| 3 ||{{flagicon|United States}}||[[Amazon (company)|Amazon]] <br /> {{decrease}}1,558<ref name="yam" />
+| {{flagicon|United States}}||[[Amazon (company)|Amazon]]<br /> {{increase}}1,735<ref name="yam" />
+| {{flagicon|United States}}||[[Alphabet Inc.|Alphabet]]<br /> {{increase}}1,777<ref name="ya"/>
+| {{flagicon|United States}}||[[Alphabet Inc.|Alphabet]]<br /> {{increase}}1,922<ref name="ya" />
+|-
+| 4 ||{{flagicon|United States}}||[[Alphabet Inc|Alphabet]] <br /> {{increase}}1,395<ref name="ya"/>
+| {{flagicon|United States}} ||Alphabet<br /> {{increase}}1,680<ref name="ya"/>
+| {{flagicon|United States}} ||Amazon<br /> {{decrease}}1,664<ref name="yam" />
+| {{flagicon|United States}} ||[[Amazon (company)|Amazon]]<br /> {{increase}}1,691<ref name="yam" />
+|- 
+| 5 ||{{flagicon|United States}}||[[Meta Platforms|Meta]] <br /> {{increase}}838.72<ref name="yf" />
+| {{flagicon|United States}}||Meta<br /> {{increase}}985.92<ref name="yf" />
+| {{flagicon|United States}}||Meta<br /> {{decrease}}956.89<ref name="yf" />
+| {{flagicon|United States}}|||Tesla<br /> {{increase}}1,061<ref name="yt2" />
+|-
+| 6 ||{{flagicon|China}}||[[Tencent]] <br /> {{increase}}766.97<ref name="yte" />
+| {{flagicon|China}} ||Tencent<br /> {{decrease}}721.46<ref name="yte" />
+| {{flagicon|United States}}||Tesla<br /> {{increase}}776.85<ref name="yt2" />
+| {{flagicon|United States}}||Meta<br /> {{decrease}}935.64<ref name="yf" />
+|-
+| 7 ||{{flagicon|United States}}||[[Tesla Inc|Tesla]] <br /> {{decrease}}641.11<ref name="yt2" />
+| {{flagicon|United States}}||Tesla<br /> {{increase}}654.78<ref name="yt2" />
+| {{flagicon|United States}}||Berkshire Hathaway<br /> {{decrease}}619.95<ref name="yb" />
+| {{flagicon|United States}}||Nvidia <br /> {{increase}}732.92<ref name="ynv" />
+|-
+| 8 ||{{flagicon|China}}||[[Alibaba Group]] <br /> {{decrease}}615.01<ref name="yba" />
+| {{flagicon|United States}}||Berkshire Hathaway<br /> {{increase}}637.28<ref name="yb" />
+| {{flagicon|Taiwan}}||TSMC<br /> {{decrease}}579.03<ref name="TSMC"/>
+| {{flagicon|United States}}||Berkshire Hathaway<br /> {{increase}}668.63<ref name="yb" />
+|-
+| 9 ||{{flagicon|Taiwan}}||[[TSMC]] <br /> {{increase}}613.41<ref name="TSMC"/>
+| {{flagicon|Taiwan}}||TSMC<br /> {{increase}}623.16<ref name="TSMC"/>
+| {{flagicon|China}}||Tencent<br /> {{decrease}}574.46<ref name="yte" />
+| {{flagicon|Taiwan}}||TSMC<br /> {{increase}}623.93<ref name="TSMC" />
+|-
+| 10 ||{{flagicon|United States}}||[[Berkshire Hathaway]] <br /> {{increase}}590.05<ref name="yb" />
+| {{flagicon|China}}||Alibaba Group<br /> {{increase}}615.14<ref name="yba" />
+| {{flagicon|United States}}||[[Nvidia]] <br /> {{increase}}517.9<ref name="ynv">{{cite web|title=Nvidia Market Cap {{!}} NVDA|url=https://ycharts.com/companies/NVDA/market_cap|access-date=30 September 2021|website=ycharts.com|archive-date=27 May 2022|archive-url=https://web.archive.org/web/20220527144604/https://ycharts.com/companies/NVDA/market_cap|url-status=live}}</ref>
+| {{flagicon|China}}||Tencent<br /> {{decrease}}559.9<ref name="yte" />
+<!--
+JPM 489
+VISA 473
+JNJ 425
+SAMS 415
+BABA 401
+-->
+|}<section end=ImportTopPortalCompanies /><!-- Import section to Portal:Companies. Always keep on the latest table.-->
+
+=== 2020 ===
+This ''[[Financial Times]]''–based list is up to data {{as of|2020|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|-
+! Rank
+! colspan = 2 | First quarter
+! colspan = 2 | Second quarter
+! colspan = 2 | Third quarter
+! colspan = 2 | Fourth quarter
+|-
+| 1 ||{{flagicon|United States}}||[[Microsoft]] <br /> {{decrease}}1,200<ref name="yms" />
+| {{flagicon|United States}}
+| Apple <br /> {{increase}}1,576<ref name="yap" />
+| {{flagicon|United States}} || Apple <br /> {{increase}}1,981<ref name="yap" />
+| {{flagicon|United States}} || Apple <br /> {{increase}}2,254<ref name="yap" />
+|-
+| 2 ||{{flagicon|United States}}||[[Apple Inc|Apple]] <br /> {{decrease}}1,113<ref name="yap" />
+|{{flagicon|United States}}
+|Microsoft <br /> {{increase}}1,551<ref name="yms" />
+|{{flagicon|United States}} || Microsoft <br /> {{increase}}1,592<ref name="yms" />
+|{{flagicon|United States}} || Microsoft <br /> {{increase}}1,682<ref name="yms" />
+|-
+| 3 ||{{flagicon|United States}}||[[Amazon (company)|Amazon]] <br /> {{increase}}970.59<ref name="yam" />
+|{{flagicon|United States}}
+|Amazon <br /> {{increase}}1,432.59<ref name="yam" />
+|{{flagicon|United States}} || Amazon <br /> {{increase}}1,577<ref name="yam" />
+|{{flagicon|United States}} || Amazon <br /> {{increase}}1,634<ref name="yam" />
+|-
+| 4 ||{{flagicon|United States}}||[[Alphabet Inc|Alphabet]] <br /> {{decrease}}799.18<ref name="ya"/>
+|{{flagicon|United States}}
+|Alphabet <br /> {{increase}}979.7<ref name="ya" />
+|{{flagicon|United States}} || Alphabet <br /> {{increase}}999.57<ref name="ya" />
+|{{flagicon|United States}} || Alphabet <br /> {{increase}}1,185<ref name="ya" />
+|-
+| 5 ||{{flagicon|China}}||[[Alibaba Group]] <br /> {{decrease}}521.74<ref name="yba" />
+|{{flagicon|United States}}
+|Facebook <br /> {{increase}}675.69<ref name="yf" />
+|{{flagicon|China}} || Alibaba Group <br /> {{increase}}795.4<ref name="yba" />
+|{{flagicon|United States}} || Facebook <br /> {{increase}}776.59<ref name="yf" />
+|-
+| 6 ||{{flagicon|United States}}||[[Facebook Inc|Facebook]] <br /> {{decrease}}475.46<ref name="yf" />
+|{{flagicon|China}}
+|Tencent <br /> {{increase}}620.92<ref name="yte" />
+|{{flagicon|United States}} || Facebook <br /> {{increase}}746.1<ref name="yf" />
+|{{flagicon|China}} || Tencent <br /> {{increase}}683.47<ref name="yte" />
+|-
+| 7 ||{{flagicon|China}}||[[Tencent]] <br /> {{increase}}471.66<ref name="yte" />
+|{{flagicon|China}}
+|Alibaba Group <br /> {{increase}}579.74<ref name="yba" />
+|{{flagicon|China}} || Tencent <br /> {{increase}}646.79<ref name="yte" />
+|{{flagicon|United States}} || [[Tesla Inc|Tesla]] <br /> {{increase}}668.08<ref name="yt2">{{cite web|title=Tesla Market Cap {{!}} TSLA|url=https://ycharts.com/companies/TSLA/market_cap|access-date=1 January 2021|website=ycharts.com|archive-date=20 February 2021|archive-url=https://web.archive.org/web/20210220030011/https://ycharts.com/companies/TSLA/market_cap|url-status=live}}</ref>
+|-
+| 8 ||{{flagicon|United States}}||[[Berkshire Hathaway]] <br /> {{decrease}}440.83<ref name="yb" />
+|{{flagicon|United States}}
+|Berkshire Hathaway <br /> {{decrease}}432.57<ref name="yb" />
+|{{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}509.47<ref name="yb" />
+|{{flagicon|China}} || Alibaba Group <br /> {{decrease}}628.65<ref name="yba" />
+|-
+| 9 ||{{flagicon|United States}}||[[Visa Inc|Visa]] <br /> {{decrease}}357.02<ref name="visa2019" />
+|{{flagicon|United States}}
+|Visa <br /> {{increase}}412.71<ref name="visa2019" />
+|{{flagicon|United States}} || Visa <br /> {{increase}}425.51<ref name="visa2019" />
+| {{flagicon|Taiwan}} || TSMC <br /> {{increase}}565.28<ref name="TSMC" />
+|-
+| 10 ||{{flagicon|United States}}||[[Johnson & Johnson]] <br /> {{decrease}}345.7<ref name="yj" />
+|{{flagicon|United States}}
+|Johnson & Johnson <br /> {{increase}}370.59<ref name="yj" />
+|{{flagicon|Taiwan}} || [[TSMC]] <br /> {{increase}}420.44<ref name="TSMC">{{Cite web|title=Taiwan Semiconductor Manufacturing Market Cap {{!}} TSM|url=https://ycharts.com/companies/TSM/market_cap|access-date=4 October 2020|website=ycharts.com|archive-date=8 October 2020|archive-url=https://web.archive.org/web/20201008235706/https://ycharts.com/companies/TSM/market_cap|url-status=live}}</ref>
+| {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}544.78<ref name="yb" />
+|}
+
+=== 2019 ===
+This ''[[Financial Times]]''–based list is up to date {{as of|2019|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"
+|-
+! Rank
+! colspan = 2 | First quarter
+! colspan = 2 | Second quarter
+! colspan = 2 | Third quarter
+! colspan = 2 | Fourth quarter
+|-
+| 1 ||{{flagicon|United States}}||[[Microsoft]] <br /> {{increase}}904.86<ref name="yms" />
+ ||{{flagicon|United States}}||Microsoft <br /> {{increase}}1,028<ref name="yms" />
+ ||{{flagicon|United States}}||Microsoft <br /> {{increase}}1,062<ref name="yms" />
+ ||{{flagicon|United States}}||Apple <br /> {{increase}}1,305<ref name="yap" />
+|-
+| 2 ||{{flagicon|United States}}||[[Apple Inc|Apple]] <br /> {{increase}}835.67<ref name="yap" />
+ ||{{flagicon|United States}}||Amazon <br /> {{increase}}928.54<ref name="yam" />
+ ||{{flagicon|United States}}||Apple <br /> {{increase}}1,012<ref name="yap" />
+ ||{{flagicon|United States}}||Microsoft <br /> {{increase}}1,203<ref name="yms" />
+|-
+| 3 ||{{flagicon|United States}}||[[Amazon (company)|Amazon]] <br /> {{increase}}874.71<ref name="yam" />
+ ||{{flagicon|United States}}||Apple <br /> {{increase}}911.24<ref name="yap" />
+ ||{{flagicon|United States}}||Amazon <br /> {{decrease}}858.68<ref name="yam" />
+ ||{{flagicon|United States}}||Alphabet <br /> {{increase}}922.13<ref name="ya" />
+|-
+| 4 ||{{flagicon|United States}}||[[Alphabet Inc|Alphabet]] <br /> {{increase}}818.16<ref name="ya"/>
+ ||{{flagicon|United States}}||Alphabet <br /> {{decrease}}751.17<ref name="ya"/>
+ ||{{flagicon|United States}}||Alphabet <br /> {{increase}}838.02<ref name="ya"/>
+ ||{{flagicon|United States}}||Amazon <br /> {{increase}}916.15<ref name="yam" />
+|-
+| 5 ||{{flagicon|United States}}||[[Berkshire Hathaway]] <br /> {{decrease}}493.75<ref name="yb" />
+ ||{{flagicon|United States}}||Facebook <br /> {{increase}}551.49<ref name="yf" />
+ ||{{flagicon|United States}}||Berkshire Hathaway <br /> {{decrease}}508.53<ref name="yb" />
+ ||{{flagicon|United States}}||Facebook <br /> {{increase}}585.32<ref name="yf" />
+|-
+| 6 ||{{flagicon|United States}}||[[Facebook Inc|Facebook]] <br /> {{increase}}475.73<ref name="yf" />
+ ||{{flagicon|United States}}||Berkshire Hathaway <br /> {{increase}}521.1<ref name="yb" />
+ ||{{flagicon|United States}}||Facebook <br /> {{decrease}}508.05<ref name="yf" />
+ ||{{flagicon|China}}||[[Alibaba Group]] <br /> {{increase}}569.01<ref name="yba" />
+|-
+| 7 ||{{flagicon|China}}||[[Alibaba Group]] <br /> {{increase}}472.94<ref name="yba" />
+ ||{{flagicon|China}}||Alibaba Group <br /> {{decrease}}439.15<ref name="yba" />
+ ||{{flagicon|China}}||Alibaba Group <br /> {{decrease}}435.4<ref name="yba" />
+ ||{{flagicon|United States}}||Berkshire Hathaway <br /> {{increase}}553.53<ref name="yb" />
+|-
+| 8 ||{{flagicon|China}}||[[Tencent]] <br /> {{increase}}440.98<ref name="yte" />
+ ||{{flagicon|China}}||Tencent <br /> {{decrease}}432.08<ref name="yte" />
+ ||{{flagicon|China}}||Tencent <br /> {{decrease}}398.84<ref name="yte" />
+ ||{{flagicon|China}}||Tencent <br /> {{increase}}461.37<ref name="yte" />
+|-
+| 9 ||{{flagicon|United States}}||[[Johnson & Johnson]] <br /> {{increase}}372.23<ref name="yj" />
+ ||{{flagicon|United States}}||Visa <br /> {{increase}}379.271<ref name=visa2019/>
+ ||{{flagicon|United States}}||Visa <br /> {{increase}}385.37<ref name=visa2019>{{cite web|access-date=3 October 2019|title=Visa Mobil Market Cap|url=https://ycharts.com/companies/V/market_cap|archive-date=2 October 2019|archive-url=https://web.archive.org/web/20191002224149/https://ycharts.com/companies/V/market_cap|url-status=live}}</ref>
+ ||{{flagicon|United States}}||JPMorgan Chase <br /> {{increase}}437.23<ref name="yjpm" />
+|-
+| 10 ||{{flagicon|United States}}||[[Visa Inc|Visa]] <br /> {{increase}}353.71<ref name=visa2019/>
+ ||{{flagicon|United States}}||Johnson & Johnson <br /> {{decrease}}370.3<ref name="yj" />
+ ||{{flagicon|United States}}||[[JPMorgan Chase]] <br /> {{increase}}376.31<ref name="yjpm" />
+ ||{{flagicon|United States}}|| Visa <br /> {{increase}}416.79<ref name=visa2019/>
+<!--
+JJ 383.91B
+WMT 337.17B
+NST 311.79B
+MA 300.68B
+XOM 295 https://ycharts.com/companies/XOM/market_cap
+WFC 227 https://ycharts.com/companies/WFC/market_cap
+-->
+|}
+
+=== 2018 ===
+This ''[[Financial Times]]''–based list is up to date  {{as of|2018|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|-
+! Rank
+! colspan = 2 | First quarter
+! colspan = 2 | Second quarter
+! colspan = 2 | Third quarter
+! colspan = 2 | Fourth quarter
+|-
+| 1 ||{{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{decrease}}851.317 || {{flagicon|United States}} || Apple <br /> {{increase}}909.84<ref name=yap>{{cite web|access-date=1 January 2019|title=Apple Market Cap|url=https://ycharts.com/companies/AAPL/market_cap|website=ycharts.com|archive-date=15 May 2019|archive-url=https://web.archive.org/web/20190515130746/https://ycharts.com/companies/AAPL/market_cap|url-status=live}}</ref> || {{flagicon|United States}} || Apple <br /> {{increase}}1,091<ref name=yap/> ||{{flagicon|United States}}||Microsoft <br /> {{decrease}}780.52<ref name="yms" />
+|-
+| 2 || {{flagicon|United States}} || [[Alphabet Inc|Alphabet]] <br /> {{decrease}}715.404 || {{flagicon|United States}} || Amazon <br /> {{increase}}824.79<ref name=yam/> || {{flagicon|United States}} || Amazon <br /> {{increase}}976.65<ref name=yam/> ||{{flagicon|United States}}|| Apple <br /> {{decrease}}748.68<ref name="yap" />
+|-
+| 3 || {{flagicon|United States}} || [[Microsoft]] <br /> {{increase}}702.76<ref name=yms/> || {{flagicon|United States}} || Alphabet <br /> {{increase}}774.84<ref name=ya/> || {{flagicon|United States}} || Microsoft <br /> {{increase}}877.4<ref name=yms/>||{{flagicon|United States}}|| Amazon <br /> {{decrease}}735.9<ref name="yam" />
+|-
+| 4 || {{flagicon|United States}} || [[Amazon (company)|Amazon]] <br /> {{increase}}700.672<ref name=yam/> || {{flagicon|United States}} || Microsoft <br /> {{increase}}757.64<ref name=yms/>||{{flagicon|United States}} || Alphabet <br /> {{increase}}839.74<ref name=":0">{{cite web|access-date=1 January 2019|title=Alphabet Inc. Market Cap Class A|url=https://ycharts.com/companies/GOOGL/market_cap|website=ycharts.com|archive-date=1 April 2019|archive-url=https://web.archive.org/web/20190401045123/https://ycharts.com/companies/GOOGL/market_cap|url-status=live}}</ref>||{{flagicon|United States}}||Alphabet <br /> {{decrease}}728.36<ref name=":0" />
+|-
+| 5 || {{flagicon|China}} || [[Tencent]] <br /> {{increase}}507.99<ref name=yte/> || {{flagicon|United States}} || Facebook <br /> {{increase}}562.48<ref name=yf/>|| {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}523.52<ref name=yb/> ||{{flagicon|United States}}||Berkshire Hathaway <br /> {{decrease}}499.59<ref name="yb" />
+|-
+| 6 || {{flagicon|United States}} || [[Berkshire Hathaway]] <br /> {{increase}}492.019<ref name=yb/> || {{flagicon|China}} || Tencent <br /> {{decrease}}478.58<ref name="yte">{{cite web|access-date=1 January 2019|title=Tencent Holdings Market Cap|url=https://ycharts.com/companies/TCTZF/market_cap|archive-date=1 July 2018|archive-url=https://web.archive.org/web/20180701165155/https://ycharts.com/companies/TCTZF/market_cap|url-status=live}}</ref>||{{flagicon|United States}} || Facebook <br /> {{decrease}}473.85<ref name=yf/>||{{flagicon|United States}}|| Facebook <br /> {{decrease}}375.89<ref name="yf" />
+|-
+| 7 || {{flagicon|China}} || [[Alibaba Group]] <br /> {{increase}}470.93<ref name=yba/>|| {{flagicon|China}} || Alibaba Group <br /> {{increase}}476.04<ref name=yba/> ||{{flagicon|China}} ||Alibaba Group <br /> {{decrease}}423.6<ref name=yba/> ||{{flagicon|China}}||Tencent <br /> {{decrease}}375.11<ref name="yte" />
+|-
+| 8 || {{flagicon|United States}} || [[Facebook Inc|Facebook]] <br /> {{decrease}}464.189<ref name=yf/> || {{flagicon|United States}} || Berkshire Hathaway <br /> {{decrease}}463.98<ref name=yb/> ||{{flagicon|China}} || Tencent <br /> {{decrease}}388.08<ref name=yte/>||{{flagicon|China}}||Alibaba Group <br /> {{decrease}}355.13<ref name="yba" />
+|-
+| 9 || {{flagicon|United States}} || [[JPMorgan Chase]] <br /> {{increase}}377.41<ref name=yjpm/> || {{flagicon|United States}} || JPMorgan Chase <br /> {{decrease}}354.78<ref name=yjpm/> ||{{flagicon|United States}} ||JPMorgan Chase <br /> {{increase}}379.44<ref name=yjpm/> ||{{flagicon|United States}}||Johnson & Johnson <br /> {{decrease}}346.11<ref name="yj" />
+|-
+| 10 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{decrease}}343.78<ref name=yj/> || {{flagicon|United States}} || [[ExxonMobil]]<br /> {{increase}}350.27<ref name=xom2018>{{cite web|access-date=30 June 2018|title=Exxon Mobil Market Cap|url=https://ycharts.com/companies/XOM/market_cap|archive-date=30 September 2019|archive-url=https://web.archive.org/web/20190930032050/https://ycharts.com/companies/XOM/market_cap|url-status=live}}</ref> ||{{flagicon|United States}} ||Johnson & Johnson <br /> {{increase}}370.65<ref name=yj/> ||{{flagicon|United States}}||JPMorgan Chase <br /> {{decrease}}324.66<ref name="yjpm" />
+|}
+
+=== 2017 ===
+This ''[[Financial Times]]''–based list is up to date  {{as of|2017|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable" 
+|-
+! Rank 
+! colspan=2 | First quarter<ref>{{cite web|url=https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_170401|title=Financial Times FT500 2017-04-01|access-date=8 April 2017|archive-date=8 November 2017|archive-url=https://web.archive.org/web/20171108151955/https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_170401|url-status=live}}</ref><ref group=note name=mc/>
+! colspan=2 | Second quarter<ref>{{cite web|url=https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_170630|title=Financial Times FT500 2017-06-30|access-date=3 July 2017|archive-date=8 November 2017|archive-url=https://web.archive.org/web/20171108151938/https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_170630|url-status=live}}</ref><ref group=note name=mc/> 
+! colspan=2 | Third quarter<ref>{{cite web|url=https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_170929|title=Financial Times FT500 2017-09-29|access-date=9 October 2017|archive-date=9 October 2017|archive-url=https://web.archive.org/web/20171009093132/https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_170929|url-status=live}}</ref><ref group=note name=mc/>
+! colspan=2 | Fourth quarter
+|- 
+| 1 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}753.718 || {{flagicon|United States}} || Apple <br /> {{decrease}}749.124 || {{flagicon|United States}} || Apple <br /> {{increase}}791.726 || {{flagicon|United States}} || Apple <br /> {{increase}}868.88<ref name=yap/>
+|-
+| 2 || {{flagicon|United States}} || [[Alphabet Inc|Alphabet]] <br /> {{increase}}573.57<ref name=ya/> || {{flagicon|United States}} || Alphabet <br /> {{increase}}628.61<ref name=ya/> || {{flagicon|United States}} || Alphabet <br /> {{increase}}664.55<ref name=ya/> || {{flagicon|United States}} || Alphabet <br /> {{increase}}727.04<ref name=ya/>
+|-
+| 3 || {{flagicon|United States}} || [[Microsoft]] <br /> {{increase}}508.935 || {{flagicon|United States}} || Microsoft <br /> {{increase}}528.778 || {{flagicon|United States}} || Microsoft <br /> {{increase}}568.965 || {{flagicon|United States}} || Microsoft <br /> {{increase}}659.91<ref name=yms>{{cite web|access-date=1 January 2019|title=Microsoft Market Cap|url=https://ycharts.com/companies/MSFT/market_cap|website=ycharts.com|archive-date=23 October 2019|archive-url=https://web.archive.org/web/20191023091434/https://ycharts.com/companies/MSFT/market_cap|url-status=live}}</ref>
+|-
+| 4 || {{flagicon|United States}} || [[Amazon (company)|Amazon]] <br /> {{increase}}423.031 || {{flagicon|United States}} || Amazon <br /> {{increase}}466.471 || {{flagicon|United States}} || Amazon <br /> {{decrease}}459.435 || {{flagicon|United States}} || Amazon <br /> {{increase}}563.54<ref name=yam>{{cite web|access-date=1 January 2019|title=Amazon.com Cap|url=https://ycharts.com/companies/AMZN/market_cap|website=ycharts.com|archive-date=30 September 2019|archive-url=https://web.archive.org/web/20190930132738/https://ycharts.com/companies/AMZN/market_cap|url-status=live}}</ref>
+|-
+| 5 || {{flagicon|United States}} || [[Berkshire Hathaway]] <br /> {{increase}}410.88<ref name=yb/> || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}418.88<ref name=yb/> || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}451.84<ref name=yb/> || {{flagicon|United States}} || Facebook <br /> {{increase}}512.76<ref name=yf>{{cite web|access-date=1 January 2019|title=Facebook Market Cap|url=https://ycharts.com/companies/FB/market_cap|website=ycharts.com|archive-date=24 August 2017|archive-url=https://web.archive.org/web/20170824234056/https://ycharts.com/companies/FB/market_cap|url-status=dead}}</ref>
+|-
+| 6 || {{flagicon|United States}} || [[ExxonMobil]]<br /> {{increase}}339.897 || {{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}357.31 || {{flagicon|China}} || Alibaba Group <br /> {{increase}}436.85<ref name=yba/> || {{flagicon|China}} || Tencent <br /> {{increase}}493.34<ref name=nik>{{cite web|access-date=23 January 2018|title=Tencent and Alibaba top Asia's market cap ranking in 2017|url=https://asia.nikkei.com/magazine/20180111/Business/Tencent-and-Alibaba-top-Asia-s-market-cap-ranking-in-2017|website=nikkei.com|archive-date=19 September 2023|archive-url=https://web.archive.org/web/20230919224330/https://asia.nikkei.com/magazine/20180111/Business/Tencent-and-Alibaba-top-Asia-s-market-cap-ranking-in-2017|url-status=live}}</ref> 
+|-
+| 7 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{increase}}337.947 || {{flagicon|United States}} || Facebook <br /> {{increase}}357.176 || {{flagicon|China}} || Tencent <br /> {{increase}}405.007 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}489.49<ref name=yb/>
+|-
+| 8 || {{flagicon|United States}} || [[Facebook Inc|Facebook]] <br /> {{increase}}334.552 || {{flagicon|China}} || [[Alibaba Group]] <br /> {{increase}}356.39<ref name=yba>{{cite web|access-date=1 January 2019|title=Alibaba Group Holding Market Cap (BABA)|url=https://ycharts.com/companies/BABA/market_cap|website=ycharts.com|archive-date=16 August 2017|archive-url=https://web.archive.org/web/20170816021925/https://ycharts.com/companies/BABA/market_cap|url-status=live}}</ref> || {{flagicon|United States}} || Facebook <br /> {{increase}}399.946 || {{flagicon|China}} || Alibaba Group <br /> {{increase}}440.712<ref name=nik/>
+|-
+| 9 || {{flagicon|United States}} || [[JPMorgan Chase]] <br /> {{increase}}313.761 || {{flagicon|China}} || [[Tencent]] <br /> {{increase}}344.879 || {{flagicon|United States}} || ExxonMobil<br /> {{increase}}348.248 || {{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}375.36<ref name=yj>{{cite web|access-date=1 January 2019|title=Johnson & Johnson Market Cap|url=https://ycharts.com/companies/JNJ/market_cap|website=ycharts.com|archive-date=31 March 2019|archive-url=https://web.archive.org/web/20190331214943/https://ycharts.com/companies/JNJ/market_cap|url-status=live}}</ref> 
+|-
+| 10 || {{flagicon|United States}} || [[Wells Fargo]]<br /> {{increase}}278.516 || {{flagicon|United States}} || ExxonMobil<br /> {{increase}}341.947 || {{flagicon|United States}} || Johnson & Johnson <br /> {{decrease}}347.497
+|| {{flagicon|United States}} || JPMorgan Chase <br /> {{increase}}371.05<ref name=yjpm>{{cite web|access-date=1 January 2019|title=JPMorgan Chase Market Cap|url=https://ycharts.com/companies/JPM/market_cap|website=ycharts.com|archive-date=31 March 2019|archive-url=https://web.archive.org/web/20190331214931/https://ycharts.com/companies/JPM/market_cap|url-status=live}}</ref> 
+<!-- 
+XOM 354
+Samsung El 289 441 345 342
+ICBC 264 630 326
+wells fargo 269 294 298
+Nestle 259 ?
+Bofa 250 ?
+Shell 248 ?
+CCD 232
+-->
+|}
+
+=== 2016 ===
+This ''[[Financial Times]]''–based list is up to date  {{as of|2016|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter. 
+{| class="wikitable" <!-- style="width:100%;" -->
+|-
+! Rank 
+! colspan=2 | First quarter<ref>{{cite web|url=http://markets.ft.com/Research/Markets/DataArchiveFetchReport?Category=&Type=GMKT&Date=03/31/2016|title=Financial Times FT500 2016-03-31|access-date=28 April 2016|archive-date=10 January 2020|archive-url=https://web.archive.org/web/20200110210556/http://markets.ft.com/Research/Markets/DataArchiveFetchReport?Category=&Type=GMKT&Date=03%2F31%2F2016|url-status=live}}</ref><ref group=note name=mc/>
+! colspan=2 | Second quarter<ref>{{cite web|url=https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_300616|title=Financial Times FT500 2016-06-16|access-date=8 April 2017|archive-date=8 November 2017|archive-url=https://web.archive.org/web/20171108152010/https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_300616|url-status=live}}</ref><ref group=note name=mc/> 
+! colspan=2 | Third quarter<ref>{{cite web|url=https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_160930|title=Financial Times FT500 2016-09-30|access-date=8 April 2017|archive-date=8 November 2017|archive-url=https://web.archive.org/web/20171108204738/https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_160930|url-status=live}}</ref><ref group=note name=mc/> 
+! colspan=2 | Fourth quarter<ref>{{cite web|url=https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_161231|title=Financial Times FT500 2016-12-31|access-date=8 April 2017|archive-date=8 November 2017|archive-url=https://web.archive.org/web/20171108151539/https://markets.ft.com/data/dataarchive/ajax/fetchreport?reportCode=GMKT&documentKey=688_GMKT_161231|url-status=live}}</ref><ref group=note name=mc/>
+|- 
+| 1 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}607.465 || {{flagicon|United States}} || Apple <br /> {{decrease}}517.069 ||{{flagicon|United States}}
+|Apple <br /> {{increase}}604.475|||{{flagicon|United States}}||Apple <br /> {{increase}}617.588
+|-
+| 2 || {{flagicon|United States}} || [[Alphabet Inc|Alphabet]] <br /> {{increase}}535.66<ref name=ya/> || {{flagicon|United States}} || Alphabet<br> {{decrease}}475.32<ref name=ya/> || {{flagicon|United States}} || Alphabet<br> {{increase}}535.66<ref name=ya/> ||{{flagicon|United States}} || Alphabet<br> {{decrease}}531.97<ref name=ya>{{cite web|access-date=1 January 2019|title=Alphabet Market Cap (GOOG)|url=https://ycharts.com/companies/GOOG/market_cap|website=ycharts.com|archive-date=5 March 2017|archive-url=https://web.archive.org/web/20170305042452/https://ycharts.com/companies/GOOG/market_cap|url-status=live}}</ref>
+|-
+| 3 || {{flagicon|United States}} || [[Microsoft]] <br /> {{increase}}439.734 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}397.268 || {{flagicon|United States}} || Microsoft <br /> {{increase}}447.29
+||{{flagicon|United States}}|| Microsoft <br /> {{increase}}483.16
+|-
+| 4 || {{flagicon|United States}} || [[ExxonMobil]]<br /> {{increase}}350.991 || {{flagicon|United States}} || ExxonMobil<br /> {{increase}}383.396 || {{flagicon|United States}} || Amazon <br /> {{increase}}393.03 || {{flagicon|United States}}|| Berkshire Hathaway <br /> {{increase}}404.39<ref name=yb>{{cite web|access-date=1 January 2019|title=Berkshire Hathaway|url=https://ycharts.com/companies/BRK.A/market_cap|website=ycharts.com|archive-date=9 April 2017|archive-url=https://web.archive.org/web/20170409112156/https://ycharts.com/companies/BRK.A/market_cap|url-status=live}}</ref>
+|-
+| 5 || {{flagicon|United States}} || [[Berkshire Hathaway]] <br /> {{increase}}349.74<ref name=yb/> || {{flagicon|United States}} || Berkshire Hathaway <br /> {{decrease}}345.86<ref name=yb/> || {{flagicon|United States}} || ExxonMobil<br /> {{decrease}}358.519 || {{flagicon|United States}}|| ExxonMobil <br /> {{increase}}374.28 
+|-
+| 6 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{increase}}300.604 || {{flagicon|United States}} || Amazon <br /> {{increase}}337.641 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}358.3<ref name=yb/>
+||{{flagicon|United States}}|| Amazon <br /> {{decrease}}356.313
+|-
+| 7 || {{flagicon|United States}} || [[General Electric]]<br /> {{decrease}}295.546 || {{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}328.234 || {{flagicon|United States}}
+|| Johnson & Johnson <br /> {{decrease}}320.836 ||{{flagicon|United States}}|| Johnson & Johnson <br /> {{decrease}}313.432
+|-
+| 8 || {{flagicon|United States}} || [[Amazon (company)|Amazon]] <br /> {{decrease}}281.888 || {{flagicon|United States}} || General Electric<br /> {{decrease}}280.927 || {{flagicon|United States}}
+|| Facebook <br /> {{increase}}297.548
+||{{flagicon|United States}}|| JPMorgan Chase <br /> {{increase}}308.768 
+|-
+| 9 || {{flagicon|United States}} || [[Facebook Inc|Facebook]] <br /> {{increase}}259.192 || {{flagicon|United States}} || Facebook<br /> {{increase}}263.93 || {{flagicon|China}} ||[[Tencent]]<br /> {{increase}}265.603 ||{{flagicon|United States}}|| General Electric <br /> {{increase}}279.546 
+|-
+| 10 || {{flagicon|United States}} || [[Wells Fargo]]<br /> {{decrease}}246.035 || {{flagicon|United States}} || [[AT&T]]<br /> {{increase}}261.035 || {{flagicon|United States}}
+|| General Electric<br /> {{decrease}}261.876 ||{{flagicon|United States}}|| Wells Fargo <br /> {{decrease}}276.779
+|}
+
+=== 2015 ===
+This ''[[Financial Times]]''–based list is up to date  {{as of|2015|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable" <!-- style="width:100%;" -->
+|-
+! Rank 
+! colspan=2 | First quarter<ref>{{cite web|url=http://im.ft-static.com/content/images/b38c350e-169d-11e5-b07f-00144feabdc0.xls|title=''Financial Times''|access-date=21 June 2015|archive-date=1 August 2016|archive-url=https://web.archive.org/web/20160801064230/http://im.ft-static.com/content/images/b38c350e-169d-11e5-b07f-00144feabdc0.xls|url-status=live}}</ref>
+! colspan=2 | Second quarter<ref>{{cite web|url=http://im.ft-static.com/content/images/3738dd34-35da-11e5-b05b-b01debd57852.xls|title=''Financial Times''|access-date=31 July 2015|archive-date=3 August 2016|archive-url=https://web.archive.org/web/20160803161551/http://im.ft-static.com/content/images/3738dd34-35da-11e5-b05b-b01debd57852.xls|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://markets.ft.com/Research/Markets/DataArchiveFetchReport?Category=&Type=GMKT&Date=09/30/2015|title=FT500|access-date=14 September 2016|archive-date=10 January 2020|archive-url=https://web.archive.org/web/20200110164542/http://markets.ft.com/Research/Markets/DataArchiveFetchReport?Category=&Type=GMKT&Date=09%2F30%2F2015|url-status=live}}</ref><ref group=note name=mc>In case some companies with multiple classes of stock only one class is considered.</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://markets.ft.com/Research/Markets/DataArchiveFetchReport?Category=&Type=GMKT&Date=12/31/2015|title=FT500|access-date=3 October 2016|archive-date=15 December 2018|archive-url=https://web.archive.org/web/20181215122150/http://markets.ft.com/Research/Markets/DataArchiveFetchReport?Category=&Type=GMKT&Date=12%2F31%2F2015|url-status=live}}</ref><ref group=note name=mc/>
+|-
+| 1 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}724.773 || {{flagicon|United States}} || Apple <br /> {{decrease}}722.577 || {{flagicon|United States}} || Apple <br /> {{decrease}}621.939 || {{flagicon|United States}} || Apple <br /> {{decrease}}598.344
+|-
+| 2 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{decrease}}356.549 || {{flagicon|United States}} || Microsoft<br /> {{increase}}357.154 || {{flagicon|United States}} || Google<br /> {{increase}}407.87<ref name=ya/> || {{flagicon|United States}} || [[Alphabet Inc|Alphabet]] <br />{{increase}}534.09<ref name=ya/>
+|-
+| 3 || {{flagicon|United States}} || [[Berkshire Hathaway]] <br /> {{decrease}}356.511 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}347.868 || {{flagicon|United States}} || Microsoft<br /> {{decrease}}347.432 || {{flagicon|United States}} || Microsoft<br /> {{increase}}439.68<ref>{{cite web|url=https://www.finhacker.cz/top-20-sp-500-companies-by-market-cap/#2015|title=Top 20 S&P 500 Companies by Market Cap (1989–2025)|work=Finhacker.cz}}</ref> 
+|-
+| 4 || {{flagicon|United States}} || Google <br /> {{increase}}345.849<ref>376.801 if unlisted classes of shares included, see http://im.ft-static.com/content/images/b2a77270-169d-11e5-b07f-00144feabdc0.xls {{Webarchive|url=https://web.archive.org/web/20160803160007/http://im.ft-static.com/content/images/b2a77270-169d-11e5-b07f-00144feabdc0.xls |date=3 August 2016 }}</ref> || {{flagicon|United States}} || Google<br />{{increase}}336.015<ref name=ya/> || {{flagicon|United States}} || Berkshire Hathaway <br /> {{decrease}}318.18<ref name=yb/>
+|| {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}323.75<ref name=yb/>
+|-
+| 5 || {{flagicon|United States}} || [[Microsoft]]<br /> {{decrease}}333.525 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{decrease}}336.015 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}304.245 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}325.167 
+|-
+| 6 || {{flagicon|China}} || [[Petro China]] <br /> {{increase}}329.715 || {{flagicon|China}} || Petro China <br /> {{decrease}}319.392 || {{flagicon|United States}} || Johnson & Johnson <br /> {{decrease}}257.637 || {{flagicon|United States}} || Amazon<br /> {{increase}}323.009
+|-
+| 7 || {{flagicon|United States}} || [[Wells Fargo]] <br /> {{decrease}}279.92 || {{flagicon|China}} || ICBC <br /> {{increase}}298.532 || {{flagicon|United States}} || General Electric<br /> {{decrease}}248.069 || {{flagicon|United States}} || General Electric<br /> {{increase}}313.892
+|-
+| 8 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{decrease}}279.724 || {{flagicon|United States}} || [[Wells Fargo]] <br /> {{increase}}289.591 || {{flagicon|China}} || [[China Mobile]] <br /> {{increase}}243.186 || {{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}287.153
+|-
+| 9 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{increase}}275.389 || {{flagicon|United States}} || Johnson & Johnson <br /> {{decrease}}270.261 || {{flagicon|Switzerland}} || Novartis <br /> {{increase}}240.373 || {{flagicon|United States}} || Wells Fargo <br /> {{increase}}281.77
+|-
+| 10 || {{flagicon|Switzerland}} || [[Novartis]] <br /> {{increase}}267.897 || {{flagicon|United States}} || [[General Electric]] <br /> {{increase}}267.717 || {{flagicon|Switzerland}} 
+|| [[Nestlé]] <br /> {{increase}}233.361 || {{flagicon|United States}} || [[JPMorgan Chase]] <br /> {{increase}}245.126
+|}
+
+=== 2014 ===
+This ''[[Financial Times]]''–based list is up to date  {{as of|2014|12|31|df=US|lc=y}}. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable" <!-- style="width:100%;" -->
+|-
+! Rank 
+! colspan=2 | First quarter<ref>{{cite web|url=http://im.ft-static.com/content/images/7097ad1a-fded-11e3-bd0e-00144feab7de.xls|title=''Financial Times''|access-date=4 July 2014|archive-date=1 August 2016|archive-url=https://web.archive.org/web/20160801063937/http://im.ft-static.com/content/images/7097ad1a-fded-11e3-bd0e-00144feab7de.xls|url-status=live}}</ref> 
+! colspan=2 | Second quarter<ref>{{cite web|url=http://im.ft-static.com/content/images/632d8aa6-05da-11e4-9baa-00144feab7de.xls|title=''Financial Times''|access-date=17 August 2014|archive-date=3 August 2016|archive-url=https://web.archive.org/web/20160803161414/http://im.ft-static.com/content/images/632d8aa6-05da-11e4-9baa-00144feab7de.xls|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://im.ft-static.com/content/images/e563a0fa-4e14-11e4-adfe-00144feab7de.xls|title=''Financial Times''|access-date=8 October 2014|archive-date=9 August 2019|archive-url=https://web.archive.org/web/20190809202711/http://im.ft-static.com/content/images/e563a0fa-4e14-11e4-adfe-00144feab7de.xls|url-status=live}}</ref> 
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://im.ft-static.com/content/images/07b13826-9739-11e4-9636-00144feabdc0.xls|title=''Financial Times''|access-date=19 January 2015|archive-date=3 August 2016|archive-url=https://web.archive.org/web/20160803160227/http://im.ft-static.com/content/images/07b13826-9739-11e4-9636-00144feabdc0.xls|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{decrease}}478.766 || {{flagicon|United States}} || Apple <br /> {{increase}}560.337 || {{flagicon|United States}} || Apple <br /> {{increase}}603.277 || {{flagicon|United States}} || Apple <br /> {{increase}}647.361
+|-
+| 2 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{decrease}}422.098 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}432.357 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}401.094 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}391.482
+|-
+| 3 || {{flagicon|United States}} || [[Microsoft]]<br /> {{increase}}340.217 || {{flagicon|United States}} || Google <br /> {{increase}}358.347 || {{flagicon|United States}} || Microsoft<br /> {{increase}}381.96 || {{flagicon|United States}}|| Microsoft<br /> {{increase}}382.88
+|-
+| 4 || {{flagicon|United States}} || Google <br /> {{increase}}313.004 || {{flagicon|United States}} || Microsoft<br /> {{increase}}344.459 || {{flagicon|United States}} || Google <br /> {{increase}}361.998 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}370.653
+|-
+| 5 || {{flagicon|United States}} || [[Berkshire Hathaway]] <br /> {{increase}}308.091 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}312.217 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}340.055 || {{flagicon|United States}} || Google <br /> {{decrease}}329.769
+|-
+| 6 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{increase}}277.826 || {{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}295.98 ||{{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}300.614 || {{flagicon|China}} || [[PetroChina]] <br /> {{increase}}305.536
+|-
+| 7 || {{flagicon|United States}} || [[Wells Fargo]] <br /> {{increase}}261.218 || {{flagicon|United States}} || Wells Fargo <br /> {{increase}}276.837 ||{{flagicon|United States}} || Wells Fargo <br /> {{increase}}270.782 || {{flagicon|United States}} || Johnson & Johnson <br /> {{decrease}}292.703
+|-
+| 8 || {{flagicon|United States}} || [[General Electric]] <br /> {{decrease}}259.547 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}}  <!-- per FT source, do not change, distuptable, see discussion--> || [[Royal Dutch Shell]]<br /> {{increase}}269.563 || {{flagicon|United States}} || General Electric <br /> {{decrease}}257.068 || {{flagicon|United States}} || Wells Fargo <br /> {{increase}}284.386
+|-
+| 9 || {{flagicon|Switzerland}} || [[Hoffmann-La Roche]] <br /> {{increase}}258.542 || {{flagicon|United States}} || General Electric <br /> {{increase}}263.53 || {{flagicon|Switzerland}} || [[Novartis]] <br /> {{increase}}255.326 || {{flagicon|United States}} || Walmart <br /> {{decrease}}276.807
+|-
+| 10 || {{flagicon|United States}} || [[Walmart]] <br /> {{decrease}}246.806 || {{flagicon|Switzerland}} || Hoffmann-La Roche <br /> {{decrease}}256.323 || {{flagicon|Switzerland}} || Hoffmann-La Roche <br /> {{decrease}}254.544 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{increase}}271.146
+|}
+
+=== 2013 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 December 2013. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"  <!-- style="width:100%;" -->
+|-
+! Rank 
+! colspan=2 | First quarter<ref>{{cite web|url=http://www.ft.com/intl/cms/67c810a4-ae5b-11e2-bdfd-00144feabdc0.pdf|title=''Financial Times''|access-date=20 June 2013|archive-date=5 February 2020|archive-url=https://web.archive.org/web/20200205210157/https://im.ft-static.com/content/images/67c810a4-ae5b-11e2-bdfd-00144feabdc0.pdf|url-status=live}}</ref> 
+! colspan=2 | Second quarter<ref>{{cite web|url=http://media.ft.com/cms/9d06140c-3036-11e3-9eec-00144feab7de.pdf|title=''Financial Times''|access-date=4 November 2013|archive-date=13 July 2018|archive-url=https://web.archive.org/web/20180713131344/http://media.ft.com/cms/9d06140c-3036-11e3-9eec-00144feab7de.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://media.ft.com/cms/5e951442-3037-11e3-9eec-00144feab7de.pdf|title=''Financial Times''|access-date=4 November 2013|archive-date=13 July 2018|archive-url=https://web.archive.org/web/20180713123317/http://media.ft.com/cms/5e951442-3037-11e3-9eec-00144feab7de.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://im.ft-static.com/content/images/cc52757a-7492-11e3-9125-00144feabdc0.pdf|title=''Financial Times''|access-date=5 January 2014|archive-date=15 January 2017|archive-url=https://web.archive.org/web/20170115230936/http://im.ft-static.com/content/images/cc52757a-7492-11e3-9125-00144feabdc0.pdf|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{decrease}}415.683 || {{flagicon|United States}} ||[[ExxonMobil]]<br /> {{decrease}}401.73 || {{flagicon|United States}} || [[Apple Inc|Apple]]<br /> {{increase}}433.1 || {{flagicon|United States}} || [[Apple Inc|Apple]]<br /> {{increase}}504.771
+|-
+| 2 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{increase}}403.733 || {{flagicon|United States}} || [[Apple Inc|Apple]]<br /> {{decrease}}372.202 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}378.716 || {{flagicon|United States}} || [[ExxonMobil]]<br /> {{increase}}442.143
+|-
+| 3 || {{flagicon|United States}} || [[Berkshire Hathaway]] <br /> {{increase}}256.802 || {{flagicon|United States}} || [[Microsoft]]<br /> {{increase}}288.489 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}280.002 || {{flagicon|United States}} ||[[Microsoft]] <br /> {{increase}}312.297
+|-
+| 4 || {{flagicon|China}} || [[PetroChina]] <br /> {{decrease}}254.619 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}276.549 || {{flagicon|United States}} || [[Microsoft]]<br /> {{decrease}}277.221 || {{flagicon|United States}} || Google<br /> {{increase}}310.079
+|-
+| 5 || {{flagicon|United States}} || [[Walmart]] <br /> {{increase}}246.373 || {{flagicon|United States}} || Walmart <br /> {{decrease}}244.079 || {{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}244.299 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}292.396
+|-
+| 6 || {{flagicon|United States}} || [[General Electric]] <br /> {{increase}}239.776 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{increase}}241.171 || {{flagicon|United States}} || General Electric <br /> {{increase}}243.29 || {{flagicon|United States}} || General Electric <br /> {{increase}}283.59
+|-
+| 7 || {{flagicon|United States}} || [[Microsoft]]<br /> {{increase}}239.602 || {{flagicon|United States}} || General Electric <br /> {{increase}}239.787 || {{flagicon|United States}} || Walmart <br /> {{decrease}}240.773 || {{flagicon|United States}} || Johnson & Johnson <br /> {{increase}}258.415
+|-
+| 8 || {{flagicon|United States}} || [[IBM]] <br /> {{increase}}237.725 || {{flagicon|United States}} || Google <br /> {{increase}}238.689 || {{flagicon|United States}} || Google<br /> {{decrease}}237.479 || {{flagicon|United States}} || [[Walmart]]<br /> {{increase}}254.623
+|-
+| 9 || {{flagicon|Switzerland}} || [[Nestlé]] <br /> {{increase}}233.792 || {{flagicon|United States}} || Chevron Corporation <br /> {{decrease}}229.403 || {{flagicon|United States}} || Chevron Corporation <br /> {{increase}}234.741 || {{flagicon|Switzerland}} || [[Hoffmann-La Roche]]<br /> {{increase}}241.368
+|-
+| 10 || {{flagicon|United States}} || [[Chevron Corporation]] <br /> {{increase}}230.831 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{increase}}226.88 || {{flagicon|Switzerland}} || [[Hoffmann-La Roche]] <br /> {{increase}}232.495 || {{flagicon|United States}} || [[Chevron Corporation]]<br /> {{increase}}240.223
+|}
+
+=== 2012 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 December 2012. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"  <!-- style="width:100%;" -->
+|-
+! Rank
+! colspan=2 | First quarter<ref>{{cite web|url=http://www.ft.com/intl/cms/a81f853e-ca80-11e1-89f8-00144feabdc0.pdf|title=''Financial Times''|access-date=16 August 2012|archive-date=5 February 2020|archive-url=https://web.archive.org/web/20200205210201/https://im.ft-static.com/content/images/a81f853e-ca80-11e1-89f8-00144feabdc0.pdf|url-status=live}}</ref> 
+! colspan=2 | Second quarter<ref>{{cite web|url=http://www.ft.com/intl/cms/de0a839a-d1cb-11e1-bb82-00144feabdc0.pdf|title=''Financial Times''|access-date=16 August 2012|archive-date=6 November 2012|archive-url=https://web.archive.org/web/20121106030843/http://www.ft.com/intl/cms/de0a839a-d1cb-11e1-bb82-00144feabdc0.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://www.ft.com/intl/cms/c2a82f60-138b-11e2-9cc7-00144feabdc0.pdf|title=''Financial Times''|access-date=19 October 2012|archive-date=14 April 2020|archive-url=https://web.archive.org/web/20200414173417/https://im.ft-static.com/content/images/c2a82f60-138b-11e2-9cc7-00144feabdc0.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://www.ft.com/intl/cms/2a53e388-569a-11e2-aa70-00144feab49a.pdf|title=''Financial Times'' Global 500 December 2012|access-date=30 January 2013|archive-date=5 February 2020|archive-url=https://web.archive.org/web/20200205210150/https://im.ft-static.com/content/images/2a53e388-569a-11e2-aa70-00144feab49a.pdf|url-status=live}}</ref>
+
+|-
+| 1 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}559.002 || {{flagicon|United States}} || Apple <br /> {{decrease}}546.076 || {{flagicon|United States}} || Apple <br /> {{increase}}625.348 || {{flagicon|United States}} || Apple <br /> {{decrease}}500.611
+|-
+| 2 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{increase}}408.777 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}400.139 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}422.128 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}394.611 
+|-
+| 3 || {{flagicon|China}} || [[PetroChina]] <br /> {{increase}}278.968 || {{flagicon|China}} || PetroChina <br /> {{decrease}}257.686 || {{flagicon|China}} || PetroChina <br /> {{decrease}}253.853 || {{flagicon|China}} || PetroChina <br /> {{increase}}264.833
+|-
+| 4 || {{flagicon|United States}} || [[Microsoft]] <br /> {{increase}}270.644 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}256.982 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}249.49 || {{flagicon|Australia}} <br /> {{flagicon|United Kingdom}} || [[BHP|BHP Billiton]]<br /> {{increase}}247.409 
+|-
+| 5 || {{flagicon|United States}} || [[IBM]] <br /> {{increase}}241.755 || {{flagicon|United States}} || [[Walmart]] <br /> {{increase}}235.9 || {{flagicon|United States}} || Walmart <br /> {{increase}}248.074 || {{flagicon|China}} || ICBC<br /> {{increase}}236.458
+|-
+| 6 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{increase}}236.335 || {{flagicon|United States}} || IBM <br /> {{decrease}}225.599 || {{flagicon|United States}} || General Electric <br /> {{increase}}239.791 || {{flagicon|China}} || China Mobile <br /> {{increase}}234.04
+|-
+| 7 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} <!-- do not change to only NL or GB, distuptable, see discussion--> || [[Royal Dutch Shell]]<br /> {{decrease}}222.425 || {{flagicon|United States}} || General Electric <br /> {{increase}}220.806 || {{flagicon|United States}} || IBM <br /> {{increase}}237.068 || {{flagicon|United States}} || Walmart <br /> {{decrease}}228.245 
+|-
+| 8 || {{flagicon|China}} || [[China Mobile]] <br /> {{increase}}220.979 || {{flagicon|China}} || China Mobile <br /> {{decrease}}219.481 || {{flagicon|United States}} || Chevron Corporation <br /> {{increase}}228.707 || {{flagicon|South Korea}} || [[Samsung Electronics]] <br /> {{increase}}227.582
+|-
+| 9 || {{flagicon|United States}} || [[General Electric]] <br /> {{increase}}212.318 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} <!-- do not change to only NL or GB, distuptable, see discussion--> || Royal Dutch Shell<br /> {{decrease}}217.048 || {{flagicon|China}} || China Mobile <br /> {{increase}}222.818 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}224.801 
+|-
+| 10 || {{flagicon|United States}} || [[Chevron Corporation]] <br /> {{increase}}211.951 || {{flagicon|China}} || ICBC<br /> {{decrease}}211.196 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} <!-- do not change to only NL or GB, distuptable, see discussion--> || Royal Dutch Shell<br /> {{increase}}222.67 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} <!-- do not change to only NL or GB, distuptable, see discussion--> || Royal Dutch Shell<br /> {{steady}}222.67 
+|}
+
+=== 2011 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 December 2011. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"
+|-
+! Rank
+! colspan=2 | First quarter<ref>{{cite web|url=http://media.ft.com/cms/33558890-98d4-11e0-bd66-00144feab49a.pdf|title=''Financial Times''|access-date=11 July 2011|archive-date=11 March 2012|archive-url=https://web.archive.org/web/20120311021515/http://media.ft.com/cms/33558890-98d4-11e0-bd66-00144feab49a.pdf|url-status=live}}</ref> 
+! colspan=2 | Second quarter<ref>{{cite web|url=http://www.ft.com/intl/cms/fbe463aa-a660-11e0-ae9c-00144feabdc0.pdf|title=''Financial Times''|access-date=9 August 2011|archive-date=5 February 2020|archive-url=https://web.archive.org/web/20200205210217/https://im.ft-static.com/content/images/fbe463aa-a660-11e0-ae9c-00144feabdc0.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://www.ft.com/intl/cms/f808f946-ef56-11e0-918b-00144feab49a.pdf|title=''Financial Times''|access-date=9 October 2011|archive-date=14 April 2020|archive-url=https://web.archive.org/web/20200414173428/https://im.ft-static.com/content/images/f808f946-ef56-11e0-918b-00144feab49a.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://media.ft.com/cms/73f82726-385d-11e1-9f07-00144feabdc0.pdf|title=''Financial Times''|access-date=19 January 2012|archive-date=20 September 2018|archive-url=https://web.archive.org/web/20180920011210/http://media.ft.com/cms/73f82726-385d-11e1-9f07-00144feabdc0.pdf|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{increase}}417.167 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}400.885 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}353.518 || {{flagicon|United States}} || [[ExxonMobil]]  <br /> {{increase}}406.272
+|-
+| 2 || {{flagicon|China}} || [[PetroChina]] <br /> {{increase}}326.199 || {{flagicon|United States}} || Apple <br /> {{decrease}}310.412 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}353.135 || {{flagicon|United States}} || Apple <br /> {{increase}}376.411
+|-
+| 3 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}321.072 || {{flagicon|China}} || PetroChina <br /> {{decrease}}303.65 || {{flagicon|China}} || PetroChina <br /> {{decrease}}276.474 || {{flagicon|China}} || PetroChina <br /> {{increase}}276.845
+|-
+| 4 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{increase}}251.078 || {{flagicon|China}} || ICBC <br /> {{decrease}}246.851 || {{flagicon|United States}} || IBM <br /> {{increase}}208.844 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}}<!-- do not change to NL, distuptable, see discussion--> || Royal Dutch Shell <br /> {{increase}}236.677
+|-
+| 5 || {{flagicon|Brazil}} || [[Petrobras]] <br /> {{increase}}247.418 || {{flagicon|Australia}} <br /> {{flagicon|United Kingdom}} || BHP Billiton <br /> {{decrease}}233.627 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}208.535 || {{flagicon|China}} || ICBC <br /> {{increase}}228.168 
+|-
+| 6 || {{flagicon|Australia}} <br /> {{flagicon|United Kingdom}} || [[BHP|BHP Billiton]] <br /> {{increase}}247.08 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}}<!-- do not change to NL, distuptable, see discussion--> || Royal Dutch Shell <br /> {{decrease}}225.123 || {{flagicon|China}} || ICBC <br /> {{decrease}}206.021 || {{flagicon|United States}} || Microsoft <br /> {{increase}}218.38
+|-
+| 7 || {{flagicon|China}} || [[China Construction Bank]] <br /> {{increase}}232.609 || {{flagicon|United States}} || Microsoft <br /> {{increase}}219.252 || {{flagicon|China}} || [[China Mobile]] <br /> {{increase}}198.779 || {{flagicon|United States}} || IBM <br /> {{increase}}216.724
+|-
+| 8 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} || [[Royal Dutch Shell]]<!-- do not change to NL, distuptable, see discussion--> <br /> {{increase}}226.129 || {{flagicon|Switzerland}} || [[Nestlé]] <br /> {{increase}}215.018 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} || Royal Dutch Shell <br /> {{decrease}}197.061 || {{flagicon|United States}} || Chevron Corporation <br /> {{increase}}211.894
+|-
+| 9 || {{flagicon|United States}} || [[Chevron Corporation]] <br /> {{increase}}215.781 || {{flagicon|Brazil}} || Petrobras <br /> {{decrease}}210.111 || {{flagicon|Switzerland}} || Nestlé <br /> {{decrease}}191.116 || {{flagicon|United States}} || [[Walmart]] <br /> {{increase}}204.66
+|-
+| 10 || {{flagicon|United States}} || [[Microsoft]] <br /> {{decrease}}213.336 || {{flagicon|United States}} || [[IBM]] <br /> {{increase}}207.781 || {{flagicon|United States}} || Chevron Corporation <br /> {{decrease}}185.456 || {{flagicon|China}} || China Mobile <br /> {{decrease}}196.148
+|}
+
+=== 2010 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 December 2010. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"
+|-
+! Rank
+! colspan=2 | First quarter<ref>{{cite web|url=http://media.ft.com/cms/15951a1e-4899-11df-9a5d-00144feab49a.pdf|title=''Financial Times''|access-date=14 September 2010|archive-date=11 October 2010|archive-url=https://web.archive.org/web/20101011053354/http://media.ft.com/cms/15951a1e-4899-11df-9a5d-00144feab49a.pdf|url-status=live}}</ref> 
+! colspan=2 | Second quarter<ref>{{cite web|url=http://media.ft.com/cms/620e79e8-8837-11df-a4e7-00144feabdc0.pdf|title=''Financial Times''|access-date=14 September 2010|archive-date=28 September 2010|archive-url=https://web.archive.org/web/20100928060244/http://media.ft.com/cms/620e79e8-8837-11df-a4e7-00144feabdc0.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://media.ft.com/cms/8ec77a3e-d549-11df-8e86-00144feabdc0.pdf|title=''Financial Times''|access-date=14 October 2010|archive-date=15 December 2018|archive-url=https://web.archive.org/web/20181215123244/http://media.ft.com/cms/8ec77a3e-d549-11df-8e86-00144feabdc0.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://media.ft.com/cms/253867ca-1a60-11e0-b003-00144feab49a.pdf|title=''Financial Times''|access-date=8 January 2011|archive-date=15 December 2018|archive-url=https://web.archive.org/web/20181215121756/http://media.ft.com/cms/253867ca-1a60-11e0-b003-00144feab49a.pdf|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|China}} || [[PetroChina]] <br /> {{decrease}}329.26 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}291.789 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}314.623 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}368.712
+|-
+| 2 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{decrease}}316.231 || {{flagicon|China}} || PetroChina <br /> {{decrease}}268.505 || {{flagicon|China}} || PetroChina <br /> {{increase}}270.89 || {{flagicon|China}} || PetroChina <br /> {{increase}}303.274 
+|-
+| 3 || {{flagicon|United States}} || [[Microsoft]] <br /> {{decrease}}256.865 || {{flagicon|United States}} || Apple <br /> {{increase}}228.877 || {{flagicon|United States}} || Apple <br /> {{increase}}259.223 || {{flagicon|United States}} || Apple <br /> {{increase}}295.886
+|-
+| 4 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{decrease}}246.42 || {{flagicon|China}} || ICBC <br /> {{decrease}}211.259 || {{flagicon|Brazil}} || [[Petrobras]] <br /> {{increase}}220.617 || {{flagicon|Australia}} <br /> {{flagicon|United Kingdom}} || BHP Billiton <br /> {{increase}}243.54
+|-
+| 5 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}213.097 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}201.656 || {{flagicon|China}} || ICBC <br /> {{increase}}213.364 || {{flagicon|United States}} || Microsoft <br /> {{increase}}238.785 
+|-
+| 6 || {{flagicon|Australia}} <br /> {{flagicon|United Kingdom}} || [[BHP|BHP Billiton]] <br /> {{increase}}209.935 || {{flagicon|China}} || China Mobile <br /> {{increase}}201.471 || {{flagicon|United States}} || Microsoft <br /> {{increase}}210.676 || {{flagicon|China}} || ICBC <br /> {{increase}}233.369
+|-
+| 7 || {{flagicon|United States}} || [[Walmart]] <br /> {{increase}}209.001 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{decrease}}197.357 || {{flagicon|China}} || China Mobile <br /> {{increase}}205.34 || {{flagicon|Brazil}} || Petrobras <br /> {{increase}}229.067 
+|-
+| 8 || {{flagicon|United States}} || [[Berkshire Hathaway]] <br /> {{increase}}200.621 || {{flagicon|China}} || [[China Construction Bank]] <br /> {{increase}}189.171 || {{flagicon|United States}} || Berkshire Hathaway <br /> {{increase}}204.792 || {{flagicon|China}} || China Construction Bank <br /> {{increase}}222.245
+|-
+| 9 || {{flagicon|United States}} || [[General Electric]] <br /> {{increase}}194.246 || {{flagicon|United States}} || Walmart <br /> {{decrease}}178.323 || {{flagicon|China}} || China Construction Bank <br /> {{increase}}202.998 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} || [[Royal Dutch Shell]] <br /> {{increase}}208.594
+|-
+| 10 || {{flagicon|China}} || [[China Mobile]] <br /> {{increase}}192.999 || {{flagicon|United States}} || [[Procter & Gamble]] <br /> 172.737 || {{flagicon|Australia}} <br /> {{flagicon|United Kingdom}} || BHP Billiton <br /> {{increase}}196.866 || {{flagicon|Switzerland}} || [[Nestlé]] <br /> {{increase}}203.534
+|}
+
+=== 2009 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 December 2009. Indicated changes in market value are relative to the previous quarter.
+{| class="wikitable"
+|-
+! Rank
+! colspan=2 | First quarter<ref>{{cite web|url=http://media.ft.com/cms/25ee9d0e-2905-11de-bc5e-00144feabdc0.pdf|title=''Financial Times''|access-date=10 May 2009|archive-date=29 December 2009|archive-url=https://web.archive.org/web/20091229032022/http://media.ft.com/cms/25ee9d0e-2905-11de-bc5e-00144feabdc0.pdf|url-status=live}}</ref>
+! colspan=2 | Second quarter<ref>{{cite web|url=http://media.ft.com/cms/27fa616e-6c76-11de-a6e6-00144feabdc0.pdf|title=''Financial Times''|access-date=3 August 2009|archive-date=20 May 2011|archive-url=https://web.archive.org/web/20110520171402/http://media.ft.com/cms/27fa616e-6c76-11de-a6e6-00144feabdc0.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://media.ft.com/cms/9503137a-be59-11de-9195-00144feab49a.pdf|title=''Financial Times''|access-date=4 March 2010|archive-date=25 July 2011|archive-url=https://web.archive.org/web/20110725030647/http://media.ft.com/cms/9503137a-be59-11de-9195-00144feab49a.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://media.ft.com/cms/419e021c-fecd-11de-91d7-00144feab49a.pdf|title=''Financial Times''|access-date=4 March 2010|archive-date=13 March 2010|archive-url=https://web.archive.org/web/20100313071423/http://media.ft.com/cms/419e021c-fecd-11de-91d7-00144feab49a.pdf|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{decrease}}336.527 || {{flagicon|China}} || PetroChina <br />{{increase}}366.663 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}329.725 || {{flagicon|China}} || PetroChina <br />{{increase}}353.14
+|-
+| 2 || {{flagicon|China}} || [[PetroChina]] <br /> {{increase}}287.185 || {{flagicon|United States}} || ExxonMobil <br />{{increase}}341.14 || {{flagicon|China}} || PetroChina <br /> {{decrease}}325.098 || {{flagicon|United States}} || ExxonMobil <br />{{decrease}}323.717
+|-
+| 3 || {{flagicon|United States}} || [[Walmart]] <br /> {{decrease}}204.365 || {{flagicon|China}} || ICBC <br />{{increase}}257.004 || {{flagicon|China}} || ICBC <br />{{decrease}}237.952 || {{flagicon|United States}} || Microsoft <br /> {{increase}}270.635
+|-
+| 4 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{increase}}187.885 || {{flagicon|United States}} || Microsoft <br />{{increase}}211.546 || {{flagicon|United States}} || Microsoft <br /> {{increase}}229.631 || {{flagicon|China}} || ICBC <br />{{increase}}268.956
+|-
+| 5 || {{flagicon|China}} || [[China Mobile]] <br /> {{decrease}}174.673 || {{flagicon|China}} || China Mobile <br />{{increase}}200.832 || {{flagicon|United Kingdom}} || [[HSBC]] <br /> {{increase}}198.561 || {{flagicon|United States}} || Walmart <br />{{increase}}203.654
+|-
+| 6 || {{flagicon|United States}} || [[Microsoft]] <br /> {{decrease}}163.32 || {{flagicon|United States}} || Walmart <br /> {{decrease}}188.752 || {{flagicon|China}} || China Mobile <br /> {{decrease}}195.68 || {{flagicon|China}} || China Construction Bank <br /> {{increase}}201.436
+|-
+| 7 || {{flagicon|United States}} || [[AT&T]] <br /> {{decrease}}148.511 || {{flagicon|China}} || [[China Construction Bank]] <br /> {{increase}}182.187 || {{flagicon|United States}} || Walmart <br /> {{increase}}189.332 || {{flagicon|Australia}} <br /> {{flagicon|United Kingdom}} || [[BHP|BHP Billiton]] <br /> {{increase}}201.248
+|-
+| 8 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{decrease}}145.481 || {{flagicon|Brazil}} || [[Petrobras]] <br /> {{increase}}165.057 || {{flagicon|Brazil}} || Petrobras <br /> {{increase}}189.028 || {{flagicon|United Kingdom}} || HSBC <br /> {{increase}}199.255 
+|-
+| 9 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} || [[Royal Dutch Shell]] <br /> {{decrease}}138.999 || {{flagicon|United States}} || Johnson & Johnson<br />{{increase}}156.516 || {{flagicon|China}} || China Construction Bank <br /> {{increase}}186.817 || {{flagicon|Brazil}} || Petrobras <br /> {{increase}}199.108
+|-
+| 10 || {{flagicon|United States}} || [[Procter & Gamble]] <br /> {{decrease}}138.013 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}} || Royal Dutch Shell<br />{{increase}}156.387 || {{flagicon|The Netherlands}} <br />{{flagicon|United Kingdom}} || Royal Dutch Shell<br />{{increase}}175.986 || {{flagicon|United States}} || [[Apple Inc|Apple]] <br /> {{increase}}189.802
+|}
+
+=== 2008 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 December 2008. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"
+|-
+! Rank
+! colspan=2 | First quarter<ref>{{cite web|url=http://media.ft.com/cms/7f24a88e-0faa-11dd-8871-0000779fd2ac.pdf|title=''Financial Times''|access-date=1 May 2008|archive-date=10 September 2008|archive-url=https://web.archive.org/web/20080910101015/http://media.ft.com/cms/7f24a88e-0faa-11dd-8871-0000779fd2ac.pdf|url-status=live}}</ref>
+! colspan=2 | Second quarter<ref>{{cite web|url=http://media.ft.com/cms/1ec66660-48eb-11dd-9a5f-000077b07658.pdf|title=''Financial Times''|access-date=16 July 2008|archive-date=10 September 2008|archive-url=https://web.archive.org/web/20080910101007/http://media.ft.com/cms/1ec66660-48eb-11dd-9a5f-000077b07658.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://media.ft.com/cms/eee5847a-9085-11dd-8abb-0000779fd18c.pdf|title=''Financial Times''|access-date=12 October 2008|archive-date=5 February 2009|archive-url=https://web.archive.org/web/20090205235429/http://media.ft.com/cms/eee5847a-9085-11dd-8abb-0000779fd18c.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://media.ft.com/cms/b5e2c024-dd89-11dd-930e-000077b07658.pdf|title=''Financial Times''|access-date=25 January 2009|archive-date=27 March 2009|archive-url=https://web.archive.org/web/20090327022752/http://media.ft.com/cms/b5e2c024-dd89-11dd-930e-000077b07658.pdf|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{decrease}}452.505 || {{flagicon|United States}} || ExxonMobil <br />{{increase}}465.652
+|| {{flagicon|United States}} || ExxonMobil <br /> {{increase}}403.366 || {{flagicon|United States}} || ExxonMobil <br />{{increase}}406.067
+|-
+| 2 || {{flagicon|China}} || [[PetroChina]] <br /> {{decrease}}423.996 || {{flagicon|China}} || [[PetroChina]] <br />{{increase}}341.14 || {{flagicon|China}} || PetroChina <br /> {{decrease}}325.098 || {{flagicon|China}} || [[PetroChina]] <br />{{decrease}}259.836
+|-
+| 3 || {{flagicon|United States}} || [[General Electric]] <br /> {{decrease}}369.569 || {{flagicon|China}} || ICBC <br />{{increase}}257.004 || {{flagicon|China}} || ICBC <br />{{decrease}}237.952 || {{flagicon|United States}} || [[Walmart]] <br /> {{decrease}}219.898
+|-
+| 4 || {{flagicon|Russia}} || [[Gazprom]] <br /> {{decrease}}299.764 || {{flagicon|United States}} || Microsoft <br />{{increase}}211.546 || {{flagicon|United States}} || Microsoft <br /> {{increase}}229.631 || {{flagicon|China}} || [[China Mobile]] <br />{{increase}}201.291
+|-
+| 5 || {{flagicon|China}} || [[China Mobile]] <br /> {{decrease}}298.093 || {{flagicon|China}} || China Mobile <br />{{increase}}200.832 || {{flagicon|United Kingdom}} || [[HSBC]] <br /> {{increase}}198.561 || {{flagicon|United States}} || [[Procter & Gamble]] <br />{{decrease}}184.576
+|-
+| 6 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{decrease}}277.236 || {{flagicon|United States}} || Walmart <br /> {{decrease}}188.752 || {{flagicon|China}} || China Mobile <br /> {{decrease}}195.68 || {{flagicon|China}} || ICBC <br /> {{decrease}}173.93
+|-
+| 7 || {{flagicon|United States}} || [[Microsoft]] <br /> {{decrease}}264.132 || {{flagicon|China}} || [[China Construction Bank]] <br /> {{increase}}182.187 || {{flagicon|United States}} || Walmart <br /> {{increase}}189.332 || {{flagicon|United States}} || [[Microsoft]] <br /> {{decrease}}172.929
+|-
+| 8 || {{flagicon|United States}} || [[AT&T]] <br /> {{decrease}}231.168 || {{flagicon|Brazil}} || [[Petrobras]] <br /> {{increase}}165.057 || {{flagicon|Brazil}} || Petrobras <br /> {{increase}}189.028 || {{flagicon|United States}} || [[AT&T]] <br /> {{increase}}167.95
+|-
+| 9 || {{flagicon|The Netherlands}} <br />{{flagicon|United Kingdom}} || [[Royal Dutch Shell]] <br /> {{decrease}}220.11 || {{flagicon|United States}} || Johnson & Johnson<br />{{increase}}156.516 || {{flagicon|China}} || China Construction Bank <br /> {{increase}}186.817 || {{flagicon|United States}} || [[Johnson & Johnson]] <br /> {{decrease}}166.002
+|-
+| 10 || {{flagicon|United States}} || [[Procter & Gamble]] <br /> {{decrease}}215.64 || {{flagicon|The Netherlands}} <br />{{flagicon|United Kingdom}} || Royal Dutch Shell<br />{{increase}}156.387 || {{flagicon|The Netherlands}} <br />{{flagicon|United Kingdom}} || Royal Dutch Shell<br />{{increase}}175.986 || {{flagicon|United States}} || [[General Electric]] <br /> {{decrease}}161.278
+|}
+
+=== 2007 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 December 2007. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"
+! Rank 
+! colspan=2 | First quarter<ref>{{cite web|url=http://media.ft.com/cms/4608ca30-e788-11db-8098-000b5df10621,dwp_uuid=f1db8aa0-4d1f-11da-ba44-0000779e2340.pdf|title=''Financial Times''|access-date=17 November 2007|archive-date=23 July 2012|archive-url=https://web.archive.org/web/20120723054859/http://media.ft.com/cms/4608ca30-e788-11db-8098-000b5df10621,dwp_uuid=f1db8aa0-4d1f-11da-ba44-0000779e2340.pdf|url-status=live}}</ref>
+! colspan=2 | Second quarter<ref>{{cite web|url=http://media.ft.com/cms/6aec81f8-2bd9-11dc-b498-000b5df10621,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|title=''Financial Times''|access-date=17 November 2007|archive-date=8 February 2012|archive-url=https://web.archive.org/web/20120208094724/http://media.ft.com/cms/6aec81f8-2bd9-11dc-b498-000b5df10621,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://media.ft.com/cms/018dd1ea-758e-11dc-b7cb-0000779fd2ac,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|title=''Financial Times''|access-date=17 November 2007|archive-date=8 February 2012|archive-url=https://web.archive.org/web/20120208094915/http://media.ft.com/cms/018dd1ea-758e-11dc-b7cb-0000779fd2ac,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://media.ft.com/cms/813c979e-0faa-11dd-8871-0000779fd2ac.pdf|title=''Financial Times''|access-date=1 May 2008|archive-date=10 September 2008|archive-url=https://web.archive.org/web/20080910101025/http://media.ft.com/cms/813c979e-0faa-11dd-8871-0000779fd2ac.pdf|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{decrease}}429.567 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}472.519 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}513.362 || {{flagicon|China}} || [[Petrochina]] <br /> {{increase}}723.952
+|-
+| 2 || {{flagicon|United States}} || [[General Electric]] <br /> {{decrease}}363.611 || {{flagicon|United States}} || General Electric <br /> {{increase}}393.831 || {{flagicon|United States}} || General Electric<br />{{increase}}424.191 || {{flagicon|United States}} || ExxonMobil <br />{{decrease}}511.887
+|-
+| 3 || {{flagicon|United States}} || [[Microsoft]] <br /> {{decrease}}272.912 || {{flagicon|United States}} || Microsoft <br /> {{increase}}281.934 || {{flagicon|China}} || [[China Mobile]]<br /> {{increase}}327.937 || {{flagicon|United States}} || General Electric<br /> {{decrease}}374.637 
+|-
+| 4 || {{flagicon|United States}} || [[Citigroup]] <br /> {{decrease}}252.857 || {{flagicon|The Netherlands}}<br />{{flagicon|United Kingdom}} || Royal Dutch Shell<br />{{increase}}266.141 || {{flagicon|China}} || ICBC <br /> {{increase}}279.269 || {{flagicon|China}} || China Mobile <br /> {{increase}}354.12
+|-
+| 5 || {{flagicon|United States}} || [[AT&T]]<br /> {{increase}}246.206 || {{flagicon|United States}} || AT&T <br /> {{increase}}255.871 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}276.202 || {{flagicon|China}} || ICBC <br /> {{increase}}338.989
+|-
+| 6 || {{flagicon|Russia}} || [[Gazprom]] <br /> {{decrease}}245.911 || {{flagicon|United States}} || Citigroup <br /> {{increase}}253.703 || {{flagicon|The Netherlands}}<br />{{flagicon|United Kingdom}} || Royal Dutch Shell <br /> {{decrease}}264.397 || {{flagicon|United States}} || Microsoft<br /> {{increase}}333.054
+|-
+| 7 || {{flagicon|Japan}} || [[Toyota]] <br /> {{decrease}}230.832 || {{flagicon|Russia}} || Gazprom <br /> {{decrease}}245.757 || {{flagicon|Russia}} || Gazprom<br /> {{increase}}260.249 || {{flagicon|Russia}} || Gazprom<br /> {{increase}}329.591
+|-
+| 8 || {{flagicon|United States}} || [[Bank of America]] <br /> {{decrease}}228.177 || {{flagicon|United Kingdom}} || [[BP]] <br /> {{increase}}231.491 || {{flagicon|United States}} || AT&T <br /> {{increase}}258.047 || {{flagicon|The Netherlands}}<br />{{flagicon|United Kingdom}} || Royal Dutch Shell <br /> {{increase}}269.544
+|-
+| 9 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{decrease}}224.788 || {{flagicon|Japan}} || Toyota <br /> {{decrease}}228.009 || {{flagicon|United States}} || Citigroup <br /> {{decrease}}232.162 || {{flagicon|United States}} || AT&T <br /> {{decrease}}252.051
+|-
+| 10 || {{flagicon|The Netherlands}}<br />{{flagicon|United Kingdom}} || [[Royal Dutch Shell]] <br /> {{decrease}}214.018 || {{flagicon|United States}} || Bank of America <br /> {{decrease}}216.963 || {{flagicon|United States}} || Bank of America <br /> {{increase}}223.066 || {{flagicon|China}} || [[Sinopec]] <br /> {{increase}}249.645
+|}
+
+=== 2006 ===
+This ''[[Financial Times]]''–based list is up to date as of December 2006. Indicated changes in market value are relative to the previous quarter.
+
+{| class="wikitable"
+! Rank
+! colspan=2 | First quarter<ref>{{cite web|url=http://media.ft.com/cms/b970931e-c2f8-11da-a381-0000779e2340.pdf|title=''Financial Times''|access-date=17 November 2007|archive-date=10 September 2008|archive-url=https://web.archive.org/web/20080910101026/http://media.ft.com/cms/b970931e-c2f8-11da-a381-0000779e2340.pdf|url-status=live}}</ref>
+! colspan=2 | Second quarter<ref>{{cite web|url=http://media.ft.com/cms/8bd31770-0a7d-11db-b595-0000779e2340.pdf|title=''Financial Times''|access-date=17 November 2007|archive-date=10 September 2008|archive-url=https://web.archive.org/web/20080910101029/http://media.ft.com/cms/8bd31770-0a7d-11db-b595-0000779e2340.pdf|url-status=live}}</ref>
+! colspan=2 | Third quarter<ref>{{cite web|url=http://media.ft.com/cms/d6af3604-51f2-11db-bce6-0000779e2340,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|title=''Financial Times''|access-date=17 November 2007|archive-date=23 July 2012|archive-url=https://web.archive.org/web/20120723072055/http://media.ft.com/cms/d6af3604-51f2-11db-bce6-0000779e2340,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|url-status=live}}</ref>
+! colspan=2 | Fourth quarter<ref>{{cite web|url=http://media.ft.com/cms/ff835864-a646-11db-937f-0000779e2340,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|title=''Financial Times''|access-date=17 November 2007|archive-date=23 July 2012|archive-url=https://web.archive.org/web/20120723050253/http://media.ft.com/cms/ff835864-a646-11db-937f-0000779e2340,dwp_uuid=95d63dfa-257b-11dc-b338-000b5df10621.pdf|url-status=live}}</ref>
+|-
+| 1 || {{flagicon|United States}} || [[ExxonMobil]] <br /> {{increase}}371.631 || {{flagicon|United States}} || ExxonMobil <br /> {{decrease}}371.187 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}398.906 || {{flagicon|United States}} || ExxonMobil <br /> {{increase}}446.943
+|-
+| 2 || {{flagicon|United States}} || [[General Electric]] <br /> {{decrease}}362.527 || {{flagicon|United States}} || General Electric <br /> {{decrease}}342.731 || {{flagicon|United States}} || General Electric <br /> {{increase}}364.414 || {{flagicon|United States}} || General Electric <br /> {{increase}}383.564
+|-
+| 3 || {{flagicon|United States}} || [[Microsoft]] <br /> {{increase}}281.171 || {{flagicon|Russia}} || Gazprom <br /> {{increase}}246.341 || {{flagicon|United States}} || Microsoft <br /> {{increase}}272.679 || {{flagicon|United States}} || Microsoft <br /> {{increase}}293.537
+|-
+| 4 || {{flagicon|United States}} || [[Citigroup]] <br /> {{decrease}}238.935 || {{flagicon|United States}} || Citigroup <br /> {{increase}}239.862|| {{flagicon|Russia}} || Gazprom <br /> {{decrease}}254.634 || {{flagicon|United States}} || Citigroup <br /> {{increase}}273.691 
+|-
+| 5 || {{flagicon|United Kingdom}} || [[BP]] <br /> {{increase}}233.26 || {{flagicon|United States}} || Microsoft <br /> {{decrease}}237.688 || {{flagicon|United States}} || Citigroup <br /> {{increase}}246.727 || {{flagicon|Russia}} || Gazprom <br /> {{increase}}271.482 
+|-
+| 6 || {{flagicon|United States}} || [[Bank of America]] <br /> {{increase}}211.706 || {{flagicon|United Kingdom}} || BP <br /> {{increase}}233.151 || {{flagicon|United States}} || Bank of America <br /> {{increase}}242.451 || {{flagicon|China}} || [[Industrial and Commercial Bank of China|ICBC]] <br /> {{increase}}254.592 
+|-
+| 7 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}}|| [[Royal Dutch Shell]] <br /> {{increase}}211.28 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}}|| Royal Dutch Shell <br /> {{increase}}224.925 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}}|| Royal Dutch Shell <br /> {{decrease}}216.368 || {{flagicon|Japan}} || Toyota <br /> {{increase}}241.161
+|-
+| 8 || {{flagicon|United States}} || [[Walmart]] <br /> {{increase}}196.86 || {{flagicon|United States}} || Bank of America <br /> {{increase}}219.504 || {{flagicon|United Kingdom}} || BP <br /> {{decrease}}215.623 || {{flagicon|United States}} || Bank of America <br /> {{decrease}}239.758 
+|-
+| 9 || {{flagicon|Japan}} || [[Toyota]] <br /> {{increase}}196.731 || {{flagicon|United Kingdom}} || [[HSBC]] <br /> {{increase}}201.854 || {{flagicon|United Kingdom}} || HSBC <br /> {{increase}}209.774 || {{flagicon|The Netherlands}} <br /> {{flagicon|United Kingdom}}|| Royal Dutch Shell <br /> {{increase}}225.781
+|-
+| 10 || {{flagicon|Russia}} || [[Gazprom]] <br /> {{increase}}196.339 || {{flagicon|United States}} || Walmart <br /> {{increase}}200.762 || {{flagicon|United States}} || [[Pfizer]] <br /> {{increase}}206.785 || {{flagicon|United Kingdom}} || BP <br /> {{increase}}218.643 
+|}
+
+=== 2005 ===
+This ''[[Financial Times]]''–based list is up to date as of 31 March 2005.<ref>{{cite web|url=http://specials.ft.com/spdocs/global500_2005.pdf|title=Help – FT Help – FT.com What happened to Press Cuttings?|website=specials.ft.com|access-date=17 November 2007|archive-url=https://web.archive.org/web/20080720031023/http://specials.ft.com/spdocs/global500_2005.pdf|archive-date=20 July 2008|url-status=dead}}</ref>
+{| class="wikitable sortable" 
+|- 
+! Rank
+! Name
+! Country
+! Primary industry
+! Market value<br>(USD billion)
+|-
+| 1 || [[General Electric]] || United States || [[Conglomerate (company)|Conglomerate]] || {{increase}}382.233
+|-
+| 2 || [[ExxonMobil]] || United States || [[petroleum industry|Oil and gas]] || {{increase}}380.567
+|-
+| 3 || [[Microsoft]] || United States || [[Software industry]] || {{decrease}}262.975
+|-
+| 4 || [[Citigroup]] || United States || Banking || {{decrease}}234.437
+|-
+| 5 || [[BP]] || United Kingdom || Oil and gas || {{increase}}221.365
+|-
+| 6 || [[Walmart]] || United States || Retail || {{decrease}}212.209
+|-
+| 7 || [[Royal Dutch Shell]] || Netherlands
+United Kingdom
+| Oil and gas || {{increase}}210.63
+|-
+| 8 || [[Johnson & Johnson]] || United States || Health care || {{increase}}199.711
+|-
+| 9 || [[Pfizer]] || United States || Health care || {{decrease}}195.945
+|-
+| 10 || [[Bank of America]] || United States || Banking || {{increase}}178.765
+|}
+
+=== 2004 ===
+This ''[[Financial Times]]''–based list is up to date as 31 March 2004.<ref>{{cite web|url=http://search.ft.com/ftArticle?queryText=Global+500+2004&aje=true&id=040521009743&ct=0|title=FT.com / Search}}{{Dead link|date=March 2020 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+{| class="wikitable sortable" 
+|- 
+! Rank
+! Name
+! Country
+! Primary industry
+! Market value (USD billion)
+|-
+| 1 || [[General Electric]] || United States || [[Conglomerate (company)|Conglomerate]] || {{increase}}299.336
+|-
+| 2 || [[Microsoft]] || United States || [[Software industry]] || {{increase}}271.911
+|-
+| 3 || [[ExxonMobil]] || United States || [[petroleum industry|Oil and gas]] || {{increase}}263.94
+|-
+| 4 || [[Pfizer]] || United States || Health care || {{increase}}261.616
+|-
+| 5 || [[Citigroup]] || United States || Banking || {{increase}}259.191
+|-
+| 6 || [[Walmart]] || United States || Retail || {{increase}}258.888
+|-
+| 7 || [[American International Group]] || United States || Insurance || {{increase}}183.696 
+|-
+| 8 || [[Intel Corporation]] || United States || Computer hardware || {{increase}}179.996 
+|-
+| 9 || [[BP]] || United Kingdom || Oil and gas || {{increase}}174.648
+|-
+| 10 || [[HSBC]] || United Kingdom || Banking || {{increase}}163.574
+|}
+
+=== 2003 ===
+This ''[[Financial Times]]''–based list is up to date as December 2003.<ref>{{cite web|url=http://specials.ft.com/spdocs/global5002003.pdf|title=Help – FT Help – FT.com What happened to Press Cuttings?|website=specials.ft.com|access-date=17 November 2007|archive-url=https://web.archive.org/web/20080910101006/http://specials.ft.com/spdocs/global5002003.pdf|archive-date=10 September 2008|url-status=dead}}</ref>
+{| class="wikitable sortable" 
+|- 
+! Rank
+! Name
+! Country
+! Primary industry
+! Market value (USD billion)
+|-
+| 1 || [[Microsoft]] || United States || [[Software industry]] || {{decrease}}264.003
+|-
+| 2 || [[General Electric]] || United States || [[Conglomerate (company)|Conglomerate]] || {{decrease}}259.647
+|-
+| 3 || [[ExxonMobil]] || United States || [[petroleum industry|Oil and gas]] || {{decrease}}241.037
+|-
+| 4 || [[Walmart]] || United States || Retail || {{decrease}}234.399
+|-
+| 5 || [[Pfizer]] || United States || Health care || {{decrease}}195.948
+|-
+| 6 || [[Citigroup]] || United States || Banking || {{decrease}}183.887
+|-
+| 7 || [[Johnson & Johnson]] || United States || Health care || {{decrease}}170.417
+|-
+| 8 || [[Royal Dutch Shell]] || Netherlands
+United Kingdom
+| Oil and gas || {{decrease}}149.034
+|-
+| 9 || [[BP]] || United Kingdom || Oil and gas || {{decrease}}144.381
+|-
+| 10 || [[IBM]] || United States || Computer software, computer hardware || {{increase}}139.272
+|}
+
+=== 2002 ===
+This ''[[Financial Times]]''–based list is up to date December 2002.<ref>{{cite web|url=http://specials.ft.com/spdocs/FT3BNS7BW0D.pdf|title=Help – FT Help – FT.com What happened to Press Cuttings?|website=specials.ft.com|access-date=17 November 2007|archive-url=https://web.archive.org/web/20080828204144/http://specials.ft.com/spdocs/FT3BNS7BW0D.pdf|archive-date=28 August 2008|url-status=dead}}</ref>
+{| class="wikitable sortable" 
+|- 
+! Rank
+! Name
+! Country
+! Primary industry
+! Market value (USD billion)
+|-
+| 1 || [[General Electric]] || United States || [[Conglomerate (company)|Conglomerate]] || {{decrease}}372.089 
+|-
+| 2 || [[Microsoft]] || United States || [[Software industry]] || {{increase}}326.639 
+|-
+| 3 || [[ExxonMobil]] || United States || [[petroleum industry|Oil and gas]] || {{increase}}299.82 
+|-
+| 4 || [[Walmart]] || United States || Retail || {{increase}}273.22
+|-
+| 5 || [[Citigroup]] || United States || Banking || {{increase}}255.299
+|-
+| 6 || [[Pfizer]] || United States || Health care || {{decrease}}249.021 
+|-
+| 7 || [[Intel Corporation]] || United States || Computer hardware || {{decrease}}203.838
+|-
+| 8 || [[BP]] || United Kingdom || Oil and gas || {{decrease}}200.794
+|-
+| 9 || [[Johnson & Johnson]] || United States || Health care || {{increase}}197.912 
+|-
+| 10 || [[Royal Dutch Shell]] || Netherlands
+United Kingdom
+| Oil and gas || {{decrease}}189.913 
+<!--
+|-
+| 10 || [[IBM]] || United States || Computer software, Computer hardware || 139.272 
+|-
+| 7 || [[American International Group]] || United States || Insurance || 183.696 || 
+|-
+| 10 || [[HSBC]] || United Kingdom || Banking || 163.574 ||
+|-
+| 10 || [[Bank of America]] || United States || Banking || 178.765 || 
+|-
+| 8 || [[Procter & Gamble]] || United States || [[Consumer goods]] || 194 
+|-
+| 9|| [[Toyota]] || Japan || [[Automotive]] || 187.182
+-->
+|}
+
+=== 2001 ===
+This ''[[Financial Times]]''–based list is up to date as 31 March 2001.<ref>{{cite web|url=http://specials.ft.com/ft500/may2001/FT36H8Z8KMC.html|title=Help – FT Help – FT.com What happened to Press Cuttings?|website=specials.ft.com|access-date=17 November 2007|archive-url=https://web.archive.org/web/20071113124026/http://specials.ft.com/ft500/may2001/FT36H8Z8KMC.html|archive-date=13 November 2007|url-status=dead}}</ref>
+{| class="wikitable sortable" 
+|- 
+! Rank
+! Name
+! Country
+! Primary industry
+! Market value (USD billion)
+|-
+| 1 || [[General Electric]] || United States || [[Conglomerate (company)|Conglomerate]] || {{increase}}477.406
+|-
+| 2 || [[Cisco Systems]] || United States || [[Networking hardware]] || {{decrease}}304.699
+|-
+| 3 || [[ExxonMobil]] || United States || [[petroleum industry|Oil and gas]] || {{increase}}286.367 
+|-
+| 4 || [[Pfizer]] || United States || Health care || 263.996
+|-
+| 5 || [[Microsoft]] || United States || [[Software industry]] || {{decrease}}258.436
+|-
+| 6 || [[Walmart]] || United States || Retail || {{decrease}}250.955
+|-
+| 7 || [[Citigroup]] || United States || Banking || 250.143
+|-
+| 8 || [[Vodafone]] || United Kingdom || Telecommunications || 227.175 
+|-
+| 9 || [[Intel]] || United States || Computer hardware || {{decrease}}227.048
+|-
+| 10 || [[Royal Dutch Shell]] || Netherlands
+United Kingdom
+| Oil and gas || 206.34 
+<!--
+|-
+| 8 || [[BP]] || United Kingdom || Oil and gas || 200.794
+|-
+| 9 || [[Johnson & Johnson]] || United States || Health care || 197.912 
+|-
+| 10 || [[IBM]] || United States || Computer software, Computer hardware || 139.272 
+|-
+| 7 || [[American International Group]] || United States || Insurance || 183.696 || 
+|-
+| 10 || [[HSBC]] || United Kingdom || Banking || 163.574 ||
+|-
+| 10 || [[Bank of America]] || United States || Banking || 178.765 || 
+|-
+| 8 || [[Procter & Gamble]] || United States || [[Consumer goods]] || 194 
+|-
+| 9|| [[Toyota]] || Japan || [[Automotive]] || 187.182
+-->
+|}
+
+=== 2000 ===
+This ''[[Financial Times]]''–based list is up to date as 31 March 2000.<ref>{{cite web|url=http://specials.ft.com/ln/specials/global5002a.htm|title=Help – FT Help – FT.com What happened to Press Cuttings?|website=specials.ft.com|access-date=17 November 2007|archive-url=https://web.archive.org/web/20100329134002/http://specials.ft.com/ln/specials/global5002a.htm|archive-date=29 March 2010|url-status=dead}}</ref>
+{| class="wikitable sortable" 
+|- 
+! Rank
+! Name
+! Country
+! Primary industry
+! Market value (USD billion)
+|-
+| 1 || [[Microsoft]] || United States || [[Software industry]] || {{decrease}}586.197 
+|-
+| 2 || [[General Electric]] || United States || [[Conglomerate (company)|Conglomerate]] || {{decrease}}474.956
+|-
+| 3 || [[NTT Docomo]] || Japan || Telecommunications || {{increase}}366.204
+|-
+| 4 || [[Cisco Systems]] || United States || [[Networking hardware]] || {{decrease}}348.965
+|-
+| 5 || [[Wal-Mart]] || United States || Retail || {{decrease}}286.153
+|-
+| 6 || [[Intel]] || United States || Computer hardware || {{increase}}277.096
+|-
+| 7 || [[Nippon Telegraph & Telephone]] || Japan || Telecommunications || {{increase}}274.905
+|-
+| 8 || [[ExxonMobil]] || United States || [[petroleum industry|Oil and gas]] || {{decrease}}265.894
+|-
+| 9 || [[Lucent]] || United States || Telecommunications || {{increase}}237.668
+|-
+| 10 || [[Deutsche Telekom]] || Germany || Telecommunications || {{decrease}}209.628
+|}
+
+== See also ==
+
+* [[List of countries by stock market capitalization]]
+* [[List of largest companies by revenue]]
+* [[List of largest employers]]
+* [[List of largest corporate profits and losses]]
+* [[List of wealthiest religious organizations]]
+* [[Corporate capitalism]]
+* [[World Economic Forum]]
+* [[Fortune Global 500]]
+* [[Forbes Global 2000]]
+
+== Notes ==
+{{reflist|group=note}}
+
+== References ==
+{{Duplicated citations|reason=DuplicateReferences script detected:
+* https://companiesmarketcap.com/ (refs: 60, 61, 62)
+* https://ycharts.com/companies/XOM/market_cap (refs: 78, 85)
+|date=November 2026}}
+
+{{reflist|colwidth=30em}}
+
+{{Extreme wealth}}
+
+{{DEFAULTSORT:Public corporations by market capitalization}}
+[[Category:Stock market-related lists|Corporations by market capitalization]]
+[[Category:Lists of largest companies|Market capitalization]]
+[[Category:Lists by economic indicators|Companies, Market Capitalization]]
+[[Category:Financial markets]]
