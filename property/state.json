@@ -371,6 +371,14 @@
    "type": "post",
    "dubai_time": "11:30",
    "timeset": "manual"
+  },
+  {
+   "id": "lt_top5_10y",
+   "at": "2026-12-03T10:47:49.424423+00:00",
+   "post": "18148355089591865",
+   "type": "reel",
+   "dubai_time": "14:47",
+   "timeset": "manual"
   }
  ]
 }

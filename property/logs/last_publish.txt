@@ -1,14 +1,20 @@
-Слот post: в очереди 74 из 201; LIVE=да
-Следующий: mcs_pop (media/mcs_pop.jpg)
+Слот reel: в очереди 80 из 201; LIVE=да
+Следующий: lt_top5_10y (media/lt_top5_10y.mp4)
 ---
-11.5 million people live in the UAE in 2025. In 2005 it was 4.7 million.
+The Dubai office towers that grew most in 10 years. Median price paid per sq ft, 2015-16 vs 2025-26. 96 towers compared, the median tower is up 67%.
 
-Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
+1. JBC 2, JLT: +209%
+2. The Onyx, The Greens: +196%
+3. The Binary, Business Bay: +194%
+4. Apricot, Silicon Oasis: +175%
+5. JBC 1, JLT: +164%
 
-Source: World Bank, World Development Indicators. Market statistics, not an offer or investment advice.
+Full data by district and building: osnova.property, link in bio. Or comment TOWERS and we will send you the table.
 
-#uae #dubai #dubaieconomy #dubairealestate #dubaiinvestment
+Source: DLD registered office sales, 2015-16 vs 2025-26. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17927664525242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/3ce2f704c746b0654ef4465a1a2e0805498f77ad/property/media/mcs_pop.jpg
-Опубликовано: mcs_pop → 17942667138394884
-exit=0 2026-12-03T07:30:25.717927+00:00
+Контейнер 17927710596242274, загрузка 5.0 МБ
+Опубликовано: lt_top5_10y → 18148355089591865
+exit=0 2026-12-03T10:47:49.425161+00:00
