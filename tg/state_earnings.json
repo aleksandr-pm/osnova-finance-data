@@ -1,6 +1,8 @@
 {
  "earn_seen": {
-  "MRVL-2027Q3": 1796170712
+  "MRVL-2027Q3": 1796170712,
+  "CRM-2027Q3": 1796258426,
+  "SNOW-2027Q3": 1796258430
  },
  "caps": {
   "ACRE": {
@@ -6635,6 +6637,56 @@
    "cap": 1649.6092935880051,
    "name": "Cracker Barrel Old Country Store Inc",
    "ind": "Hotels, Restaurants & Leisure"
+  },
+  "AEO": {
+   "cap": 3520.7156568236633,
+   "name": "American Eagle Outfitters, Inc.",
+   "ind": "Retail"
+  },
+  "AI": {
+   "cap": 1725.3600739601484,
+   "name": "C3.ai, Inc.",
+   "ind": "Technology"
+  },
+  "AOUT": {
+   "cap": 228.94900205884008,
+   "name": "American Outdoor Brands Inc",
+   "ind": "Leisure Products"
+  },
+  "BLBD": {
+   "cap": 1810.9198044707096,
+   "name": "Blue Bird Corporation",
+   "ind": "Machinery"
+  },
+  "CRM": {
+   "cap": 158320.51447171974,
+   "name": "Salesforce, Inc.",
+   "ind": "Technology"
+  },
+  "FIVE": {
+   "cap": 11410.499627092291,
+   "name": "Five Below, Inc.",
+   "ind": "Retail"
+  },
+  "NTSK": {
+   "cap": 11571.2045548169,
+   "name": "Netskope, Inc.",
+   "ind": "Technology"
+  },
+  "PHR": {
+   "cap": 775.8868285541195,
+   "name": "Phreesia, Inc.",
+   "ind": "Health Care"
+  },
+  "SNOW": {
+   "cap": 105398.99678244695,
+   "name": "Snowflake Inc.",
+   "ind": "Technology"
+  },
+  "TLYS": {
+   "cap": 126.6308266188119,
+   "name": "Tillys Inc",
+   "ind": "Retail"
   }
  },
  "earn_done": [
@@ -6706,6 +6758,8 @@
   "ADSK-2027Q3",
   "DELL-2027Q3",
   "DE-2026Q4",
-  "MRVL-2027Q3"
+  "MRVL-2027Q3",
+  "CRM-2027Q3",
+  "SNOW-2027Q3"
  ]
 }

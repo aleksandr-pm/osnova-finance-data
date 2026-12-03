@@ -148,5 +148,17 @@
   "caption": "📊 <b>Marvell Technology</b> (MRVL), отчёт за 3 кв. 2027 фин. года\n\nВыручка: $3,16 млрд · прогноз $3,22 млрд ❌\nПрибыль на акцию: $1,11 · прогноз $1,11 ➖\n\n#отчёт",
   "t": 1796170712,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-MRVL-2027Q3.png"
+ },
+ {
+  "id": "earn-CRM-2027Q3",
+  "caption": "📊 <b>Salesforce</b> (CRM), отчёт за 3 кв. 2027 фин. года\n\nВыручка: $11,63 млрд · прогноз $11,58 млрд ➖\nПрибыль на акцию: $4,14 · прогноз $3,47 ✅\n\n#отчёт",
+  "t": 1796258426,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-CRM-2027Q3.png"
+ },
+ {
+  "id": "earn-SNOW-2027Q3",
+  "caption": "📊 <b>Snowflake</b> (SNOW), отчёт за 3 кв. 2027 фин. года\n\nВыручка: $1,74 млрд · прогноз $1,69 млрд ✅\nПрибыль на акцию: $0,57 · прогноз $0,61 ❌\n\n#отчёт",
+  "t": 1796258430,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-SNOW-2027Q3.png"
  }
 ]
