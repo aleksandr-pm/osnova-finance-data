@@ -6722,6 +6722,36 @@
    "cap": 263.8293016041667,
    "name": "Lands' End, Inc.",
    "ind": "Retail"
+  },
+  "BF.B": {
+   "cap": 13484.304094586447,
+   "name": "Brown-Forman Corporation",
+   "ind": "Beverages"
+  },
+  "DXLG": {
+   "cap": 24.981817974353405,
+   "name": "Destination XL Group Inc",
+   "ind": "Retail"
+  },
+  "MNY": {
+   "cap": 24.155300761568625,
+   "name": "MoneyHero Ltd",
+   "ind": "Media"
+  },
+  "REX": {
+   "cap": 1163.801424128617,
+   "name": "REX American Resources Corporation",
+   "ind": "Energy"
+  },
+  "SAIC": {
+   "cap": 6285.064152608702,
+   "name": "Science Applications International Corp",
+   "ind": "Professional Services"
+  },
+  "VSXY": {
+   "cap": 7706.8,
+   "name": "Victoria's Secret & Co.",
+   "ind": "Retail"
   }
  },
  "earn_done": [
