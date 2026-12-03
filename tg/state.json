@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "PDD",
   "AMD",
   "MU",
   "ARM",
@@ -19,7 +18,8 @@
   "HOOD",
   "AMD",
   "SI=F",
-  "BTC-USD"
+  "BTC-USD",
+  "MSTR"
  ],
  "alerts": {
   "CRM:down": "2026-12-03",
