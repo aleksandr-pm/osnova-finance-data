@@ -1,0 +1,267 @@
+{
+ "Apple": [
+  "apple",
+  200,
+  31
+ ],
+ "Microsoft": [
+  "microsoft",
+  200,
+  31
+ ],
+ "Nvidia": [
+  "nvidia",
+  200,
+  28
+ ],
+ "Alphabet": [
+  "alphabet-google",
+  200,
+  13
+ ],
+ "Amazon": [
+  "amazon",
+  200,
+  30
+ ],
+ "Meta": [
+  "meta-platforms",
+  200,
+  15
+ ],
+ "Saudi Aramco": [
+  "saudi-aramco",
+  200,
+  8
+ ],
+ "Tesla": [
+  "tesla",
+  200,
+  17
+ ],
+ "Berkshire Hathaway": [
+  "berkshire-hathaway",
+  200,
+  31
+ ],
+ "TSMC": [
+  "tsmc",
+  200,
+  30
+ ],
+ "Broadcom": [
+  "broadcom",
+  200,
+  18
+ ],
+ "Eli Lilly": [
+  "eli-lilly",
+  200,
+  31
+ ],
+ "ExxonMobil": [
+  "exxon-mobil",
+  200,
+  31
+ ],
+ "General Electric": [
+  "general-electric",
+  200,
+  31
+ ],
+ "Walmart": [
+  "walmart",
+  200,
+  31
+ ],
+ "Cisco": [
+  "cisco",
+  200,
+  31
+ ],
+ "Intel": [
+  "intel",
+  200,
+  31
+ ],
+ "Pfizer": [
+  "pfizer",
+  200,
+  31
+ ],
+ "Citigroup": [
+  "citigroup",
+  200,
+  31
+ ],
+ "Johnson & Johnson": [
+  "johnson-and-johnson",
+  200,
+  31
+ ],
+ "PetroChina": [
+  "petrochina",
+  404,
+  0
+ ],
+ "ICBC": [
+  "icbc",
+  200,
+  21
+ ],
+ "China Mobile": [
+  "china-mobile",
+  200,
+  27
+ ],
+ "Gazprom": [
+  "gazprom",
+  200,
+  17
+ ],
+ "BP": [
+  "bp",
+  200,
+  31
+ ],
+ "Shell": [
+  "shell",
+  200,
+  25
+ ],
+ "Toyota": [
+  "toyota",
+  200,
+  31
+ ],
+ "Tencent": [
+  "tencent",
+  200,
+  18
+ ],
+ "Alibaba": [
+  "alibaba",
+  200,
+  13
+ ],
+ "Visa": [
+  "visa",
+  200,
+  19
+ ],
+ "JPMorgan": [
+  "jp-morgan-chase",
+  200,
+  31
+ ],
+ "Nestle": [
+  "nestle",
+  200,
+  29
+ ],
+ "Chevron": [
+  "chevron",
+  200,
+  31
+ ],
+ "IBM": [
+  "ibm",
+  200,
+  31
+ ],
+ "AT&T": [
+  "att",
+  200,
+  31
+ ],
+ "Bank of America": [
+  "bank-of-america",
+  200,
+  31
+ ],
+ "Procter & Gamble": [
+  "procter-and-gamble",
+  200,
+  31
+ ],
+ "Novartis": [
+  "novartis",
+  200,
+  29
+ ],
+ "Roche": [
+  "roche",
+  200,
+  21
+ ],
+ "Petrobras": [
+  "petrobras",
+  200,
+  27
+ ],
+ "China Construction Bank": [
+  "china-construction-bank",
+  200,
+  20
+ ],
+ "Wells Fargo": [
+  "wells-fargo",
+  200,
+  31
+ ],
+ "UnitedHealth": [
+  "united-health",
+  200,
+  31
+ ],
+ "Samsung": [
+  "samsung",
+  200,
+  20
+ ],
+ "HSBC": [
+  "hsbc",
+  200,
+  31
+ ],
+ "Oracle": [
+  "oracle",
+  200,
+  31
+ ],
+ "Mastercard": [
+  "mastercard",
+  200,
+  21
+ ],
+ "Netflix": [
+  "netflix",
+  200,
+  25
+ ],
+ "Palantir": [
+  "palantir",
+  200,
+  7
+ ],
+ "NTT Docomo": [
+  "ntt-docomo",
+  200,
+  23
+ ],
+ "Vodafone": [
+  "vodafone",
+  200,
+  31
+ ],
+ "yf:AAPL": 205,
+ "yf:AMZN": 205,
+ "yf:MSFT": 205,
+ "yf:NVDA": 205,
+ "yf:TSLA": 199,
+ "yf:VNQ": 205,
+ "yf:SLV": 205,
+ "yf:SPY": 205,
+ "yf:BRK-B": 205,
+ "yf:KO": 205
+}
