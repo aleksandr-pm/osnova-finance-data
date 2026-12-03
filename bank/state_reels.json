@@ -619,6 +619,14 @@
    "at": "2026-12-03T07:10:11.200828+00:00",
    "post": "17910416259600041",
    "music": "nastelbom-breaking-news-news-629327.mp3"
+  },
+  {
+   "id": "mkt_day_2026-12-02",
+   "block": "markets",
+   "fmt": "markets",
+   "at": "2026-12-03T11:12:40.103064+00:00",
+   "post": "17948638626382339",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3"
   }
  ]
 }
