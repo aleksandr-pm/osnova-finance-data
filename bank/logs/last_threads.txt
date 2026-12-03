@@ -1,20 +1,15 @@
-threads: mkt_country_cap_il (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/2d9647a4bd89/bank/cards_markets/mkt_country_cap_il.jpg
+threads: duel_ny_gdp_pcap_pp_cd_ru_cn_br (economy, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/897d51bee0f0/bank/covers/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/897d51bee0f0/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg
 ---
-Самые дорогие компании Израиля, ноябрь 2026:
-1. 🇮🇱 Teva Pharmaceutical Industries · $46,6 млрд
-2. 🇮🇱 Bank Leumi · $32,3 млрд
-3. 🇮🇱 Elbit Systems · $32,1 млрд
-4. 🇮🇱 Bank Hapoalim · $28,3 млрд
-5. 🇮🇱 Check Point Software · $17,2 млрд
-6. 🇮🇱 Mizrahi-Tefahot · $16,1 млрд
-7. 🇮🇱 Tower Semiconductor · $14,7 млрд
-8. 🇮🇱 The Phoenix Holdings · $13 млрд
-9. 🇮🇱 Harel Group · $11,5 млрд
-№1: Teva Pharmaceutical Industries, $46,6 млрд.
+ВВП на человека по паритету: Россия, Китай, Бразилия, 2000-2025:
+1. 🇷🇺 Россия · $49 568, в 7,3 раза
+2. 🇨🇳 Китай · $29 333, в 9,9 раза
+3. 🇧🇷 Бразилия · $23 433, в 2,6 раза
+Россия обогнала Бразилию в 2005 году.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
 Threads: текстом
-Ответ со ссылкой: 17998778424106895
-Опубликовано: 17988567357066181. Осталось новых рейтингов: 170
-exit=0 2026-12-03T07:50:26Z
+Ответ со ссылкой: 17933149212430414
+Опубликовано: 18110839343202305. Осталось новых рейтингов: 169
+exit=0 2026-12-03T18:32:17Z
