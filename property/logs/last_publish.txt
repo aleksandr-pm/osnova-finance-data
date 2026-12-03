@@ -1,14 +1,7 @@
-Слот reel: в очереди 81 из 201; LIVE=да
-Следующий: mc_pop (media/mc_pop.mp4)
+Слот post: в очереди 74 из 201; LIVE=да
+Следующий: mcs_pop (media/mcs_pop.jpg)
 ---
-The UAE had 4.7 million people in 2005. In 2025 it is 11.5 million.
-
-2005: 4.66M
-2015: 8.51M
-2020: 9.40M
-2025: 11.51M
-
-Plus 2.1 million in the last five years alone. That is the demand behind Dubai commercial property.
+11.5 million people live in the UAE in 2025. In 2005 it was 4.7 million.
 
 Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
@@ -16,6 +9,6 @@ Source: World Bank, World Development Indicators. Market statistics, not an offe
 
 #uae #dubai #dubaieconomy #dubairealestate #dubaiinvestment
 ---
-Контейнер 17927547483242274, загрузка 4.2 МБ
-Опубликовано: mc_pop → 18117098390606902
-exit=0 2026-12-02T18:30:32.848289+00:00
+Контейнер 17927664525242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/3ce2f704c746b0654ef4465a1a2e0805498f77ad/property/media/mcs_pop.jpg
+Опубликовано: mcs_pop → 17942667138394884
+exit=0 2026-12-03T07:30:25.717927+00:00
