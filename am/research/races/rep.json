@@ -1,0 +1,227 @@
+{
+ "forbes1996": [
+  200,
+  44,
+  0
+ ],
+ "forbes1997": [
+  200,
+  2954,
+  2
+ ],
+ "forbes1998": [
+  200,
+  900,
+  1
+ ],
+ "forbes1999": [
+  200,
+  9277,
+  8
+ ],
+ "forbes2000": [
+  200,
+  10299,
+  8
+ ],
+ "forbes2001": [
+  200,
+  534721,
+  335
+ ],
+ "forbes2002": [
+  200,
+  574777,
+  333
+ ],
+ "forbes2003": [
+  200,
+  590112,
+  332
+ ],
+ "forbes2004": [
+  200,
+  771178,
+  432
+ ],
+ "forbes2005": [
+  200,
+  987041,
+  530
+ ],
+ "forbes2006": [
+  200,
+  1166141,
+  628
+ ],
+ "forbes2007": [
+  200,
+  1419637,
+  761
+ ],
+ "forbes2008": [
+  200,
+  1741331,
+  908
+ ],
+ "forbes2009": [
+  200,
+  1506580,
+  738
+ ],
+ "forbes2010": [
+  200,
+  2034700,
+  1011
+ ],
+ "forbes2011": [
+  200,
+  2441614,
+  1209
+ ],
+ "forbes2012": [
+  200,
+  2692919,
+  1226
+ ],
+ "forbes2013": [
+  200,
+  3285863,
+  1426
+ ],
+ "forbes2014": [
+  200,
+  3841338,
+  1645
+ ],
+ "forbes2015": [
+  200,
+  4284527,
+  1826
+ ],
+ "forbes2016": [
+  200,
+  4321585,
+  1811
+ ],
+ "forbes2017": [
+  200,
+  4505373,
+  2043
+ ],
+ "forbes2018": [
+  200,
+  4746838,
+  2208
+ ],
+ "forbes2019": [
+  200,
+  4576867,
+  2153
+ ],
+ "forbes2020": [
+  200,
+  4293514,
+  2094
+ ],
+ "forbes2021": [
+  200,
+  5447670,
+  2754
+ ],
+ "forbes2022": [
+  200,
+  5119103,
+  2668
+ ],
+ "forbes2023": [
+  200,
+  5081359,
+  2640
+ ],
+ "forbes2024": [
+  200,
+  5396400,
+  2781
+ ],
+ "forbes2025": [
+  503,
+  109
+ ],
+ "forbes2026": [
+  503,
+  109
+ ],
+ "wiki:The World's Billionaires": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:List of public corporations by market capitalization": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:Список богатейших бизнесменов России (Forbes)": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:Список богатейших предпринимателей России": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:List of Russian billionaires": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:List of Kazakhstani billionaires": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:List of Ukrainian billionaires": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:List of countries by number of billionaires": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:Gold reserve": "Expecting value: line 1 column 1 (char 0)",
+ "wiki:Список миллиардеров России": "Expecting value: line 1 column 1 (char 0)",
+ "wb_gdp": 262,
+ "tic:https://ticdata.treasury.gov/rmfhhis01.txt": [
+  200,
+  99490
+ ],
+ "tic:https://ticdata.treasury.gov/rmfh.txt": [
+  200,
+  7486
+ ],
+ "tic:https://ticdata.treasury.gov/rmfhhis02.txt": [
+  404,
+  10
+ ],
+ "tic:https://home.treasury.gov/systmfhhis02.txt": [
+  404,
+  57457
+ ],
+ "gold": {
+  "US": 75,
+  "DE": 75,
+  "IT": 75,
+  "FR": 75,
+  "RU": 31,
+  "CN": 48,
+  "CH": 75,
+  "JP": 75,
+  "IN": 75,
+  "NL": 75,
+  "TR": 75,
+  "PL": 44,
+  "GB": 75,
+  "PT": 75,
+  "SA": 68,
+  "KZ": 32,
+  "UZ": 13,
+  "TW": 75,
+  "ES": 75,
+  "AT": 75
+ },
+ "oil_owid.csv": [
+  200,
+  423275
+ ],
+ "gold_owid.csv": [
+  404,
+  34
+ ],
+ "btc": 5982,
+ "yf:^SP500TR": 205,
+ "yf:^GSPC": 205,
+ "yf:QQQ": 205,
+ "yf:^NDX": 205,
+ "yf:GC=F": 175,
+ "yf:GLD": 205,
+ "yf:CL=F": 175,
+ "yf:BZ=F": 175,
+ "yf:^IRX": 205,
+ "yf:BTC-USD": 148,
+ "yf:IMOEX.ME": 0,
+ "yf:EEM": 205,
+ "yf:TLT": 205,
+ "yf:AGG": 205
+}
