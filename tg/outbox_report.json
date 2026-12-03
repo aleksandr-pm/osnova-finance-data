@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-duel_ny_gdp_mktp_cd_ru_br_ca",
-  "t": 1796049467,
-  "caption": "📈 <b>Россия обогнала Канаду в 2008 году</b>\n\n<b>Ввп: Россия, Бразилия, Канада, 2025 год и рост с 2000</b>\n1. 🇷🇺 Россия: $2,6 трлн, рост в 9,9 раза\n2. 🇨🇦 Канада: $2,3 трлн, рост в 3,1 раза\n3. 🇧🇷 Бразилия: $2,3 трлн, рост в 3,5 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_ru_br_ca.jpg"
- },
- {
   "id": "report-drc",
   "t": 1796056190,
   "caption": "📊 <b>Dubai Refreshment: Pepsi в ОАЭ разливает местная компания</b>\n\nDubai Refreshment разливает и развозит по ОАЭ Pepsi, 7UP, Mirinda и Mountain Dew\n\nВыручка: 877 млн AED, +7% за год, +17% за три года\nЧистая прибыль: 158 млн AED, +16%\n\nИз каждого дирхама выручки в прибыли остаются 18 филсов\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: 752 млн AED · 101 млн AED\n2023: 803 млн AED · 362 млн AED\n2024: 818 млн AED · 136 млн AED\n2025: 877 млн AED · 158 млн AED\n\n#разбор",
@@ -116,5 +110,11 @@
   "t": 1796319030,
   "caption": "📊 <b>Deckers: UGG и HOKA принесли $1 млрд прибыли</b>\n\nDeckers владеет брендами UGG и HOKA: угги и кроссовки для бега\n\nВыручка: $5,47 млрд, +10% за год, +51% за три года\nЧистая прибыль: $1,02 млрд, +6%, почти вдвое за три года\n\nИз каждого доллара выручки в прибыли остаются 19 центов. Финансовый год заканчивается в марте\n\n<b>Выручка · чистая прибыль по годам</b>\n2023: $3,63 млрд · $517 млн\n2024: $4,29 млрд · $760 млн\n2025: $4,99 млрд · $966 млн\n2026: $5,47 млрд · $1,02 млрд\n\n#разбор",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/deckers.jpg"
+ },
+ {
+  "id": "reel-cmp_cis_bx_klt_dinv_cd_wd",
+  "t": 1796326124,
+  "caption": "📈 <b>Страны бывшего СССР: прямые иностранные инвестиции: №1 Россия, $11,1 млрд</b>\n\n<b>Топ-10</b>\n1. 🇷🇺 Россия: $11,1 млрд\n2. 🇺🇿 Узбекистан: $4,5 млрд\n3. 🇱🇹 Литва: $3,1 млрд\n4. 🇬🇪 Грузия: $1,7 млрд\n5. 🇧🇾 Беларусь: $1,6 млрд\n6. 🇺🇦 Украина: $1,6 млрд\n7. 🇦🇲 Армения: $708 млн\n8. 🇹🇲 Туркменистан: $701 млн\n9. 🇰🇬 Киргизия: $642 млн\n10. 🇲🇩 Молдова: $460 млн\n\nИсточник: World Bank, World Development Indicators, 2025 год.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/cis_bx_klt_dinv_cd_wd.jpg"
  }
 ]
