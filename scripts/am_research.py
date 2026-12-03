@@ -1013,6 +1013,43 @@ def races():
     json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1, ensure_ascii=False); print(json.dumps(rep, ensure_ascii=False)[:3000])
 
 
+def races2():
+    """Догрузка: Forbes 2025-2026, Wikipedia (корректный UA), TIC история"""
+    import time
+    out = os.path.join(OUTD, "races"); rep = {}
+    UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Accept": "application/json,text/plain,*/*", "Referer": "https://www.forbes.com/billionaires/"}
+    for y in (2025, 2026):
+        for attempt in range(4):
+            try:
+                r = requests.get(f"https://www.forbes.com/forbesapi/person/billionaires/{y}/position/true.json", params={"limit": 4000, "fields": "rank,personName,finalWorth,countryOfCitizenship,source,uri"}, headers=UA, timeout=90)
+                rep[f"forbes{y}_{attempt}"] = [r.status_code, len(r.content)]
+                if r.status_code == 200:
+                    L = r.json().get("personList", {}).get("personsLists", [])
+                    keep = [{k: p.get(k) for k in ("rank", "position", "personName", "finalWorth", "countryOfCitizenship", "source", "industries", "gender", "uri")} for p in L]
+                    json.dump(keep, open(os.path.join(out, "forbes", f"{y}.json"), "w"), ensure_ascii=False); rep[f"forbes{y}"] = len(keep); break
+            except Exception as e:  # noqa: BLE001
+                rep[f"forbes{y}_{attempt}"] = str(e)[:100]
+            time.sleep(20)
+    W = {"User-Agent": "osnova-research/1.0 (https://github.com/aleksandr-pm/osnova-finance-data; research bot)"}
+    for lang, t in [("en", "The World's Billionaires"), ("en", "List of public corporations by market capitalization"), ("en", "List of countries by number of billionaires")]:
+        try:
+            r = requests.get(f"https://{lang}.wikipedia.org/w/index.php", params={"title": t, "action": "raw"}, headers=W, timeout=60)
+            rep["wiki:" + t] = [r.status_code, len(r.text)]
+            if r.status_code == 200: open(os.path.join(out, "wiki_" + t.replace(" ", "_").replace("'", "")[:60] + ".txt"), "w", encoding="utf-8").write(r.text)
+        except Exception as e:  # noqa: BLE001
+            rep["wiki:" + t] = str(e)[:100]
+    for u in ["https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/mfhhis01.csv", "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/mfhhis01.html",
+              "https://ticdata.treasury.gov/Publish/mfhhis01.txt", "https://www.treasury.gov/resource-center/data-chart-center/tic/Documents/mfhhis01.txt",
+              "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html", "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt"]:
+        try:
+            r = requests.get(u, headers=UA, timeout=60); nm = "tic2_" + u.split("/")[-2] + "_" + u.split("/")[-1]
+            rep[nm] = [r.status_code, len(r.content)]
+            if r.status_code == 200: open(os.path.join(out, nm), "wb").write(r.content)
+        except Exception as e:  # noqa: BLE001
+            rep[u] = str(e)[:100]
+    json.dump(rep, open(os.path.join(out, "rep2.json"), "w"), indent=1); print(rep)
+
+
 if __name__ == "__main__":
     task = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(OUTD, "request.txt")).read().split()[0]
-    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races}[task]()
+    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2}[task]()
