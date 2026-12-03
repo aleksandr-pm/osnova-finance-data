@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-11-26-MU",
-  "caption": "📊 Акции <b>Micron</b> упали на 4,53% за день\nЗа полгода: −32,89%, цена $601,25\n\n#графикдня",
-  "t": 1795714681,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-11-26-MU.png"
- },
- {
   "id": "evening-2026-11-26",
   "caption": "📈 <b>Итоги дня 26 ноября</b>\n\nS&P 500 −0,25%, Nasdaq −0,62%, Dow Jones +0,33%\nНефть Brent −3,04%, Золото +1,63%\n\n#итогидня",
   "t": 1795731344,
@@ -165,5 +159,11 @@
   "id": "calendar-2026-12-03",
   "caption": "🗓 <b>Экономический календарь на 3 декабря</b>\n\n13:00 🇪🇺 Выступление главы ЕЦБ (Lagarde)\n19:00 🇺🇸 Деловая активность в услугах (ISM) (прогноз 54,6 · ранее 54,5)\n\nСпокойный день: важной статистики нет.\n\nВремя по Дубаю · #календарь",
   "t": 1796278986
+ },
+ {
+  "id": "chart-2026-12-03-BTC-USD",
+  "caption": "📊 <b>Биткоин</b> −9,92% за день\nЗа полгода: −17,20%, цена $53 005\n\n#графикдня",
+  "t": 1796307639,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-03-BTC-USD.png"
  }
 ]

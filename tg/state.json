@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "PANW",
   "PDD",
   "AMD",
   "MU",
@@ -19,7 +18,8 @@
   "CRWD",
   "HOOD",
   "AMD",
-  "SI=F"
+  "SI=F",
+  "BTC-USD"
  ],
  "alerts": {}
 }
