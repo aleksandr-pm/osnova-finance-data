@@ -6687,6 +6687,41 @@
    "cap": 126.6308266188119,
    "name": "Tillys Inc",
    "ind": "Retail"
+  },
+  "CSIQ": {
+   "cap": 372.7531782169811,
+   "name": "Canadian Solar Inc.",
+   "ind": "Semiconductors"
+  },
+  "DG": {
+   "cap": 29412.628943582233,
+   "name": "Dollar General Corp",
+   "ind": "Retail"
+  },
+  "DSC": {
+   "cap": 96.89027,
+   "name": "DSC Holdings Ltd",
+   "ind": "Technology"
+  },
+  "GCO": {
+   "cap": 307.8333396629604,
+   "name": "Genesco Inc",
+   "ind": "Retail"
+  },
+  "HRL": {
+   "cap": 12146.243237628829,
+   "name": "Hormel Foods Corp",
+   "ind": "Food Products"
+  },
+  "KR": {
+   "cap": 39534.00505727643,
+   "name": "Kroger Co",
+   "ind": "Retail"
+  },
+  "LE": {
+   "cap": 263.8293016041667,
+   "name": "Lands' End, Inc.",
+   "ind": "Retail"
   }
  },
  "earn_done": [
