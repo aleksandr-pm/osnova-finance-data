@@ -1,22 +1,5 @@
 [
  {
-  "id": "calendar-2026-11-30",
-  "caption": "🗓 <b>Экономический календарь на 30 ноября</b>\n\nГлавное:\n17:30 🇨🇦 ВВП, м/м\n\nВремя по Дубаю · #календарь",
-  "t": 1796015930,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-11-30.png"
- },
- {
-  "id": "chart-2026-11-30-DELL",
-  "caption": "📊 Акции <b>Dell</b> выросли на 6,70% за день\nЗа полгода: −0,03%, цена $316,96\n\n#графикдня",
-  "t": 1796045213,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-11-30-DELL.png"
- },
- {
-  "id": "alert-2026-11-30-PANW-u",
-  "caption": "⚡️🚀 <b>Palo Alto Networks</b> (PANW) +9,56% за день, $401,84\n\n#алерт",
-  "t": 1796053241
- },
- {
   "id": "alert-2026-11-30-CRWD-u",
   "caption": "⚡️🚀 <b>CrowdStrike</b> (CRWD) +7,15% за день, $232,74\n\n#алерт",
   "t": 1796056918
@@ -161,5 +144,20 @@
   "id": "alert-2026-12-03-MSTR-d",
   "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −14,30% за день, $71,96\n\n#алерт",
   "t": 1796311397
+ },
+ {
+  "id": "alert-2026-12-03-CSCO-u",
+  "caption": "⚡️🔺 <b>Cisco</b> (CSCO) +9,62% за день, $111,2\n\n#алерт",
+  "t": 1796319177
+ },
+ {
+  "id": "alert-2026-12-03-IBM-u",
+  "caption": "⚡️🔺 <b>IBM</b> (IBM) +7,37% за день, $271,29\n\n#алерт",
+  "t": 1796319177
+ },
+ {
+  "id": "alert-2026-12-03-DELL-u",
+  "caption": "⚡️🔺 <b>Dell</b> (DELL) +8,25% за день, $386,61\n\n#алерт",
+  "t": 1796319177
  }
 ]
