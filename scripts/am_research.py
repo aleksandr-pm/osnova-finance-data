@@ -1050,6 +1050,41 @@ def races2():
     json.dump(rep, open(os.path.join(out, "rep2.json"), "w"), indent=1); print(rep)
 
 
+def races3():
+    """Годовая капитализация компаний с companiesmarketcap + цены активов для ролика про 1000 $"""
+    import time, re
+    out = os.path.join(OUTD, "races"); rep = {}; mc = {}
+    H = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
+    slugs = {"Apple": ["apple"], "Microsoft": ["microsoft"], "Nvidia": ["nvidia"], "Alphabet": ["alphabet-google"], "Amazon": ["amazon"], "Meta": ["meta-platforms", "facebook"],
+             "Saudi Aramco": ["saudi-aramco"], "Tesla": ["tesla"], "Berkshire Hathaway": ["berkshire-hathaway"], "TSMC": ["tsmc"], "Broadcom": ["broadcom"],
+             "Eli Lilly": ["eli-lilly"], "ExxonMobil": ["exxon-mobil"], "General Electric": ["general-electric"], "Walmart": ["walmart"], "Cisco": ["cisco"],
+             "Intel": ["intel"], "Pfizer": ["pfizer"], "Citigroup": ["citigroup"], "Johnson & Johnson": ["johnson-and-johnson"], "PetroChina": ["petrochina"],
+             "ICBC": ["icbc"], "China Mobile": ["china-mobile"], "Gazprom": ["gazprom"], "BP": ["bp"], "Shell": ["shell"], "Toyota": ["toyota"], "Tencent": ["tencent"],
+             "Alibaba": ["alibaba"], "Visa": ["visa"], "JPMorgan": ["jp-morgan-chase"], "Nestle": ["nestle"], "Chevron": ["chevron"], "IBM": ["ibm"], "AT&T": ["att"],
+             "Bank of America": ["bank-of-america"], "Procter & Gamble": ["procter-and-gamble"], "Novartis": ["novartis"], "Roche": ["roche"], "Petrobras": ["petrobras"],
+             "China Construction Bank": ["china-construction-bank"], "Wells Fargo": ["wells-fargo"], "UnitedHealth": ["united-health"], "Samsung": ["samsung"],
+             "HSBC": ["hsbc"], "Oracle": ["oracle"], "Mastercard": ["mastercard"], "Netflix": ["netflix"], "Palantir": ["palantir"], "NTT Docomo": ["ntt-docomo"], "Vodafone": ["vodafone"]}
+    for nm, cands in slugs.items():
+        for sl in cands:
+            try:
+                r = requests.get(f"https://companiesmarketcap.com/{sl}/marketcap/", headers=H, timeout=40)
+                rows = re.findall(r"<td[^>]*>\s*(\d{4})\s*</td>\s*<td[^>]*>\s*\$\s*([\d.,]+)\s*([TBM])", r.text)
+                rep[nm] = [sl, r.status_code, len(rows)]
+                if rows:
+                    mul = {"T": 1000, "B": 1, "M": 0.001}; mc[nm] = {y: float(v.replace(",", "")) * mul[u] for y, v, u in rows}; break
+            except Exception as e:  # noqa: BLE001
+                rep[nm] = str(e)[:80]
+            time.sleep(0.6)
+    json.dump(mc, open(os.path.join(out, "mcap_cmc.json"), "w"), indent=1)
+    for t in ["AAPL", "AMZN", "MSFT", "NVDA", "TSLA", "VNQ", "SLV", "SPY", "BRK-B", "KO"]:
+        try:
+            h = yf.Ticker(t).history(start="2009-12-01", interval="1mo", auto_adjust=True)
+            h[["Close"]].to_csv(os.path.join(out, "yf_" + t + ".csv")); rep["yf:" + t] = len(h)
+        except Exception as e:  # noqa: BLE001
+            rep["yf:" + t] = str(e)[:80]
+    json.dump(rep, open(os.path.join(out, "rep3.json"), "w"), indent=1); print(rep)
+
+
 if __name__ == "__main__":
     task = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(OUTD, "request.txt")).read().split()[0]
-    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2}[task]()
+    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3}[task]()
