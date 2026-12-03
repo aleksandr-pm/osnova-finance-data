@@ -387,6 +387,14 @@
    "type": "post",
    "dubai_time": "19:36",
    "timeset": "manual"
+  },
+  {
+   "id": "mc_infl",
+   "at": "2026-12-03T18:35:00.877409+00:00",
+   "post": "18140451580658775",
+   "type": "reel",
+   "dubai_time": "22:35",
+   "timeset": "manual"
   }
  ]
 }

@@ -1,19 +1,20 @@
-Слот post: в очереди 73 из 201; LIVE=да
-Следующий: s_64 (media/s_64.jpg)
+Слот reel: в очереди 79 из 201; LIVE=да
+Следующий: mc_infl (media/mc_infl.mp4)
 ---
-64% of Dubai offices sold in 2026 were not built yet.
+Consumer price inflation in 2025, lowest first. The dirham is pegged to the US dollar and UAE inflation has stayed under 2% for three years. The world average is 3.0%.
 
-Off-plan share of office sales:
-2024: 6%
-2025: 31%
-2026: 64%
+1. UAE: 1.3%
+2. EU: 2.5%
+3. UK: 3.9%
+4. Russia: 8.7%
+5. Türkiye: 34.9%
 
-Full data by district and building: osnova.property, link in bio. Or comment CHECK and we will send you the table.
+Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
-Source: DLD registered sales, office units, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
+Source: World Bank, World Development Indicators. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#uae #dubai #dubaieconomy #dubairealestate #dubaiinvestment
 ---
-Контейнер 17927765700242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f328a6753e11ab35de99c9b780b214782e7e53e4/property/media/s_64.jpg
-Опубликовано: s_64 → 18021552050743161
-exit=0 2026-12-03T15:36:41.378311+00:00
+Контейнер 17927796255242274, загрузка 4.3 МБ
+Опубликовано: mc_infl → 18140451580658775
+exit=0 2026-12-03T18:35:00.878526+00:00
