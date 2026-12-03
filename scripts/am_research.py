@@ -922,7 +922,97 @@ def cmclogos():
         time.sleep(0.3)
     json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1); print(rep)
 
+def races():
+    """Данные для 10 гонок: Forbes API, Wikipedia, World Bank, TIC, DBnomics IMF, OWID, CoinMetrics, yfinance, флаги"""
+    import time
+    out = os.path.join(OUTD, "races"); os.makedirs(out, exist_ok=True); rep = {}
+    UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+    def save(name, data, binary=False):
+        open(os.path.join(out, name), "wb" if binary else "w", **({} if binary else {"encoding": "utf-8"})).write(data)
+    # 1. Forbes API по годам
+    fb = os.path.join(out, "forbes"); os.makedirs(fb, exist_ok=True)
+    for y in range(1996, 2027):
+        try:
+            r = requests.get(f"https://www.forbes.com/forbesapi/person/billionaires/{y}/position/true.json", params={"limit": 4000}, headers=UA, timeout=90)
+            rep[f"forbes{y}"] = [r.status_code, len(r.content)]
+            if r.status_code == 200:
+                js = r.json(); L = js.get("personList", {}).get("personsLists", [])
+                keep = [{k: p.get(k) for k in ("rank", "position", "personName", "finalWorth", "countryOfCitizenship", "source", "industries", "gender", "uri")} for p in L]
+                rep[f"forbes{y}"].append(len(keep)); json.dump(keep, open(os.path.join(fb, f"{y}.json"), "w"), ensure_ascii=False)
+        except Exception as e:  # noqa: BLE001
+            rep[f"forbes{y}"] = str(e)[:100]
+        time.sleep(1)
+    # 2. Wikipedia wikitext
+    pages = [("en", "The World's Billionaires"), ("en", "List of public corporations by market capitalization"),
+             ("ru", "Список богатейших бизнесменов России (Forbes)"), ("ru", "Список богатейших предпринимателей России"),
+             ("en", "List of Russian billionaires"), ("en", "List of Kazakhstani billionaires"), ("en", "List of Ukrainian billionaires"),
+             ("en", "List of countries by number of billionaires"), ("en", "Gold reserve"), ("ru", "Список миллиардеров России")]
+    for lang, t in pages:
+        try:
+            r = requests.get(f"https://{lang}.wikipedia.org/w/api.php", params={"action": "parse", "page": t, "prop": "wikitext", "format": "json", "redirects": 1}, headers=UA, timeout=60).json()
+            w = r.get("parse", {}).get("wikitext", {}).get("*", "")
+            save("wiki_" + lang + "_" + t.replace(" ", "_").replace("'", "")[:60] + ".txt", w); rep["wiki:" + t] = len(w)
+        except Exception as e:  # noqa: BLE001
+            rep["wiki:" + t] = str(e)[:100]
+    # 3. World Bank ВВП
+    try:
+        r = requests.get("https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD", params={"format": "json", "per_page": 20000, "date": "1960:2025"}, timeout=120).json()
+        res = {}
+        for x in r[1]:
+            if x["value"]: res.setdefault(x["countryiso3code"] or x["country"]["id"], {"name": x["country"]["value"]})[x["date"]] = x["value"]
+        json.dump(res, open(os.path.join(out, "wb_gdp.json"), "w")); rep["wb_gdp"] = len(res)
+    except Exception as e:  # noqa: BLE001
+        rep["wb_gdp"] = str(e)[:100]
+    # 4. TIC держатели госдолга США
+    for f in ["mfhhis01.txt", "mfh.txt", "mfhhis02.txt"]:
+        for base in ["https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/", "https://home.treasury.gov/system/files/206/"]:
+            try:
+                r = requests.get(base + f, headers=UA, timeout=60)
+                rep["tic:" + base[:30] + f] = [r.status_code, len(r.content)]
+                if r.status_code == 200 and len(r.content) > 1000: save("tic_" + f, r.content, True); break
+            except Exception as e:  # noqa: BLE001
+                rep["tic:" + f] = str(e)[:100]
+    # 5. Золото: IMF IFS через DBnomics
+    gold = {}
+    for c in ["US", "DE", "IT", "FR", "RU", "CN", "CH", "JP", "IN", "NL", "TR", "PL", "GB", "PT", "SA", "KZ", "UZ", "TW", "ES", "AT"]:
+        try:
+            r = requests.get(f"https://api.db.nomics.world/v22/series/IMF/IFS/A.{c}.RAFAGOLDV_OZT", params={"observations": 1}, timeout=60).json()
+            d = r["series"]["docs"][0]; gold[c] = dict(zip(d["period"], d["value"]))
+        except Exception as e:  # noqa: BLE001
+            gold[c] = str(e)[:80]
+    json.dump(gold, open(os.path.join(out, "gold_ifs.json"), "w")); rep["gold"] = {k: (len(v) if isinstance(v, dict) else v) for k, v in gold.items()}
+    # 6. Нефть: OWID (Energy Institute)
+    for nm, u in [("oil_owid.csv", "https://ourworldindata.org/grapher/oil-production-by-country.csv?v=1&csvType=full&useColumnShortNames=true"),
+                  ("gold_owid.csv", "https://ourworldindata.org/grapher/gold-reserves.csv?v=1&csvType=full&useColumnShortNames=true")]:
+        try:
+            r = requests.get(u, headers=UA, timeout=60); rep[nm] = [r.status_code, len(r.content)]
+            if r.status_code == 200: save(nm, r.content, True)
+        except Exception as e:  # noqa: BLE001
+            rep[nm] = str(e)[:100]
+    # 7. Bitcoin с 2010: CoinMetrics
+    try:
+        r = requests.get("https://community-api.coinmetrics.io/v4/timeseries/asset-metrics", params={"assets": "btc", "metrics": "PriceUSD", "frequency": "1d", "start_time": "2010-07-01", "page_size": 10000}, timeout=90).json()
+        json.dump([[x["time"][:10], x.get("PriceUSD")] for x in r.get("data", [])], open(os.path.join(out, "btc_cm.json"), "w")); rep["btc"] = len(r.get("data", []))
+    except Exception as e:  # noqa: BLE001
+        rep["btc"] = str(e)[:100]
+    # 8. yfinance месячные (с дивидендами)
+    for t in ["^SP500TR", "^GSPC", "QQQ", "^NDX", "GC=F", "GLD", "CL=F", "BZ=F", "^IRX", "BTC-USD", "IMOEX.ME", "EEM", "TLT", "AGG"]:
+        try:
+            h = yf.Ticker(t).history(start="2009-12-01", interval="1mo", auto_adjust=True)
+            save("yf_" + t.replace("^", "").replace("=", "_") + ".csv", h[["Close"]].to_csv()); rep["yf:" + t] = len(h)
+        except Exception as e:  # noqa: BLE001
+            rep["yf:" + t] = str(e)[:80]
+    # 9. Флаги
+    fl = os.path.join(out, "flags"); os.makedirs(fl, exist_ok=True)
+    for c in "us cn jp de gb fr in it br ca ru kr au es mx id tr sa ch nl se pl ae kz ua az ge am uz by tw be ie lu ky no ve ir iq kw ng dz ly ao qa om eg ar ph hk il my sg th za pt at dk fi gr cz il".split():
+        try:
+            r = requests.get(f"https://flagcdn.com/w320/{c}.png", timeout=30)
+            if r.status_code == 200: open(os.path.join(fl, c + ".png"), "wb").write(r.content)
+        except Exception:  # noqa: BLE001
+            pass
+    json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1, ensure_ascii=False); print(json.dumps(rep, ensure_ascii=False)[:3000])
+
 
 if __name__ == "__main__":
     task = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(OUTD, "request.txt")).read().split()[0]
-    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos}[task]()
+    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races}[task]()
