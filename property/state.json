@@ -379,6 +379,14 @@
    "type": "reel",
    "dubai_time": "14:47",
    "timeset": "manual"
+  },
+  {
+   "id": "s_64",
+   "at": "2026-12-03T15:36:41.377597+00:00",
+   "post": "18021552050743161",
+   "type": "post",
+   "dubai_time": "19:36",
+   "timeset": "manual"
   }
  ]
 }
