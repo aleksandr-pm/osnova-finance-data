@@ -21,5 +21,11 @@
   "SI=F",
   "BTC-USD"
  ],
- "alerts": {}
+ "alerts": {
+  "CRM:down": "2026-12-03",
+  "PANW:up": "2026-12-03",
+  "CRWD:up": "2026-12-03",
+  "COIN:down": "2026-12-03",
+  "MSTR:down": "2026-12-03"
+ }
 }

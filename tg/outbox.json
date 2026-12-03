@@ -1,34 +1,5 @@
 [
  {
-  "id": "evening-2026-11-26",
-  "caption": "📈 <b>Итоги дня 26 ноября</b>\n\nS&P 500 −0,25%, Nasdaq −0,62%, Dow Jones +0,33%\nНефть Brent −3,04%, Золото +1,63%\n\n#итогидня",
-  "t": 1795731344,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-11-26.png"
- },
- {
-  "id": "chart-2026-11-27-SIF",
-  "caption": "📊 <b>Серебро</b> +10,64% за день\nЗа полгода: −41,92%, цена $44,31\n\n#графикдня",
-  "t": 1795785736,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-11-27-SIF.png"
- },
- {
-  "id": "chart-2026-11-27-SHOP",
-  "caption": "📊 Акции <b>Shopify</b> выросли на 6,10% за день\nЗа полгода: +32,77%, цена $141,54\n\n#графикдня",
-  "t": 1795801124,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-11-27-SHOP.png"
- },
- {
-  "id": "alert-2026-11-27-MU-u",
-  "caption": "⚡️🚀 <b>Micron</b> (MU) +7,60% за день, $646,95\n\n#алерт",
-  "t": 1795804176
- },
- {
-  "id": "evening-2026-11-27",
-  "caption": "📈 <b>Итоги дня 27 ноября</b>\n\nS&P 500 +1,60%, Nasdaq +2,31%, Dow Jones +1,18%\nНефть Brent −3,98%, Золото +3,75%\n\n#итогидня",
-  "t": 1795817666,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-11-27.png"
- },
- {
   "id": "calendar-2026-11-30",
   "caption": "🗓 <b>Экономический календарь на 30 ноября</b>\n\nГлавное:\n17:30 🇨🇦 ВВП, м/м\n\nВремя по Дубаю · #календарь",
   "t": 1796015930,
@@ -165,5 +136,30 @@
   "caption": "📊 <b>Биткоин</b> −9,92% за день\nЗа полгода: −17,20%, цена $53 005\n\n#графикдня",
   "t": 1796307639,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-03-BTC-USD.png"
+ },
+ {
+  "id": "alert-2026-12-03-CRM-d",
+  "caption": "⚡️🔻 <b>Salesforce</b> (CRM) −10,54% за день, $172,09\n\n#алерт",
+  "t": 1796311397
+ },
+ {
+  "id": "alert-2026-12-03-PANW-u",
+  "caption": "⚡️🔺 <b>Palo Alto Networks</b> (PANW) +14,58% за день, $463,58\n\n#алерт",
+  "t": 1796311397
+ },
+ {
+  "id": "alert-2026-12-03-CRWD-u",
+  "caption": "⚡️🔺 <b>CrowdStrike</b> (CRWD) +12,10% за день, $268,2\n\n#алерт",
+  "t": 1796311397
+ },
+ {
+  "id": "alert-2026-12-03-COIN-d",
+  "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −9,01% за день, $98,36\n\n#алерт",
+  "t": 1796311397
+ },
+ {
+  "id": "alert-2026-12-03-MSTR-d",
+  "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −14,30% за день, $71,96\n\n#алерт",
+  "t": 1796311397
  }
 ]
