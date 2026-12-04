@@ -1,20 +1,14 @@
-threads: bil_country_de (billionaires, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/b16b3a745a17/bank/cards_markets/bil_country_de.jpg
+threads: duel_ny_gdp_mktp_cd_by_uz (cis, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/5b5c3aac19f7/bank/covers/duel_ny_gdp_mktp_cd_by_uz.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/5b5c3aac19f7/bank/cards/duel_ny_gdp_mktp_cd_by_uz.jpg
 ---
-Самые богатые люди Германии, ноябрь 2026:
-1. 🇩🇪 Дитер Шварц · $61,9 млрд
-2. 🇩🇪 Андреас фон Бехтольсхайм с семьёй · $35,4 млрд
-3. 🇩🇪 Райнхольд Вюрт с семьёй · $27,5 млрд
-4. 🇩🇪 Сюзанне Клаттен · $23,5 млрд
-5. 🇩🇪 Штефан Квандт · $22,7 млрд
-6. 🇩🇪 Беате Хайстер · $18,1 млрд
-7. 🇩🇪 Карл Альбрехт-младший с семьёй · $18,1 млрд
-8. 🇩🇪 Тео Альбрехт-младший с семьёй · $17,2 млрд
-9. 🇩🇪 Людвиг Меркле · $16,8 млрд
-№1: Дитер Шварц, $61,9 млрд.
+ВВП: Беларусь и Узбекистан, 2000-2025:
+1. 🇺🇿 Узбекистан · $147 млрд, в 10,7 раза
+2. 🇧🇾 Беларусь · $93,4 млрд, в 7,3 раза
+Узбекистан: ВВП вырос в 10,7 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 17964872013255329
-Опубликовано: 17961871929293882. Осталось новых рейтингов: 168
-exit=0 2026-12-04T06:33:13Z
+Threads: текстом
+Ответ со ссылкой: 18115848641126320
+Опубликовано: 18151435255605766. Осталось новых рейтингов: 167
+exit=0 2026-12-04T17:30:42Z
