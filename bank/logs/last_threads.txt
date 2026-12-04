@@ -1,15 +1,20 @@
-threads: duel_ny_gdp_pcap_pp_cd_ru_cn_br (economy, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/897d51bee0f0/bank/covers/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/897d51bee0f0/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg
+threads: bil_country_de (billionaires, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/b16b3a745a17/bank/cards_markets/bil_country_de.jpg
 ---
-ВВП на человека по паритету: Россия, Китай, Бразилия, 2000-2025:
-1. 🇷🇺 Россия · $49 568, в 7,3 раза
-2. 🇨🇳 Китай · $29 333, в 9,9 раза
-3. 🇧🇷 Бразилия · $23 433, в 2,6 раза
-Россия обогнала Бразилию в 2005 году.
+Самые богатые люди Германии, ноябрь 2026:
+1. 🇩🇪 Дитер Шварц · $61,9 млрд
+2. 🇩🇪 Андреас фон Бехтольсхайм с семьёй · $35,4 млрд
+3. 🇩🇪 Райнхольд Вюрт с семьёй · $27,5 млрд
+4. 🇩🇪 Сюзанне Клаттен · $23,5 млрд
+5. 🇩🇪 Штефан Квандт · $22,7 млрд
+6. 🇩🇪 Беате Хайстер · $18,1 млрд
+7. 🇩🇪 Карл Альбрехт-младший с семьёй · $18,1 млрд
+8. 🇩🇪 Тео Альбрехт-младший с семьёй · $17,2 млрд
+9. 🇩🇪 Людвиг Меркле · $16,8 млрд
+№1: Дитер Шварц, $61,9 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 17933149212430414
-Опубликовано: 18110839343202305. Осталось новых рейтингов: 169
-exit=0 2026-12-03T18:32:17Z
+Threads: с картинкой
+Ответ со ссылкой: 17964872013255329
+Опубликовано: 17961871929293882. Осталось новых рейтингов: 168
+exit=0 2026-12-04T06:33:13Z
