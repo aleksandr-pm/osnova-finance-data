@@ -1,20 +1,23 @@
-Слот post: в очереди 72 из 201; LIVE=да
-Следующий: c_five_numbers (['media/c_five_numbers/1.jpg', 'media/c_five_numbers/2.jpg', 'media/c_five_numbers/3.jpg', 'media/c_five_numbers/4.jpg', 'media/c_five_numbers/5.jpg', 'media/c_five_numbers/6.jpg', 'media/c_five_numbers/7.jpg'])
+Слот reel: в очереди 78 из 201; LIVE=да
+Следующий: lt_losers (media/lt_losers.mp4)
 ---
-The Dubai office market in 5 numbers, 2026.
+Not every Dubai office made money. 6 of 65 towers sell below the price paid 15 years ago.
 
-1. AED 23.8bn spent on offices, +80% on 2025
-2. 4,667 offices sold
-3. 64% sold off-plan, against 31% a year ago
-4. Median deal AED 2.4M
-5. Ready office: 1,774 AED per sq ft, +13%
+Schon Business Park, DIP: 1,059 to 640 AED per sq ft, -40%
+Palace Towers, Silicon Oasis: 879 to 684, -22%
+Executive Heights, Barsha Heights: 1,482 to 1,179, -20%
+Ontario Tower, Business Bay: -4%
+Business Tower, Business Bay: -4%
+B2B, Business Bay: -3%
 
-Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
+The building matters more than the city.
 
-Source: DLD registered sales, office units, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
+Full data by district and building: osnova.property, link in bio. Or comment TOWERS and we will send you the table.
+
+Source: DLD registered office sales, 2010-11 vs 2025-26. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Карусель 17927893410242274, слайдов 7
-Опубликовано: c_five_numbers → 18080917652453557
-exit=0 2026-12-04T06:08:03.899605+00:00
+Контейнер 17927923557242274, загрузка 6.2 МБ
+Опубликовано: lt_losers → 18140052022569807
+exit=0 2026-12-04T09:15:42.528251+00:00
