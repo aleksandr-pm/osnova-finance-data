@@ -419,6 +419,14 @@
    "type": "carousel",
    "dubai_time": "18:27",
    "timeset": "manual"
+  },
+  {
+   "id": "mc_fdi",
+   "at": "2026-12-04T17:31:54.472486+00:00",
+   "post": "18649967905002266",
+   "type": "reel",
+   "dubai_time": "21:31",
+   "timeset": "manual"
   }
  ]
 }

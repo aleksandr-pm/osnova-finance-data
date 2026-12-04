@@ -1,12 +1,14 @@
-Слот post: в очереди 71 из 201; LIVE=да
-Следующий: mcc_vs (['media/mcc_vs/1.jpg', 'media/mcc_vs/2.jpg', 'media/mcc_vs/3.jpg', 'media/mcc_vs/4.jpg', 'media/mcc_vs/5.jpg', 'media/mcc_vs/6.jpg'])
+Слот reel: в очереди 77 из 201; LIVE=да
+Следующий: mc_fdi (media/mc_fdi.mp4)
 ---
-UAE vs the world.
+Foreign direct investment into the UAE: $8.6 billion in 2015, $45.6 billion in 2024.
 
-Inflation 2025: UAE 1.3%, world 3.0%
-Growth 2024: UAE +4.0%, EU +1.1%
-Foreign investment: 8.3% of GDP, world 1.2%
-GDP per person: $79,300, ahead of Germany and the UK
+2019: $17.9bn
+2021: $20.7bn
+2023: $30.7bn
+2024: $45.6bn
+
+For scale, India received $27.1bn in 2024 and Saudi Arabia $21.3bn.
 
 Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
@@ -14,6 +16,6 @@ Source: World Bank, World Development Indicators. Market statistics, not an offe
 
 #uae #dubai #dubaieconomy #dubairealestate #dubaiinvestment
 ---
-Карусель 17927984496242274, слайдов 6
-Опубликовано: mcc_vs → 18135747521306827
-exit=0 2026-12-04T14:27:35.451725+00:00
+Контейнер 17928025128242274, загрузка 5.7 МБ
+Опубликовано: mc_fdi → 18649967905002266
+exit=0 2026-12-04T17:31:54.473540+00:00
