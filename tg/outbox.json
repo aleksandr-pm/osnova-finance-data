@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-11-30-MU-u",
-  "caption": "⚡️🚀 <b>Micron</b> (MU) +7,85% за день, $697,75\n\n#алерт",
-  "t": 1796061032
- },
- {
   "id": "alert-2026-11-30-GOOGL-u",
   "caption": "⚡️🚀 <b>Alphabet</b> (GOOGL) +7,31% за день, $295,05\n\n#алерт",
   "t": 1796072136
@@ -160,5 +155,11 @@
   "caption": "📈 <b>Итоги дня 3 декабря</b>\n\nS&P 500 +0,06%, Nasdaq +0,34%, Dow Jones −0,20%\nНефть Brent −5,43%, Золото +2,16%\n\n#итогидня",
   "t": 1796338729,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-03.png"
+ },
+ {
+  "id": "calendar-2026-12-04",
+  "caption": "🗓 <b>Экономический календарь на 4 декабря</b>\n\nГлавное:\n17:30 🇨🇦 Уровень безработицы\n17:30 🇺🇸 Средняя почасовая зарплата, м/м\n17:30 🇺🇸 Новые рабочие места вне сельского хозяйства (NFP)\n17:30 🇺🇸 Уровень безработицы\n\nВремя по Дубаю · #календарь",
+  "t": 1796361274,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-04.png"
  }
 ]
