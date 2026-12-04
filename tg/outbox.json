@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-11-30-GOOGL-u",
-  "caption": "⚡️🚀 <b>Alphabet</b> (GOOGL) +7,31% за день, $295,05\n\n#алерт",
-  "t": 1796072136
- },
- {
   "id": "evening-2026-11-30",
   "caption": "📈 <b>Итоги дня 30 ноября</b>\n\nS&P 500 +0,65%, Nasdaq +1,45%, Dow Jones +0,10%\nНефть Brent −7,76%, Золото +0,37%\n\n#итогидня",
   "t": 1796077479,
@@ -161,5 +156,11 @@
   "caption": "🗓 <b>Экономический календарь на 4 декабря</b>\n\nГлавное:\n17:30 🇨🇦 Уровень безработицы\n17:30 🇺🇸 Средняя почасовая зарплата, м/м\n17:30 🇺🇸 Новые рабочие места вне сельского хозяйства (NFP)\n17:30 🇺🇸 Уровень безработицы\n\nВремя по Дубаю · #календарь",
   "t": 1796361274,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-04.png"
+ },
+ {
+  "id": "chart-2026-12-04-PANW",
+  "caption": "📊 Акции <b>Palo Alto Networks</b> выросли на 14,17% за 3 декабря\nЗа полгода: +65,41%, цена $461,91\n\n#графикдня",
+  "t": 1796390941,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-04-PANW.png"
  }
 ]
