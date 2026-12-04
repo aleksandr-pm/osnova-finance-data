@@ -1,11 +1,5 @@
 [
  {
-  "id": "report-drc",
-  "t": 1796056190,
-  "caption": "📊 <b>Dubai Refreshment: Pepsi в ОАЭ разливает местная компания</b>\n\nDubai Refreshment разливает и развозит по ОАЭ Pepsi, 7UP, Mirinda и Mountain Dew\n\nВыручка: 877 млн AED, +7% за год, +17% за три года\nЧистая прибыль: 158 млн AED, +16%\n\nИз каждого дирхама выручки в прибыли остаются 18 филсов\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: 752 млн AED · 101 млн AED\n2023: 803 млн AED · 362 млн AED\n2024: 818 млн AED · 136 млн AED\n2025: 877 млн AED · 158 млн AED\n\n#разбор",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/drc.jpg"
- },
- {
   "id": "reel-rad_stk_us_top_10",
   "t": 1796059185,
   "caption": "📈 <b>NVIDIA: $1 000 за 10 лет превратились в $57 383</b>\n\n<b>$1 000 в акции крупнейших компаний США 10 лет назад: лидеры роста, 2026 год и рост с 2016</b>\n1. 🇺🇸 NVIDIA: $57 383, рост в 57 раз\n2. 🇺🇸 AMD: $37 437, рост в 37 раз\n3. 🇺🇸 Micron Technology: $30 271, рост в 30 раз\n4. 🇺🇸 Arista Networks: $28 890, рост в 29 раз\n5. 🇺🇸 Tesla: $28 078, рост в 28 раз\n6. 🇺🇸 Broadcom: $22 891, рост в 23 раза\n7. 🇺🇸 Dell: $22 649, рост в 23 раза\n8. 🇺🇸 Eli Lilly: $22 021, рост в 22 раза\n9. 🇺🇸 KLA: $20 853, рост в 21 раз\n10. 🇺🇸 Lam Research: $20 731, рост в 21 раз\n\nИсточник: Yahoo Finance, цены акций с учётом дивидендов, 2016-2026.\n#рейтинг"
@@ -116,5 +110,11 @@
   "t": 1796326124,
   "caption": "📈 <b>Страны бывшего СССР: прямые иностранные инвестиции: №1 Россия, $11,1 млрд</b>\n\n<b>Топ-10</b>\n1. 🇷🇺 Россия: $11,1 млрд\n2. 🇺🇿 Узбекистан: $4,5 млрд\n3. 🇱🇹 Литва: $3,1 млрд\n4. 🇬🇪 Грузия: $1,7 млрд\n5. 🇧🇾 Беларусь: $1,6 млрд\n6. 🇺🇦 Украина: $1,6 млрд\n7. 🇦🇲 Армения: $708 млн\n8. 🇹🇲 Туркменистан: $701 млн\n9. 🇰🇬 Киргизия: $642 млн\n10. 🇲🇩 Молдова: $460 млн\n\nИсточник: World Bank, World Development Indicators, 2025 год.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/cis_bx_klt_dinv_cd_wd.jpg"
+ },
+ {
+  "id": "reel-duel_ny_gdp_pcap_pp_cd_ru_de_fr",
+  "t": 1796363215,
+  "caption": "📈 <b>Россия: ВВП на человека по паритету вырос в 7,3 раза с 2000 года</b>\n\n<b>ВВП на человека по паритету: Россия, Германия, Франция, 2025 год и рост с 2000</b>\n1. 🇩🇪 Германия: $75 407, рост в 2,7 раза\n2. 🇫🇷 Франция: $63 975, рост в 2,5 раза\n3. 🇷🇺 Россия: $49 568, рост в 7,3 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg"
  }
 ]
