@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-02-SIF",
-  "caption": "📊 <b>Серебро</b> +4,50% за день\nЗа полгода: −40,61%, цена $44,72\n\n#графикдня",
-  "t": 1796236698,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-02-SIF.png"
- },
- {
   "id": "evening-2026-12-02",
   "caption": "📈 <b>Итоги дня 2 декабря</b>\n\nS&P 500 −0,04%, Nasdaq −0,45%, Dow Jones +0,63%\nНефть Brent −1,88%, Золото +1,61%\n\n#итогидня",
   "t": 1796252835,
@@ -156,5 +150,10 @@
   "caption": "📊 Акции <b>Arm</b> упали на 9,58% за день\nЗа полгода: −58,71%, цена $162,43\n\n#графикдня",
   "t": 1796406213,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-04-ARM.png"
+ },
+ {
+  "id": "alert-2026-12-04-HOOD-d",
+  "caption": "⚡️🔻 <b>Robinhood</b> (HOOD) −5,42% за день, $69,23\n\n#алерт",
+  "t": 1796417393
  }
 ]
