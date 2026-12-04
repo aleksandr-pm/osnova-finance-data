@@ -1,76 +1,5 @@
 [
  {
-  "id": "evening-2026-11-30",
-  "caption": "📈 <b>Итоги дня 30 ноября</b>\n\nS&P 500 +0,65%, Nasdaq +1,45%, Dow Jones +0,10%\nНефть Brent −7,76%, Золото +0,37%\n\n#итогидня",
-  "t": 1796077479,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-11-30.png"
- },
- {
-  "id": "calendar-2026-12-01",
-  "caption": "🗓 <b>Экономический календарь на 1 декабря</b>\n\nГлавных событий нет, на графике второстепенные\n\nВремя по Дубаю · #календарь",
-  "t": 1796105957,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-01.png"
- },
- {
-  "id": "chart-2026-12-01-CRWD",
-  "caption": "📊 Акции <b>CrowdStrike</b> выросли на 8,31% за день\nЗа полгода: +20,30%, цена $235,24\n\n#графикдня",
-  "t": 1796134356,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-01-CRWD.png"
- },
- {
-  "id": "alert-2026-12-01-COIN-u",
-  "caption": "⚡️🚀 <b>Coinbase</b> (COIN) +8,22% за день, $112,46\n\n#алерт",
-  "t": 1796137473
- },
- {
-  "id": "alert-2026-12-01-MSTR-u",
-  "caption": "⚡️🚀 <b>Strategy</b> (MSTR) +7,50% за день, $85,52\n\n#алерт",
-  "t": 1796137473
- },
- {
-  "id": "alert-2026-12-01-AMD-u",
-  "caption": "⚡️🚀 <b>AMD</b> (AMD) +7,64% за день, $460,48\n\n#алерт",
-  "t": 1796144395
- },
- {
-  "id": "alert-2026-12-01-HOOD-u",
-  "caption": "⚡️🚀 <b>Robinhood</b> (HOOD) +9,02% за день, $75,56\n\n#алерт",
-  "t": 1796144395
- },
- {
-  "id": "alert-2026-12-01-SMCI-u",
-  "caption": "⚡️🚀 <b>Super Micro</b> (SMCI) +7,88% за день, $25,66\n\n#алерт",
-  "t": 1796144395
- },
- {
-  "id": "chart-2026-12-01-HOOD",
-  "caption": "📊 Акции <b>Robinhood</b> выросли на 7,90% за день\nЗа полгода: −17,56%, цена $74,79\n\n#графикдня",
-  "t": 1796150482,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-01-HOOD.png"
- },
- {
-  "id": "alert-2026-12-01-PLTR-u",
-  "caption": "⚡️🔺 <b>Palantir</b> (PLTR) +7,22% за день, $180,55\n\n#алерт",
-  "t": 1796159034
- },
- {
-  "id": "alert-2026-12-01-DELL-u",
-  "caption": "⚡️🔺 <b>Dell</b> (DELL) +7,48% за день, $352,98\n\n#алерт",
-  "t": 1796159034
- },
- {
-  "id": "evening-2026-12-01",
-  "caption": "📈 <b>Итоги дня 1 декабря</b>\n\nS&P 500 +0,81%, Nasdaq +1,31%, Dow Jones +0,22%\nНефть Brent −3,83%, Золото −0,92%\n\n#итогидня",
-  "t": 1796165933,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-01.png"
- },
- {
-  "id": "calendar-2026-12-02",
-  "caption": "🗓 <b>Экономический календарь на 2 декабря</b>\n\nГлавное:\n04:30 🇦🇺 ВВП, кв/кв\n11:30 🇨🇭 Инфляция (CPI), м/м\n\nВремя по Дубаю · #календарь",
-  "t": 1796191747,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-02.png"
- },
- {
   "id": "chart-2026-12-02-AMD",
   "caption": "📊 Акции <b>AMD</b> выросли на 8,40% за 1 декабря\nЗа полгода: −11,09%, цена $463,7\n\n#графикдня",
   "t": 1796221068,
@@ -162,5 +91,70 @@
   "caption": "📊 Акции <b>Palo Alto Networks</b> выросли на 14,17% за 3 декабря\nЗа полгода: +65,41%, цена $461,91\n\n#графикдня",
   "t": 1796390941,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-04-PANW.png"
+ },
+ {
+  "id": "alert-2026-12-04-NVDA-d",
+  "caption": "⚡️🔻 <b>Nvidia</b> (NVDA) −8,83% за день, $137,28\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-AVGO-d",
+  "caption": "⚡️🔻 <b>Broadcom</b> (AVGO) −8,90% за день, $313,44\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-ORCL-d",
+  "caption": "⚡️🔻 <b>Oracle</b> (ORCL) −7,76% за день, $99,33\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-AMD-d",
+  "caption": "⚡️🔻 <b>AMD</b> (AMD) −9,41% за день, $444,3\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-AMAT-d",
+  "caption": "⚡️🔻 <b>Applied Materials</b> (AMAT) −7,42% за день, $318,55\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-INTC-d",
+  "caption": "⚡️🔻 <b>Intel</b> (INTC) −8,28% за день, $57,84\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-MU-d",
+  "caption": "⚡️🔻 <b>Micron</b> (MU) −6,83% за день, $709,11\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-COIN-d",
+  "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −5,09% за день, $92,42\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-MSTR-d",
+  "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −6,55% за день, $66,31\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-SMCI-d",
+  "caption": "⚡️🔻 <b>Super Micro</b> (SMCI) −7,71% за день, $23,93\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-ARM-d",
+  "caption": "⚡️🔻 <b>Arm</b> (ARM) −10,12% за день, $161,46\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-DELL-d",
+  "caption": "⚡️🔻 <b>Dell</b> (DELL) −6,18% за день, $352,92\n\n#алерт",
+  "t": 1796398161
+ },
+ {
+  "id": "alert-2026-12-04-TSM-d",
+  "caption": "⚡️🔻 <b>TSMC</b> (TSM) −5,02% за день, $357,17\n\n#алерт",
+  "t": 1796398161
  }
 ]
