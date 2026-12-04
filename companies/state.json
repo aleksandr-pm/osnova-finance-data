@@ -41,7 +41,8 @@
   "wingstop",
   "dubaiins",
   "hormel",
-  "deckers"
+  "deckers",
+  "buildabear"
  ],
  "log": [
   {
@@ -284,6 +285,12 @@
    "post": "18124275295949578",
    "t": "2026-12-03 17:30",
    "ts": 1796319030
+  },
+  {
+   "id": "buildabear",
+   "post": "18100044395679507",
+   "t": "2026-12-04 07:58",
+   "ts": 1796371094
   }
  ],
  "finance_done": [
