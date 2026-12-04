@@ -1,20 +1,20 @@
-Слот reel: в очереди 79 из 201; LIVE=да
-Следующий: mc_infl (media/mc_infl.mp4)
+Слот post: в очереди 72 из 201; LIVE=да
+Следующий: c_five_numbers (['media/c_five_numbers/1.jpg', 'media/c_five_numbers/2.jpg', 'media/c_five_numbers/3.jpg', 'media/c_five_numbers/4.jpg', 'media/c_five_numbers/5.jpg', 'media/c_five_numbers/6.jpg', 'media/c_five_numbers/7.jpg'])
 ---
-Consumer price inflation in 2025, lowest first. The dirham is pegged to the US dollar and UAE inflation has stayed under 2% for three years. The world average is 3.0%.
+The Dubai office market in 5 numbers, 2026.
 
-1. UAE: 1.3%
-2. EU: 2.5%
-3. UK: 3.9%
-4. Russia: 8.7%
-5. Türkiye: 34.9%
+1. AED 23.8bn spent on offices, +80% on 2025
+2. 4,667 offices sold
+3. 64% sold off-plan, against 31% a year ago
+4. Median deal AED 2.4M
+5. Ready office: 1,774 AED per sq ft, +13%
 
 Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
-Source: World Bank, World Development Indicators. Market statistics, not an offer or investment advice.
+Source: DLD registered sales, office units, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
 
-#uae #dubai #dubaieconomy #dubairealestate #dubaiinvestment
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17927796255242274, загрузка 4.3 МБ
-Опубликовано: mc_infl → 18140451580658775
-exit=0 2026-12-03T18:35:00.878526+00:00
+Карусель 17927893410242274, слайдов 7
+Опубликовано: c_five_numbers → 18080917652453557
+exit=0 2026-12-04T06:08:03.899605+00:00

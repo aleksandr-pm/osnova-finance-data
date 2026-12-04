@@ -395,6 +395,14 @@
    "type": "reel",
    "dubai_time": "22:35",
    "timeset": "manual"
+  },
+  {
+   "id": "c_five_numbers",
+   "at": "2026-12-04T06:08:03.898457+00:00",
+   "post": "18080917652453557",
+   "type": "carousel",
+   "dubai_time": "10:08",
+   "timeset": "manual"
   }
  ]
 }
