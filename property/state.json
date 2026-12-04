@@ -411,6 +411,14 @@
    "type": "reel",
    "dubai_time": "13:15",
    "timeset": "manual"
+  },
+  {
+   "id": "mcc_vs",
+   "at": "2026-12-04T14:27:35.450687+00:00",
+   "post": "18135747521306827",
+   "type": "carousel",
+   "dubai_time": "18:27",
+   "timeset": "manual"
   }
  ]
 }
