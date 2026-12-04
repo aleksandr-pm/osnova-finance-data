@@ -2,7 +2,8 @@
  "earn_seen": {
   "MRVL-2027Q3": 1796170712,
   "CRM-2027Q3": 1796258426,
-  "SNOW-2027Q3": 1796258430
+  "SNOW-2027Q3": 1796258430,
+  "VEEV-2027Q3": 1796344016
  },
  "caps": {
   "ACRE": {
@@ -6757,6 +6758,86 @@
    "cap": 508.4942871793919,
    "name": "Hovnanian Enterprises, Inc.",
    "ind": "Consumer products"
+  },
+  "AGX": {
+   "cap": 4435.674867577435,
+   "name": "Argan, Inc.",
+   "ind": "Construction"
+  },
+  "CHPT": {
+   "cap": 226.6167310925508,
+   "name": "ChargePoint Holdings Inc",
+   "ind": "Electrical Equipment"
+  },
+  "CURV": {
+   "cap": 229.35469699570817,
+   "name": "Torrid Holdings Inc",
+   "ind": "Retail"
+  },
+  "DOCU": {
+   "cap": 14339.155736961777,
+   "name": "Docusign, Inc.",
+   "ind": "Technology"
+  },
+  "GWRE": {
+   "cap": 12485.573574375816,
+   "name": "Guidewire Software, Inc.",
+   "ind": "Technology"
+  },
+  "IDT": {
+   "cap": 1955.750528660035,
+   "name": "IDT Corporation",
+   "ind": "Telecommunication"
+  },
+  "IOT": {
+   "cap": 24490.010039848727,
+   "name": "Samsara Inc.",
+   "ind": "Technology"
+  },
+  "LX": {
+   "cap": 89.280615,
+   "name": "LexinFintech Holdings Ltd.",
+   "ind": "Financial Services"
+  },
+  "PATH": {
+   "cap": 5946.386245517648,
+   "name": "UiPath Inc",
+   "ind": "Technology"
+  },
+  "PD": {
+   "cap": 1155.3666025826087,
+   "name": "PagerDuty, Inc.",
+   "ind": "Technology"
+  },
+  "S": {
+   "cap": 9251.14565979399,
+   "name": "SentinelOne Inc",
+   "ind": "Technology"
+  },
+  "SWBI": {
+   "cap": 884.4868310733249,
+   "name": "Smith & Wesson Brands Inc",
+   "ind": "Leisure Products"
+  },
+  "TTAN": {
+   "cap": 6880.090271718923,
+   "name": "ServiceTitan, Inc.",
+   "ind": "Technology"
+  },
+  "ULTA": {
+   "cap": 27546.92923468592,
+   "name": "Ulta Beauty Inc",
+   "ind": "Retail"
+  },
+  "VEEV": {
+   "cap": 50670.99,
+   "name": "Veeva Systems Inc.",
+   "ind": "Health Care"
+  },
+  "WLTH": {
+   "cap": 1603.93,
+   "name": "Wealthfront Corporation",
+   "ind": "Financial Services"
   }
  },
  "earn_done": [
@@ -6830,6 +6911,7 @@
   "DE-2026Q4",
   "MRVL-2027Q3",
   "CRM-2027Q3",
-  "SNOW-2027Q3"
+  "SNOW-2027Q3",
+  "VEEV-2027Q3"
  ]
 }
