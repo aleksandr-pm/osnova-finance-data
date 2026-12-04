@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "MU",
   "ARM",
   "NVDA",
   "DELL",
@@ -19,7 +18,8 @@
   "SI=F",
   "BTC-USD",
   "MSTR",
-  "PANW"
+  "PANW",
+  "ARM"
  ],
  "alerts": {
   "NVDA:down": "2026-12-04",

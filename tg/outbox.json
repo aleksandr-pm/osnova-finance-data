@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-02-AMD",
-  "caption": "📊 Акции <b>AMD</b> выросли на 8,40% за 1 декабря\nЗа полгода: −11,09%, цена $463,7\n\n#графикдня",
-  "t": 1796221068,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-02-AMD.png"
- },
- {
   "id": "chart-2026-12-02-SIF",
   "caption": "📊 <b>Серебро</b> +4,50% за день\nЗа полгода: −40,61%, цена $44,72\n\n#графикдня",
   "t": 1796236698,
@@ -156,5 +150,11 @@
   "id": "alert-2026-12-04-TSM-d",
   "caption": "⚡️🔻 <b>TSMC</b> (TSM) −5,02% за день, $357,17\n\n#алерт",
   "t": 1796398161
+ },
+ {
+  "id": "chart-2026-12-04-ARM",
+  "caption": "📊 Акции <b>Arm</b> упали на 9,58% за день\nЗа полгода: −58,71%, цена $162,43\n\n#графикдня",
+  "t": 1796406213,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-04-ARM.png"
  }
 ]
