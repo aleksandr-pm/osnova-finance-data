@@ -1,21 +1,20 @@
-Слот reel: в очереди 77 из 201; LIVE=да
-Следующий: mc_fdi (media/mc_fdi.mp4)
+Слот post: в очереди 70 из 201; LIVE=да
+Следующий: c_biggest (['media/c_biggest/1.jpg', 'media/c_biggest/2.jpg', 'media/c_biggest/3.jpg', 'media/c_biggest/4.jpg', 'media/c_biggest/5.jpg', 'media/c_biggest/6.jpg'])
 ---
-Foreign direct investment into the UAE: $8.6 billion in 2015, $45.6 billion in 2024.
+The 5 biggest office deals in Dubai in 2026. All above AED 60 million.
 
-2019: $17.9bn
-2021: $20.7bn
-2023: $30.7bn
-2024: $45.6bn
-
-For scale, India received $27.1bn in 2024 and Saudi Arabia $21.3bn.
+1. Enara by Omniyat, Business Bay: AED 70.4M
+2. Lumena by Omniyat: AED 69.0M
+3. Bureau Lamar: AED 68.0M
+4. Bureau Lamar: AED 66.1M
+5. Shahrukhz by Danube: AED 62.4M
 
 Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
-Source: World Bank, World Development Indicators. Market statistics, not an offer or investment advice.
+Source: DLD registered sales, office units, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
 
-#uae #dubai #dubaieconomy #dubairealestate #dubaiinvestment
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928025128242274, загрузка 5.7 МБ
-Опубликовано: mc_fdi → 18649967905002266
-exit=0 2026-12-04T17:31:54.473540+00:00
+Карусель 17928134955242274, слайдов 6
+Опубликовано: c_biggest → 18417466528094145
+exit=0 2026-12-05T06:05:52.548553+00:00
