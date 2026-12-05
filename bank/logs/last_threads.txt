@@ -1,21 +1,14 @@
-threads: mkt_country_cap_us (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/79ad69a373cc/bank/cards_markets/mkt_country_cap_us.jpg
+threads: duel_ny_gdp_pcap_pp_cd_ru_us (economy, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/11756c060d17/bank/covers/duel_ny_gdp_pcap_pp_cd_ru_us.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/11756c060d17/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_us.jpg
 ---
-Самые дорогие компании США, ноябрь 2026:
-1. 🇺🇸 Apple · $5,2 трлн
-2. 🇺🇸 Microsoft · $3,7 трлн
-3. 🇺🇸 NVIDIA · $3,6 трлн
-4. 🇺🇸 Alphabet (Google) · $3,3 трлн
-5. 🇺🇸 Amazon · $2,7 трлн
-6. 🇺🇸 SpaceX · $1,8 трлн
-7. 🇺🇸 Meta · $1,6 трлн
-8. 🇺🇸 Tesla · $1,6 трлн
-9. 🇺🇸 Broadcom · $1,5 трлн
-10. 🇺🇸 Eli Lilly · $1,2 трлн
-№1: Apple, $5,2 трлн.
+ВВП на человека по паритету: Россия и США, 2000-2025:
+1. 🇺🇸 США · $90 027, в 2,5 раза
+2. 🇷🇺 Россия · $49 568, в 7,3 раза
+Россия: ВВП на человека по паритету вырос в 7,3 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18123490354964317
-Опубликовано: 17927343678451833. Осталось новых рейтингов: 166
-exit=0 2026-12-05T06:25:46Z
+Threads: с картинкой
+Ответ со ссылкой: 18342979537279278
+Опубликовано: 18009161739009891. Осталось новых рейтингов: 169
+exit=0 2026-12-05T22:48:28Z
