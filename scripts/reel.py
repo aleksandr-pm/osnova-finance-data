@@ -2305,7 +2305,7 @@ def stock_path(r):
             return out
         try:
             js = requests.get("https://pixabay.com/api/videos/", params={"key": key, "q": q, "per_page": 30, "safesearch": "true"}, timeout=30).json()
-            hits = [h for h in js.get("hits", []) if words[0] in h.get("tags", "").lower()]
+            hits = [h for h in js.get("hits", []) if all(w in h.get("tags", "").lower() for w in words)]
             hits.sort(key=lambda h: (h["videos"]["large"]["height"] > h["videos"]["large"]["width"], h.get("likes", 0)), reverse=True)
             if hits:
                 v = hits[0]["videos"]["large"] if hits[0]["videos"]["large"]["url"] else hits[0]["videos"]["medium"]

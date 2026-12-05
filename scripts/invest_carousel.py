@@ -257,8 +257,8 @@ def photo(r):
     try:
         js = requests.get("https://pixabay.com/api/", params={"key": key, "q": q, "per_page": 30, "image_type": "photo",
                                                               "orientation": "vertical", "safesearch": "true"}, timeout=30).json()
-        w0 = q.split()[0]
-        hits = [h for h in js.get("hits", []) if w0 in h.get("tags", "").lower()] or js.get("hits", [])[:0]
+        # 05.12: «wall street» дал граффити (совпал тег «wall»): теперь в тегах должны быть все слова запроса
+        hits = [h for h in js.get("hits", []) if all(w in h.get("tags", "").lower() for w in q.lower().split())]
         if not hits:
             log("Фото: нет подходящего по запросу", q)
             return None
