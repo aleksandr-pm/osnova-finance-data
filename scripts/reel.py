@@ -16,6 +16,7 @@ import glob
 import html
 import io
 import json
+import math
 import os
 import re
 import shutil
@@ -226,6 +227,9 @@ def symbol(name):
                         SYMBOLS.setdefault(row["Name"].strip(), row["Symbol"].strip())
             except Exception:  # noqa: BLE001
                 pass
+        # 05.12: имена из банка «Если бы вы вложили», которых нет в выгрузках companiesmarketcap под этим названием
+        for k_, v_ in {"Alphabet": "GOOG", "Meta": "META", "McDonald's": "MCD", "Disney": "DIS"}.items():
+            SYMBOLS.setdefault(k_, v_)
     return SYMBOLS.get(name)
 
 
@@ -489,7 +493,12 @@ def pick(rankings, st):
     # 15:47: по дням акции ($1 000 за 10 лет) / компании / миллиардеры. 18:47 без сводки инсайдеров: миллиардеры или компании.
     tops = [r for r in pool_all if r["fmt"] == "bars" and r["block"] in ("companies", "billionaires")]
     yday = dt.datetime.now(dt.timezone.utc).timetuple().tm_yday
-    want_block = {"stocks": ["stocks", "companies", "billionaires"][yday % 3], "insiders": ["billionaires", "companies"][yday % 2]}.get(slot)
+    want_block = {"stocks": ["invest", "stocks", "companies", "billionaires"][yday % 4], "insiders": ["billionaires", "companies"][yday % 2]}.get(slot)
+    if want_block == "invest":
+        iv = invest_pick(st)
+        if iv:
+            return dict(iv, fmt="invest")
+        want_block = "stocks"
     if want_block in ("companies", "billionaires"):
         c = [r for r in tops if r["block"] == want_block] or tops
         if c:
@@ -1858,6 +1867,197 @@ def make_frames_markets(r):
     return total, frame
 
 
+# ---------- «Если бы вы вложили $10 000» ----------
+# 05.12: по образцу datahabibi («If you'd put AED 7.0M into a villa in 2021, you'd be sitting on AED 21.7M today»):
+# заголовок с выделенными суммами, одна линия растёт по месяцам, у кончика бегущая сумма, по пути отметка худшей просадки.
+# Данные: bank/invest.json (scripts/build_invest.py, Yahoo Finance с учётом дивидендов).
+INVEST = os.path.join(BANK, "invest.json")
+MON_PREP = ["январе", "феврале", "марте", "апреле", "мае", "июне", "июле", "августе", "сентябре", "октябре", "ноябре", "декабре"]
+CAT_RU = {"index": "ИНДЕКС", "metal": "МЕТАЛЛ", "crypto": "КРИПТА", "stock": "АКЦИИ", "bonds": "ОБЛИГАЦИИ"}
+MON_NOM = ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"]
+MON_RU = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"]
+
+
+def load_invest():
+    if not os.path.exists(INVEST):
+        return []
+    return json.load(open(INVEST, encoding="utf-8"))
+
+
+def usd(v):
+    return "$" + f"{v:,.0f}".replace(",", NB)
+
+
+def hl_text(d, x0, y, parts, size, maxw, line_h=None):
+    """Текст с выделенными кусками: [(текст, выделить)]. Выделение: плашка акцентного цвета, текст цветом фона."""
+    f = F(size, 600)
+    line_h = line_h or int(size * 1.28)
+    words = []
+    for t, h in parts:
+        for i, w_ in enumerate(t.split(" ") if not h else [t]):
+            if w_:
+                words.append((w_, h))
+    x, lines, cur = x0, [], []
+    for w_, h in words:
+        ww = d.textlength(w_, font=f) + (24 if h else 0)
+        if cur and x + ww > x0 + maxw:
+            lines.append(cur)
+            cur, x = [], x0
+        cur.append((w_, h, ww))
+        x += ww + d.textlength(" ", font=f)
+    lines.append(cur)
+    for ln in lines:
+        x = x0
+        for w_, h, ww in ln:
+            if h:
+                d.rectangle([x, y + 4, x + ww, y + size * 1.18], fill=C["graphite"])
+                d.text((x + 12, y), w_, font=f, fill=C["bone"])
+            else:
+                d.text((x, y), w_, font=f, fill=C["ink"])
+            x += ww + d.textlength(" ", font=f)
+        y += line_h
+    return y
+
+
+INV_ORDER = ["^SP500TR", "NVDA", "BTC-USD", "GC=F", "AAPL", "NKE", "TSLA", "QQQ", "KO", "INTC", "MSFT", "SI=F", "AMZN",
+             "BA", "META", "TLT", "LLY", "DIS", "GOOGL", "ETH-USD", "NFLX", "PFE", "MCD", "COST", "BRK-B", "V", "URTH", "EEM"]
+
+
+def invest_pick(st):
+    """Чередуем рост и провалы: индекс, лидер, биткоин, золото, Apple, Nike... Сначала 10 лет, потом 5 и 3."""
+    items = load_invest()
+    used = {p["id"] for p in st["posted"]}
+    recent = {p["id"].rsplit("_", 1)[0] for p in st["posted"][-40:] if p["id"].startswith("inv_")}
+    pool = [r for r in items if r["id"] not in used and r["id"].rsplit("_", 1)[0] not in recent]
+    if not pool:
+        return None
+    rank = {s_: i for i, s_ in enumerate(INV_ORDER)}
+    pool.sort(key=lambda r: (-r["years"], rank.get(r["symbol"], 99)))
+    return pool[0]
+
+
+def make_frames_invest(r):
+    pts = r["points"]
+    n = len(pts) - 1
+    T_RUN, T_HOLD = int(15 * FPS), int(4.0 * FPS)
+    total = int(0.8 * FPS) + T_RUN + T_HOLD + T_END
+    vmax = max(v for _, v in pts)
+    vmin = min(v for _, v in pts)
+    st = r["stats"]
+    dd_i = next((i for i, (k_, _) in enumerate(pts) if k_ == st["dd_to"]), None)
+    dd_from_i = next((i for i, (k_, _) in enumerate(pts) if k_ == st["dd_from"]), None)
+    kind = "company" if r["category"] == "stock" else None
+    src = f"Источник: {r['source_full']}."
+    kick = f"{CAT_RU.get(r['category'], 'АКТИВ')} · {r['years']} ЛЕТ · С ДИВИДЕНДАМИ" if r["category"] in ("index", "stock") else f"{CAT_RU.get(r['category'], 'АКТИВ')} · {r['years']} ЛЕТ"
+    when = f"{MON_PREP[int(r['start'][5:]) - 1]} {r['start'][:4]}"
+
+    def head(d):
+        label(d, (LX, HEAD_Y), kick, 26, C["smoke"])
+        parts = [("Если бы вы вложили", False), (r["amount_text"], True), (f"в {r['acc']} в {when},", False),
+                 ("сегодня у вас было бы", False), (r["value_text"], True)]
+        return hl_text(d, LX, HEAD_Y + 44, parts, 50, W - 2 * LX)
+
+    def frame(f):
+        im = Image.new("RGBA", (W, H), C["bone"])
+        d = ImageDraw.Draw(im)
+        if f < total - T_END:
+            y = head(d) + 18
+            d.line([LX, y, W - LX, y], fill=C["line"], width=2)
+            cx0, cx1, cy0, cy1 = LX + 120, W - LX - 30, y + 90, BOTTOM - 330
+            lo = min(0.0, vmin / r["amount"] - 1)
+            hi = vmax / r["amount"] - 1
+            span = (hi - lo) or 1
+
+            def X(i):
+                return cx0 + (cx1 - cx0) * i / n
+
+            def Y(v):
+                return cy1 - (cy1 - cy0) * ((v / r["amount"] - 1) - lo) / span
+            # шкала в процентах к вложенному
+            step = max(0.2, round(span / 5, 1)) if span < 3 else max(1, round(span / 5))
+            k_ = math.ceil(lo / step - 1e-9) * step if lo < 0 else 0
+            while k_ <= hi + 1e-9:
+                yy = Y(r["amount"] * (1 + k_))
+                d.line([cx0, yy, cx1, yy], fill=C["line"], width=1)
+                pc = round(k_ * 100)
+                lab = ("+" if pc > 0 else "−" if pc < 0 else "") + f"{abs(pc):,.0f}".replace(",", NB) + "%"
+                d.text((cx0 - 16, yy), lab, font=F(22, 400), fill=C["smoke"], anchor="rm")
+                k_ += step
+            y0 = int(pts[0][0][:4])
+            for i, (k2, _) in enumerate(pts):
+                if k2.endswith(pts[0][0][4:]) and (int(k2[:4]) - y0) % max(1, r["years"] // 5) == 0:
+                    d.text((max(X(i), cx0 + 30), cy1 + 16), k2[:4], font=F(24, 500), fill=C["smoke"], anchor="mt")
+            u = max(0.0, min(1.0, (f - 0.8 * FPS) / T_RUN))
+            t = ease(u) * n if u < 1 else n
+            i0 = int(t)
+            fr = t - i0
+            v = pts[i0][1] + (pts[min(n, i0 + 1)][1] - pts[i0][1]) * fr
+            line = [(X(i), Y(pv)) for i, (_, pv) in enumerate(pts[:i0 + 1])] + [(X(t), Y(v))]
+            if len(line) >= 2:
+                ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                ImageDraw.Draw(ov).polygon(line + [(line[-1][0], Y(r["amount"])), (line[0][0], Y(r["amount"]))], fill=hexa(C["graphite"], 0.16))
+                im.alpha_composite(ov)
+                d.line(line, fill=C["graphite"], width=7, joint="curve")
+            hx, hy = line[-1]
+            # просадка: отметка на пути после её дна
+            if dd_i is not None and st["max_drawdown"] <= -15 and t >= dd_i and dd_i < n * 0.85:
+                a = ease((t - dd_i) / 6)
+                px, py = X(dd_i), Y(pts[dd_i][1])
+                d.ellipse([px - 9, py - 9, px + 9, py + 9], outline=hexa(C["ink"], a), width=3)
+                ym = pts[dd_i][0]
+                txt = f"Просадка {num1(st['max_drawdown']).replace('-', '−')}% к {MON_RU[int(ym[5:]) - 1]} {ym[:4]}"
+                fw = d.textlength(txt, font=F(28, 500)) + 28
+                bx = min(max(cx0, px - fw / 2), cx1 - fw)
+                by = py + 26 if py < (cy0 + cy1) / 2 else py - 70
+                d.rectangle([bx, by, bx + fw, by + 44], fill=hexa(C["ink"], a))
+                d.text((bx + 14, by + 22), txt, font=F(28, 500), fill=hexa(C["bone"], a), anchor="lm")
+            # кончик: значок компании и прирост
+            if kind:
+                tl = tile("company", r["name"], "", 64, 64)
+                im.alpha_composite(tl, (int(hx - 32), int(hy - 32)))
+            else:
+                d.ellipse([hx - 14, hy - 14, hx + 14, hy + 14], fill=C["graphite"])
+            gain = v - r["amount"]
+            gt = ("+" if gain >= 0 else "−") + usd(abs(gain))
+            gxy, gan = ((hx - 30, hy - 40), "rb") if hx > cx0 + 260 else ((hx + 30, hy - 40), "lb")
+            bb = d.textbbox(gxy, gt, font=F(32, 600), anchor=gan)
+            d.rectangle([bb[0] - 10, bb[1] - 8, bb[2] + 10, bb[3] + 8], fill=C["bone"])
+            d.text(gxy, gt, font=F(32, 600), fill=C["graphite"], anchor=gan)
+            # бегущая сумма
+            done = f >= 0.8 * FPS + T_RUN
+            if not done:
+                d.text((W / 2, BOTTOM - 150), usd(v), font=F(104, 600), fill=C["ink"], anchor="mm")
+                mk = pts[i0][0]
+                d.text((W / 2, BOTTOM - 70), f"{MON_RU[int(mk[5:]) - 1]} {mk[:4]}", font=F(30, 400), fill=C["smoke"], anchor="mm")
+            else:
+                a = ease((f - 0.8 * FPS - T_RUN) / 8)
+                l1 = f"{r['amount_text']} стали {r['value_text']}: {r['growth']} за {r['years']} лет"
+                l2 = f"В среднем {num1(st['cagr']).replace('-', '−')}% в год. Худшая просадка {num1(st['max_drawdown']).replace('-', '−')}%"
+                punch_box(d, a, [l2, l1], y=BOTTOM - 230)
+        else:
+            head(d)
+            end_card(im, d, ease((f - (total - T_END)) / 6))
+        chrome(im, d, f, total, src)
+        return im.convert("RGB")
+    return total, frame
+
+
+def caption_invest(r, n):
+    st = r["stats"]
+    lines = [f"{r['hook_text']}: {r['growth']} за {r['years']} лет.",
+             CTA_TOP.format(n + 1),
+             f"Как это было по пути:\n"
+             f"• в среднем {num1(st['cagr'])}% в год\n"
+             f"• худшая просадка {num1(st['max_drawdown'])}%: с {usd(st['dd_from_value'])} до {usd(st['dd_to_value'])}"
+             + (f"\n• лучший год {st['best_year'][0]}: {num1(st['best_year'][1])}%, худший {st['worst_year'][0]}: {num1(st['worst_year'][1])}%" if st.get("best_year") else "")]
+    if r.get("compare"):
+        lines.append("Те же " + r["amount_text"] + " за тот же срок:\n" + "\n".join(f"• {c['name']}: {c['text']}" for c in r["compare"]))
+    lines += ["Прошлая доходность не гарантирует будущую. Расчёт без налогов и комиссий.",
+              CTA_TEXT, f"Источник: {r['source_full']}. Расчёт с {r['start_text']} года по {MON_NOM[int(r['end'][5:]) - 1]} {r['end'][:4]} года. Не индивидуальная инвестиционная рекомендация.",
+              "#инвестиции #акции #финансоваяграмотность #деньги #фондовыйрынок #сложныйпроцент #финансы"]
+    return re.sub(r"-(?=\d)", "−", "\n\n".join(lines).replace(NB, " "))
+
+
 # ---------- «Инсайдеры за сутки» ----------
 # 01.12: сделки руководителей компаний из отчётов SEC это то, чем канал отличается от других. Данные берутся из поста
 # «Инсайдеры за сутки: топ продаж» (16:00 по Дубаю, будни), числа там собраны из форм 4 без ИИ.
@@ -1975,6 +2175,8 @@ def caption(r, n):
         return caption_markets(r, n)
     if r["fmt"] == "insiders":
         return caption_insiders(r, n)
+    if r["fmt"] == "invest":
+        return caption_invest(r, n)
     if r["fmt"] == "bars":
         return caption_bars(r, n)
     q = (QUESTIONS.get(r["block"]) or Q_DEFAULT)[n % 3]
@@ -2015,12 +2217,15 @@ def render(r, out, n, theme=None):
                    l2="Рынки за день" if mk else "Сделки инсайдеров" if ins else None,
                    end=["Утром и вечером:", "главное на рынках в 6 строк", "Итоги дня и новости рынков уже там"] if mk
                    else ["Каждый день:", "сделки инсайдеров из отчётов SEC", "и главное на рынках утром и вечером"] if ins else None)
-    theme = {"markets": "light", "insiders": "dark", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
+    if r.get("fmt") == "invest":
+        EPISODE.update(l1=f"Если бы вы вложили · {r['name']}", l2="Деньги в графиках",
+                       end=["Утром и вечером:", "главное на рынках в 6 строк", "Акции, крипта, облигации: всё там"])
+    theme = {"markets": "light", "insiders": "dark", "invest": "dark", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
     set_theme(theme or ("dark" if n % 5 in (1, 3) else "light"))
     total, frame = {"bars": make_frames, "line": make_frames_line2, "donut": make_frames_donut,
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
-                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders}[r.get("fmt", "bars")](r)
+                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest}[r.get("fmt", "bars")](r)
     dur = total / FPS
     music = tracks()[n % len(tracks())]
     log(f"Рендер {r['id']}: {dur:.1f} с, тема {'dark' if C['bone'] == DARK['bone'] else 'light'}, музыка {os.path.basename(music)}")
@@ -2117,6 +2322,14 @@ TG_OUTBOX = os.path.join(ROOT, "tg", "outbox_report.json")
 
 def tg_caption(r):
     e = html.escape
+    if r["fmt"] == "invest":
+        st_ = r["stats"]
+        cap = (f"📈 <b>{e(r['hook_text'])}</b>\n\n"
+               f"В среднем {num1(st_['cagr'])}% в год, худшая просадка {num1(st_['max_drawdown'])}%.\n")
+        if r.get("compare"):
+            cap += f"\n<b>Те же {e(r['amount_text'])} за тот же срок</b>\n" + "".join(f"{e(c['name'])}: {e(c['text'])}\n" for c in r["compare"])
+        cap += f"\nИсточник: {e(r['source_full'])}. Прошлая доходность не гарантирует будущую.\n#рейтинг"
+        return re.sub(r"-(?=\d)", "−", cap.replace(NB, " "))
     if r["fmt"] in ("line", "race", "columns", "bignum", "radial", "table", "donutyr", "slope"):
         head = r["hook_text"]
         sub = f"{r['title']}, {r['year']} год и рост с {r['start']}"
@@ -2202,6 +2415,8 @@ def main():
         r = markets_reel(st, max_age_h=10 ** 6) or None
     elif want == "insiders":
         r = insiders_reel(st, max_age_h=10 ** 6) or None
+    elif want and want.startswith("inv_"):
+        r = next((dict(x, fmt="invest") for x in load_invest() if x["id"] == want), None)
     elif want:
         r = next((x for x in variants(rankings) if x["id"] == want), None)
     else:
