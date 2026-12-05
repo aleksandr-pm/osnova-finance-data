@@ -110,5 +110,47 @@
   "user": "Kanenori",
   "page": "https://pixabay.com/videos/id-211067/",
   "query": "tokyo"
+ },
+ "wallstreet": {
+  "source": "Pixabay",
+  "id": 64093,
+  "user": "julientromeur",
+  "page": "https://pixabay.com/videos/id-64093/",
+  "query": "wall street"
+ },
+ "trading": {
+  "source": "Pixabay",
+  "id": 5438,
+  "user": "tommyvideo",
+  "page": "https://pixabay.com/videos/id-5438/",
+  "query": "stock market"
+ },
+ "gold": {
+  "source": "Pixabay",
+  "id": 388281,
+  "user": "MoonpetalMedia",
+  "page": "https://pixabay.com/videos/id-388281/",
+  "query": "gold bars"
+ },
+ "crypto": {
+  "source": "Pixabay",
+  "id": 34616,
+  "user": "Monoar_CGI_Artist",
+  "page": "https://pixabay.com/videos/id-34616/",
+  "query": "bitcoin"
+ },
+ "money": {
+  "source": "Pixabay",
+  "id": 20857,
+  "user": "RoyBuri",
+  "page": "https://pixabay.com/videos/id-20857/",
+  "query": "dollar money"
+ },
+ "bonds": {
+  "source": "Pixabay",
+  "id": 185341,
+  "user": "KM007_",
+  "page": "https://pixabay.com/videos/id-185341/",
+  "query": "office business"
  }
 }

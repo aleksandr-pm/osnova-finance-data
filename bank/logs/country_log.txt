@@ -1,33 +1,23 @@
-видео RU https://pixabay.com/videos/id-378098/
+видео wallstreet https://pixabay.com/videos/id-64093/
+видео trading https://pixabay.com/videos/id-5438/
+видео gold https://pixabay.com/videos/id-388281/
+видео crypto https://pixabay.com/videos/id-34616/
+видео money https://pixabay.com/videos/id-20857/
+видео bonds https://pixabay.com/videos/id-185341/
 RU ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2024'] ранг ВВП 8
-видео KZ https://pixabay.com/videos/id-215022/
 KZ ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2024', 'FI.RES.TOTL.CD:2025'] ранг ВВП 48
-видео UZ https://pixabay.com/videos/id-125247/
 UZ ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 60
-видео BY https://pixabay.com/videos/id-23774/
 BY ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 79
-видео AZ https://pixabay.com/videos/id-248131/
 AZ ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 86
-видео GE https://pixabay.com/videos/id-46936/
 GE ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 106
-видео AM https://pixabay.com/videos/id-29039/
 AM ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 114
-видео KG https://pixabay.com/videos/id-133262/
 KG ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 124
-видео TJ https://pixabay.com/videos/id-184734/
 TJ ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2024', 'FI.RES.TOTL.CD:2025'] ранг ВВП 135
-видео US https://pixabay.com/videos/id-1003/
 US ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2024', 'NE.EXP.GNFS.CD:2024', 'FI.RES.TOTL.CD:2025'] ранг ВВП 1
-видео CN https://pixabay.com/videos/id-292229/
 CN ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 2
-видео AE https://pixabay.com/videos/id-296958/
 AE ['NY.GDP.MKTP.CD:2024', 'NY.GDP.PCAP.CD:2024', 'NY.GDP.MKTP.KD.ZG:2024', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2023', 'FI.RES.TOTL.CD:2025'] ранг ВВП 27
-видео TR https://pixabay.com/videos/id-273961/
 TR ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 16
-видео DE https://pixabay.com/videos/id-8890/
 DE ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 3
-видео IN https://pixabay.com/videos/id-309734/
 IN ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2025', 'FI.RES.TOTL.CD:2025'] ранг ВВП 6
-видео JP https://pixabay.com/videos/id-211067/
 JP ['NY.GDP.MKTP.CD:2025', 'NY.GDP.PCAP.CD:2025', 'NY.GDP.MKTP.KD.ZG:2025', 'FP.CPI.TOTL.ZG:2025', 'NE.EXP.GNFS.CD:2024', 'FI.RES.TOTL.CD:2025'] ранг ВВП 4
 Итого: 16
