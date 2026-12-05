@@ -1,25 +1,24 @@
-Слот post: в очереди 102 из 261; LIVE=да
-Следующий: v5p_ln_13 (media/v5p_ln_13.jpg)
+Слот reel: в очереди 102 из 261; LIVE=да
+Следующий: v5_ln_0 (media/v5_ln_0.mp4)
 ---
-DIP: a 1,000 sq ft office cost AED 353K in 2019. At the median price paid today, the same space is about AED 713K.
+JBC 2, JLT: a 1,000 sq ft office cost AED 600K in 2020. At the median price paid today, the same space is about AED 2.77M.
 
-2019: 353 AED per sq ft (10 deals)
-2020: 395 AED per sq ft (4 deals)
-2021: 220 AED per sq ft (8 deals)
-2022: 352 AED per sq ft (16 deals)
-2023: 405 AED per sq ft (23 deals)
-2024: 401 AED per sq ft (23 deals)
-2025: 595 AED per sq ft (90 deals)
-2026: 713 AED per sq ft (17 deals)
+2020: 600 AED per sq ft (18 deals)
+2021: 760 AED per sq ft (27 deals)
+2022: 1,128 AED per sq ft (26 deals)
+2023: 1,165 AED per sq ft (17 deals)
+2024: 1,755 AED per sq ft (18 deals)
+2025: 2,596 AED per sq ft (29 deals)
+2026: 2,772 AED per sq ft (13 deals)
 
-Growth: +102% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+Growth: +362% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
 
 Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, median price per sq ft, 2019-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median price per sq ft, 2020-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928225117242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/cd4a49c92f1b49233d54f92392c871553d034395/property/media/v5p_ln_13.jpg
-Опубликовано: v5p_ln_13 → 18137677528790866
-exit=0 2026-12-05T14:15:16.148917+00:00
+Контейнер 17928267054242274, загрузка 0.5 МБ
+Опубликовано: v5_ln_0 → 18149440768601313
+exit=0 2026-12-05T17:25:49.952931+00:00
