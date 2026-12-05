@@ -2699,7 +2699,7 @@
     "value": 14519884903.0865
    }
   ],
-  "stock": true,
+  "stock": false,
   "source": "World Bank",
   "source_full": "World Bank, World Development Indicators"
  },
@@ -4103,7 +4103,7 @@
     "value": 6157188673.62863
    }
   ],
-  "stock": true,
+  "stock": false,
   "source": "World Bank",
   "source_full": "World Bank, World Development Indicators"
  },
@@ -4805,7 +4805,7 @@
     "value": 5088260146.30166
    }
   ],
-  "stock": true,
+  "stock": false,
   "source": "World Bank",
   "source_full": "World Bank, World Development Indicators"
  },
@@ -9647,7 +9647,7 @@
     "value": 572201958133.157
    }
   ],
-  "stock": true,
+  "stock": false,
   "source": "World Bank",
   "source_full": "World Bank, World Development Indicators"
  },

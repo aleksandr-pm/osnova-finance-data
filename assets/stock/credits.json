@@ -104,13 +104,6 @@
   "page": "https://pixabay.com/videos/id-165407/",
   "query": "gold bars"
  },
- "BY": {
-  "source": "Pixabay",
-  "id": 23774,
-  "user": "5319764",
-  "page": "https://pixabay.com/videos/id-23774/",
-  "query": "minsk"
- },
  "AZ": {
   "source": "Pixabay",
   "id": 248131,
@@ -118,33 +111,12 @@
   "page": "https://pixabay.com/videos/id-248131/",
   "query": "baku"
  },
- "GE": {
-  "source": "Pixabay",
-  "id": 46936,
-  "user": "NikoJimsheleishvili",
-  "page": "https://pixabay.com/videos/id-46936/",
-  "query": "tbilisi"
- },
- "AM": {
-  "source": "Pixabay",
-  "id": 29039,
-  "user": "mostafa_meraji",
-  "page": "https://pixabay.com/videos/id-29039/",
-  "query": "yerevan"
- },
  "US": {
   "source": "Pixabay",
   "id": 332910,
   "user": "Solarselle77",
   "page": "https://pixabay.com/videos/id-332910/",
   "query": "new york skyline"
- },
- "DE": {
-  "source": "Pixabay",
-  "id": 8890,
-  "user": "KaiMiano",
-  "page": "https://pixabay.com/videos/id-8890/",
-  "query": "frankfurt skyline"
  },
  "IN": {
   "source": "Pixabay",

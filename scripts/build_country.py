@@ -101,6 +101,8 @@ def rank(by, iso):
 def stock(iso, q):
     """Вертикальный ролик города с Pixabay: 5 секунд, 1080x1920, без звука."""
     out = os.path.join(STOCK, f"{iso}.mp4")
+    if iso in NO_VIDEO:
+        return False
     if os.path.exists(out) or not KEY:
         return os.path.exists(out)
     r = get("https://pixabay.com/api/videos/", params={"key": KEY, "q": q, "per_page": 30, "safesearch": "true"})
@@ -140,6 +142,9 @@ def safe_stock(iso, q):
 
 
 # темы для заставок других роликов («Если бы вы вложили»): файл assets/stock/<тема>.mp4
+# 05.12: проверено глазами, на Pixabay нет подходящего видео этих городов (мех, лес, поле, ночные горы).
+# Заставка у них без видео, на тёмном фоне с флагом.
+NO_VIDEO = {"AM", "BY", "DE", "GE"}
 MUST = {"US": ["new york", "manhattan"], "DE": ["frankfurt"], "IN": ["mumbai"], "AM": ["yerevan", "armenia"],
         "AZ": ["baku"], "BY": ["minsk"], "GE": ["tbilisi"], "KG": ["kyrgyz", "bishkek"], "TJ": ["tajik", "dushanbe"],
         "wallstreet": ["skyscraper", "skyline", "downtown"], "gold": ["gold bar", "bullion", "gold bars"],
