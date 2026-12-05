@@ -1,0 +1,38 @@
+name: trade-broll
+
+# OSNOVA Trade: стоковые видео Pixabay для вставок -> ветка trade-media/broll. Запуск при изменении скрипта или вручную.
+on:
+  push:
+    branches: [main]
+    paths: [scripts/trade_broll.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  broll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: trade-media
+          path: media
+      - uses: actions/checkout@v4
+        with:
+          path: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: python main/scripts/trade_broll.py media/broll
+      - run: |
+          cd media
+          git config user.name osnova-bot
+          git config user.email osnova-bot@users.noreply.github.com
+          git add broll
+          git commit -m "trade: вставки Pixabay" || exit 0
+          git push origin trade-media
