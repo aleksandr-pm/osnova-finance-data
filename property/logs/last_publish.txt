@@ -1,20 +1,25 @@
-Слот reel: в очереди 76 из 201; LIVE=да
-Следующий: lt_quiz15 (media/lt_quiz15.mp4)
+Слот post: в очереди 102 из 261; LIVE=да
+Следующий: v5p_ln_13 (media/v5p_ln_13.jpg)
 ---
-Which Dubai office tower grew most in 15 years?
+DIP: a 1,000 sq ft office cost AED 353K in 2019. At the median price paid today, the same space is about AED 713K.
 
-Saba 1, JLT: +280%
-Almas Tower, JLT: +233%
-Opal Tower, Business Bay: +7%
+2019: 353 AED per sq ft (10 deals)
+2020: 395 AED per sq ft (4 deals)
+2021: 220 AED per sq ft (8 deals)
+2022: 352 AED per sq ft (16 deals)
+2023: 405 AED per sq ft (23 deals)
+2024: 401 AED per sq ft (23 deals)
+2025: 595 AED per sq ft (90 deals)
+2026: 713 AED per sq ft (17 deals)
 
-Median price paid per sq ft, 2010-11 vs 2025-26.
+Growth: +102% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
 
-Full data by district and building: osnova.property, link in bio. Or comment TOWERS and we will send you the table.
+Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD registered office sales, 2010-11 vs 2025-26. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median price per sq ft, 2019-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928161784242274, загрузка 5.4 МБ
-Опубликовано: lt_quiz15 → 18455803399133104
-exit=0 2026-12-05T08:56:54.034930+00:00
+Контейнер 17928225117242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/cd4a49c92f1b49233d54f92392c871553d034395/property/media/v5p_ln_13.jpg
+Опубликовано: v5p_ln_13 → 18137677528790866
+exit=0 2026-12-05T14:15:16.148917+00:00
