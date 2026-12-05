@@ -1,0 +1,25 @@
+name: build-invest
+# Банк «Если бы вы вложили $10 000» (scripts/build_invest.py → bank/invest.json). С 05.12.2026.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/build_invest.py"]
+  schedule:
+    - cron: "13 4 1 * *"   # 1-го числа 08:13 по Дубаю: свежий месяц
+permissions:
+  contents: write
+concurrency: { group: build-invest, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance
+      - run: mkdir -p bank/logs && python scripts/build_invest.py
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add bank/invest.json bank/logs/invest_log.txt; git commit -m "bank: invest [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
