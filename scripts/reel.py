@@ -1922,7 +1922,7 @@ def c_val(ch, v):
     u = {"people": "num"}.get(ch["unit"], ch["unit"])
     if u == "pct":
         return ("+" if v > 0 and ch["kind"] == "cols" and "Рост" in ch["title"] else "") + num1(round(v, 1)).replace("-", "−") + "%"
-    return fmt(v, u)
+    return fmt(round(v) if u == "usd_pc" else v, u)
 
 
 def c_sub(ch):
@@ -2014,9 +2014,8 @@ def make_frames_country(r):
             d.line([x0, y1, x1, y1], fill=C["line"], width=2)
             for i in (0, len(pts) - 1):
                 d.text((X(i), y1 + 14), str(pts[i][0]), font=F(26, 500), fill=C["smoke"], anchor="lt" if i == 0 else "rt")
-            d.text((x0, Y(vals[0]) - 14), c_val(ch, vals[0]), font=F(28, 500), fill=C["smoke"], anchor="lb")
         else:
-            mx = max(abs(x) for x in vals) or 1
+            y1 = y1 - 40  # место под подписи отрицательных столбцов
             pos, neg = max(0, max(vals)), max(0, -min(vals))
             zero = y0 + (y1 - y0) * pos / ((pos + neg) or 1)
             bw = (x1 - x0) / len(pts)
@@ -2032,7 +2031,7 @@ def make_frames_country(r):
                 d.rectangle([cx - bw * 0.36, top, cx + bw * 0.36, bot], fill=hexa(col, 1))
                 lab = c_val(ch, val) if growth else num1(round(val, 1)).replace("-", "−")
                 d.text((cx, top - 8 if val >= 0 else bot + 8), lab, font=F(22, 600), fill=hexa(C["ink"], a), anchor="mb" if val >= 0 else "mt")
-                d.text((cx, y1 + 14), f"'{str(yr)[2:]}", font=F(22, 500), fill=C["smoke"], anchor="mt")
+                d.text((cx, y1 + 54), f"'{str(yr)[2:]}", font=F(22, 500), fill=C["smoke"], anchor="mt")
             d.line([x0, zero, x1, zero], fill=C["smoke"], width=2)
         a = ease((f - 3.6 * FPS) / 10)
         if a > 0:
@@ -2081,6 +2080,8 @@ def make_frames_country(r):
             chrome(im, d, f, total, src)
         if f == T_IN - 1:
             state["prev"] = im.copy()
+        if f == total - 1 and vid.p:
+            vid.p.kill()
         return im.convert("RGB")
     return total, frame
 
@@ -2275,6 +2276,42 @@ def make_frames_invest(r):
     return total, frame
 
 
+INV_STOCK = {"index": "wallstreet", "stock": "trading", "metal": "gold", "crypto": "crypto", "bonds": "bonds"}
+
+
+def with_stock_intro(r, total, frame, text_lines, clip):
+    """05.12: первые 2,5 секунды на стоковом видео Pixabay с крупным вопросом, затем основной ролик."""
+    path = os.path.join(STOCK, f"{clip}.mp4")
+    if not os.path.exists(path):
+        return total, frame
+    T_IN = int(2.5 * FPS)
+    vid = StockVideo(path)
+
+    def f2(f):
+        if f >= T_IN:
+            if f == T_IN and vid.p:
+                vid.p.kill()
+            return frame(f - T_IN)
+        bg = vid.frame(f)
+        im = bg.convert("RGBA") if bg else Image.new("RGBA", (W, H), C["bone"])
+        im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 0.55)))
+        d = ImageDraw.Draw(im)
+        y = 640
+        for i, (ln, big) in enumerate(text_lines):
+            a = ease((f - i * 5) / 10)
+            fs = fit(d, ln, 110 if big else 64, 600, W - 2 * LX)
+            if big:
+                tw = d.textlength(ln, font=fs)
+                d.rectangle([LX - 12, y - 6, LX + tw + 12, y + fs.size * 1.12], fill=hexa(C["graphite"], a))
+                d.text((LX, y), ln, font=fs, fill=hexa(C["bone"], a))
+            else:
+                d.text((LX, y), ln, font=fs, fill=hexa(C["ink"], a))
+            y += int(fs.size * 1.3)
+        label(d, (LX, 560), "OSNOVA FINANCE · ДЕНЬГИ В ГРАФИКАХ", 26, C["ink"])
+        return im.convert("RGB")
+    return total + T_IN, f2
+
+
 def caption_invest(r, n):
     st = r["stats"]
     lines = [f"{r['hook_text']}: {r['growth']} за {r['years']} лет.",
@@ -2464,6 +2501,10 @@ def render(r, out, n, theme=None):
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
                     "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest, "country": make_frames_country}[r.get("fmt", "bars")](r)
+    if r.get("fmt") == "invest":
+        total, frame = with_stock_intro(r, total, frame, [("Если бы вы вложили", False), (r["amount_text"], True),
+                                                          (f"в {r['name']} {r['years']} лет назад,", False), ("сколько было бы сейчас?", False)],
+                                        INV_STOCK.get(r["category"], "money"))
     dur = total / FPS
     music = tracks()[n % len(tracks())]
     log(f"Рендер {r['id']}: {dur:.1f} с, тема {'dark' if C['bone'] == DARK['bone'] else 'light'}, музыка {os.path.basename(music)}")

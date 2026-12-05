@@ -132,8 +132,15 @@ def safe_stock(iso, q):
         return False
 
 
+# темы для заставок других роликов («Если бы вы вложили»): файл assets/stock/<тема>.mp4
+TOPICS = {"wallstreet": "wall street", "trading": "stock market", "gold": "gold bars", "crypto": "bitcoin",
+          "money": "dollar money", "bonds": "office business"}
+
+
 def main():
     os.makedirs(STOCK, exist_ok=True)
+    for t, q in TOPICS.items():
+        safe_stock(t, q)
     real = real_countries()
     data = {code: series_all(code, real) for code, *_ in IND}
     out = []
