@@ -120,7 +120,7 @@ def line_chart(d, im, pts, box, amount, hl=None, tip_logo=None):
 
 # ---------- слайды ----------
 def s_cover(r, total):
-    im, d = base(1, total)
+    im, d = base(2, total)
     when = ym_text(r["start"], MON_PREP)
     cat = {"index": "ИНДЕКС", "metal": "МЕТАЛЛ", "crypto": "КРИПТА", "stock": "АКЦИИ", "bonds": "ОБЛИГАЦИИ"}.get(r["category"], "АКТИВ")
     label(d, (LX, 150), f"{cat} · {r['years']} ЛЕТ" + (" · С ДИВИДЕНДАМИ" if r["category"] in ("index", "stock") else ""), 26, C["smoke"])
@@ -138,7 +138,7 @@ def s_cover(r, total):
 
 
 def s_years(r, total):
-    im, d = base(2, total)
+    im, d = base(3, total)
     st = r["stats"]
     label(d, (LX, 150), "ДОХОДНОСТЬ ПО ГОДАМ", 26, C["smoke"])
     d.text((LX, 190), minus(f"{num1(st['cagr'])}%"), font=F(150, 600), fill=C["ink"])
@@ -182,7 +182,7 @@ def s_years(r, total):
 
 
 def s_drawdown(r, total):
-    im, d = base(3, total)
+    im, d = base(4, total)
     st = r["stats"]
     pts = r["points"]
     keys = [k for k, _ in pts]
@@ -206,7 +206,7 @@ def s_drawdown(r, total):
 
 
 def s_compare(r, total):
-    im, d = base(4, total)
+    im, d = base(5, total)
     label(d, (LX, 150), f"ТЕ ЖЕ {r['amount_text'].replace(NB, ' ')} ЗА ТЕ ЖЕ {r['years']} ЛЕТ", 26, C["smoke"])
     rows = [(r["name"], r["value"], True)] + [(c["name"], c["value"], False) for c in r.get("compare", [])]
     rows.sort(key=lambda x: -x[1])
@@ -231,8 +231,8 @@ def s_compare(r, total):
 
 
 def s_cta(total):
-    im, d = base(total, total)
     reel.set_theme("dark")
+    im, d = base(total, total)
     icon = reel.tg(160, C["bone"], C["graphite"])
     im.alpha_composite(icon, (LX, 260))
     y = 470
@@ -244,13 +244,68 @@ def s_cta(total):
     d.text((LX, y + 220), "Ссылка в профиле. Там же акции, крипта,", font=F(34, 400), fill=C["smoke"])
     d.text((LX, y + 266), "облигации и сделки инсайдеров за сутки.", font=F(34, 400), fill=C["smoke"])
     footer(d, "расчёты OSNOVA Finance по данным Yahoo Finance")
+    reel.set_theme("light")
+    return im
+
+
+def photo(r):
+    """05.12: фото для обложки с Pixabay по теме актива (тег проверяется). Нет ключа или фото: None."""
+    key = os.environ.get("PIXABAY_KEY", "")
+    q = r.get("photo") or ""
+    if not key or not q:
+        return None
+    try:
+        js = requests.get("https://pixabay.com/api/", params={"key": key, "q": q, "per_page": 30, "image_type": "photo",
+                                                              "orientation": "vertical", "safesearch": "true"}, timeout=30).json()
+        w0 = q.split()[0]
+        hits = [h for h in js.get("hits", []) if w0 in h.get("tags", "").lower()] or js.get("hits", [])[:0]
+        if not hits:
+            log("Фото: нет подходящего по запросу", q)
+            return None
+        h = max(hits[:10], key=lambda h: h.get("likes", 0))
+        im = Image.open(__import__("io").BytesIO(requests.get(h["largeImageURL"], timeout=60).content)).convert("RGB")
+        log("Фото:", h["pageURL"])
+        sc = max(W / im.width, H / im.height)
+        im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1))
+        x, y = (im.width - W) // 2, (im.height - H) // 2
+        return im.crop((x, y, x + W, y + H))
+    except Exception as e:  # noqa: BLE001
+        log("Фото не скачалось:", repr(e)[:120])
+        return None
+
+
+def s_photo(r, total, ph):
+    """Обложка на фото: красное затемнение, крупный вопрос с выделенной суммой, как в ролике."""
+    reel.set_theme("dark")
+    im = ph.convert("RGBA")
+    im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 0.6)))
+    d = ImageDraw.Draw(im)
+    d.text((LX, 64), "OSNOVA FINANCE", font=F(24, 600), fill=C["ink"])
+    d.text((W - LX, 64), f"1/{total}", font=F(24, 500), fill=C["ink"], anchor="ra")
+    label(d, (LX, 470), f"{r['years']} ЛЕТ · {r['name'].upper()}", 26, C["ink"])
+    y = reel.hl_text(d, LX, 520, [("Если бы вы вложили", False), (r["amount_text"], True), (f"в {r['acc']} {r['years']} лет назад,", False),
+                                 ("сколько было бы сейчас?", False)], 76, W - 2 * LX, line_h=104)
+    d.rectangle([LX, y + 30, LX + 300, y + 36], fill=C["graphite"])
+    swipe(d)
+    d.text((LX, H - 80), "Фото: Pixabay", font=F(22, 400), fill=C["ink"])
+    reel.set_theme("light")
     return im
 
 
 def render(r, out):
-    reel.set_theme("dark")
-    total = 5
-    slides = [s_cover(r, total), s_years(r, total), s_drawdown(r, total), s_compare(r, total), s_cta(total)]
+    # 05.12: белое с красным: слайды с графиками на светлом фоне, обложка на фото, последний слайд красный
+    reel.set_theme("light")
+    ph = photo(r)
+    total = 6
+    slides = ([s_photo(r, total, ph)] if ph else [Image.new("RGBA", (W, H))]) + [s_cover(r, total), s_years(r, total),
+                                                                              s_drawdown(r, total), s_compare(r, total), s_cta(total)]
+    if not ph:  # без фото обложкой служит слайд с графиком, нумерация от 2: такого не допускаем, перерисовываем
+        total = 5
+        slides = [s_cover(r, total), s_years(r, total), s_drawdown(r, total), s_compare(r, total), s_cta(total)]
+        for i, sl in enumerate(slides[:-1]):
+            dd = ImageDraw.Draw(sl)
+            dd.rectangle([W - LX - 80, 60, W - LX, 92], fill=C["bone"])
+            dd.text((W - LX, 64), f"{i + 1}/{total}", font=F(24, 500), fill=C["smoke"], anchor="ra")
     os.makedirs(out, exist_ok=True)
     paths = []
     for i, im in enumerate(slides, 1):

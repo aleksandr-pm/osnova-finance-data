@@ -32,6 +32,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
         run: |
           A=""
           if [ "${{ inputs.dry_run }}" = "yes" ]; then A="--dry-run"; fi

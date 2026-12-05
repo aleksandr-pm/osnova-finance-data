@@ -46,6 +46,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
         run: |
           mkdir -p bank/logs
           ARGS=""

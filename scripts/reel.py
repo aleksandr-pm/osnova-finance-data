@@ -39,7 +39,7 @@ REPEAT_DAYS = 90
 W, H, FPS = 1080, 1920, 30
 LX = 72
 NB = " "
-LIGHT = dict(bone="#F2EFEA", graphite="#17171A", ink="#1E1B1C", smoke="#6B6462",
+LIGHT = dict(bone="#F2EFEA", graphite="#5C1A23", ink="#1E1B1C", smoke="#6B6462",
              line="#DDD7CE", bar="#C9C1B6", blush="#D3B9B6")
 DARK = dict(bone="#5C1A23", graphite="#F2EFEA", ink="#EFE4E0", smoke="#AC8C8A",
             line="#7E3A44", bar="#7E3A44", blush="#5C1A23")
@@ -493,11 +493,11 @@ def pick(rankings, st):
     # 15:47: по дням акции ($1 000 за 10 лет) / компании / миллиардеры. 18:47 без сводки инсайдеров: миллиардеры или компании.
     tops = [r for r in pool_all if r["fmt"] == "bars" and r["block"] in ("companies", "billionaires")]
     yday = dt.datetime.now(dt.timezone.utc).timetuple().tm_yday
-    if slot in ("world", "cis") and yday % 3 == 1:
+    if (slot == "cis" and yday % 3 == 0) or (slot == "world" and yday % 3 == 1):
         cr = country_pick(st, cis=slot == "cis")
         if cr:
             return cr
-    want_block = {"stocks": ["invest", "stocks", "companies", "billionaires"][yday % 4], "insiders": ["billionaires", "companies"][yday % 2]}.get(slot)
+    want_block = {"stocks": ["stocks", "companies", "billionaires", "invest"][yday % 4], "insiders": ["billionaires", "companies"][yday % 2]}.get(slot)
     if want_block == "invest":
         iv = invest_pick(st)
         if iv:
@@ -2279,35 +2279,81 @@ def make_frames_invest(r):
 INV_STOCK = {"index": "wallstreet", "stock": "trading", "metal": "gold", "crypto": "crypto", "bonds": "bonds"}
 
 
-def with_stock_intro(r, total, frame, text_lines, clip):
-    """05.12: первые 2,5 секунды на стоковом видео Pixabay с крупным вопросом, затем основной ролик."""
-    path = os.path.join(STOCK, f"{clip}.mp4")
-    if not os.path.exists(path):
+CITY_STOCK = {"moscow": "RU", "shanghai": "CN", "tashkent": "UZ", "almaty": "KZ", "new york": "US", "mumbai": "IN",
+              "baku": "AZ", "dushanbe": "TJ", "bishkek": "KG", "dubai": "AE"}
+GENERIC = {"city", "skyline", "field", "night", "farm", "harvest", "plantation", "old", "town", "pasture", "grove", "orchard"}
+BLOCK_STOCK = {"companies": "wallstreet", "billionaires": "money", "stocks": "trading", "markets": "trading",
+               "insiders": "wallstreet", "money": "money", "economy": "wallstreet"}
+
+
+def stock_path(r):
+    """05.12: видео для заставки. Готовые файлы assets/stock (города, биржа, золото, биткоин), иначе Pixabay по запросу
+    фото рейтинга (пшеница, кофе, порт) с проверкой тегов. Нет подходящего: без заставки."""
+    if r.get("fmt") == "invest":
+        return os.path.join(STOCK, INV_STOCK.get(r["category"], "money") + ".mp4")
+    q = ((r.get("photo") or {}).get("query") or "").lower()
+    for k, iso in CITY_STOCK.items():
+        if k in q and os.path.exists(os.path.join(STOCK, f"{iso}.mp4")):
+            return os.path.join(STOCK, f"{iso}.mp4")
+    if "gold" in q:
+        return os.path.join(STOCK, "gold.mp4")
+    key = os.environ.get("PIXABAY_KEY", "")
+    words = [w for w in q.split() if w not in GENERIC and len(w) > 2]
+    if q and key and words:
+        out = os.path.join("/tmp", "stock_" + "_".join(words) + ".mp4")
+        if os.path.exists(out):
+            return out
+        try:
+            js = requests.get("https://pixabay.com/api/videos/", params={"key": key, "q": q, "per_page": 30, "safesearch": "true"}, timeout=30).json()
+            hits = [h for h in js.get("hits", []) if words[0] in h.get("tags", "").lower()]
+            hits.sort(key=lambda h: (h["videos"]["large"]["height"] > h["videos"]["large"]["width"], h.get("likes", 0)), reverse=True)
+            if hits:
+                v = hits[0]["videos"]["large"] if hits[0]["videos"]["large"]["url"] else hits[0]["videos"]["medium"]
+                raw = out + ".raw.mp4"
+                open(raw, "wb").write(requests.get(v["url"], timeout=120).content)
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", raw, "-t", "4", "-an", "-vf",
+                                "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30",
+                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p", out], check=True)
+                log(f"Заставка: Pixabay {hits[0]['pageURL']}")
+                return out
+            log(f"Заставка: нет видео с тегом «{words[0]}» по запросу «{q}»")
+        except Exception as e:  # noqa: BLE001
+            log(f"Заставка не скачалась: {e!r}")
+    b = BLOCK_STOCK.get(r.get("fmt")) or BLOCK_STOCK.get(r.get("block"))
+    return os.path.join(STOCK, f"{b}.mp4") if b else None
+
+
+def with_stock_intro(r, total, frame, parts, path):
+    """05.12: первые 2,5 секунды на стоковом видео: красное затемнение, крупный крючок с выделенными цифрами.
+    parts: [(текст, выделить)]."""
+    if not path or not os.path.exists(path):
         return total, frame
     T_IN = int(2.5 * FPS)
     vid = StockVideo(path)
+    main_theme = "dark" if C["bone"] == DARK["bone"] else "light"
+    cur = {"t": main_theme}
 
     def f2(f):
         if f >= T_IN:
-            if f == T_IN and vid.p:
-                vid.p.kill()
+            if cur["t"] != main_theme:
+                set_theme(main_theme)
+                cur["t"] = main_theme
+                if vid.p:
+                    vid.p.kill()
             return frame(f - T_IN)
+        if cur["t"] != "dark":
+            set_theme("dark")
+            cur["t"] = "dark"
         bg = vid.frame(f)
         im = bg.convert("RGBA") if bg else Image.new("RGBA", (W, H), C["bone"])
-        im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 0.55)))
+        im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 0.58)))
         d = ImageDraw.Draw(im)
-        y = 640
-        for i, (ln, big) in enumerate(text_lines):
-            a = ease((f - i * 5) / 10)
-            fs = fit(d, ln, 110 if big else 64, 600, W - 2 * LX)
-            if big:
-                tw = d.textlength(ln, font=fs)
-                d.rectangle([LX - 12, y - 6, LX + tw + 12, y + fs.size * 1.12], fill=hexa(C["graphite"], a))
-                d.text((LX, y), ln, font=fs, fill=hexa(C["bone"], a))
-            else:
-                d.text((LX, y), ln, font=fs, fill=hexa(C["ink"], a))
-            y += int(fs.size * 1.3)
-        label(d, (LX, 560), "OSNOVA FINANCE · ДЕНЬГИ В ГРАФИКАХ", 26, C["ink"])
+        label(d, (LX, 600), "OSNOVA FINANCE · " + ("ДЕНЬГИ В ГРАФИКАХ" if r.get("fmt") == "invest" else "ЭКОНОМИКА В ГРАФИКАХ"), 26, C["ink"])
+        a = ease(f / 8)
+        y_end = hl_text(d, LX, 660, parts, 76, W - 2 * LX, line_h=104)
+        d.rectangle([LX, y_end + 30, LX + 300 * ease((f - 10) / 25), y_end + 36], fill=C["graphite"])
+        if a < 1:
+            im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 1 - a)))
         return im.convert("RGB")
     return total + T_IN, f2
 
@@ -2495,16 +2541,25 @@ def render(r, out, n, theme=None):
     if r.get("fmt") == "invest":
         EPISODE.update(l1=f"Если бы вы вложили · {r['name']}", l2="Деньги в графиках",
                        end=["Утром и вечером:", "главное на рынках в 6 строк", "Акции, крипта, облигации: всё там"])
-    theme = {"markets": "light", "insiders": "dark", "invest": "dark", "country": "dark", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
-    set_theme(theme or ("dark" if n % 5 in (1, 3) else "light"))
+    # 05.12: просьба Александра: белое с красным преобладает. 2 ролика из 3 на светлом фоне с красным акцентом.
+    theme = {"country": "dark"}.get(r.get("fmt"), theme)
+    set_theme(theme or ("dark" if n % 3 == 2 else "light"))
     total, frame = {"bars": make_frames, "line": make_frames_line2, "donut": make_frames_donut,
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
                     "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest, "country": make_frames_country}[r.get("fmt", "bars")](r)
     if r.get("fmt") == "invest":
-        total, frame = with_stock_intro(r, total, frame, [("Если бы вы вложили", False), (r["amount_text"], True),
-                                                          (f"в {r['acc']} {r['years']} лет назад,", False), ("сколько было бы сейчас?", False)],
-                                        INV_STOCK.get(r["category"], "money"))
+        parts = [("Если бы вы вложили", False), (r["amount_text"], True), (f"в {r['acc']} {r['years']} лет назад,", False),
+                 ("сколько было бы сейчас?", False)]
+    elif r.get("hook"):
+        parts = [(t.strip(), h) for t, h in r["hook"] if t.strip()]
+    else:
+        parts = [(r.get("hook_text") or r.get("title") or "", False)]
+    if r.get("fmt") != "country":
+        try:
+            total, frame = with_stock_intro(r, total, frame, parts, stock_path(r))
+        except Exception as e:  # noqa: BLE001  заставка не должна ломать ролик
+            log(f"Заставка пропущена: {e!r}")
     dur = total / FPS
     music = tracks()[n % len(tracks())]
     log(f"Рендер {r['id']}: {dur:.1f} с, тема {'dark' if C['bone'] == DARK['bone'] else 'light'}, музыка {os.path.basename(music)}")
