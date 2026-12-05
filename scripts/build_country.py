@@ -29,11 +29,11 @@ COUNTRIES = {
     "AM": ("Армения", "Армении", "yerevan"),
     "KG": ("Киргизия", "Киргизии", "kyrgyzstan"),
     "TJ": ("Таджикистан", "Таджикистана", "tajikistan"),
-    "US": ("США", "США", "new york city"),
+    "US": ("США", "США", "new york skyline"),
     "CN": ("Китай", "Китая", "shanghai"),
     "AE": ("ОАЭ", "ОАЭ", "dubai skyline"),
     "TR": ("Турция", "Турции", "istanbul"),
-    "DE": ("Германия", "Германии", "frankfurt"),
+    "DE": ("Германия", "Германии", "frankfurt skyline"),
     "IN": ("Индия", "Индии", "mumbai"),
     "JP": ("Япония", "Японии", "tokyo"),
 }
@@ -108,6 +108,13 @@ def stock(iso, q):
     if not hits:
         log("нет видео", iso, q)
         return False
+    # 05.12: по одному запросу Pixabay отдавал случайные ролики (мех на «yerevan», клоун на «wall street»).
+    # Берём только ролики, у которых в тегах есть нужное слово; иначе заставки нет.
+    need = MUST.get(iso, [q.split()[0]])
+    hits = [h for h in hits if any(w in h.get("tags", "").lower() for w in need)]
+    if not hits:
+        log("нет подходящего видео", iso, q, need)
+        return False
     hits.sort(key=lambda h: (h["videos"]["large"]["height"] > h["videos"]["large"]["width"], h.get("likes", 0)), reverse=True)
     h = hits[0]
     v = h["videos"]["large"] if h["videos"]["large"]["url"] else h["videos"]["medium"]
@@ -133,7 +140,12 @@ def safe_stock(iso, q):
 
 
 # темы для заставок других роликов («Если бы вы вложили»): файл assets/stock/<тема>.mp4
-TOPICS = {"wallstreet": "wall street", "trading": "stock market", "gold": "gold bars", "crypto": "bitcoin",
+MUST = {"US": ["new york", "manhattan"], "DE": ["frankfurt"], "IN": ["mumbai"], "AM": ["yerevan", "armenia"],
+        "AZ": ["baku"], "BY": ["minsk"], "GE": ["tbilisi"], "KG": ["kyrgyz", "bishkek"], "TJ": ["tajik", "dushanbe"],
+        "wallstreet": ["skyscraper", "skyline", "downtown"], "gold": ["gold bar", "bullion", "gold bars"],
+        "bonds": ["business", "office", "city"], "money": ["money", "dollar"], "crypto": ["bitcoin", "crypto"],
+        "trading": ["stock", "trading", "chart", "finance"]}
+TOPICS = {"wallstreet": "financial district skyscrapers", "trading": "stock market", "gold": "gold bars", "crypto": "bitcoin",
           "money": "dollar money", "bonds": "office business"}
 
 

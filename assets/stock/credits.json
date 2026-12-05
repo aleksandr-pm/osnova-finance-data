@@ -20,34 +20,6 @@
   "page": "https://pixabay.com/videos/id-125247/",
   "query": "samarkand"
  },
- "BY": {
-  "source": "Pixabay",
-  "id": 23774,
-  "user": "5319764",
-  "page": "https://pixabay.com/videos/id-23774/",
-  "query": "minsk"
- },
- "AZ": {
-  "source": "Pixabay",
-  "id": 248131,
-  "user": "16179491",
-  "page": "https://pixabay.com/videos/id-248131/",
-  "query": "baku"
- },
- "GE": {
-  "source": "Pixabay",
-  "id": 46936,
-  "user": "NikoJimsheleishvili",
-  "page": "https://pixabay.com/videos/id-46936/",
-  "query": "tbilisi"
- },
- "AM": {
-  "source": "Pixabay",
-  "id": 29039,
-  "user": "mostafa_meraji",
-  "page": "https://pixabay.com/videos/id-29039/",
-  "query": "yerevan"
- },
  "KG": {
   "source": "Pixabay",
   "id": 133262,
@@ -61,13 +33,6 @@
   "user": "santosjesus90",
   "page": "https://pixabay.com/videos/id-184734/",
   "query": "tajikistan"
- },
- "US": {
-  "source": "Pixabay",
-  "id": 1003,
-  "user": "Coverr-Free-Footage",
-  "page": "https://pixabay.com/videos/id-1003/",
-  "query": "new york city"
  },
  "CN": {
   "source": "Pixabay",
@@ -90,20 +55,6 @@
   "page": "https://pixabay.com/videos/id-273961/",
   "query": "istanbul"
  },
- "DE": {
-  "source": "Pixabay",
-  "id": 8890,
-  "user": "KaiMiano",
-  "page": "https://pixabay.com/videos/id-8890/",
-  "query": "frankfurt"
- },
- "IN": {
-  "source": "Pixabay",
-  "id": 309734,
-  "user": "TonyDias7",
-  "page": "https://pixabay.com/videos/id-309734/",
-  "query": "mumbai"
- },
  "JP": {
   "source": "Pixabay",
   "id": 211067,
@@ -111,26 +62,12 @@
   "page": "https://pixabay.com/videos/id-211067/",
   "query": "tokyo"
  },
- "wallstreet": {
-  "source": "Pixabay",
-  "id": 64093,
-  "user": "julientromeur",
-  "page": "https://pixabay.com/videos/id-64093/",
-  "query": "wall street"
- },
  "trading": {
   "source": "Pixabay",
   "id": 5438,
   "user": "tommyvideo",
   "page": "https://pixabay.com/videos/id-5438/",
   "query": "stock market"
- },
- "gold": {
-  "source": "Pixabay",
-  "id": 388281,
-  "user": "MoonpetalMedia",
-  "page": "https://pixabay.com/videos/id-388281/",
-  "query": "gold bars"
  },
  "crypto": {
   "source": "Pixabay",
