@@ -1,14 +1,21 @@
-threads: duel_ny_gdp_mktp_cd_by_uz (cis, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/5b5c3aac19f7/bank/covers/duel_ny_gdp_mktp_cd_by_uz.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/5b5c3aac19f7/bank/cards/duel_ny_gdp_mktp_cd_by_uz.jpg
+threads: mkt_country_cap_us (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/79ad69a373cc/bank/cards_markets/mkt_country_cap_us.jpg
 ---
-ВВП: Беларусь и Узбекистан, 2000-2025:
-1. 🇺🇿 Узбекистан · $147 млрд, в 10,7 раза
-2. 🇧🇾 Беларусь · $93,4 млрд, в 7,3 раза
-Узбекистан: ВВП вырос в 10,7 раза с 2000 года.
+Самые дорогие компании США, ноябрь 2026:
+1. 🇺🇸 Apple · $5,2 трлн
+2. 🇺🇸 Microsoft · $3,7 трлн
+3. 🇺🇸 NVIDIA · $3,6 трлн
+4. 🇺🇸 Alphabet (Google) · $3,3 трлн
+5. 🇺🇸 Amazon · $2,7 трлн
+6. 🇺🇸 SpaceX · $1,8 трлн
+7. 🇺🇸 Meta · $1,6 трлн
+8. 🇺🇸 Tesla · $1,6 трлн
+9. 🇺🇸 Broadcom · $1,5 трлн
+10. 🇺🇸 Eli Lilly · $1,2 трлн
+№1: Apple, $5,2 трлн.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
 Threads: текстом
-Ответ со ссылкой: 18115848641126320
-Опубликовано: 18151435255605766. Осталось новых рейтингов: 167
-exit=0 2026-12-04T17:30:42Z
+Ответ со ссылкой: 18123490354964317
+Опубликовано: 17927343678451833. Осталось новых рейтингов: 166
+exit=0 2026-12-05T06:25:46Z
