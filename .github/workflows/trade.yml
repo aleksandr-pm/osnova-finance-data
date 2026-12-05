@@ -1,0 +1,54 @@
+name: trade
+
+# OSNOVA Trade: публикации в Instagram @osnova.trade по плану bank/trade_plan.json (scripts/trade_publish.py).
+# Медиа в ветке trade-media. YouTube @osnovatrade получает ролики из Instagram через Repurpose.io.
+# Каждый запуск публикует одну запись, время которой наступило. Время в cron по UTC, Дубай = UTC+4.
+on:
+  schedule:
+    - cron: "17 6 * * *"    # 10:17 по Дубаю
+    - cron: "17 11 * * *"   # 15:17
+    - cron: "47 13 * * *"   # 17:47, компании США
+    - cron: "17 16 * * *"   # 20:17
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "yes = только показать, что вышло бы"
+        required: true
+        default: "yes"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trade
+  cancel-in-progress: false
+
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Publish
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID_TRADE: ${{ secrets.IG_USER_ID_TRADE }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'no' }}
+        run: python scripts/trade_publish.py
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name osnova-bot
+          git config user.email osnova-bot@users.noreply.github.com
+          git add bank/state_trade.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "trade: публикация [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
