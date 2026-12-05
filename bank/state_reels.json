@@ -707,6 +707,14 @@
    "at": "2026-12-05T09:38:33.578060+00:00",
    "post": "17958923304037100",
    "music": "hot_dope-epic-4-625768.mp3"
+  },
+  {
+   "id": "inv_sp500tr_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-05T12:45:33.096262+00:00",
+   "post": "18035985629680886",
+   "music": "leberch-dark-documentary-628700.mp3"
   }
  ]
 }
