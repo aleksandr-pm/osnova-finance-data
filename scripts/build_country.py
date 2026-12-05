@@ -124,6 +124,14 @@ def stock(iso, q):
     return True
 
 
+def safe_stock(iso, q):
+    try:
+        return stock(iso, q)
+    except Exception as e:  # noqa: BLE001  без видео ролик начнётся с тёмной заставки
+        log("видео не скачалось", iso, repr(e)[:120])
+        return False
+
+
 def main():
     os.makedirs(STOCK, exist_ok=True)
     real = real_countries()
@@ -148,7 +156,7 @@ def main():
             log("мало данных", iso, len(ch))
             continue
         out.append({"id": f"cty_{iso.lower()}", "block": "country", "fmt": "country", "iso2": iso, "name": name, "gen": gen,
-                    "cis": iso in CIS, "chapters": ch, "stock": stock(iso, q),
+                    "cis": iso in CIS, "chapters": ch, "stock": safe_stock(iso, q),
                     "source": "World Bank", "source_full": "World Bank, World Development Indicators"})
         log(iso, [f"{c['code']}:{c['year']}" for c in ch], "ранг ВВП", ch[0].get("rank"))
     json.dump(out, open(f"{BANK}/country.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

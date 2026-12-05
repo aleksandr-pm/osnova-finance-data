@@ -493,6 +493,10 @@ def pick(rankings, st):
     # 15:47: по дням акции ($1 000 за 10 лет) / компании / миллиардеры. 18:47 без сводки инсайдеров: миллиардеры или компании.
     tops = [r for r in pool_all if r["fmt"] == "bars" and r["block"] in ("companies", "billionaires")]
     yday = dt.datetime.now(dt.timezone.utc).timetuple().tm_yday
+    if slot in ("world", "cis") and yday % 3 == 1:
+        cr = country_pick(st, cis=slot == "cis")
+        if cr:
+            return cr
     want_block = {"stocks": ["invest", "stocks", "companies", "billionaires"][yday % 4], "insiders": ["billionaires", "companies"][yday % 2]}.get(slot)
     if want_block == "invest":
         iv = invest_pick(st)
@@ -1867,6 +1871,235 @@ def make_frames_markets(r):
     return total, frame
 
 
+# ---------- «Экономика страны за минуту» ----------
+# 05.12: длинный формат около 55 секунд. Заставка на стоковом видео города (Pixabay), затем 6 глав по 7,5 секунды
+# со сменой фона (светлый и тёмный по очереди, шторка снизу вверх), итоговая сетка из 6 чисел и финальная карточка.
+# Данные: bank/country.json (scripts/build_country.py, Всемирный банк).
+COUNTRY = os.path.join(BANK, "country.json")
+STOCK = os.path.join(ASSETS, "stock")
+RISE, FALL = "#2F5D4E", "#C4432F"  # только рост и падение (раздел 15 проекта)
+
+
+def load_country():
+    if not os.path.exists(COUNTRY):
+        return []
+    return json.load(open(COUNTRY, encoding="utf-8"))
+
+
+def country_pick(st, cis):
+    recent = {p["id"] for p in st["posted"][-150:]}
+    pool = [r for r in load_country() if r["cis"] == cis and r["id"] not in recent]
+    used = {p["id"]: p["at"] for p in st["posted"]}
+    pool.sort(key=lambda r: used.get(r["id"], ""))
+    return dict(pool[0], fmt="country") if pool else None
+
+
+class StockVideo:
+    """Кадры стокового ролика по порядку через ffmpeg; при запросе кадра назад поток открывается заново."""
+
+    def __init__(self, path):
+        self.path, self.p, self.k, self.last = path, None, -1, None
+
+    def frame(self, k):
+        if not os.path.exists(self.path):
+            return None
+        if self.p is None or k < self.k:
+            if self.p:
+                self.p.kill()
+            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", self.path, "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                       "-s", f"{W}x{H}", "-"], stdout=subprocess.PIPE)
+            self.k = -1
+        while self.k < k:
+            buf = self.p.stdout.read(W * H * 3)
+            if len(buf) < W * H * 3:
+                return self.last
+            self.last = Image.frombytes("RGB", (W, H), buf)
+            self.k += 1
+        return self.last
+
+
+def c_val(ch, v):
+    u = {"people": "num"}.get(ch["unit"], ch["unit"])
+    if u == "pct":
+        return ("+" if v > 0 and ch["kind"] == "cols" and "Рост" in ch["title"] else "") + num1(round(v, 1)).replace("-", "−") + "%"
+    return fmt(v, u)
+
+
+def c_sub(ch):
+    pts = ch["points"]
+    if ch.get("rank"):
+        return f"{ch['rank']}-е место в мире · {ch['rank_year']} год"
+    return f"{ch['year']} год"
+
+
+def c_note(ch):
+    pts = ch["points"]
+    if ch["kind"] == "line":
+        y0, v0 = pts[0]
+        r = ch["value"] / v0 if v0 else 0
+        if r >= 1.15:
+            return f"С {y0} года выросло {times(r)}"
+        if r <= 0.87:
+            return f"С {y0} года снизилось на {num1((1 - r) * 100)}%"
+        return f"С {y0} года почти без изменений"
+    last = [v for _, v in pts[-10:]]
+    return f"В среднем за {len(last)} лет: {num1(round(sum(last) / len(last), 1)).replace('-', '−')}% в год"
+
+
+def make_frames_country(r):
+    chs = r["chapters"]
+    T_IN, T_CH, T_SUM = int(4 * FPS), int(7.5 * FPS), int(4 * FPS)
+    total = T_IN + T_CH * len(chs) + T_SUM + T_END
+    vid = StockVideo(os.path.join(STOCK, f"{r['iso2']}.mp4"))
+    src = f"Источник: {r['source_full']}, 2000-{max(c['year'] for c in chs)}."
+    state = {"theme": None, "prev": None}
+    WIPE = 10
+
+    def theme(name):
+        if state["theme"] != name:
+            set_theme(name)
+            state["theme"] = name
+
+    def intro(f):
+        theme("dark")
+        bg = vid.frame(f)
+        im = Image.new("RGBA", (W, H), C["bone"])
+        if bg:
+            im = bg.convert("RGBA")
+            im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 0.62)))
+        d = ImageDraw.Draw(im)
+        a = ease(f / 12)
+        label(d, (LX, HEAD_Y + 20), f"ЭКОНОМИКА ЗА МИНУТУ · {len(chs)} ГРАФИКОВ", 28, hexa(C["ink"], a))
+        fl = flag(r["iso2"], 96)
+        im.alpha_composite(fade(fl, a), (LX, 560))
+        big = F(132, 600)
+        for i, ln in enumerate(["Экономика", r["gen"]]):
+            d.text((LX, 700 + i * 150), ln, font=fit(d, ln, 132, 600, W - 2 * LX), fill=hexa(C["ink"], ease((f - 6 - i * 6) / 12)))
+        d.rectangle([LX, 1030, LX + 420 * ease((f - 20) / 20), 1036], fill=C["graphite"])
+        d.text((LX, 1070), "ВВП, доходы, инфляция, экспорт, резервы", font=F(36, 400), fill=hexa(C["ink"], ease((f - 26) / 12)))
+        chrome(im, d, f, total, src)
+        return im
+
+    def chapter(j, f):
+        ch = chs[j]
+        theme("light" if j % 2 == 0 else "dark")
+        im = Image.new("RGBA", (W, H), C["bone"])
+        d = ImageDraw.Draw(im)
+        label(d, (LX, HEAD_Y + 10), f"{j + 1:02d} / {len(chs):02d} · {r['name'].upper()}", 26, C["smoke"])
+        d.text((LX, HEAD_Y + 50), ch["title"], font=fit(d, ch["title"], 60, 600, W - 2 * LX), fill=C["ink"])
+        u = ease(f / (1.4 * FPS))
+        v = ch["value"] * u
+        d.text((LX - 6, HEAD_Y + 140), c_val(ch, v), font=fit(d, c_val(ch, ch["value"]), 150, 600, W - 2 * LX), fill=C["ink"])
+        d.text((LX, HEAD_Y + 330), c_sub(ch), font=F(36, 400), fill=C["smoke"])
+        x0, x1, y0, y1 = LX, W - LX, HEAD_Y + 430, BOTTOM - 150
+        pts = ch["points"] if ch["kind"] == "line" else ch["points"][-12:]
+        vals = [p[1] for p in pts]
+        g = ease((f - 10) / (3.2 * FPS))
+        if ch["kind"] == "line":
+            lo, hi = min(0, min(vals)), max(vals)
+            X = lambda i: x0 + (x1 - x0) * i / (len(pts) - 1)  # noqa: E731
+            Y = lambda v_: y1 - (y1 - y0) * (v_ - lo) / ((hi - lo) or 1)  # noqa: E731
+            t = g * (len(pts) - 1)
+            i0 = int(t)
+            line = [(X(i), Y(vals[i])) for i in range(i0 + 1)]
+            if i0 < len(pts) - 1:
+                line.append((X(t), Y(vals[i0] + (vals[i0 + 1] - vals[i0]) * (t - i0))))
+            if len(line) > 1:
+                ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                ImageDraw.Draw(ov).polygon(line + [(line[-1][0], y1), (x0, y1)], fill=hexa(C["graphite"], 0.10))
+                im.alpha_composite(ov)
+                d.line(line, fill=C["graphite"], width=8, joint="curve")
+                hx, hy = line[-1]
+                d.ellipse([hx - 13, hy - 13, hx + 13, hy + 13], fill=C["graphite"])
+            d.line([x0, y1, x1, y1], fill=C["line"], width=2)
+            for i in (0, len(pts) - 1):
+                d.text((X(i), y1 + 14), str(pts[i][0]), font=F(26, 500), fill=C["smoke"], anchor="lt" if i == 0 else "rt")
+            d.text((x0, Y(vals[0]) - 14), c_val(ch, vals[0]), font=F(28, 500), fill=C["smoke"], anchor="lb")
+        else:
+            mx = max(abs(x) for x in vals) or 1
+            pos, neg = max(0, max(vals)), max(0, -min(vals))
+            zero = y0 + (y1 - y0) * pos / ((pos + neg) or 1)
+            bw = (x1 - x0) / len(pts)
+            growth = "Рост" in ch["title"]
+            for i, (yr, val) in enumerate(pts):
+                a = ease(g * len(pts) - i)
+                if a <= 0:
+                    continue
+                h = (y1 - y0) * abs(val) / ((pos + neg) or 1) * a
+                cx = x0 + bw * (i + 0.5)
+                col = (RISE if val >= 0 else FALL) if growth else C["graphite"]
+                top, bot = (zero - h, zero) if val >= 0 else (zero, zero + h)
+                d.rectangle([cx - bw * 0.36, top, cx + bw * 0.36, bot], fill=hexa(col, 1))
+                lab = c_val(ch, val) if growth else num1(round(val, 1)).replace("-", "−")
+                d.text((cx, top - 8 if val >= 0 else bot + 8), lab, font=F(22, 600), fill=hexa(C["ink"], a), anchor="mb" if val >= 0 else "mt")
+                d.text((cx, y1 + 14), f"'{str(yr)[2:]}", font=F(22, 500), fill=C["smoke"], anchor="mt")
+            d.line([x0, zero, x1, zero], fill=C["smoke"], width=2)
+        a = ease((f - 3.6 * FPS) / 10)
+        if a > 0:
+            note = c_note(ch)
+            d.rectangle([LX, BOTTOM - 96, LX + d.textlength(note, font=F(38, 600)) + 48, BOTTOM - 20], fill=hexa(C["graphite"], a))
+            d.text((LX + 24, BOTTOM - 58), note, font=F(38, 600), fill=hexa(C["bone"], a), anchor="lm")
+        chrome(im, d, T_IN + j * T_CH + f, total, src)
+        return im
+
+    def summary(f):
+        theme("dark")
+        im = Image.new("RGBA", (W, H), C["bone"])
+        d = ImageDraw.Draw(im)
+        label(d, (LX, HEAD_Y + 10), f"{r['name'].upper()} · ИТОГ", 26, C["smoke"])
+        d.text((LX, HEAD_Y + 50), f"Экономика {r['gen']} в цифрах", font=fit(d, f"Экономика {r['gen']} в цифрах", 58, 600, W - 2 * LX), fill=C["ink"])
+        cw, rh = (W - 2 * LX - 24) / 2, 250
+        for j, ch in enumerate(chs):
+            a = ease((f - j * 4) / 10)
+            x, y = LX + (j % 2) * (cw + 24), HEAD_Y + 170 + (j // 2) * (rh + 20)
+            d.rectangle([x, y, x + cw, y + rh], outline=hexa(C["line"], a), width=2)
+            d.text((x + 24, y + 28), ch["title"], font=fit(d, ch["title"], 28, 400, cw - 48), fill=hexa(C["smoke"], a))
+            d.text((x + 24, y + 80), c_val(ch, ch["value"]), font=fit(d, c_val(ch, ch["value"]), 64, 600, cw - 48), fill=hexa(C["ink"], a))
+            d.text((x + 24, y + 175), c_sub(ch).replace(" · ", ", "), font=fit(d, c_sub(ch).replace(" · ", ", "), 24, 400, cw - 48), fill=hexa(C["smoke"], a))
+        chrome(im, d, T_IN + T_CH * len(chs) + f, total, src)
+        return im
+
+    def frame(f):
+        if f < T_IN:
+            im = intro(f)
+        elif f < T_IN + T_CH * len(chs):
+            j, k = divmod(f - T_IN, T_CH)
+            im = chapter(j, k)
+            if k < WIPE and state["prev"] is not None:  # шторка: новая глава поднимается снизу
+                cut = int(H * (1 - ease((k + 1) / WIPE)))
+                old = state["prev"].crop((0, 0, W, cut))
+                im.paste(old, (0, 0))
+            if k == T_CH - 1:
+                state["prev"] = im.copy()
+        elif f < total - T_END:
+            im = summary(f - T_IN - T_CH * len(chs))
+        else:
+            theme("dark")
+            im = Image.new("RGBA", (W, H), C["bone"])
+            d = ImageDraw.Draw(im)
+            end_card(im, d, ease((f - (total - T_END)) / 6))
+            chrome(im, d, f, total, src)
+        if f == T_IN - 1:
+            state["prev"] = im.copy()
+        return im.convert("RGB")
+    return total, frame
+
+
+def caption_country(r, n):
+    lines = [f"Экономика {r['gen']} за минуту: {len(r['chapters'])} графиков Всемирного банка.", CTA_TOP.format(n + 1)]
+    rows = []
+    for ch in r["chapters"]:
+        t = f"• {ch['title']}: {c_val(ch, ch['value'])} ({ch['year']})"
+        if ch.get("rank"):
+            t += f", {ch['rank']}-е место в мире"
+        rows.append(t + ". " + c_note(ch) + ".")
+    lines.append("\n".join(rows))
+    lines += ["Какую страну разобрать следующей? Пишите в комментариях.", CTA_TEXT.replace(", там же полная таблица этого выпуска", ""),
+              f"Источник: {r['source_full']}. Видео: Pixabay. Не индивидуальная инвестиционная рекомендация.",
+              "#экономика #ввп #инфляция #финансы #инвестиции #мироваяэкономика #статистика"]
+    return re.sub(r"-(?=\d)", "−", "\n\n".join(lines).replace(NB, " "))
+
+
 # ---------- «Если бы вы вложили $10 000» ----------
 # 05.12: по образцу datahabibi («If you'd put AED 7.0M into a villa in 2021, you'd be sitting on AED 21.7M today»):
 # заголовок с выделенными суммами, одна линия растёт по месяцам, у кончика бегущая сумма, по пути отметка худшей просадки.
@@ -2177,6 +2410,8 @@ def caption(r, n):
         return caption_insiders(r, n)
     if r["fmt"] == "invest":
         return caption_invest(r, n)
+    if r["fmt"] == "country":
+        return caption_country(r, n)
     if r["fmt"] == "bars":
         return caption_bars(r, n)
     q = (QUESTIONS.get(r["block"]) or Q_DEFAULT)[n % 3]
@@ -2217,15 +2452,18 @@ def render(r, out, n, theme=None):
                    l2="Рынки за день" if mk else "Сделки инсайдеров" if ins else None,
                    end=["Утром и вечером:", "главное на рынках в 6 строк", "Итоги дня и новости рынков уже там"] if mk
                    else ["Каждый день:", "сделки инсайдеров из отчётов SEC", "и главное на рынках утром и вечером"] if ins else None)
+    if r.get("fmt") == "country":
+        EPISODE.update(l1=f"{len(r['chapters'])} графиков · {r['name']}", l2="Экономика за минуту",
+                       end=["Утром и вечером:", "главное на рынках в 6 строк", "Акции, крипта, облигации: всё там"])
     if r.get("fmt") == "invest":
         EPISODE.update(l1=f"Если бы вы вложили · {r['name']}", l2="Деньги в графиках",
                        end=["Утром и вечером:", "главное на рынках в 6 строк", "Акции, крипта, облигации: всё там"])
-    theme = {"markets": "light", "insiders": "dark", "invest": "dark", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
+    theme = {"markets": "light", "insiders": "dark", "invest": "dark", "country": "dark", "line": "dark", "bignum": "dark", "radial": "dark", "columns": "light", "table": "light", "donutyr": "light", "slope": "dark"}.get(r.get("fmt"), theme)
     set_theme(theme or ("dark" if n % 5 in (1, 3) else "light"))
     total, frame = {"bars": make_frames, "line": make_frames_line2, "donut": make_frames_donut,
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
-                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest}[r.get("fmt", "bars")](r)
+                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest, "country": make_frames_country}[r.get("fmt", "bars")](r)
     dur = total / FPS
     music = tracks()[n % len(tracks())]
     log(f"Рендер {r['id']}: {dur:.1f} с, тема {'dark' if C['bone'] == DARK['bone'] else 'light'}, музыка {os.path.basename(music)}")
@@ -2322,6 +2560,12 @@ TG_OUTBOX = os.path.join(ROOT, "tg", "outbox_report.json")
 
 def tg_caption(r):
     e = html.escape
+    if r["fmt"] == "country":
+        cap = f"📈 <b>Экономика {e(r['gen'])} за минуту</b>\n\n"
+        for ch in r["chapters"]:
+            cap += f"{e(ch['title'])}: {e(c_val(ch, ch['value']))} ({ch['year']})" + (f", {ch['rank']}-е место в мире" if ch.get("rank") else "") + "\n"
+        cap += f"\nИсточник: {e(r['source_full'])}\n#рейтинг"
+        return re.sub(r"-(?=\d)", "−", cap.replace(NB, " "))
     if r["fmt"] == "invest":
         st_ = r["stats"]
         cap = (f"📈 <b>{e(r['hook_text'])}</b>\n\n"
@@ -2415,6 +2659,8 @@ def main():
         r = markets_reel(st, max_age_h=10 ** 6) or None
     elif want == "insiders":
         r = insiders_reel(st, max_age_h=10 ** 6) or None
+    elif want and want.startswith("cty_"):
+        r = next((dict(x, fmt="country") for x in load_country() if x["id"] == want), None)
     elif want and want.startswith("inv_"):
         r = next((dict(x, fmt="invest") for x in load_invest() if x["id"] == want), None)
     elif want:
