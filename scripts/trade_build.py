@@ -6,6 +6,7 @@ python scripts/trade_build.py <папка клипов> <папка расшиф
 Сетка (время Дубая): 6-10.12 три клипа в день (10:15, 15:15, 20:15), с 11.12 два (10:15, 20:15);
 каждый день в 17:45 компания США: через день ролик «Если бы вы вложили $10 000» и карусель.
 Клипы чередуются по спикерам (группы ниже), подряд один спикер не идёт.
+В каждом клипе около половины времени вставки: стоковое видео Pixabay (ветка trade-media/broll) и графические карточки.
 """
 import datetime as dt
 import json
@@ -105,7 +106,8 @@ def main():
         hook = hook_of(name)
         out = os.path.join(media, "clips", f"c{idx:02d}.mp4")
         if not os.path.exists(out):
-            trade_render.render(os.path.join(clips_dir, name), tr, hook, out, MUSIC[k % len(MUSIC)])
+            trade_render.render(os.path.join(clips_dir, name), tr, hook, out, MUSIC[k % len(MUSIC)],
+                                os.path.join(media, "broll"), seed=k)
             print(k, idx, hook, flush=True)
         cap = "\n\n".join([hook, f"«{quote_of(tr)}»", QUESTIONS[k % len(QUESTIONS)], CTA,
                            "Не индивидуальная инвестиционная рекомендация.", TAGS_CLIP])

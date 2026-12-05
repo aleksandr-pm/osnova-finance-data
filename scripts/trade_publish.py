@@ -97,6 +97,7 @@ def main():
     plan = json.load(open(PLAN, encoding="utf-8"))
     st = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"posted": {}}
     now = dt.datetime.now(DUBAI)
+    plan = [p for p in plan if not p.get("hold")]  # hold: ролик ещё пересобирается
     due = [p for p in plan if p["id"] not in st["posted"] and dt.datetime.fromisoformat(p["at"]) <= now]
     left = len([p for p in plan if p["id"] not in st["posted"]])
     if not due:
