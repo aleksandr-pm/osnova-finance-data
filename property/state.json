@@ -435,6 +435,14 @@
    "type": "carousel",
    "dubai_time": "10:05",
    "timeset": "manual"
+  },
+  {
+   "id": "lt_quiz15",
+   "at": "2026-12-05T08:56:54.033818+00:00",
+   "post": "18455803399133104",
+   "type": "reel",
+   "dubai_time": "12:56",
+   "timeset": "manual"
   }
  ]
 }
