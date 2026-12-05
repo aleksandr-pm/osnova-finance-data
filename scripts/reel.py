@@ -2503,7 +2503,7 @@ def render(r, out, n, theme=None):
                     "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest, "country": make_frames_country}[r.get("fmt", "bars")](r)
     if r.get("fmt") == "invest":
         total, frame = with_stock_intro(r, total, frame, [("Если бы вы вложили", False), (r["amount_text"], True),
-                                                          (f"в {r['name']} {r['years']} лет назад,", False), ("сколько было бы сейчас?", False)],
+                                                          (f"в {r['acc']} {r['years']} лет назад,", False), ("сколько было бы сейчас?", False)],
                                         INV_STOCK.get(r["category"], "money"))
     dur = total / FPS
     music = tracks()[n % len(tracks())]
