@@ -1,0 +1,41 @@
+name: invest-carousel
+# Карусель «Если бы вы вложили $10 000» в Instagram, 1 в день (с 05.12.2026, по образцу datahabibi).
+# 10:37 по Дубаю: между роликами 08:47 и 12:47. Слайды и состояние коммитятся в bank/carousel и bank/state_carousel.json.
+on:
+  schedule:
+    - cron: "37 6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "yes = только собрать слайды"
+        required: true
+        default: "yes"
+      id:
+        description: "id расчёта (пусто = следующий)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: publish-state
+  cancel-in-progress: false
+jobs:
+  carousel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pillow babel
+      - name: Carousel
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          A=""
+          if [ "${{ inputs.dry_run }}" = "yes" ]; then A="--dry-run"; fi
+          if [ -n "${{ inputs.id }}" ]; then A="$A --id ${{ inputs.id }}"; fi
+          mkdir -p bank/logs
+          python scripts/invest_carousel.py $A 2>&1 | tee bank/logs/last_carousel.txt
+          exit ${PIPESTATUS[0]}
