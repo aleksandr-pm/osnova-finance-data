@@ -41,7 +41,7 @@ LX = 72
 NB = " "
 LIGHT = dict(bone="#F2EFEA", graphite="#17171A", ink="#1E1B1C", smoke="#6B6462",
              line="#DDD7CE", bar="#C9C1B6", blush="#D3B9B6")
-DARK = dict(bone="#5C1A23", graphite="#E2B8A4", ink="#EFE4E0", smoke="#AC8C8A",
+DARK = dict(bone="#5C1A23", graphite="#F2EFEA", ink="#EFE4E0", smoke="#AC8C8A",
             line="#7E3A44", bar="#7E3A44", blush="#5C1A23")
 C = dict(LIGHT)
 CONTENT_BOTTOM, SRC_Y, CTA_Y = 1286, 1300, 1366
