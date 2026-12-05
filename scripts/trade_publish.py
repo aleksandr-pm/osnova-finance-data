@@ -1,4 +1,4 @@
-"""OSNOVA Trade: публикация готовых роликов и каруселей в Instagram @osnova.trade по расписанию.
+"""OSNOVA Trade: публикация готовых роликов и каруселей в Instagram @osnovatrade по расписанию.
 
 Ролики и слайды собраны заранее (scripts/trade_render.py, scripts/trade_build.py) и лежат в ветке trade-media.
 Расписание: bank/trade_plan.json, состояние: bank/state_trade.json.
@@ -6,7 +6,7 @@
 Если запуски пропускались, очередь догоняет по одной записи за запуск (ничего не теряется).
 YouTube @osnovatrade получает ролики из Instagram через Repurpose.io.
 
-Секреты: IG_TOKEN (системный пользователь osnova-publisher; @osnova.trade назначен ему в бизнес-портфолио),
+Секреты: IG_TOKEN (системный пользователь osnova-publisher; @osnovatrade назначен ему в бизнес-портфолио),
 необязательно IG_USER_ID_TRADE. DRY_RUN=yes: только показать, что вышло бы.
 """
 import datetime as dt
@@ -25,7 +25,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "aleksandr-pm/osnova-finance-data")
 RAW = f"https://raw.githubusercontent.com/{REPO}/trade-media/"
 IG = "https://graph.facebook.com/v25.0"
 BUSINESS_ID = "167573054295268"
-IG_USERNAME = "osnova.trade"
+IG_USERNAME = "osnovatrade"
 DUBAI = dt.timezone(dt.timedelta(hours=4))
 
 
