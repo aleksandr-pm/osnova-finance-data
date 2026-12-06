@@ -41,6 +41,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID_TRADE: ${{ secrets.IG_USER_ID_TRADE }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'no' }}
+          TEST_FILES: test/v1.mp4,test/v2.mp4
         run: python scripts/trade_publish.py
 
       - name: Save state

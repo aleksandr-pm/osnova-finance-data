@@ -106,7 +106,7 @@ def upload_test():
     uid = ig_uid(token)
     me = requests.get(f"{IG}/{uid}", params={"fields": "username,account_type,media_count", "access_token": token}, timeout=30)
     log(f"Аккаунт: {me.text[:300]}")
-    for m in ["co/inv_nvda_10y.mp4", "clips/c00.mp4"]:
+    for m in os.environ.get("TEST_FILES", "co/inv_nvda_10y.mp4,clips/c00.mp4").split(","):
         path = os.path.join(tempfile.mkdtemp(), "t.mp4")
         open(path, "wb").write(requests.get(RAW + m, timeout=300).content)
         try:
