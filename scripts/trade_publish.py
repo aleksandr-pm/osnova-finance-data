@@ -87,6 +87,15 @@ def publish_reel(token, uid, path, cap):
     return c["id"]
 
 
+def publish_reel_url(token, uid, url, cap):
+    """Запасной путь: Instagram сам скачивает ролик по ссылке."""
+    c = check(requests.post(f"{IG}/{uid}/media", data={
+        "media_type": "REELS", "video_url": url, "caption": cap,
+        "share_to_feed": "true", "thumb_offset": "1500", "access_token": token}, timeout=60), "контейнер Reels (ссылка)")
+    wait(token, c["id"], "Reels (ссылка)")
+    return c["id"]
+
+
 def publish_carousel(token, uid, urls, cap):
     kids = []
     for u in urls:
@@ -107,7 +116,13 @@ def upload_test():
     me = requests.get(f"{IG}/{uid}", params={"fields": "username,account_type,media_count", "access_token": token}, timeout=30)
     log(f"Аккаунт: {me.text[:300]}")
     cap0 = json.load(open(PLAN, encoding="utf-8"))[0]["caption"]
-    for m, cap in [("clips/c00.mp4", "test"), ("clips/c00.mp4", cap0), ("clips/c03.mp4", "test")]:
+    for m in ["clips/c00.mp4"]:
+        try:
+            cid = publish_reel_url(token, uid, RAW + m + f"?t={int(time.time())}", "test")
+            log(f"{m} по ссылке: прошло, контейнер {cid} (не опубликован)")
+        except RuntimeError as e:
+            log(f"{m} по ссылке: {e}")
+    for m, cap in [("co/inv_nvda_10y.mp4", "test")]:
         path = os.path.join(tempfile.mkdtemp(), "t.mp4")
         open(path, "wb").write(requests.get(RAW + m + f"?t={int(time.time())}", timeout=300).content)
         log(f"{m}: {os.path.getsize(path)} байт, подпись {len(cap)} знаков")
@@ -157,6 +172,12 @@ def main():
                 log(f"Попытка {attempt + 1}: {e}")
                 if attempt < 2:
                     time.sleep(90)
+        if not cid:
+            try:
+                cid = publish_reel_url(token, uid, RAW + item["media"][0] + f"?t={int(time.time())}", item["caption"])
+                log("Загружено по ссылке")
+            except RuntimeError as e:
+                log(f"По ссылке: {e}")
         if not cid:
             st["posted"][item["id"]] = "upload_failed"
             json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
