@@ -52,6 +52,14 @@ def ig_uid(token):
         for a in r.json().get("data", []):
             if a.get("username") == IG_USERNAME:
                 return a["id"]
+    # запасной путь: business_discovery через основной аккаунт @osnova_finance
+    r = requests.get(f"{IG}/17841410889815757", params={
+        "fields": f"business_discovery.username({IG_USERNAME}){{id,username}}", "access_token": token}, timeout=30)
+    bd = r.json().get("business_discovery") or {}
+    if bd.get("id"):
+        log(f"ID @{IG_USERNAME}: {bd['id']} (business_discovery)")
+        return bd["id"]
+    log(f"business_discovery: {str(r.json())[:300]}")
     raise RuntimeError(f"@{IG_USERNAME} не найден в бизнес-портфолио: назначьте его системному пользователю osnova-publisher")
 
 
