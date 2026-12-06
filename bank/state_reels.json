@@ -732,6 +732,15 @@
    "post": "18108003545023894",
    "music": "nastelbom-breaking-news-news-629327.mp3",
    "slot": "world"
+  },
+  {
+   "id": "duel_ny_gdp_mktp_pp_cd_ru_fr_gb",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-06T09:40:40.416065+00:00",
+   "post": "18087260381379694",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "markets"
   }
  ]
 }
