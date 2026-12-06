@@ -1085,6 +1085,32 @@ def races3():
     json.dump(rep, open(os.path.join(out, "rep3.json"), "w"), indent=1); print(rep)
 
 
+def novidx():
+    """Индексы: дневные цены закрытия 2025-11 .. сейчас, плюс варианты тикеров ADX/DFM"""
+    import time
+    out = os.path.join(OUTD, "idx"); os.makedirs(out, exist_ok=True); rep = {}
+    T = ["^GSPC", "^IXIC", "^NDX", "^FTSE", "^GDAXI", "^FCHI", "^N225", "000001.SS", "^HSI", "000300.SS",
+         "^DFMGI", "DFMGI.AE", "DFMGI", "^ADI", "FADGI.FGI", "^FTFADGI", "^FADGI", "UAE", "DFM.AE", "ADX.AE", "^ADX"]
+    for t in T:
+        try:
+            h = yf.Ticker(t).history(start="2025-11-20", interval="1d", auto_adjust=False)
+            rep[t] = len(h)
+            if len(h): h[["Close"]].to_csv(os.path.join(out, t.replace("^", "").replace(".", "_") + ".csv"))
+        except Exception as e:  # noqa: BLE001
+            rep[t] = str(e)[:80]
+        time.sleep(0.5)
+    H = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+    for nm, u in [("stooq_dfm", "https://stooq.com/q/d/l/?s=^dfmgi&i=d"), ("stooq_adx", "https://stooq.com/q/d/l/?s=^adx&i=d"),
+                  ("dfm_api", "https://api2.dfm.ae/web/widgets/v1/data?Command=getindexhistory&IndexCode=DFMGI"),
+                  ("cnbc_dfm", "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.DFMGI%7C.FTFADGI&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1")]:
+        try:
+            r = requests.get(u, headers=H, timeout=40); rep[nm] = [r.status_code, len(r.content)]
+            open(os.path.join(out, nm + ".txt"), "wb").write(r.content[:200000])
+        except Exception as e:  # noqa: BLE001
+            rep[nm] = str(e)[:80]
+    json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1); print(rep)
+
+
 if __name__ == "__main__":
     task = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(OUTD, "request.txt")).read().split()[0]
-    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3}[task]()
+    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3, "novidx": novidx}[task]()
