@@ -1,14 +1,20 @@
-Слот post: в очереди 126 из 315; LIVE=да
-Следующий: v7p_fx_wh_First (media/v7p_fx_wh_First.jpg)
+Слот reel: в очереди 126 из 315; LIVE=да
+Следующий: v7_fx_t1 (media/v7_fx_t1.mp4)
 ---
-Warehouse rent in Al Goze Industrial First: AED 63 per sq ft a year in 2025, AED 80 in 2026.
+Waited since 2020? Offices in JBC 4, JLT, now sell for 5.4x the 2020 price.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment WAREHOUSE with the building name and we will send you the deals.
+Median price paid per sq ft, ready offices:
+2020: AED 560
+2026: AED 2,997
 
-Source: Ejari new leases, 2026 vs 2025. Market statistics, not an offer or investment advice.
+A 1,000 sq ft office: AED 560K then, AED 3.00M now.
+
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928578523242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/da9d2868cb31577e61ea7d4c07da2a281a955ebe/property/media/v7p_fx_wh_First.jpg
-Опубликовано: v7p_fx_wh_First → 17867623494695327
-exit=0 2026-12-06T21:15:38.619914+00:00
+Контейнер 17928589875242274, загрузка 1.9 МБ
+Опубликовано: v7_fx_t1 → 18131776598485781
+exit=0 2026-12-06T22:55:47.787559+00:00
