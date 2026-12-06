@@ -77,10 +77,10 @@ for handle, tvar, uvar in IG_ACCOUNTS:
                 break
         w[days] = (v, r)
     notes = "; ".join(f"w{d} v={w[d][0]}" + (f" r={w[d][1]}" if w[d][1] is not None else "")
-                      for d in (7, 90) if w[d][0] is not None)
+                      for d in (7, 90) if w.get(d, (None,))[0] is not None)
     rows.append({"platform": "instagram", "handle": handle, "day": DAY,
                  "followers": acc.get("followers_count"), "posts": acc.get("media_count"),
-                 "views": w[30][0], "reach": w[30][1], "notes": (notes + "; api").strip("; ")})
+                 "views": w.get(30, (None, None))[0], "reach": w.get(30, (None, None))[1], "notes": (notes + "; api").strip("; ")})
 
 for handle, tvar in TH_ACCOUNTS:
     tok = os.environ.get(tvar)
