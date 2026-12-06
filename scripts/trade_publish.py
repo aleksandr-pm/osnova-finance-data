@@ -106,18 +106,20 @@ def upload_test():
     uid = ig_uid(token)
     me = requests.get(f"{IG}/{uid}", params={"fields": "username,account_type,media_count", "access_token": token}, timeout=30)
     log(f"Аккаунт: {me.text[:300]}")
-    for m in os.environ.get("TEST_FILES", "co/inv_nvda_10y.mp4,clips/c00.mp4").split(","):
+    cap0 = json.load(open(PLAN, encoding="utf-8"))[0]["caption"]
+    for m, cap in [("clips/c00.mp4", "test"), ("clips/c00.mp4", cap0), ("clips/c03.mp4", "test")]:
         path = os.path.join(tempfile.mkdtemp(), "t.mp4")
-        open(path, "wb").write(requests.get(RAW + m, timeout=300).content)
+        open(path, "wb").write(requests.get(RAW + m + f"?t={int(time.time())}", timeout=300).content)
+        log(f"{m}: {os.path.getsize(path)} байт, подпись {len(cap)} знаков")
         try:
-            cid = publish_reel(token, uid, path, "test")
+            cid = publish_reel(token, uid, path, cap)
             log(f"{m}: загрузка и обработка прошли, контейнер {cid} (не опубликован)")
         except RuntimeError as e:
             log(f"{m}: {e}")
 
 
 def main():
-    if os.environ.get("DRY_RUN", "").lower() == "test":
+    if os.environ.get("DRY_RUN", "").lower() == "test" or os.path.exists(os.path.join(ROOT, "bank", "trade_test")):
         upload_test()
         return 0
     dry = os.environ.get("DRY_RUN", "").lower() in ("yes", "1", "true")
