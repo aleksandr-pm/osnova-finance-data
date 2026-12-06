@@ -1,0 +1,26 @@
+name: yt-auth
+# Разовое подключение канала YouTube к сбору статистики. Run workflow -> вставить адрес страницы после входа в Google.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Адрес страницы после входа в Google (начинается с http://localhost:8765)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  auth:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests cryptography
+      - run: python scripts/yt_auth.py
+        env:
+          AUTH_URL: ${{ github.event.inputs.url }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      - run: |
+          git config user.name osnova-bot; git config user.email osnova-bot@users.noreply.github.com
+          git add bank/yt_tokens && git commit -m "yt-auth: канал подключён [skip ci]" && for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

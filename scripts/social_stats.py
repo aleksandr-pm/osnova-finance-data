@@ -156,14 +156,20 @@ for ch in TG_CHANNELS:
     except Exception as e:
         errors.append(f"telegram {ch}: {str(e)[:120]}")
 
-# ---------- YouTube: YouTube Analytics API (OAuth, refresh token на каждый канал) ----------
-YT_CHANNELS = [("unclesasha_ru", "YT_REFRESH_PERSONAL"), ("osnovafin", "YT_REFRESH_FINANCE"), ("osnovatrade", "YT_REFRESH_TRADE")]
+# ---------- YouTube: YouTube Analytics API (доступ каналов в bank/yt_tokens, зашифрован ключом YT_CLIENT_SECRET) ----------
+import glob, base64, hashlib
+YT_HANDLE = {"UCAtOXrNDnlNq5ZmwRMv9xUg": "unclesasha_ru", "UCdeXx2LRad_ZR3sxs7BPB1g": "osnovafin", "UCpzxkCmzPO9v0Sb9wHWN4SQ": "osnovatrade"}
 cid, csec = os.environ.get("YT_CLIENT_ID"), os.environ.get("YT_CLIENT_SECRET")
-for handle, var in YT_CHANNELS:
-    rt = os.environ.get(var)
-    if not (cid and csec and rt):
-        errors.append(f"youtube {handle}: нет доступа (секреты YT_CLIENT_ID, YT_CLIENT_SECRET, {var})"); continue
+files = sorted(glob.glob("bank/yt_tokens/*.enc"))
+if not files:
+    errors.append("youtube: ни один канал ещё не подключён (workflow yt-auth)")
+for f in files:
+    chid = os.path.basename(f)[:-4]
+    handle = YT_HANDLE.get(chid, chid)
     try:
+        from cryptography.fernet import Fernet
+        key = base64.urlsafe_b64encode(hashlib.sha256((csec or "").encode()).digest())
+        rt = json.loads(Fernet(key).decrypt(open(f, "rb").read()))["refresh_token"]
         tk = requests.post("https://oauth2.googleapis.com/token", data={"client_id": cid, "client_secret": csec,
              "refresh_token": rt, "grant_type": "refresh_token"}, timeout=30).json()
         if "access_token" not in tk:
@@ -171,23 +177,19 @@ for handle, var in YT_CHANNELS:
         hd = {"authorization": "Bearer " + tk["access_token"]}
         chs = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "statistics,snippet", "mine": "true"},
                            headers=hd, timeout=30).json().get("items", [])
-        if not chs:
-            errors.append(f"youtube {handle}: канал не найден"); continue
-        st = chs[0]["statistics"]
-        end = (dt.datetime.utcnow() - dt.timedelta(days=1)).date()  # Studio считает до вчерашнего дня
+        st = chs[0]["statistics"] if chs else {}
+        end = (dt.datetime.utcnow() - dt.timedelta(days=1)).date()
         win = {}
         for d in (7, 28, 90):
             start = end - dt.timedelta(days=d - 1)
             r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", params={"ids": "channel==MINE",
-                 "startDate": start.isoformat(), "endDate": end.isoformat(), "metrics": "views,subscribersGained,subscribersLost"},
-                 headers=hd, timeout=30).json()
+                 "startDate": start.isoformat(), "endDate": end.isoformat(), "metrics": "views"}, headers=hd, timeout=30).json()
             if "error" in r:
                 errors.append(f"youtube {handle} {d}д: {r['error'].get('message','')[:120]}"); continue
-            win[d] = r["rows"][0][0] if r.get("rows") else 0
+            win[d] = int(r["rows"][0][0]) if r.get("rows") else 0
         notes = "; ".join(f"w{d} v={win[d]}" for d in (7, 90) if d in win)
         rows.append({"platform": "youtube", "handle": handle, "day": DAY, "followers": int(st.get("subscriberCount", 0)),
-                     "posts": int(st.get("videoCount", 0)), "views": win.get(28),
-                     "notes": (notes + "; api; " + chs[0]["snippet"]["title"][:40]).strip("; ")})
+                     "posts": int(st.get("videoCount", 0)), "views": win.get(28), "notes": (notes + "; api").strip("; ")})
     except Exception as e:
         errors.append(f"youtube {handle}: {str(e)[:120]}")
 
