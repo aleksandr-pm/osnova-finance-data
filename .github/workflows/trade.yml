@@ -4,6 +4,9 @@ name: trade
 # Медиа в ветке trade-media. YouTube @osnovatrade получает ролики из Instagram через Repurpose.io.
 # Каждый запуск публикует одну запись, время которой наступило. Время в cron по UTC, Дубай = UTC+4.
 on:
+  push:
+    branches: [main]
+    paths: [bank/trade_now.json]   # ручной запуск из сессии Claude: изменить файл
   schedule:
     - cron: "17 6 * * *"    # 10:17 по Дубаю
     - cron: "17 11 * * *"   # 15:17

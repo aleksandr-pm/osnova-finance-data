@@ -159,6 +159,11 @@ def main():
             json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             log("Загрузка не прошла 3 раза, запись пропущена")
             return 1
+    elif item["kind"] == "image":
+        c = check(requests.post(f"{IG}/{uid}/media", data={"image_url": RAW + item["media"][0], "caption": item["caption"],
+                                                            "access_token": token}, timeout=60), "пост")
+        wait(token, c["id"], "пост")
+        cid = c["id"]
     else:
         cid = publish_carousel(token, uid, [RAW + m for m in item["media"]], item["caption"])
     # публикация без повторов: после ошибки media_publish пост мог выйти (11.11 карусель вышла 5 раз)
