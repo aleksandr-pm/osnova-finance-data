@@ -46,7 +46,8 @@
   "ngi",
   "yeti",
   "mccormick",
-  "planetfitness"
+  "planetfitness",
+  "churchdwight"
  ],
  "log": [
   {
@@ -319,6 +320,12 @@
    "post": "18279044278306290",
    "t": "2026-12-06 15:54",
    "ts": 1796572473
+  },
+  {
+   "id": "churchdwight",
+   "post": "17914013955665640",
+   "t": "2026-12-06 22:27",
+   "ts": 1796596033
   }
  ],
  "finance_done": [
