@@ -489,6 +489,14 @@
    "type": "reel",
    "dubai_time": "21:02",
    "timeset": "manual"
+  },
+  {
+   "id": "v7p_fx_wh_First",
+   "at": "2026-12-06T21:15:38.619128+00:00",
+   "post": "17867623494695327",
+   "type": "post",
+   "dubai_time": "01:15",
+   "timeset": "manual"
   }
  ]
 }
