@@ -1948,7 +1948,9 @@ def c_note(ch):
 
 def make_frames_country(r):
     chs = r["chapters"]
-    T_IN, T_CH, T_SUM = int(4 * FPS), int(7.5 * FPS), int(4 * FPS)
+    # 06.12: Instagram API не принимает ролик длиннее примерно 50 секунд (проверено: 45 с проходит, 52 и 56 с нет,
+    # ProcessingFailedError на загрузке). Поэтому 6 глав по 5,5 с, всего около 44 с.
+    T_IN, T_CH, T_SUM = int(3.5 * FPS), int(5.5 * FPS), int(3 * FPS)
     total = T_IN + T_CH * len(chs) + T_SUM + T_END
     vid = StockVideo(os.path.join(STOCK, f"{r['iso2']}.mp4"))
     src = f"Источник: {r['source_full']}, 2000-{max(c['year'] for c in chs)}."
@@ -1987,14 +1989,14 @@ def make_frames_country(r):
         d = ImageDraw.Draw(im)
         label(d, (LX, HEAD_Y + 10), f"{j + 1:02d} / {len(chs):02d} · {r['name'].upper()}", 26, C["smoke"])
         d.text((LX, HEAD_Y + 50), ch["title"], font=fit(d, ch["title"], 60, 600, W - 2 * LX), fill=C["ink"])
-        u = ease(f / (1.4 * FPS))
+        u = ease(f / (1.1 * FPS))
         v = ch["value"] * u
         d.text((LX - 6, HEAD_Y + 140), c_val(ch, v), font=fit(d, c_val(ch, ch["value"]), 150, 600, W - 2 * LX), fill=C["ink"])
         d.text((LX, HEAD_Y + 330), c_sub(ch), font=F(36, 400), fill=C["smoke"])
         x0, x1, y0, y1 = LX, W - LX, HEAD_Y + 430, BOTTOM - 150
         pts = ch["points"] if ch["kind"] == "line" else ch["points"][-12:]
         vals = [p[1] for p in pts]
-        g = ease((f - 10) / (3.2 * FPS))
+        g = ease((f - 8) / (2.6 * FPS))
         if ch["kind"] == "line":
             lo, hi = min(0, min(vals)), max(vals)
             X = lambda i: x0 + (x1 - x0) * i / (len(pts) - 1)  # noqa: E731
@@ -2033,7 +2035,7 @@ def make_frames_country(r):
                 d.text((cx, top - 8 if val >= 0 else bot + 8), lab, font=F(22, 600), fill=hexa(C["ink"], a), anchor="mb" if val >= 0 else "mt")
                 d.text((cx, y1 + 54), f"'{str(yr)[2:]}", font=F(22, 500), fill=C["smoke"], anchor="mt")
             d.line([x0, zero, x1, zero], fill=C["smoke"], width=2)
-        a = ease((f - 3.6 * FPS) / 10)
+        a = ease((f - 2.9 * FPS) / 10)
         if a > 0:
             note = c_note(ch)
             d.rectangle([LX, BOTTOM - 96, LX + d.textlength(note, font=F(38, 600)) + 48, BOTTOM - 20], fill=hexa(C["graphite"], a))
