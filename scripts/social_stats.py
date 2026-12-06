@@ -59,7 +59,7 @@ def ig_total(uid, tok, metric, days):
 rows, errors = [], []
 
 for handle, tvar, uvar in IG_ACCOUNTS:
-    tok = os.environ.get(tvar) or os.environ.get("IG_TOKEN")
+    tok = os.environ.get("IG_TOKEN") or os.environ.get(tvar)  # один токен osnova-publisher на все 4 аккаунта
     uid = os.environ.get(uvar) or (find_uid(handle, tok) if tok else None)
     if not tok or not uid:
         errors.append(f"instagram {handle}: нет токена или ID аккаунта"); continue
