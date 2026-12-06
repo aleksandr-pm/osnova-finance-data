@@ -757,6 +757,15 @@
    "fmt": "bars",
    "post": "failed",
    "at": "2026-12-06T14:55:12.731481+00:00"
+  },
+  {
+   "id": "duel_ny_gdp_mktp_cd_by_uz",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-06T17:50:59.756054+00:00",
+   "post": "18085090769451628",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "cis"
   }
  ]
 }
