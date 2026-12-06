@@ -1,0 +1,39 @@
+{
+ "^GSPC": 261,
+ "^IXIC": 261,
+ "^NDX": 261,
+ "^FTSE": 264,
+ "^GDAXI": 264,
+ "^FCHI": 266,
+ "^N225": 252,
+ "000001.SS": 253,
+ "^HSI": 257,
+ "000300.SS": 1,
+ "^DFMGI": 0,
+ "DFMGI.AE": 1,
+ "DFMGI": 0,
+ "^ADI": 0,
+ "FADGI.FGI": 1,
+ "^FTFADGI": 0,
+ "^FADGI": 0,
+ "UAE": 261,
+ "DFM.AE": 215,
+ "ADX.AE": 0,
+ "^ADX": 0,
+ "stooq_dfm": [
+  200,
+  796
+ ],
+ "stooq_adx": [
+  200,
+  796
+ ],
+ "dfm_api": [
+  404,
+  54
+ ],
+ "cnbc_dfm": [
+  200,
+  966
+ ]
+}
