@@ -139,7 +139,8 @@ def main():
     uid = ig_uid(token)
     if item["kind"] == "reel":
         path = os.path.join(tempfile.mkdtemp(), "r.mp4")
-        with requests.get(RAW + item["media"][0], stream=True, timeout=300) as r:
+        # ?t= обходит кэш raw.githubusercontent: после замены файла он отдавал старую версию
+        with requests.get(RAW + item["media"][0] + f"?t={int(time.time())}", stream=True, timeout=300) as r:
             r.raise_for_status()
             with open(path, "wb") as f:
                 for ch in r.iter_content(1 << 20):
