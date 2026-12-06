@@ -1,576 +1,968 @@
 {
- "money_0": {
+ "floor_0": {
   "source": "Pixabay",
-  "id": 172891,
-  "user": "rashed7671",
-  "page": "https://pixabay.com/videos/id-172891/",
-  "query": "money cash dollars"
+  "id": 204291,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204291/",
+  "query": "stock exchange trading floor"
  },
- "money_1": {
+ "floor_1": {
   "source": "Pixabay",
-  "id": 172888,
-  "user": "rashed7671",
-  "page": "https://pixabay.com/videos/id-172888/",
-  "query": "money cash dollars"
+  "id": 204306,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204306/",
+  "query": "stock exchange trading floor"
  },
- "money_2": {
+ "floor_2": {
   "source": "Pixabay",
-  "id": 208082,
-  "user": "olenchic",
-  "page": "https://pixabay.com/videos/id-208082/",
-  "query": "money cash dollars"
+  "id": 27453,
+  "user": "RoyBuri",
+  "page": "https://pixabay.com/videos/id-27453/",
+  "query": "stock exchange trading floor"
  },
- "coins_0": {
+ "ticker_0": {
   "source": "Pixabay",
-  "id": 12564,
-  "user": "ARTXROOM",
-  "page": "https://pixabay.com/videos/id-12564/",
-  "query": "coins money"
+  "id": 19600,
+  "user": "OrcaTec",
+  "page": "https://pixabay.com/videos/id-19600/",
+  "query": "stock ticker board"
  },
- "coins_1": {
+ "ticker_1": {
   "source": "Pixabay",
-  "id": 119,
-  "user": "Coverr-Free-Footage",
-  "page": "https://pixabay.com/videos/id-119/",
-  "query": "coins money"
+  "id": 275052,
+  "user": "Kaffeesüchtig",
+  "page": "https://pixabay.com/videos/id-275052/",
+  "query": "stock ticker board"
  },
- "coins_2": {
+ "ticker_2": {
   "source": "Pixabay",
-  "id": 34616,
-  "user": "Monoar_CGI_Artist",
-  "page": "https://pixabay.com/videos/id-34616/",
-  "query": "coins money"
+  "id": 275498,
+  "user": "blackmarketmusic",
+  "page": "https://pixabay.com/videos/id-275498/",
+  "query": "stock ticker board"
  },
- "stocks_0": {
-  "source": "Pixabay",
-  "id": 166289,
-  "user": "Dimitri_K",
-  "page": "https://pixabay.com/videos/id-166289/",
-  "query": "stock market chart"
- },
- "stocks_1": {
+ "chartscreen_0": {
   "source": "Pixabay",
   "id": 349089,
   "user": "MuhammadAhmad10",
   "page": "https://pixabay.com/videos/id-349089/",
-  "query": "stock market chart"
+  "query": "stock chart laptop"
  },
- "stocks_2": {
+ "chartscreen_1": {
   "source": "Pixabay",
   "id": 349091,
   "user": "MuhammadAhmad10",
   "page": "https://pixabay.com/videos/id-349091/",
-  "query": "stock market chart"
+  "query": "stock chart laptop"
  },
- "trading_0": {
+ "chartscreen_2": {
   "source": "Pixabay",
-  "id": 5440,
-  "user": "tommyvideo",
-  "page": "https://pixabay.com/videos/id-5440/",
-  "query": "trading screen monitor"
+  "id": 349088,
+  "user": "MuhammadAhmad10",
+  "page": "https://pixabay.com/videos/id-349088/",
+  "query": "stock chart laptop"
  },
- "trading_1": {
+ "trader_0": {
   "source": "Pixabay",
-  "id": 205519,
-  "user": "conte_public",
-  "page": "https://pixabay.com/videos/id-205519/",
-  "query": "trading screen monitor"
+  "id": 1210,
+  "user": "TBIT",
+  "page": "https://pixabay.com/videos/id-1210/",
+  "query": "trader monitors"
  },
- "trading_2": {
+ "trader_1": {
   "source": "Pixabay",
-  "id": 87307,
-  "user": "1tamara2",
-  "page": "https://pixabay.com/videos/id-87307/",
-  "query": "trading screen monitor"
+  "id": 275172,
+  "user": "xtrovarts",
+  "page": "https://pixabay.com/videos/id-275172/",
+  "query": "trader monitors"
  },
- "wallstreet_0": {
+ "trader_2": {
   "source": "Pixabay",
-  "id": 1044,
-  "user": "Coverr-Free-Footage",
-  "page": "https://pixabay.com/videos/id-1044/",
-  "query": "wall street new york"
+  "id": 24602,
+  "user": "RafterJr72",
+  "page": "https://pixabay.com/videos/id-24602/",
+  "query": "trader monitors"
  },
- "wallstreet_1": {
+ "phoneapp_0": {
+  "source": "Pixabay",
+  "id": 191151,
+  "user": "billalsirrullah",
+  "page": "https://pixabay.com/videos/id-191151/",
+  "query": "stock trading app phone"
+ },
+ "phoneapp_1": {
+  "source": "Pixabay",
+  "id": 202987,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-202987/",
+  "query": "stock trading app phone"
+ },
+ "phoneapp_2": {
+  "source": "Pixabay",
+  "id": 166285,
+  "user": "Dimitri_K",
+  "page": "https://pixabay.com/videos/id-166285/",
+  "query": "stock trading app phone"
+ },
+ "nyse_0": {
+  "source": "Pixabay",
+  "id": 204291,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204291/",
+  "query": "new york stock exchange"
+ },
+ "nyse_1": {
+  "source": "Pixabay",
+  "id": 204306,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204306/",
+  "query": "new york stock exchange"
+ },
+ "nyse_2": {
   "source": "Pixabay",
   "id": 1366,
   "user": "Activedia",
   "page": "https://pixabay.com/videos/id-1366/",
-  "query": "wall street new york"
+  "query": "new york stock exchange"
  },
- "wallstreet_2": {
+ "wallst_0": {
   "source": "Pixabay",
-  "id": 10836,
-  "user": "Coverr-Free-Footage",
-  "page": "https://pixabay.com/videos/id-10836/",
-  "query": "wall street new york"
+  "id": 152798,
+  "user": "ghasoub",
+  "page": "https://pixabay.com/videos/id-152798/",
+  "query": "wall street sign"
  },
- "newyork_0": {
+ "wallst_1": {
+  "source": "Pixabay",
+  "id": 7128,
+  "user": "carl_watermark",
+  "page": "https://pixabay.com/videos/id-7128/",
+  "query": "wall street sign"
+ },
+ "wallst_2": {
+  "source": "Pixabay",
+  "id": 208442,
+  "user": "JoshuaWoroniecki",
+  "page": "https://pixabay.com/videos/id-208442/",
+  "query": "wall street sign"
+ },
+ "skyline_0": {
   "source": "Pixabay",
   "id": 30978,
   "user": "netvega",
   "page": "https://pixabay.com/videos/id-30978/",
-  "query": "new york skyline"
+  "query": "manhattan skyline"
  },
- "newyork_1": {
+ "skyline_1": {
+  "source": "Pixabay",
+  "id": 231405,
+  "user": "Edwars08",
+  "page": "https://pixabay.com/videos/id-231405/",
+  "query": "manhattan skyline"
+ },
+ "skyline_2": {
   "source": "Pixabay",
   "id": 231177,
   "user": "TungArt7",
   "page": "https://pixabay.com/videos/id-231177/",
-  "query": "new york skyline"
+  "query": "manhattan skyline"
  },
- "newyork_2": {
+ "dollars_0": {
   "source": "Pixabay",
-  "id": 4544,
-  "user": "jeffrey242",
-  "page": "https://pixabay.com/videos/id-4544/",
-  "query": "new york skyline"
+  "id": 153460,
+  "user": "34168960",
+  "page": "https://pixabay.com/videos/id-153460/",
+  "query": "dollar bills counting"
  },
- "gold_0": {
+ "dollars_1": {
   "source": "Pixabay",
-  "id": 165407,
-  "user": "Dimitri_K",
-  "page": "https://pixabay.com/videos/id-165407/",
-  "query": "gold bars"
+  "id": 11971,
+  "user": "chayka1270",
+  "page": "https://pixabay.com/videos/id-11971/",
+  "query": "dollar bills counting"
  },
- "gold_1": {
+ "dollars_2": {
   "source": "Pixabay",
-  "id": 116009,
-  "user": "Kaffeesüchtig",
-  "page": "https://pixabay.com/videos/id-116009/",
-  "query": "gold bars"
+  "id": 153461,
+  "user": "34168960",
+  "page": "https://pixabay.com/videos/id-153461/",
+  "query": "dollar bills counting"
  },
- "gold_2": {
+ "cash_0": {
   "source": "Pixabay",
-  "id": 69279,
-  "user": "motionstock",
-  "page": "https://pixabay.com/videos/id-69279/",
-  "query": "gold bars"
+  "id": 20857,
+  "user": "RoyBuri",
+  "page": "https://pixabay.com/videos/id-20857/",
+  "query": "money cash hands"
  },
- "bank_0": {
+ "cash_1": {
   "source": "Pixabay",
-  "id": 110923,
-  "user": "gammeholton84",
-  "page": "https://pixabay.com/videos/id-110923/",
-  "query": "bank building"
+  "id": 13679,
+  "user": "andrey3dp",
+  "page": "https://pixabay.com/videos/id-13679/",
+  "query": "money cash hands"
  },
- "bank_1": {
+ "cash_2": {
   "source": "Pixabay",
-  "id": 192526,
-  "user": "quangthoi1190",
-  "page": "https://pixabay.com/videos/id-192526/",
-  "query": "bank building"
+  "id": 13678,
+  "user": "andrey3dp",
+  "page": "https://pixabay.com/videos/id-13678/",
+  "query": "money cash hands"
  },
- "bank_2": {
+ "coinsgold_0": {
   "source": "Pixabay",
-  "id": 110334,
-  "user": "PaftDrunk",
-  "page": "https://pixabay.com/videos/id-110334/",
-  "query": "bank building"
+  "id": 34616,
+  "user": "Monoar_CGI_Artist",
+  "page": "https://pixabay.com/videos/id-34616/",
+  "query": "gold coins"
  },
- "vintage_0": {
+ "coinsgold_1": {
   "source": "Pixabay",
-  "id": 118583,
-  "user": "21698102",
-  "page": "https://pixabay.com/videos/id-118583/",
-  "query": "old black and white city"
+  "id": 12922,
+  "user": "QuinceCreative",
+  "page": "https://pixabay.com/videos/id-12922/",
+  "query": "gold coins"
  },
- "vintage_1": {
+ "coinsgold_2": {
   "source": "Pixabay",
-  "id": 118582,
-  "user": "21698102",
-  "page": "https://pixabay.com/videos/id-118582/",
-  "query": "old black and white city"
- },
- "vintage_2": {
-  "source": "Pixabay",
-  "id": 118585,
-  "user": "21698102",
-  "page": "https://pixabay.com/videos/id-118585/",
-  "query": "old black and white city"
- },
- "tech_0": {
-  "source": "Pixabay",
-  "id": 847,
-  "user": "geralt",
-  "page": "https://pixabay.com/videos/id-847/",
-  "query": "technology computer code"
- },
- "tech_1": {
-  "source": "Pixabay",
-  "id": 14214,
-  "user": "voltamax",
-  "page": "https://pixabay.com/videos/id-14214/",
-  "query": "technology computer code"
- },
- "tech_2": {
-  "source": "Pixabay",
-  "id": 36784,
-  "user": "Ceos_Stock",
-  "page": "https://pixabay.com/videos/id-36784/",
-  "query": "technology computer code"
- },
- "factory_0": {
-  "source": "Pixabay",
-  "id": 40054,
-  "user": "AlexKopeykin",
-  "page": "https://pixabay.com/videos/id-40054/",
-  "query": "car factory assembly line"
- },
- "factory_1": {
-  "source": "Pixabay",
-  "id": 166808,
-  "user": "AndyWolares",
-  "page": "https://pixabay.com/videos/id-166808/",
-  "query": "car factory assembly line"
- },
- "factory_2": {
-  "source": "Pixabay",
-  "id": 199788,
-  "user": "Kaffeesüchtig",
-  "page": "https://pixabay.com/videos/id-199788/",
-  "query": "car factory assembly line"
- },
- "university_0": {
-  "source": "Pixabay",
-  "id": 378586,
-  "user": "Media_Hopper_Studio",
-  "page": "https://pixabay.com/videos/id-378586/",
-  "query": "university campus students"
- },
- "university_1": {
-  "source": "Pixabay",
-  "id": 36950,
-  "user": "tomalauphi",
-  "page": "https://pixabay.com/videos/id-36950/",
-  "query": "university campus students"
- },
- "university_2": {
-  "source": "Pixabay",
-  "id": 369787,
-  "user": "Media_Hopper_Studio",
-  "page": "https://pixabay.com/videos/id-369787/",
-  "query": "university campus students"
- },
- "library_0": {
-  "source": "Pixabay",
-  "id": 122232,
-  "user": "Sang_Soi",
-  "page": "https://pixabay.com/videos/id-122232/",
-  "query": "library books"
- },
- "library_1": {
-  "source": "Pixabay",
-  "id": 140807,
-  "user": "Sang_Soi",
-  "page": "https://pixabay.com/videos/id-140807/",
-  "query": "library books"
- },
- "library_2": {
-  "source": "Pixabay",
-  "id": 145428,
-  "user": "Sang_Soi",
-  "page": "https://pixabay.com/videos/id-145428/",
-  "query": "library books"
- },
- "office_0": {
-  "source": "Pixabay",
-  "id": 2340,
-  "user": "Life-Of-Vids",
-  "page": "https://pixabay.com/videos/id-2340/",
-  "query": "business office meeting"
- },
- "office_1": {
-  "source": "Pixabay",
-  "id": 1035,
-  "user": "Coverr-Free-Footage",
-  "page": "https://pixabay.com/videos/id-1035/",
-  "query": "business office meeting"
- },
- "office_2": {
-  "source": "Pixabay",
-  "id": 39890,
-  "user": "AlexKopeykin",
-  "page": "https://pixabay.com/videos/id-39890/",
-  "query": "business office meeting"
- },
- "wind_0": {
-  "source": "Pixabay",
-  "id": 84625,
-  "user": "TPMotion",
-  "page": "https://pixabay.com/videos/id-84625/",
-  "query": "wind turbines"
- },
- "wind_1": {
-  "source": "Pixabay",
-  "id": 274403,
-  "user": "Kanenori",
-  "page": "https://pixabay.com/videos/id-274403/",
-  "query": "wind turbines"
- },
- "wind_2": {
-  "source": "Pixabay",
-  "id": 209180,
-  "user": "Kaffeesüchtig",
-  "page": "https://pixabay.com/videos/id-209180/",
-  "query": "wind turbines"
- },
- "farm_0": {
-  "source": "Pixabay",
-  "id": 274449,
-  "user": "melquizedequesousa",
-  "page": "https://pixabay.com/videos/id-274449/",
-  "query": "soybean field harvest"
- },
- "farm_1": {
-  "source": "Pixabay",
-  "id": 86887,
-  "user": "orko46",
-  "page": "https://pixabay.com/videos/id-86887/",
-  "query": "soybean field harvest"
- },
- "math_0": {
-  "source": "Pixabay",
-  "id": 278200,
-  "user": "fspik_now",
-  "page": "https://pixabay.com/videos/id-278200/",
-  "query": "mathematics formulas chalkboard"
- },
- "math_1": {
-  "source": "Pixabay",
-  "id": 39802,
-  "user": "2seewell",
-  "page": "https://pixabay.com/videos/id-39802/",
-  "query": "mathematics formulas chalkboard"
- },
- "math_2": {
-  "source": "Pixabay",
-  "id": 197482,
-  "user": "Roque_dg",
-  "page": "https://pixabay.com/videos/id-197482/",
-  "query": "mathematics formulas chalkboard"
- },
- "bitcoin_0": {
-  "source": "Pixabay",
-  "id": 133361,
-  "user": "zillurrahman1",
-  "page": "https://pixabay.com/videos/id-133361/",
-  "query": "bitcoin"
- },
- "bitcoin_1": {
-  "source": "Pixabay",
-  "id": 130584,
-  "user": "hamoodisohly",
-  "page": "https://pixabay.com/videos/id-130584/",
-  "query": "bitcoin"
- },
- "bitcoin_2": {
-  "source": "Pixabay",
-  "id": 133082,
-  "user": "zillurrahman1",
-  "page": "https://pixabay.com/videos/id-133082/",
-  "query": "bitcoin"
- },
- "calculator_0": {
-  "source": "Pixabay",
-  "id": 59139,
-  "user": "Hassas_Arts",
-  "page": "https://pixabay.com/videos/id-59139/",
-  "query": "calculator finance"
- },
- "calculator_1": {
-  "source": "Pixabay",
-  "id": 5438,
+  "id": 5132,
   "user": "tommyvideo",
-  "page": "https://pixabay.com/videos/id-5438/",
-  "query": "calculator finance"
+  "page": "https://pixabay.com/videos/id-5132/",
+  "query": "gold coins"
  },
- "calculator_2": {
+ "goldbar_0": {
   "source": "Pixabay",
-  "id": 286930,
-  "user": "seyhmuskino",
-  "page": "https://pixabay.com/videos/id-286930/",
-  "query": "calculator finance"
+  "id": 277099,
+  "user": "fspik",
+  "page": "https://pixabay.com/videos/id-277099/",
+  "query": "gold bullion bars"
  },
- "documents_0": {
+ "goldbar_1": {
+  "source": "Pixabay",
+  "id": 206153,
+  "user": "DEZYNE_3D",
+  "page": "https://pixabay.com/videos/id-206153/",
+  "query": "gold bullion bars"
+ },
+ "goldbar_2": {
+  "source": "Pixabay",
+  "id": 206130,
+  "user": "DEZYNE_3D",
+  "page": "https://pixabay.com/videos/id-206130/",
+  "query": "gold bullion bars"
+ },
+ "vault_0": {
+  "source": "Pixabay",
+  "id": 164394,
+  "user": "Dimitri_K",
+  "page": "https://pixabay.com/videos/id-164394/",
+  "query": "bank vault"
+ },
+ "vault_1": {
+  "source": "Pixabay",
+  "id": 12922,
+  "user": "QuinceCreative",
+  "page": "https://pixabay.com/videos/id-12922/",
+  "query": "bank vault"
+ },
+ "vault_2": {
+  "source": "Pixabay",
+  "id": 204306,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204306/",
+  "query": "bank vault"
+ },
+ "bankhall_0": {
+  "source": "Pixabay",
+  "id": 55337,
+  "user": "tommyvideo",
+  "page": "https://pixabay.com/videos/id-55337/",
+  "query": "bank building columns"
+ },
+ "bankhall_1": {
+  "source": "Pixabay",
+  "id": 19314,
+  "user": "ChristianBodhi",
+  "page": "https://pixabay.com/videos/id-19314/",
+  "query": "bank building columns"
+ },
+ "bankhall_2": {
+  "source": "Pixabay",
+  "id": 12922,
+  "user": "QuinceCreative",
+  "page": "https://pixabay.com/videos/id-12922/",
+  "query": "bank building columns"
+ },
+ "card_0": {
+  "source": "Pixabay",
+  "id": 97819,
+  "user": "GreenScreenFX",
+  "page": "https://pixabay.com/videos/id-97819/",
+  "query": "credit card payment"
+ },
+ "card_1": {
+  "source": "Pixabay",
+  "id": 304598,
+  "user": "flutie8211",
+  "page": "https://pixabay.com/videos/id-304598/",
+  "query": "credit card payment"
+ },
+ "card_2": {
+  "source": "Pixabay",
+  "id": 97820,
+  "user": "GreenScreenFX",
+  "page": "https://pixabay.com/videos/id-97820/",
+  "query": "credit card payment"
+ },
+ "debt_0": {
+  "source": "Pixabay",
+  "id": 18244,
+  "user": "Lirofilm",
+  "page": "https://pixabay.com/videos/id-18244/",
+  "query": "bills debt stress"
+ },
+ "debt_1": {
+  "source": "Pixabay",
+  "id": 13477,
+  "user": "andrepazleal",
+  "page": "https://pixabay.com/videos/id-13477/",
+  "query": "bills debt stress"
+ },
+ "debt_2": {
+  "source": "Pixabay",
+  "id": 272667,
+  "user": "DespiertaYa",
+  "page": "https://pixabay.com/videos/id-272667/",
+  "query": "bills debt stress"
+ },
+ "piggy_0": {
+  "source": "Pixabay",
+  "id": 12922,
+  "user": "QuinceCreative",
+  "page": "https://pixabay.com/videos/id-12922/",
+  "query": "piggy bank savings"
+ },
+ "piggy_1": {
+  "source": "Pixabay",
+  "id": 138317,
+  "user": "NickyPe",
+  "page": "https://pixabay.com/videos/id-138317/",
+  "query": "piggy bank savings"
+ },
+ "piggy_2": {
+  "source": "Pixabay",
+  "id": 12924,
+  "user": "QuinceCreative",
+  "page": "https://pixabay.com/videos/id-12924/",
+  "query": "piggy bank savings"
+ },
+ "newspaper_0": {
+  "source": "Pixabay",
+  "id": 174030,
+  "user": "olenchic",
+  "page": "https://pixabay.com/videos/id-174030/",
+  "query": "financial newspaper"
+ },
+ "newspaper_1": {
+  "source": "Pixabay",
+  "id": 5398,
+  "user": "tommyvideo",
+  "page": "https://pixabay.com/videos/id-5398/",
+  "query": "financial newspaper"
+ },
+ "newspaper_2": {
+  "source": "Pixabay",
+  "id": 18386,
+  "user": "Nature-Stock-Footage",
+  "page": "https://pixabay.com/videos/id-18386/",
+  "query": "financial newspaper"
+ },
+ "contract_0": {
   "source": "Pixabay",
   "id": 198901,
   "user": "Roque_dg",
   "page": "https://pixabay.com/videos/id-198901/",
-  "query": "documents signing contract"
+  "query": "signing contract business"
  },
- "documents_1": {
+ "contract_1": {
   "source": "Pixabay",
   "id": 198890,
   "user": "Roque_dg",
   "page": "https://pixabay.com/videos/id-198890/",
-  "query": "documents signing contract"
+  "query": "signing contract business"
  },
- "documents_2": {
+ "contract_2": {
   "source": "Pixabay",
-  "id": 117794,
-  "user": "Eaktas06",
-  "page": "https://pixabay.com/videos/id-117794/",
-  "query": "documents signing contract"
+  "id": 106038,
+  "user": "Alexandra_Koch",
+  "page": "https://pixabay.com/videos/id-106038/",
+  "query": "signing contract business"
  },
- "storm_0": {
+ "handshake_0": {
   "source": "Pixabay",
-  "id": 112957,
-  "user": "Ditscha",
-  "page": "https://pixabay.com/videos/id-112957/",
-  "query": "storm clouds"
+  "id": 106038,
+  "user": "Alexandra_Koch",
+  "page": "https://pixabay.com/videos/id-106038/",
+  "query": "business handshake"
  },
- "storm_1": {
+ "handshake_1": {
   "source": "Pixabay",
-  "id": 278750,
-  "user": "46851258",
-  "page": "https://pixabay.com/videos/id-278750/",
-  "query": "storm clouds"
+  "id": 211204,
+  "user": "MaxMedyk",
+  "page": "https://pixabay.com/videos/id-211204/",
+  "query": "business handshake"
  },
- "storm_2": {
+ "handshake_2": {
   "source": "Pixabay",
-  "id": 16160,
-  "user": "Macb3t",
-  "page": "https://pixabay.com/videos/id-16160/",
-  "query": "storm clouds"
+  "id": 261362,
+  "user": "Frank_Rietsch",
+  "page": "https://pixabay.com/videos/id-261362/",
+  "query": "business handshake"
  },
- "family_0": {
+ "meeting_0": {
   "source": "Pixabay",
-  "id": 220221,
-  "user": "santorihan",
-  "page": "https://pixabay.com/videos/id-220221/",
-  "query": "family walking park"
+  "id": 1191,
+  "user": "Vimeo-Free-Videos",
+  "page": "https://pixabay.com/videos/id-1191/",
+  "query": "business meeting boardroom"
  },
- "family_1": {
+ "meeting_1": {
   "source": "Pixabay",
-  "id": 237643,
-  "user": "iddea_photo",
-  "page": "https://pixabay.com/videos/id-237643/",
-  "query": "family walking park"
+  "id": 365403,
+  "user": "klaatubaradanikto",
+  "page": "https://pixabay.com/videos/id-365403/",
+  "query": "business meeting boardroom"
  },
- "family_2": {
+ "meeting_2": {
   "source": "Pixabay",
-  "id": 84973,
-  "user": "alexborodai",
-  "page": "https://pixabay.com/videos/id-84973/",
-  "query": "family walking park"
+  "id": 390146,
+  "user": "Openly",
+  "page": "https://pixabay.com/videos/id-390146/",
+  "query": "business meeting boardroom"
  },
- "china_0": {
+ "ceo_0": {
+  "source": "Pixabay",
+  "id": 22109,
+  "user": "RaniRamli",
+  "page": "https://pixabay.com/videos/id-22109/",
+  "query": "businessman office window"
+ },
+ "ceo_1": {
+  "source": "Pixabay",
+  "id": 8252,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-8252/",
+  "query": "businessman office window"
+ },
+ "ceo_2": {
+  "source": "Pixabay",
+  "id": 1658,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-1658/",
+  "query": "businessman office window"
+ },
+ "factoryw_0": {
+  "source": "Pixabay",
+  "id": 199788,
+  "user": "Kaffeesüchtig",
+  "page": "https://pixabay.com/videos/id-199788/",
+  "query": "factory workers production line"
+ },
+ "factoryw_1": {
+  "source": "Pixabay",
+  "id": 271463,
+  "user": "EqualStock",
+  "page": "https://pixabay.com/videos/id-271463/",
+  "query": "factory workers production line"
+ },
+ "factoryw_2": {
+  "source": "Pixabay",
+  "id": 81241,
+  "user": "PrakashChavda",
+  "page": "https://pixabay.com/videos/id-81241/",
+  "query": "factory workers production line"
+ },
+ "industry_0": {
+  "source": "Pixabay",
+  "id": 12543,
+  "user": "wastedgeneration",
+  "page": "https://pixabay.com/videos/id-12543/",
+  "query": "industrial machinery steel"
+ },
+ "industry_1": {
+  "source": "Pixabay",
+  "id": 55479,
+  "user": "tommyvideo",
+  "page": "https://pixabay.com/videos/id-55479/",
+  "query": "industrial machinery steel"
+ },
+ "industry_2": {
+  "source": "Pixabay",
+  "id": 4939,
+  "user": "motion5",
+  "page": "https://pixabay.com/videos/id-4939/",
+  "query": "industrial machinery steel"
+ },
+ "carplant_0": {
+  "source": "Pixabay",
+  "id": 2165,
+  "user": "VariousPhotography",
+  "page": "https://pixabay.com/videos/id-2165/",
+  "query": "car assembly plant"
+ },
+ "carplant_1": {
+  "source": "Pixabay",
+  "id": 3975,
+  "user": "PIRO4D",
+  "page": "https://pixabay.com/videos/id-3975/",
+  "query": "car assembly plant"
+ },
+ "carplant_2": {
+  "source": "Pixabay",
+  "id": 337459,
+  "user": "YounStudios",
+  "page": "https://pixabay.com/videos/id-337459/",
+  "query": "car assembly plant"
+ },
+ "windfarm_0": {
+  "source": "Pixabay",
+  "id": 191982,
+  "user": "silasclough",
+  "page": "https://pixabay.com/videos/id-191982/",
+  "query": "wind farm turbines"
+ },
+ "windfarm_1": {
+  "source": "Pixabay",
+  "id": 388840,
+  "user": "Matthias_Groeneveld",
+  "page": "https://pixabay.com/videos/id-388840/",
+  "query": "wind farm turbines"
+ },
+ "windfarm_2": {
+  "source": "Pixabay",
+  "id": 84625,
+  "user": "TPMotion",
+  "page": "https://pixabay.com/videos/id-84625/",
+  "query": "wind farm turbines"
+ },
+ "soy_0": {
+  "source": "Pixabay",
+  "id": 274449,
+  "user": "melquizedequesousa",
+  "page": "https://pixabay.com/videos/id-274449/",
+  "query": "soybean field"
+ },
+ "soy_1": {
+  "source": "Pixabay",
+  "id": 203923,
+  "user": "RuslanSikunov",
+  "page": "https://pixabay.com/videos/id-203923/",
+  "query": "soybean field"
+ },
+ "soy_2": {
+  "source": "Pixabay",
+  "id": 16453,
+  "user": "adonyig",
+  "page": "https://pixabay.com/videos/id-16453/",
+  "query": "soybean field"
+ },
+ "harvest_0": {
+  "source": "Pixabay",
+  "id": 77204,
+  "user": "Thomas-Ritter",
+  "page": "https://pixabay.com/videos/id-77204/",
+  "query": "combine harvester grain"
+ },
+ "port_0": {
+  "source": "Pixabay",
+  "id": 23215,
+  "user": "bellergy",
+  "page": "https://pixabay.com/videos/id-23215/",
+  "query": "container port cargo"
+ },
+ "port_1": {
+  "source": "Pixabay",
+  "id": 214809,
+  "user": "Peter_Hanzo",
+  "page": "https://pixabay.com/videos/id-214809/",
+  "query": "container port cargo"
+ },
+ "insurance_0": {
+  "source": "Pixabay",
+  "id": 80314,
+  "user": "Kathanhero",
+  "page": "https://pixabay.com/videos/id-80314/",
+  "query": "insurance agent office"
+ },
+ "insurance_1": {
+  "source": "Pixabay",
+  "id": 2340,
+  "user": "Life-Of-Vids",
+  "page": "https://pixabay.com/videos/id-2340/",
+  "query": "insurance agent office"
+ },
+ "insurance_2": {
+  "source": "Pixabay",
+  "id": 30200,
+  "user": "Luis_Humanoide",
+  "page": "https://pixabay.com/videos/id-30200/",
+  "query": "insurance agent office"
+ },
+ "campus_0": {
+  "source": "Pixabay",
+  "id": 378586,
+  "user": "Media_Hopper_Studio",
+  "page": "https://pixabay.com/videos/id-378586/",
+  "query": "university campus"
+ },
+ "campus_1": {
+  "source": "Pixabay",
+  "id": 379878,
+  "user": "Media_Hopper_Studio",
+  "page": "https://pixabay.com/videos/id-379878/",
+  "query": "university campus"
+ },
+ "campus_2": {
+  "source": "Pixabay",
+  "id": 36950,
+  "user": "tomalauphi",
+  "page": "https://pixabay.com/videos/id-36950/",
+  "query": "university campus"
+ },
+ "lecture_0": {
+  "source": "Pixabay",
+  "id": 22182,
+  "user": "RaniRamli",
+  "page": "https://pixabay.com/videos/id-22182/",
+  "query": "lecture hall students"
+ },
+ "lecture_1": {
+  "source": "Pixabay",
+  "id": 43459,
+  "user": "Nicolas_Garay",
+  "page": "https://pixabay.com/videos/id-43459/",
+  "query": "lecture hall students"
+ },
+ "lecture_2": {
+  "source": "Pixabay",
+  "id": 296169,
+  "user": "padmajatutorials40",
+  "page": "https://pixabay.com/videos/id-296169/",
+  "query": "lecture hall students"
+ },
+ "books_0": {
+  "source": "Pixabay",
+  "id": 107189,
+  "user": "Placidplace",
+  "page": "https://pixabay.com/videos/id-107189/",
+  "query": "old books library"
+ },
+ "books_1": {
+  "source": "Pixabay",
+  "id": 8852,
+  "user": "krzys16",
+  "page": "https://pixabay.com/videos/id-8852/",
+  "query": "old books library"
+ },
+ "books_2": {
+  "source": "Pixabay",
+  "id": 202823,
+  "user": "Visual_Laurence",
+  "page": "https://pixabay.com/videos/id-202823/",
+  "query": "old books library"
+ },
+ "reading_0": {
+  "source": "Pixabay",
+  "id": 122232,
+  "user": "Sang_Soi",
+  "page": "https://pixabay.com/videos/id-122232/",
+  "query": "man reading book"
+ },
+ "reading_1": {
+  "source": "Pixabay",
+  "id": 122229,
+  "user": "Sang_Soi",
+  "page": "https://pixabay.com/videos/id-122229/",
+  "query": "man reading book"
+ },
+ "reading_2": {
+  "source": "Pixabay",
+  "id": 123514,
+  "user": "Sang_Soi",
+  "page": "https://pixabay.com/videos/id-123514/",
+  "query": "man reading book"
+ },
+ "vintagecity_0": {
+  "source": "Pixabay",
+  "id": 7128,
+  "user": "carl_watermark",
+  "page": "https://pixabay.com/videos/id-7128/",
+  "query": "vintage black and white street"
+ },
+ "vintagecity_1": {
+  "source": "Pixabay",
+  "id": 21285,
+  "user": "TRAPHITHO",
+  "page": "https://pixabay.com/videos/id-21285/",
+  "query": "vintage black and white street"
+ },
+ "vintagecity_2": {
+  "source": "Pixabay",
+  "id": 7951,
+  "user": "MilanWulf",
+  "page": "https://pixabay.com/videos/id-7951/",
+  "query": "vintage black and white street"
+ },
+ "oldfilm_0": {
+  "source": "Pixabay",
+  "id": 144961,
+  "user": "Mjm31",
+  "page": "https://pixabay.com/videos/id-144961/",
+  "query": "old film footage 1930s"
+ },
+ "oldfilm_1": {
+  "source": "Pixabay",
+  "id": 373448,
+  "user": "flutie8211",
+  "page": "https://pixabay.com/videos/id-373448/",
+  "query": "old film footage 1930s"
+ },
+ "oldfilm_2": {
+  "source": "Pixabay",
+  "id": 5129,
+  "user": "tommyvideo",
+  "page": "https://pixabay.com/videos/id-5129/",
+  "query": "old film footage 1930s"
+ },
+ "farmold_0": {
+  "source": "Pixabay",
+  "id": 784,
+  "user": "Vimeo-Free-Videos",
+  "page": "https://pixabay.com/videos/id-784/",
+  "query": "old farm countryside"
+ },
+ "farmold_1": {
+  "source": "Pixabay",
+  "id": 47603,
+  "user": "thuanvo",
+  "page": "https://pixabay.com/videos/id-47603/",
+  "query": "old farm countryside"
+ },
+ "farmold_2": {
+  "source": "Pixabay",
+  "id": 361424,
+  "user": "MoonpetalMedia",
+  "page": "https://pixabay.com/videos/id-361424/",
+  "query": "old farm countryside"
+ },
+ "shanghai_0": {
   "source": "Pixabay",
   "id": 390431,
   "user": "acresoffilm",
   "page": "https://pixabay.com/videos/id-390431/",
   "query": "shanghai skyline"
  },
- "china_1": {
+ "shanghai_1": {
   "source": "Pixabay",
   "id": 390432,
   "user": "acresoffilm",
   "page": "https://pixabay.com/videos/id-390432/",
   "query": "shanghai skyline"
  },
- "china_2": {
+ "shanghai_2": {
   "source": "Pixabay",
   "id": 267741,
   "user": "TungArt7",
   "page": "https://pixabay.com/videos/id-267741/",
   "query": "shanghai skyline"
  },
- "ship_0": {
+ "bitcoin_0": {
   "source": "Pixabay",
-  "id": 23215,
-  "user": "bellergy",
-  "page": "https://pixabay.com/videos/id-23215/",
-  "query": "cargo ship port containers"
+  "id": 85156,
+  "user": "MasterTux",
+  "page": "https://pixabay.com/videos/id-85156/",
+  "query": "bitcoin coin"
  },
- "ship_1": {
+ "bitcoin_1": {
   "source": "Pixabay",
-  "id": 216315,
-  "user": "Radds",
-  "page": "https://pixabay.com/videos/id-216315/",
-  "query": "cargo ship port containers"
+  "id": 34616,
+  "user": "Monoar_CGI_Artist",
+  "page": "https://pixabay.com/videos/id-34616/",
+  "query": "bitcoin coin"
  },
- "city_0": {
+ "bitcoin_2": {
   "source": "Pixabay",
-  "id": 21118,
-  "user": "RafterJr72",
-  "page": "https://pixabay.com/videos/id-21118/",
-  "query": "city traffic night"
+  "id": 27453,
+  "user": "RoyBuri",
+  "page": "https://pixabay.com/videos/id-27453/",
+  "query": "bitcoin coin"
  },
- "city_1": {
+ "calculator_0": {
   "source": "Pixabay",
-  "id": 21985,
-  "user": "SAHN_VIT",
-  "page": "https://pixabay.com/videos/id-21985/",
-  "query": "city traffic night"
+  "id": 40811,
+  "user": "AlexKopeykin",
+  "page": "https://pixabay.com/videos/id-40811/",
+  "query": "calculator accounting"
  },
- "city_2": {
+ "calculator_1": {
   "source": "Pixabay",
-  "id": 19627,
-  "user": "JoteF",
-  "page": "https://pixabay.com/videos/id-19627/",
-  "query": "city traffic night"
+  "id": 3192,
+  "user": "Luiz-Jorge-Artista",
+  "page": "https://pixabay.com/videos/id-3192/",
+  "query": "calculator accounting"
+ },
+ "calculator_2": {
+  "source": "Pixabay",
+  "id": 21877,
+  "user": "HilarioPhotography",
+  "page": "https://pixabay.com/videos/id-21877/",
+  "query": "calculator accounting"
+ },
+ "writing_0": {
+  "source": "Pixabay",
+  "id": 34258,
+  "user": "thenickmurphy",
+  "page": "https://pixabay.com/videos/id-34258/",
+  "query": "writing notes notebook"
+ },
+ "writing_1": {
+  "source": "Pixabay",
+  "id": 8424,
+  "user": "mariepauline",
+  "page": "https://pixabay.com/videos/id-8424/",
+  "query": "writing notes notebook"
+ },
+ "writing_2": {
+  "source": "Pixabay",
+  "id": 67590,
+  "user": "Kmeel_com",
+  "page": "https://pixabay.com/videos/id-67590/",
+  "query": "writing notes notebook"
  },
  "chess_0": {
   "source": "Pixabay",
   "id": 19600,
   "user": "OrcaTec",
   "page": "https://pixabay.com/videos/id-19600/",
-  "query": "chess strategy"
+  "query": "chess game strategy"
  },
  "chess_1": {
   "source": "Pixabay",
   "id": 19459,
   "user": "OrcaTec",
   "page": "https://pixabay.com/videos/id-19459/",
-  "query": "chess strategy"
+  "query": "chess game strategy"
  },
  "chess_2": {
   "source": "Pixabay",
   "id": 19598,
   "user": "OrcaTec",
   "page": "https://pixabay.com/videos/id-19598/",
-  "query": "chess strategy"
+  "query": "chess game strategy"
  },
- "clock_0": {
+ "office_0": {
   "source": "Pixabay",
-  "id": 7549,
-  "user": "PIRO4D",
-  "page": "https://pixabay.com/videos/id-7549/",
-  "query": "clock time"
+  "id": 107425,
+  "user": "OleksandrPidvalnyi",
+  "page": "https://pixabay.com/videos/id-107425/",
+  "query": "office workers computers"
  },
- "clock_1": {
+ "office_1": {
   "source": "Pixabay",
-  "id": 34855,
-  "user": "Danil_Shostak",
-  "page": "https://pixabay.com/videos/id-34855/",
-  "query": "clock time"
+  "id": 7269,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-7269/",
+  "query": "office workers computers"
  },
- "clock_2": {
+ "office_2": {
   "source": "Pixabay",
-  "id": 15629,
-  "user": "wastedgeneration",
-  "page": "https://pixabay.com/videos/id-15629/",
-  "query": "clock time"
+  "id": 6389,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-6389/",
+  "query": "office workers computers"
  },
- "graph_0": {
+ "dataroom_0": {
+  "source": "Pixabay",
+  "id": 284206,
+  "user": "Mohamed_hassan",
+  "page": "https://pixabay.com/videos/id-284206/",
+  "query": "data analysis charts screen"
+ },
+ "dataroom_1": {
+  "source": "Pixabay",
+  "id": 4360,
+  "user": "F1Digitals",
+  "page": "https://pixabay.com/videos/id-4360/",
+  "query": "data analysis charts screen"
+ },
+ "dataroom_2": {
   "source": "Pixabay",
   "id": 20833,
   "user": "DziarskiLisek",
   "page": "https://pixabay.com/videos/id-20833/",
-  "query": "graph growth business"
+  "query": "data analysis charts screen"
  },
- "graph_1": {
+ "graduation_0": {
   "source": "Pixabay",
-  "id": 5372,
-  "user": "tommyvideo",
-  "page": "https://pixabay.com/videos/id-5372/",
-  "query": "graph growth business"
+  "id": 123689,
+  "user": "Mohamed_hassan",
+  "page": "https://pixabay.com/videos/id-123689/",
+  "query": "graduation ceremony"
  },
- "graph_2": {
+ "graduation_1": {
   "source": "Pixabay",
-  "id": 108459,
-  "user": "BeezeeStock",
-  "page": "https://pixabay.com/videos/id-108459/",
-  "query": "graph growth business"
+  "id": 161716,
+  "user": "goharbilal",
+  "page": "https://pixabay.com/videos/id-161716/",
+  "query": "graduation ceremony"
+ },
+ "graduation_2": {
+  "source": "Pixabay",
+  "id": 161717,
+  "user": "goharbilal",
+  "page": "https://pixabay.com/videos/id-161717/",
+  "query": "graduation ceremony"
+ },
+ "family_0": {
+  "source": "Pixabay",
+  "id": 122360,
+  "user": "niki_emmert",
+  "page": "https://pixabay.com/videos/id-122360/",
+  "query": "family home dinner"
+ },
+ "family_1": {
+  "source": "Pixabay",
+  "id": 172686,
+  "user": "Eaktas06",
+  "page": "https://pixabay.com/videos/id-172686/",
+  "query": "family home dinner"
+ },
+ "family_2": {
+  "source": "Pixabay",
+  "id": 1027,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-1027/",
+  "query": "family home dinner"
+ },
+ "young_0": {
+  "source": "Pixabay",
+  "id": 268230,
+  "user": "isuruzampa",
+  "page": "https://pixabay.com/videos/id-268230/",
+  "query": "young people working laptop"
+ },
+ "young_1": {
+  "source": "Pixabay",
+  "id": 7269,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-7269/",
+  "query": "young people working laptop"
+ },
+ "young_2": {
+  "source": "Pixabay",
+  "id": 124255,
+  "user": "Amorn_mimi",
+  "page": "https://pixabay.com/videos/id-124255/",
+  "query": "young people working laptop"
  }
 }
