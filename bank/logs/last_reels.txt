@@ -1,17 +1,17 @@
-Рендер cty_ru: 56.0 с, тема dark, музыка nastelbom-breaking-news-news-629327.mp3
-Файл: 3.6 МБ, 0.5 Мбит/с в среднем
-reels: cty_ru (country, country)
+Рендер cty_us: 42.5 с, тема dark, музыка nastelbom-breaking-news-news-629327.mp3
+Файл: 3.8 МБ, 0.7 Мбит/с в среднем
+reels: cty_us (country, country)
 ---
-Экономика России за минуту: 6 графиков Всемирного банка.
+Экономика США за минуту: 6 графиков Всемирного банка.
 
 Экономика в графиках, выпуск №81. Подписывайтесь: новые выпуски каждый день.
 
-• Размер экономики, ВВП: $2,6 трлн (2025), 8-е место в мире. С 2000 года выросло в 9,9 раза.
-• ВВП на человека: $17 547 (2025), 63-е место в мире. С 2000 года выросло в 9,9 раза.
-• Рост экономики за год: +1% (2025). В среднем за 10 лет: 1,9% в год.
-• Инфляция за год: 8,7% (2025). В среднем за 10 лет: 6,5% в год.
-• Экспорт товаров и услуг: $466,2 млрд (2025). С 2000 года выросло в 4,1 раза.
-• Резервы, включая золото: $608,4 млрд (2024). С 2000 года выросло в 22 раза.
+• Размер экономики, ВВП: $30,8 трлн (2025), 1-е место в мире. С 2000 года выросло в 3 раза.
+• ВВП на человека: $90 027 (2025), 7-е место в мире. С 2000 года выросло в 2,5 раза.
+• Рост экономики за год: +2,2% (2025). В среднем за 10 лет: 2,4% в год.
+• Инфляция за год: 2,9% (2024). В среднем за 10 лет: 2,9% в год.
+• Экспорт товаров и услуг: $3,2 трлн (2024). С 2000 года выросло в 2,9 раза.
+• Резервы, включая золото: $1,4 трлн (2025). С 2000 года выросло в 11 раз.
 
 Какую страну разобрать следующей? Пишите в комментариях.
 
@@ -22,38 +22,19 @@ reels: cty_ru (country, country)
 #экономика #ввп #инфляция #финансы #инвестиции #мироваяэкономика #статистика
 ---
 Telegram:
-📈 <b>Экономика России за минуту</b>
+📈 <b>Экономика США за минуту</b>
 
-Размер экономики, ВВП: $2,6 трлн (2025), 8-е место в мире
-ВВП на человека: $17 547 (2025), 63-е место в мире
-Рост экономики за год: +1% (2025)
-Инфляция за год: 8,7% (2025)
-Экспорт товаров и услуг: $466,2 млрд (2025)
-Резервы, включая золото: $608,4 млрд (2024)
+Размер экономики, ВВП: $30,8 трлн (2025), 1-е место в мире
+ВВП на человека: $90 027 (2025), 7-е место в мире
+Рост экономики за год: +2,2% (2025)
+Инфляция за год: 2,9% (2024)
+Экспорт товаров и услуг: $3,2 трлн (2024)
+Резервы, включая золото: $1,4 трлн (2025)
 
 Источник: World Bank, World Development Indicators
 #рейтинг
 ---
-Загрузка: 3.6 МБ
-Ошибка публикации cty_ru (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.6 МБ
-Ошибка публикации cty_ru (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.6 МБ
-Ошибка публикации cty_ru (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Рендер cty_kz: 56.0 с, тема dark, музыка nastelbom-breaking-news-news-629327.mp3
-Файл: 3.8 МБ, 0.5 Мбит/с в среднем
-reels (замена): cty_kz (country, country)
 Загрузка: 3.8 МБ
-Ошибка публикации cty_kz (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.8 МБ
-Ошибка публикации cty_kz (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.8 МБ
-Ошибка публикации cty_kz (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Traceback (most recent call last):
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 2836, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 2822, in main
-    raise RuntimeError("Reels: Instagram не принял ролик и замену")
-RuntimeError: Reels: Instagram не принял ролик и замену
-exit=1 2026-12-05T18:38:16Z
+Опубликовано: 18108003545023894
+В Telegram: reel-cty_us без карточки
+exit=0 2026-12-06T08:51:33Z
