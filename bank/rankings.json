@@ -662,10 +662,10 @@
   "card": "cards/wdi_sl_uem_totl_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1368797,
+   "pixabay_id": 8650941,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/thunder-lightning-city-panorama-1368797/",
-   "author": "Boboshow"
+   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
+   "author": "LoboStudioHamburg"
   },
   "cover": "covers/wdi_sl_uem_totl_zs_desc.jpg"
  },
@@ -934,10 +934,10 @@
   "card": "cards/wdi_ny_gns_ictr_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8650941,
+   "pixabay_id": 1368797,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
-   "author": "LoboStudioHamburg"
+   "page": "https://pixabay.com/photos/thunder-lightning-city-panorama-1368797/",
+   "author": "Boboshow"
   },
   "cover": "covers/wdi_ny_gns_ictr_zs_desc.jpg"
  },
@@ -10317,10 +10317,10 @@
   "card": "cards/line_agro_prod_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3241114,
+   "pixabay_id": 2326787,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/wheat-field-cereals-wheat-field-3241114/",
-   "author": "Candiix"
+   "page": "https://pixabay.com/photos/countryside-harvest-agriculture-2326787/",
+   "author": "TheDigitalArtist"
   },
   "cover": "covers/line_agro_prod_15.jpg"
  },
@@ -37002,10 +37002,10 @@
   "card": "cards/fao_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2326787,
+   "pixabay_id": 3241114,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/countryside-harvest-agriculture-2326787/",
-   "author": "TheDigitalArtist"
+   "page": "https://pixabay.com/photos/wheat-field-cereals-wheat-field-3241114/",
+   "author": "Candiix"
   },
   "cover": "covers/fao_exp_15.jpg"
  },
@@ -43654,10 +43654,10 @@
   "card": "cards/share_exp_572.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 945418,
+   "pixabay_id": 6325066,
    "query": "avocado",
-   "page": "https://pixabay.com/photos/avocados-fruit-healthy-tree-growth-945418/",
-   "author": "sandid"
+   "page": "https://pixabay.com/photos/fruits-avocados-halves-6325066/",
+   "author": "dahliane"
   },
   "cover": "covers/share_exp_572.jpg"
  },
@@ -61443,10 +61443,10 @@
   "card": "cards/line_cis_bx_trf_pwkr_cd_dt.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 7881948,
+   "pixabay_id": 941246,
    "query": "money transfer",
-   "page": "https://pixabay.com/photos/money-cash-dollars-finance-7881948/",
-   "author": "Barta4"
+   "page": "https://pixabay.com/photos/bank-notes-dollar-us-dollars-usd-941246/",
+   "author": "TBIT"
   },
   "cover": "covers/line_cis_bx_trf_pwkr_cd_dt.jpg"
  },
@@ -93388,10 +93388,10 @@
   "card": "cards/duel_bx_trf_pwkr_cd_dt_uz_tj_kg.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 941246,
+   "pixabay_id": 7881948,
    "query": "money transfer",
-   "page": "https://pixabay.com/photos/bank-notes-dollar-us-dollars-usd-941246/",
-   "author": "TBIT"
+   "page": "https://pixabay.com/photos/money-cash-dollars-finance-7881948/",
+   "author": "Barta4"
   },
   "cover": "covers/duel_bx_trf_pwkr_cd_dt_uz_tj_kg.jpg"
  },
@@ -113045,10 +113045,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_in_kr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6571901,
+   "pixabay_id": 3227572,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
-   "author": "soultrain"
+   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
+   "author": "8370633"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_in_kr.jpg"
  },
@@ -113773,10 +113773,10 @@
   "card": "cards/duel_ne_exp_gnfs_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3227572,
+   "pixabay_id": 6571901,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
-   "author": "8370633"
+   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
+   "author": "soultrain"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_ru_us.jpg"
  },
