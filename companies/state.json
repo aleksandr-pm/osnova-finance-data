@@ -45,7 +45,8 @@
   "buildabear",
   "ngi",
   "yeti",
-  "mccormick"
+  "mccormick",
+  "planetfitness"
  ],
  "log": [
   {
@@ -312,6 +313,12 @@
    "post": "17963674956013850",
    "t": "2026-12-05 16:15",
    "ts": 1796487301
+  },
+  {
+   "id": "planetfitness",
+   "post": "18279044278306290",
+   "t": "2026-12-06 15:54",
+   "ts": 1796572473
   }
  ],
  "finance_done": [
