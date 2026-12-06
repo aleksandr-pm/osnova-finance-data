@@ -1463,10 +1463,10 @@
   "card": "cards/wdi_bx_klt_dinv_cd_wd_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6858030,
+   "pixabay_id": 8081967,
    "query": "new york skyline",
-   "page": "https://pixabay.com/photos/empire-state-building-hudson-sunset-6858030/",
-   "author": "Olga_Fil"
+   "page": "https://pixabay.com/photos/park-little-island-usa-architecture-8081967/",
+   "author": "Paphop"
   },
   "cover": "covers/wdi_bx_klt_dinv_cd_wd_desc.jpg"
  },
@@ -19278,10 +19278,10 @@
   "card": "cards/line_agro_prod_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1331667,
+   "pixabay_id": 1809870,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/floors-soybean-soy-nature-1331667/",
-   "author": "jcesar2015"
+   "page": "https://pixabay.com/photos/wisconsin-landscape-scenic-sky-1809870/",
+   "author": "12019"
   },
   "cover": "covers/line_agro_prod_236.jpg"
  },
@@ -37525,10 +37525,10 @@
   "card": "cards/fao_exp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1809870,
+   "pixabay_id": 1331667,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/wisconsin-landscape-scenic-sky-1809870/",
-   "author": "12019"
+   "page": "https://pixabay.com/photos/floors-soybean-soy-nature-1331667/",
+   "author": "jcesar2015"
   },
   "cover": "covers/fao_exp_236.jpg"
  },
@@ -43474,10 +43474,10 @@
   "card": "cards/share_exp_486.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 404536,
+   "pixabay_id": 64407,
    "query": "banana plantation",
-   "page": "https://pixabay.com/photos/bananas-banana-trees-404536/",
-   "author": "Kulischreiber"
+   "page": "https://pixabay.com/photos/inflorescences-banana-trees-bananas-64407/",
+   "author": "Hans"
   },
   "cover": "covers/share_exp_486.jpg"
  },
@@ -99548,9 +99548,9 @@
   "card": "cards/duel_fi_res_totl_cd_kz_uz_az.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2430052,
+   "pixabay_id": 2430051,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430052/",
+   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430051/",
    "author": "hamiltonleen"
   },
   "cover": "covers/duel_fi_res_totl_cd_kz_uz_az.jpg"
@@ -111946,10 +111946,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_it_es.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3227572,
+   "pixabay_id": 2352080,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
-   "author": "8370633"
+   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
+   "author": "Evgeny_Ovchinnikov"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_it_es.jpg"
  },
@@ -113773,10 +113773,10 @@
   "card": "cards/duel_ne_exp_gnfs_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2352080,
+   "pixabay_id": 3227572,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
-   "author": "Evgeny_Ovchinnikov"
+   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
+   "author": "8370633"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_ru_us.jpg"
  },
@@ -116244,9 +116244,9 @@
   "card": "cards/duel_fi_res_totl_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2430051,
+   "pixabay_id": 2430052,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430051/",
+   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430052/",
    "author": "hamiltonleen"
   },
   "cover": "covers/duel_fi_res_totl_cd_ru_us.jpg"
@@ -118059,10 +118059,10 @@
   "card": "cards/duel_sp_pop_totl_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8081967,
+   "pixabay_id": 6858030,
    "query": "new york skyline",
-   "page": "https://pixabay.com/photos/park-little-island-usa-architecture-8081967/",
-   "author": "Paphop"
+   "page": "https://pixabay.com/photos/empire-state-building-hudson-sunset-6858030/",
+   "author": "Olga_Fil"
   },
   "cover": "covers/duel_sp_pop_totl_ru_us.jpg"
  },
