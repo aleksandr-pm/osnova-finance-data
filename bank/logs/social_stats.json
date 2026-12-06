@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-06T04:51:56Z",
+ "collected_at": "2026-12-06T05:40:56Z",
  "day": "2026-12-06",
  "rows": [
   {
@@ -8,9 +8,9 @@
    "day": "2026-12-06",
    "followers": 58,
    "posts": 179,
-   "views": null,
-   "reach": null,
-   "notes": "api"
+   "views": 58141,
+   "reach": 36799,
+   "notes": "w7 v=16140 r=10961; w90 v=62974; api"
   },
   {
    "platform": "instagram",
@@ -18,9 +18,9 @@
    "day": "2026-12-06",
    "followers": 1,
    "posts": 56,
-   "views": null,
-   "reach": null,
-   "notes": "api"
+   "views": 2244,
+   "reach": 1765,
+   "notes": "w7 v=495 r=380; w90 v=2244; api"
   },
   {
    "platform": "instagram",
@@ -28,32 +28,37 @@
    "day": "2026-12-06",
    "followers": 776,
    "posts": 73,
-   "views": null,
-   "reach": null,
-   "notes": "api"
+   "views": 51333,
+   "reach": 32384,
+   "notes": "w7 v=12094 r=8701; w90 v=112577; api"
+  },
+  {
+   "platform": "instagram",
+   "handle": "osnovatrade",
+   "day": "2026-12-06",
+   "followers": 0,
+   "posts": 0,
+   "views": 0,
+   "reach": 0,
+   "notes": "w7 v=0 r=0; w90 v=0; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_finance",
    "day": "2026-12-06",
    "followers": 8,
-   "views": 5486,
-   "notes": "w7 v=1231; w90 v=16349; api"
+   "views": 5488,
+   "notes": "w7 v=1233; w90 v=16351; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
    "day": "2026-12-06",
    "followers": 85,
-   "views": 6838,
-   "notes": "w7 v=1459; w90 v=7211; api"
+   "views": 6839,
+   "notes": "w7 v=1460; w90 v=7212; api"
   }
  ],
- "errors": [
-  "instagram osnova_finance 7д: (#10) Application does not have permission for this action",
-  "instagram osnova.property 7д: (#10) Application does not have permission for this action",
-  "instagram aleksandr_markets 7д: (#10) Application does not have permission for this action",
-  "instagram osnovatrade: нет токена или ID аккаунта"
- ],
+ "errors": [],
  "crm": null
 }
