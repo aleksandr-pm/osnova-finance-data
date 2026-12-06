@@ -775,6 +775,15 @@
    "post": "18065142719534661",
    "music": "leberch-dark-documentary-628700.mp3",
    "slot": "insiders"
+  },
+  {
+   "id": "one_line_agro_prod_15",
+   "block": "agro",
+   "fmt": "bignum",
+   "at": "2026-12-06T23:40:51.628443+00:00",
+   "post": "18120137234027295",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "cis"
   }
  ]
 }
