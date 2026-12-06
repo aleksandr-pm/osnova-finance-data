@@ -741,6 +741,15 @@
    "post": "18087260381379694",
    "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
    "slot": "markets"
+  },
+  {
+   "id": "stk_duel_aapl_msft",
+   "block": "stocks",
+   "fmt": "line",
+   "at": "2026-12-06T11:51:02.775635+00:00",
+   "post": "18196945042407101",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "stocks"
   }
  ]
 }
