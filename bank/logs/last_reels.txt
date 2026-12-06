@@ -1,2 +1,82 @@
-Пропуск: рубрика world сегодня уже вышла
-exit=0 2026-12-06T13:59:05Z
+Рендер bil_country_in: 42.0 с, тема dark, музыка vaitsez-vlog-vlog-beat-620108.mp3
+Файл: 2.8 МБ, 0.5 Мбит/с в среднем
+reels: bil_country_in (billionaires, bars)
+---
+Самые богатые люди Индии: №1 Мукеш Амбани, $96 млрд. В 5,8 раза больше, чем у №10.
+
+Экономика в графиках, выпуск №84. Подписывайтесь: новые выпуски каждый день.
+
+1. 🇮🇳 Мукеш Амбани: $96 млрд
+2. 🇮🇳 Гаутам Адани: $82,1 млрд
+3. 🇮🇳 Савитри Джиндал с семьёй: $41 млрд
+4. 🇮🇳 Шив Надар: $31,9 млрд
+5. 🇮🇳 Сайрус Пунавалла: $30,5 млрд
+6. 🇮🇳 Лакшми Миттал: $29 млрд
+7. 🇮🇳 Дилип Шангви: $27,4 млрд
+8. 🇮🇳 Кумар Бирла: $22,7 млрд
+9. 🇮🇳 Мурали Диви с семьёй: $17,5 млрд
+10. 🇮🇳 Удай Котак: $16,6 млрд
+
+Кого вы ожидали увидеть в топе?
+
+В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
+
+Источник: Forbes Real-Time Billionaires, на 30 ноября 2026. Не индивидуальная инвестиционная рекомендация.
+
+#миллиардеры #forbes #богатство #бизнес #успех #мукешамбани #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+---
+Telegram:
+📈 <b>Самые богатые люди Индии: №1 Мукеш Амбани, $96 млрд</b>
+
+<b>Топ-10</b>
+1. 🇮🇳 Мукеш Амбани: $96 млрд
+2. 🇮🇳 Гаутам Адани: $82,1 млрд
+3. 🇮🇳 Савитри Джиндал с семьёй: $41 млрд
+4. 🇮🇳 Шив Надар: $31,9 млрд
+5. 🇮🇳 Сайрус Пунавалла: $30,5 млрд
+6. 🇮🇳 Лакшми Миттал: $29 млрд
+7. 🇮🇳 Дилип Шангви: $27,4 млрд
+8. 🇮🇳 Кумар Бирла: $22,7 млрд
+9. 🇮🇳 Мурали Диви с семьёй: $17,5 млрд
+10. 🇮🇳 Удай Котак: $16,6 млрд
+
+Источник: Forbes Real-Time Billionaires, на 30 ноября 2026.
+#рейтинг
+---
+Загрузка: 2.8 МБ
+Ошибка публикации bil_country_in (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.8 МБ
+Ошибка публикации bil_country_in (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.8 МБ
+Ошибка публикации bil_country_in (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Рендер bil_country_de: 42.0 с, тема dark, музыка vaitsez-vlog-vlog-beat-620108.mp3
+Файл: 2.9 МБ, 0.5 Мбит/с в среднем
+reels (замена): bil_country_de (billionaires, bars)
+Загрузка: 2.9 МБ
+Ошибка публикации bil_country_de (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.9 МБ
+Ошибка публикации bil_country_de (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.9 МБ
+Ошибка публикации bil_country_de (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Traceback (most recent call last):
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 2847, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 2833, in main
+    raise RuntimeError("Reels: Instagram не принял ролик и замену")
+RuntimeError: Reels: Instagram не принял ролик и замену
+[vost#0:0/rawvideo @ 0x5fc6d3147240] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5fc6d3147140] Error muxing a packet
+[out#0/rawvideo @ 0x5fc6d3147140] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5c7f595ca240] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5c7f595ca140] Error muxing a packet
+[out#0/rawvideo @ 0x5c7f595ca140] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c7f595ca140] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5fc6d3147140] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5fc6d3147140] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5fc6d3147140] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5c7f595ca140] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5c7f595ca140] Error closing file: Broken pipe
+exit=1 2026-12-06T15:00:28Z
