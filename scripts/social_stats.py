@@ -106,6 +106,91 @@ for handle, tvar in TH_ACCOUNTS:
     rows.append({"platform": "threads", "handle": handle, "day": DAY, "followers": fol,
                  "views": res.get(30, {}).get("views"), "notes": (notes + "; api").strip("; ")})
 
+
+# ---------- Telegram: публичная лента t.me/s (сервер, без браузера) ----------
+import re
+TG_CHANNELS = ["osnovafin", "aleksandr_markets"]
+UA = {"user-agent": "Mozilla/5.0 (compatible; OSNOVA-stats)"}
+
+def tg_num(t):
+    t = t.strip().upper().replace(",", ".").replace(" ", "")
+    m = 1000 if t.endswith("K") else 1_000_000 if t.endswith("M") else 1
+    return int(float(t.rstrip("KM")) * m)
+
+for ch in TG_CHANNELS:
+    try:
+        posts, before, fol = [], None, None
+        for _ in range(15):  # до ~300 последних постов
+            url = f"https://t.me/s/{ch}" + (f"?before={before}" if before else "")
+            h = requests.get(url, headers=UA, timeout=30).text
+            if fol is None:
+                for v, typ in re.findall(r'counter_value">([^<]+)</span>\s*<span class="counter_type">([^<]+)', h):
+                    if "subscriber" in typ or "подписчик" in typ:
+                        fol = tg_num(v)
+            ids = re.findall(r'data-post="[^"/]+/(\d+)"', h)
+            blocks = re.split(r'data-post="', h)[1:]
+            for b in blocks:
+                pid = re.match(r'[^"/]+/(\d+)"', b)
+                vw = re.search(r'tgme_widget_message_views">([^<]+)<', b)
+                tm = re.search(r'<time datetime="([^"]+)"', b)
+                if pid and tm:
+                    posts.append((int(pid.group(1)), tm.group(1), tg_num(vw.group(1)) if vw else 0))
+            if not ids:
+                break
+            oldest = min(int(i) for i in ids)
+            if before == oldest:
+                break
+            before = oldest
+            ts = min(dt.datetime.fromisoformat(p[1]) for p in posts)
+            if (dt.datetime.now(dt.timezone.utc) - ts).days > 92:
+                break
+        uniq = {p[0]: p for p in posts}.values()
+        now = dt.datetime.now(dt.timezone.utc)
+        win = {}
+        for d in (7, 30, 90):
+            v = [p[2] for p in uniq if (now - dt.datetime.fromisoformat(p[1])).days < d]
+            win[d] = (len(v), round(sum(v) / len(v)) if v else None)
+        notes = "; ".join(f"w{d} v={win[d][1]}" for d in (7, 90) if win[d][1] is not None)
+        rows.append({"platform": "telegram", "handle": ch, "day": DAY, "followers": fol,
+                     "posts": win[30][0], "views": win[30][1], "notes": (notes + "; api").strip("; ")})
+    except Exception as e:
+        errors.append(f"telegram {ch}: {str(e)[:120]}")
+
+# ---------- YouTube: YouTube Analytics API (OAuth, refresh token на каждый канал) ----------
+YT_CHANNELS = [("unclesasha_ru", "YT_REFRESH_PERSONAL"), ("osnovafin", "YT_REFRESH_FINANCE"), ("osnovatrade", "YT_REFRESH_TRADE")]
+cid, csec = os.environ.get("YT_CLIENT_ID"), os.environ.get("YT_CLIENT_SECRET")
+for handle, var in YT_CHANNELS:
+    rt = os.environ.get(var)
+    if not (cid and csec and rt):
+        errors.append(f"youtube {handle}: нет доступа (секреты YT_CLIENT_ID, YT_CLIENT_SECRET, {var})"); continue
+    try:
+        tk = requests.post("https://oauth2.googleapis.com/token", data={"client_id": cid, "client_secret": csec,
+             "refresh_token": rt, "grant_type": "refresh_token"}, timeout=30).json()
+        if "access_token" not in tk:
+            errors.append(f"youtube {handle}: {tk.get('error_description') or tk.get('error')}"); continue
+        hd = {"authorization": "Bearer " + tk["access_token"]}
+        chs = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "statistics,snippet", "mine": "true"},
+                           headers=hd, timeout=30).json().get("items", [])
+        if not chs:
+            errors.append(f"youtube {handle}: канал не найден"); continue
+        st = chs[0]["statistics"]
+        end = (dt.datetime.utcnow() - dt.timedelta(days=1)).date()  # Studio считает до вчерашнего дня
+        win = {}
+        for d in (7, 28, 90):
+            start = end - dt.timedelta(days=d - 1)
+            r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", params={"ids": "channel==MINE",
+                 "startDate": start.isoformat(), "endDate": end.isoformat(), "metrics": "views,subscribersGained,subscribersLost"},
+                 headers=hd, timeout=30).json()
+            if "error" in r:
+                errors.append(f"youtube {handle} {d}д: {r['error'].get('message','')[:120]}"); continue
+            win[d] = r["rows"][0][0] if r.get("rows") else 0
+        notes = "; ".join(f"w{d} v={win[d]}" for d in (7, 90) if d in win)
+        rows.append({"platform": "youtube", "handle": handle, "day": DAY, "followers": int(st.get("subscriberCount", 0)),
+                     "posts": int(st.get("videoCount", 0)), "views": win.get(28),
+                     "notes": (notes + "; api; " + chs[0]["snippet"]["title"][:40]).strip("; ")})
+    except Exception as e:
+        errors.append(f"youtube {handle}: {str(e)[:120]}")
+
 out = {"collected_at": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "day": DAY,
        "rows": rows, "errors": errors, "crm": None}
 

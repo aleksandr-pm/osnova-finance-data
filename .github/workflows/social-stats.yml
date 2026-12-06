@@ -1,5 +1,5 @@
 name: social-stats
-# Статистика всех Instagram и Threads через официальные API, без браузера и без Mac.
+# Статистика всех Instagram, Threads, Telegram и YouTube через официальные API, без браузера и без Mac.
 # 13:37 и 21:37 по Дубаю -> bank/logs/social_stats.json (+ сразу в CRM, если есть секреты CRM_URL и CRM_KEY).
 on:
   schedule:
@@ -34,6 +34,11 @@ jobs:
           IG_USER_ID_TRADE: ${{ secrets.IG_USER_ID_TRADE }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           THREADS_TOKEN_REPORT: ${{ secrets.THREADS_TOKEN_REPORT }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_PERSONAL: ${{ secrets.YT_REFRESH_PERSONAL }}
+          YT_REFRESH_FINANCE: ${{ secrets.YT_REFRESH_FINANCE }}
+          YT_REFRESH_TRADE: ${{ secrets.YT_REFRESH_TRADE }}
           CRM_URL: ${{ secrets.CRM_URL }}
           CRM_KEY: ${{ secrets.CRM_KEY }}
         run: python scripts/social_stats.py
