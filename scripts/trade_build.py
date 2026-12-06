@@ -20,6 +20,21 @@ import trade_render  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLAN = os.path.join(ROOT, "bank", "trade_plan.json")
+# анимированные схемы и графики по смыслу каждого клипа (пишет Claude по расшифровке)
+BMAP = json.load(open(os.path.join(ROOT, "bank", "trade_broll_map.json"), encoding="utf-8"))
+
+
+def broll_for(idx):
+    """Вставки клипа: файлы его тем по очереди (тема 1, тема 2, ...), без повторов."""
+    lists = [BMAP["groups"][g] for g in BMAP["clips"].get(str(idx), ["MARKET", "MONEY"])]
+    out, i = [], 0
+    while any(i < len(x) for x in lists):
+        out += [x[i] for x in lists if i < len(x) and x[i] not in out]
+        i += 1
+    return out
+
+
+GRAPHICS = json.load(open(os.path.join(ROOT, "bank", "trade_graphics.json"), encoding="utf-8"))
 MUSIC = sorted(os.path.join(ROOT, "assets", "music", f) for f in os.listdir(os.path.join(ROOT, "assets", "music")))
 
 # спикер по индексу клипа в списке (по кадрам); 43 не используется: та же фраза, что в 53
@@ -107,7 +122,8 @@ def main():
         out = os.path.join(media, "clips", f"c{idx:02d}.mp4")
         if not os.path.exists(out):
             trade_render.render(os.path.join(clips_dir, name), tr, hook, out, MUSIC[k % len(MUSIC)],
-                                os.path.join(media, "broll"), seed=k)
+                                os.path.join(media, "broll"), seed=0, specs=GRAPHICS.get(str(idx)),
+                                broll_files=broll_for(idx))
             print(k, idx, hook, flush=True)
         cap = "\n\n".join([hook, f"«{quote_of(tr)}»", QUESTIONS[k % len(QUESTIONS)], CTA,
                            "Не индивидуальная инвестиционная рекомендация.", TAGS_CLIP])

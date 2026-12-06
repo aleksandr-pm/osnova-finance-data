@@ -1,0 +1,35 @@
+{
+"groups": {
+ "MARKET": ["floor_0","floor_1","vault_2","nyse_0","nyse_1","chartscreen_0","chartscreen_1","chartscreen_2","stocks_0","newspaper_0","newspaper_1","phoneapp_1"],
+ "NYC": ["skyline_0","skyline_1","skyline_2","nyse_2","newyork_0","newyork_1","newyork_2","wallstreet_0","wallstreet_2"],
+ "MONEY": ["cash_0","dollars_0","dollars_1","dollars_2","money_0","money_1","coins_0","coins_2","coinsgold_0","coinsgold_2"],
+ "GOLD": ["goldbar_0","vault_0","gold_0","gold_2","coinsgold_0"],
+ "BANK": ["bankhall_1","bank_0","contract_0","contract_1","documents_0","documents_1"],
+ "BUSINESS": ["meeting_1","meeting_2","handshake_1","handshake_2","office_0","office_2","office_1","ceo_1","insurance_0"],
+ "INDUSTRY": ["factoryw_1","factoryw_2","industry_0","carplant_1"],
+ "WIND": ["windfarm_0","windfarm_1","windfarm_2","wind_0","wind_1","wind_2"],
+ "FARM": ["soy_0","soy_1","harvest_0","farm_0","farm_1","farmold_1"],
+ "STUDY": ["campus_0","campus_1","lecture_2","reading_0","reading_1","reading_2","books_1","books_2","library_0","library_1","library_2","university_0","university_1","university_2"],
+ "VINTAGE": ["vintagecity_0","vintagecity_1","vintage_0","vintage_1","vintage_2","oldfilm_1"],
+ "CHINA": ["shanghai_0","shanghai_1","shanghai_2","china_0","china_1","china_2","ship_1"],
+ "CRYPTO": ["bitcoin_1","bitcoin_2"],
+ "DEBT": ["debt_1","calculator_0","calculator_2","writing_0","writing_1"],
+ "THINK": ["chess_0","chess_1","chess_2","writing_0","reading_1","young_2"],
+ "FAMILY": ["family_1"]
+},
+"clips": {
+ "0":["INDUSTRY","MARKET","MONEY"],"1":["BUSINESS","MONEY","NYC"],"2":["VINTAGE","BANK"],"5":["GOLD","CRYPTO"],
+ "10":["VINTAGE","MONEY"],"13":["THINK","BUSINESS"],"16":["VINTAGE","MONEY","NYC"],"20":["WIND","BUSINESS"],
+ "22":["THINK","STUDY"],"30":["CHINA","BUSINESS","MONEY"],"33":["MARKET","NYC"],"34":["THINK","DEBT","BUSINESS"],
+ "35":["INDUSTRY","BUSINESS"],"37":["VINTAGE","FAMILY"],"40":["CRYPTO","THINK"],"41":["BUSINESS","MARKET","MONEY"],
+ "44":["CHINA","INDUSTRY"],"46":["THINK","NYC"],"48":["BUSINESS","MARKET"],"49":["VINTAGE","FAMILY"],
+ "53":["BUSINESS","MARKET"],"54":["BUSINESS","MONEY"],"3":["STUDY","DEBT"],"4":["STUDY"],"6":["STUDY","MONEY","BUSINESS"],
+ "7":["MONEY","STUDY"],"11":["INDUSTRY","BUSINESS"],"14":["DEBT","MONEY"],"17":["THINK","MARKET"],"23":["THINK","MARKET"],
+ "26":["MARKET","VINTAGE"],"28":["STUDY","MARKET"],"32":["DEBT","MONEY"],"50":["STUDY","BUSINESS"],"52":["MARKET","NYC"],
+ "55":["BUSINESS"],"56":["STUDY","NYC"],"15":["GOLD","MARKET"],"19":["BANK","MARKET"],"21":["NYC","BANK","MARKET"],
+ "24":["BUSINESS","STUDY"],"25":["FARM","MONEY"],"29":["FARM","MARKET"],"31":["BANK","MARKET"],"36":["MARKET","THINK"],
+ "45":["FARM","STUDY"],"57":["BUSINESS","MONEY"],"18":["MARKET","THINK"],"27":["MARKET","STUDY"],"38":["FARM","MARKET"],
+ "42":["MARKET","MONEY"],"47":["MARKET","BUSINESS"],"51":["MARKET","THINK"],"8":["VINTAGE","MONEY"],"9":["VINTAGE","FAMILY"],
+ "12":["MARKET","STUDY"],"39":["BUSINESS"]
+}
+}

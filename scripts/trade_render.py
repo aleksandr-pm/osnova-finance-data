@@ -342,7 +342,7 @@ def chunks(segs, D, maxw=5, maxdur=2.6):
     return res
 
 
-def render(src, tr, hook, out, music, broll_dir=None, seed=0):
+def render(src, tr, hook, out, music, broll_dir=None, seed=0, specs=None, broll_files=None):
     D = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                        "-of", "default=nw=1:nk=1", src]).decode())
     tmp = tempfile.mkdtemp()
@@ -359,7 +359,9 @@ def render(src, tr, hook, out, music, broll_dir=None, seed=0):
     ins = plan_inserts(D) if broll_dir else []
     cats = topics_for(hook + " " + " ".join(s["t"] for s in tr["segs"]))
     files = []
-    if broll_dir:
+    if broll_files:
+        files = [f + ".mp4" for f in broll_files]
+    elif broll_dir:
         for c in cats:
             files += sorted(f for f in os.listdir(broll_dir) if f.startswith(c + "_") and f.endswith(".mp4"))
     fc = [f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS},"
@@ -384,7 +386,11 @@ def render(src, tr, hook, out, music, broll_dir=None, seed=0):
             seg = next((x for x in tr["segs"] if x["s"] <= mid <= x["e"]), None)
             txt = (" ".join(seg["t"].split()[:14]).rstrip(",") if seg else window_text(chs, a, b)) or hook
             cp = os.path.join(tmp, f"card{k}.mp4")
-            anim_card(txt, cp, L + 0.2, seed * 31 + k, dark=(k // 2) % 2 == 0)
+            if specs:
+                import trade_anim
+                trade_anim.render_spec(specs[len(cards) % len(specs)], cp, L + 0.2, dark=len(cards) % 2 == 0)
+            else:
+                anim_card(txt, cp, L + 0.2, seed * 31 + k, dark=(k // 2) % 2 == 0)
             inputs += ["-i", cp]
             fc.append(f"[{n}:v]setsar=1,setpts=PTS-STARTPTS+{a:.2f}/TB[c{k}]")
             fc.append(f"[{last}][c{k}]overlay=0:0:eof_action=pass:enable='between(t,{a:.2f},{b:.2f})'[i{k}]")
@@ -395,7 +401,7 @@ def render(src, tr, hook, out, music, broll_dir=None, seed=0):
            f"[v2][4:v]overlay=0:0:enable='between(t,{ca:.2f},{ca + 4:.2f})'[v3]"]
     last = "v3"
     for k, (a, b, t) in enumerate(chs):
-        if any(x <= a + 0.3 and b <= y + 0.3 for x, y in cards):
+        if any(x <= (a + b) / 2 <= y for x, y in cards):
             continue  # на графической карточке текст уже крупно
         sp = os.path.join(tmp, f"s{k}.png")
         sub_png(t, sp)
