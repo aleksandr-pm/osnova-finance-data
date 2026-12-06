@@ -28,7 +28,9 @@ def find_uid(handle, tok):
         for a in get(f"{IG}/{BUSINESS_ID}/{edge}", fields="id,username", access_token=tok).get("data", []):
             if a.get("username") == handle:
                 return a["id"]
-    return None
+    # запасной путь: business_discovery через известный аккаунт
+    r = get(f"{IG}/{KNOWN_UID['osnova_finance']}", fields=f"business_discovery.username({handle}){{id}}", access_token=tok)
+    return (r.get("business_discovery") or {}).get("id")
 
 TH_ACCOUNTS = [("osnova_finance", "THREADS_TOKEN"), ("osnova_report", "THREADS_TOKEN_REPORT")]
 
