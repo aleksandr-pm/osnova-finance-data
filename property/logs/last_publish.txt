@@ -1,26 +1,3 @@
-Слот reel: в очереди 127 из 315; LIVE=да
-Следующий: v5_rk_yield (media/v5_rk_yield.mp4)
----
-Where Dubai office rent pays most, 2026. Gross yield = median Ejari rent ÷ median price paid.
-
-DIP: 12.9%
-International City: 12.9%
-Arjan: 10.4%
-Silicon Oasis: 9.3%
-JVC: 8.0%
-Business Bay: 7.9%
-JLT: 7.5%
-Barsha Heights: 6.8%
-Downtown: 5.5%
-
-Before service charge and vacancy. International City and Motor City are thin markets.
-
-Full data by district and building: osnova.property, link in bio. Or comment YIELD and we will send you the table.
-
-Source: DLD sales and Ejari new leases, offices, 2026. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
----
-Контейнер 17928533913242274, загрузка 0.3 МБ
-Опубликовано: v5_rk_yield → 18159860950525475
-exit=0 2026-12-06T17:02:34.464520+00:00
+Слот reel: в очереди 126 из 315; LIVE=да
+Пропуск: прошлый ролик 2 ч назад
+exit=0 2026-12-06T19:30:30.124075+00:00
