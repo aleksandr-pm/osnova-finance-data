@@ -162,9 +162,13 @@ def main():
             with open(path, "wb") as f:
                 for ch in r.iter_content(1 << 20):
                     f.write(ch)
-        # сбой rupload случайный (см. reel.py 16.11): загрузка не публикует, повтор безопасен
+        # 06.12: для @osnovatrade загрузка файлом (rupload) отклоняется, по ссылке проходит. Сначала ссылка.
         cid = None
-        for attempt in range(3):
+        try:
+            cid = publish_reel_url(token, uid, RAW + item["media"][0] + f"?t={int(time.time())}", item["caption"])
+        except RuntimeError as e:
+            log(f"По ссылке: {e}")
+        for attempt in range(3 if not cid else 0):
             try:
                 cid = publish_reel(token, uid, path, item["caption"])
                 break
@@ -172,12 +176,6 @@ def main():
                 log(f"Попытка {attempt + 1}: {e}")
                 if attempt < 2:
                     time.sleep(90)
-        if not cid:
-            try:
-                cid = publish_reel_url(token, uid, RAW + item["media"][0] + f"?t={int(time.time())}", item["caption"])
-                log("Загружено по ссылке")
-            except RuntimeError as e:
-                log(f"По ссылке: {e}")
         if not cid:
             st["posted"][item["id"]] = "upload_failed"
             json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
