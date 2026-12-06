@@ -17,6 +17,19 @@ IG_ACCOUNTS = [  # handle в CRM, токен, id
     ("aleksandr_markets", "IG_TOKEN_AM", "IG_USER_ID_AM"),
     ("osnovatrade", "IG_TOKEN", "IG_USER_ID_TRADE"),
 ]
+BUSINESS_ID = "167573054295268"  # бизнес-портфолио «Александр Максименко»
+KNOWN_UID = {"osnova_finance": "17841410889815757", "osnova.property": "17841467268195031",
+             "aleksandr_markets": "17841475463760764"}  # ID аккаунтов (не секрет)
+
+def find_uid(handle, tok):
+    if KNOWN_UID.get(handle):
+        return KNOWN_UID[handle]
+    for edge in ("owned_instagram_accounts", "instagram_accounts"):
+        for a in get(f"{IG}/{BUSINESS_ID}/{edge}", fields="id,username", access_token=tok).get("data", []):
+            if a.get("username") == handle:
+                return a["id"]
+    return None
+
 TH_ACCOUNTS = [("osnova_finance", "THREADS_TOKEN"), ("osnova_report", "THREADS_TOKEN_REPORT")]
 
 def get(url, **params):
@@ -46,9 +59,10 @@ def ig_total(uid, tok, metric, days):
 rows, errors = [], []
 
 for handle, tvar, uvar in IG_ACCOUNTS:
-    tok, uid = os.environ.get(tvar), os.environ.get(uvar)
+    tok = os.environ.get(tvar) or os.environ.get("IG_TOKEN")
+    uid = os.environ.get(uvar) or (find_uid(handle, tok) if tok else None)
     if not tok or not uid:
-        errors.append(f"instagram {handle}: нет секрета {uvar if not uid else tvar}"); continue
+        errors.append(f"instagram {handle}: нет токена или ID аккаунта"); continue
     acc = get(f"{IG}/{uid}", fields="username,followers_count,media_count", access_token=tok)
     if "error" in acc:
         errors.append(f"instagram {handle}: {acc['error'].get('message','')[:120]}"); continue
@@ -59,6 +73,8 @@ for handle, tvar, uvar in IG_ACCOUNTS:
         r, e2 = ig_total(uid, tok, "reach", days) if days <= 30 else (None, None)
         if e1 or e2:
             errors.append(f"instagram {handle} {days}д: {e1 or e2}")
+            if "permission" in (e1 or e2 or ""):  # у токена нет instagram_manage_insights: дальше не спрашиваем
+                break
         w[days] = (v, r)
     notes = "; ".join(f"w{d} v={w[d][0]}" + (f" r={w[d][1]}" if w[d][1] is not None else "")
                       for d in (7, 90) if w[d][0] is not None)

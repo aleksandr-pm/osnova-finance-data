@@ -27,7 +27,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_TOKEN_PROP: ${{ secrets.IG_TOKEN_PROP || secrets.IG_TOKEN }}
+          IG_TOKEN_PROP: ${{ secrets.IG_TOKEN_PROP }}
           IG_USER_ID_PROP: ${{ secrets.IG_USER_ID_PROP }}
           IG_TOKEN_AM: ${{ secrets.IG_TOKEN_AM }}
           IG_USER_ID_AM: ${{ secrets.IG_USER_ID_AM }}
