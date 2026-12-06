@@ -125,7 +125,21 @@ def main():
             with open(path, "wb") as f:
                 for ch in r.iter_content(1 << 20):
                     f.write(ch)
-        cid = publish_reel(token, uid, path, item["caption"])
+        # сбой rupload случайный (см. reel.py 16.11): загрузка не публикует, повтор безопасен
+        cid = None
+        for attempt in range(3):
+            try:
+                cid = publish_reel(token, uid, path, item["caption"])
+                break
+            except RuntimeError as e:
+                log(f"Попытка {attempt + 1}: {e}")
+                if attempt < 2:
+                    time.sleep(90)
+        if not cid:
+            st["posted"][item["id"]] = "upload_failed"
+            json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            log("Загрузка не прошла 3 раза, запись пропущена")
+            return 1
     else:
         cid = publish_carousel(token, uid, [RAW + m for m in item["media"]], item["caption"])
     # публикация без повторов: после ошибки media_publish пост мог выйти (11.11 карусель вышла 5 раз)
