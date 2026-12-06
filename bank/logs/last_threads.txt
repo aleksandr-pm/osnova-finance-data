@@ -1,21 +1,15 @@
-threads: mkt_country_cap_kr (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/cd30fa37a62d/bank/cards_markets/mkt_country_cap_kr.jpg
+threads: duel_ny_gdp_pcap_pp_cd_ru_de_fr (economy, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/25827e66b634/bank/covers/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/25827e66b634/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg
 ---
-Самые дорогие компании Южной Кореи, ноябрь 2026:
-1. 🇰🇷 Samsung · $914 млрд
-2. 🇰🇷 SK Hynix · $636 млрд
-3. 🇰🇷 SK Square · $75 млрд
-4. 🇰🇷 LG Energy Solution · $56 млрд
-5. 🇰🇷 Hyundai · $54,8 млрд
-6. 🇰🇷 Samsung Biologics · $48,7 млрд
-7. 🇰🇷 KB Financial Group · $38,3 млрд
-8. 🇰🇷 Celltrion · $37,6 млрд
-9. 🇰🇷 Samsung Life Insurance · $34,4 млрд
-10. 🇰🇷 Samsung C&T · $33,2 млрд
-№1: Samsung, $914 млрд.
+ВВП на человека по паритету: Россия, Германия, Франция, 2000-2025:
+1. 🇩🇪 Германия · $75 407, в 2,7 раза
+2. 🇫🇷 Франция · $63 975, в 2,5 раза
+3. 🇷🇺 Россия · $49 568, в 7,3 раза
+Россия: ВВП на человека по паритету вырос в 7,3 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
 Threads: текстом
-Ответ со ссылкой: 18386097565241484
-Опубликовано: 18118190327582774. Осталось новых рейтингов: 168
-exit=0 2026-12-06T14:41:06Z
+Ответ со ссылкой: 18141556192648585
+Опубликовано: 18124201477982755. Осталось новых рейтингов: 167
+exit=0 2026-12-06T22:55:17Z
