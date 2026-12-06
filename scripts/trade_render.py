@@ -417,10 +417,11 @@ def render(src, tr, hook, out, music, broll_dir=None, seed=0, specs=None, broll_
     fc.append(f"[1:a]aresample=48000,volume={MUSIC_DB}dB,atrim=0:{T:.2f},afade=t=in:d=1,afade=t=out:st={T - 1.5:.2f}:d=1.5[mus]")
     fc.append("[mus][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck]")
     fc.append(f"[vmix][duck]amix=inputs=2:duration=first:normalize=0,atrim=0:{T:.2f}[aout]")
+    # 06.12: с crf 25 / 4M и цветовыми метками Instagram отклонял загрузку (ProcessingFailedError)
     subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"] + inputs + [
         "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "25", "-maxrate", "4M", "-bufsize", "8M",
-        "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
+        "-map_metadata", "-1", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
+        "-pix_fmt", "yuv420p", "-profile:v", "high", "-r", str(FPS), "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
         "-movflags", "+faststart", "-t", f"{T:.2f}", out], check=True)
     return T
 
