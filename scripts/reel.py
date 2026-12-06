@@ -2753,6 +2753,15 @@ def main():
         if gap < dt.timedelta(minutes=45):  # 02.12: запуски опаздывают неравномерно, 100 минут срезали бы рубрики  # GitHub иногда запускает расписание с опозданием
             log(f"Пропуск: прошлый ролик вышел {int(gap.total_seconds() // 60)} мин назад")
             return 0
+    # 06.12: запуск рубрики может прийти дважды (воркер Cloudflare по точному времени и опоздавший cron GitHub).
+    # Рубрика выходит один раз в сутки по Дубаю.
+    slot_env = os.environ.get("REEL_SLOT", "")
+    today_dxb = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date().isoformat()
+    if slot_env and not want and not dry and any(
+            p.get("slot") == slot_env and p.get("post") != "failed"
+            and (dt.datetime.fromisoformat(p["at"]) + dt.timedelta(hours=4)).date().isoformat() == today_dxb for p in st["posted"]):
+        log(f"Пропуск: рубрика {slot_env} сегодня уже вышла")
+        return 0
     if want == "markets":  # ручной запуск: --id markets
         r = markets_reel(st, max_age_h=10 ** 6) or None
     elif want == "insiders":
@@ -2823,7 +2832,7 @@ def main():
     if not pid:
         raise RuntimeError("Reels: Instagram не принял ролик и замену")
     st["posted"].append({"id": r["id"], "block": r["block"], "fmt": r["fmt"], "at": dt.datetime.now(dt.timezone.utc).isoformat(),
-                         "post": pid, "music": music})
+                         "post": pid, "music": music, "slot": slot_env or None})
     save_state(st)
     log(f"Опубликовано: {pid}")
     try:

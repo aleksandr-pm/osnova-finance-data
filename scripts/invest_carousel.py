@@ -395,6 +395,11 @@ def main():
         return 0
     st = load_state()
     want = args[args.index("--id") + 1] if "--id" in args else ""
+    today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date()
+    if not dry and not want and any(p.get("post") != "error" and (dt.datetime.fromisoformat(p["at"]) + dt.timedelta(hours=4)).date() == today
+                                    for p in st["posted"]):
+        log("Пропуск: карусель сегодня уже вышла")  # 06.12: запуск может прийти дважды (воркер и опоздавший cron)
+        return 0
     r = next((x for x in reel.load_invest() if x["id"] == want), None) if want else pick(st, reel.load_state())
     if not r:
         log("Нет расчёта для карусели")

@@ -1,4 +1,5 @@
-// OSNOVA Finance · лента v2.8 (01.12.2026): открытая страница /pub/stats со счётчиками вступлений и кликов по источникам (без ключа, только числа)
+// OSNOVA Finance · лента v2.9 (06.12.2026): запуск публикаций GitHub по точному времени (6.12 cron GitHub молчал 14 часов)
+// v2.8 (01.12.2026): открытая страница /pub/stats со счётчиками вступлений и кликов по источникам (без ключа, только числа)
 // v2.7 (01.12.2026): повторы сюжетов отсекаются кодом и выпускающим редактором (36 часов), около 50 постов в сутки вместо 100, без мелких компаний и REIT, «Главное за день» в 21:00
 // v2.6 (11.11.2026): разборы компаний из tg/outbox_report.json (#разбор)
 // v2.5 (07.11.2026): приоритет геоэкономика, рынок США, мировые рынки; крипта не больше 10 в сутки; макроданные сразу после выхода (#макро); инсайдеры сводкой в 16:00, отдельно только покупки и сделки от $50 млн
@@ -120,6 +121,8 @@ let schemaReady = false;
 
 export default {
   async scheduled(event, env, ctx) {
+    // v2.9: сначала запуск публикаций GitHub по расписанию (быстро), потом цикл ленты
+    try { await ghKick(env); } catch (e) { await alert(env, 'ghkick', 'Запуск GitHub: ' + String(e && e.message || e)); }
     // Ждём цикл прямо в обработчике: waitUntil обрезал долгие прогоны (Sonnet) до публикации
     try { await cycle(env); } catch (e) { await alert(env, 'crash', 'Сбой цикла: ' + String(e && e.message || e)); }
   },
@@ -1642,6 +1645,45 @@ async function ensureSchema(env) {
   }
   schemaReady = true;
 }
+
+// v2.9: расписание публикаций соцсетей. Время UTC. Окно 40 минут: при цикле раз в 5-15 минут запуск не пропадёт.
+// GitHub-cron в workflow оставлен запасным: повтор рубрики и карусели за день скрипты пропускают сами.
+const GH_REPO = 'aleksandr-pm/osnova-finance-data';
+const KICK = [
+  ['04:47', 'reels.yml', { dry_run: 'no', slot: 'world' }],
+  ['05:40', 'conversion.yml', null],
+  ['06:37', 'invest-carousel.yml', { dry_run: 'no' }],
+  ['08:47', 'reels.yml', { dry_run: 'no', slot: 'markets' }],
+  ['11:47', 'reels.yml', { dry_run: 'no', slot: 'stocks' }],
+  ['14:47', 'reels.yml', { dry_run: 'no', slot: 'insiders' }],
+  ['17:47', 'reels.yml', { dry_run: 'no', slot: 'cis' }],
+];
+
+async function ghKick(env) {
+  if (!env.GH_DISPATCH) return;
+  const now = Date.now();
+  const d = new Date(now).toISOString().slice(0, 10);
+  for (const [hm, wf, inputs] of KICK) {
+    const [h, m] = hm.split(':').map(Number);
+    const t = Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10), h, m);
+    if (now < t || now > t + 40 * 60000) continue;
+    const key = `kick:${d}:${hm}:${wf}`;
+    if (await meta(env, key)) continue;
+    const r = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/workflows/${wf}/dispatches`, {
+      method: 'POST',
+      headers: { authorization: `Bearer ${env.GH_DISPATCH}`, accept: 'application/vnd.github+json', 'user-agent': 'osnova-finance-feed',
+                 'x-github-api-version': '2022-11-28', 'content-type': 'application/json' },
+      body: JSON.stringify(inputs ? { ref: 'main', inputs } : { ref: 'main' }),
+    });
+    if (r.status === 204) { await setMeta(env, key, 'ok'); continue; }
+    const errKey = key + ':err';
+    if (!(await meta(env, errKey))) {
+      await setMeta(env, errKey, String(r.status));
+      await alert(env, 'ghkick', `Запуск ${wf} ${hm} UTC: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
+    }
+  }
+}
+
 async function meta(env, k) {
   const r = await env.DB.prepare(`SELECT v FROM meta WHERE k=?`).bind(k).first();
   return r ? r.v : null;
