@@ -100,7 +100,26 @@ def publish_carousel(token, uid, urls, cap):
     return c["id"]
 
 
+def upload_test():
+    """Проверка загрузки без публикации: контейнер, загрузка, статус обработки."""
+    token = os.environ["IG_TOKEN"]
+    uid = ig_uid(token)
+    me = requests.get(f"{IG}/{uid}", params={"fields": "username,account_type,media_count", "access_token": token}, timeout=30)
+    log(f"Аккаунт: {me.text[:300]}")
+    for m in ["co/inv_nvda_10y.mp4", "clips/c00.mp4"]:
+        path = os.path.join(tempfile.mkdtemp(), "t.mp4")
+        open(path, "wb").write(requests.get(RAW + m, timeout=300).content)
+        try:
+            cid = publish_reel(token, uid, path, "test")
+            log(f"{m}: загрузка и обработка прошли, контейнер {cid} (не опубликован)")
+        except RuntimeError as e:
+            log(f"{m}: {e}")
+
+
 def main():
+    if os.environ.get("DRY_RUN", "").lower() == "test":
+        upload_test()
+        return 0
     dry = os.environ.get("DRY_RUN", "").lower() in ("yes", "1", "true")
     plan = json.load(open(PLAN, encoding="utf-8"))
     st = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"posted": {}}
