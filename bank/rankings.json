@@ -662,10 +662,10 @@
   "card": "cards/wdi_sl_uem_totl_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8650941,
+   "pixabay_id": 1368797,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
-   "author": "LoboStudioHamburg"
+   "page": "https://pixabay.com/photos/thunder-lightning-city-panorama-1368797/",
+   "author": "Boboshow"
   },
   "cover": "covers/wdi_sl_uem_totl_zs_desc.jpg"
  },
@@ -934,10 +934,10 @@
   "card": "cards/wdi_ny_gns_ictr_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1368797,
+   "pixabay_id": 8650941,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/thunder-lightning-city-panorama-1368797/",
-   "author": "Boboshow"
+   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
+   "author": "LoboStudioHamburg"
   },
   "cover": "covers/wdi_ny_gns_ictr_zs_desc.jpg"
  },
@@ -111946,10 +111946,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_it_es.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3227572,
+   "pixabay_id": 2352080,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
-   "author": "8370633"
+   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
+   "author": "Evgeny_Ovchinnikov"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_it_es.jpg"
  },
@@ -113773,10 +113773,10 @@
   "card": "cards/duel_ne_exp_gnfs_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2352080,
+   "pixabay_id": 3227572,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
-   "author": "Evgeny_Ovchinnikov"
+   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
+   "author": "8370633"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_ru_us.jpg"
  },
