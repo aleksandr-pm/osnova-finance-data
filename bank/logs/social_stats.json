@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-06T04:27:04Z",
+ "collected_at": "2026-12-06T04:51:56Z",
  "day": "2026-12-06",
  "rows": [
   {
@@ -8,6 +8,26 @@
    "day": "2026-12-06",
    "followers": 58,
    "posts": 179,
+   "views": null,
+   "reach": null,
+   "notes": "api"
+  },
+  {
+   "platform": "instagram",
+   "handle": "osnova.property",
+   "day": "2026-12-06",
+   "followers": 1,
+   "posts": 56,
+   "views": null,
+   "reach": null,
+   "notes": "api"
+  },
+  {
+   "platform": "instagram",
+   "handle": "aleksandr_markets",
+   "day": "2026-12-06",
+   "followers": 776,
+   "posts": 73,
    "views": null,
    "reach": null,
    "notes": "api"
@@ -31,11 +51,9 @@
  ],
  "errors": [
   "instagram osnova_finance 7д: (#10) Application does not have permission for this action",
-  "instagram osnova_finance 30д: (#10) Application does not have permission for this action",
-  "instagram osnova_finance 90д: (#10) Application does not have permission for this action",
-  "instagram osnova.property: нет секрета IG_USER_ID_PROP",
-  "instagram aleksandr_markets: нет секрета IG_USER_ID_AM",
-  "instagram osnovatrade: нет секрета IG_USER_ID_TRADE"
+  "instagram osnova.property 7д: (#10) Application does not have permission for this action",
+  "instagram aleksandr_markets 7д: (#10) Application does not have permission for this action",
+  "instagram osnovatrade: нет токена или ID аккаунта"
  ],
  "crm": null
 }
