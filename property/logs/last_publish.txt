@@ -1,23 +1,26 @@
-Слот post: в очереди 127 из 315; LIVE=да
-Следующий: v5p_ln_12 (media/v5p_ln_12.jpg)
+Слот reel: в очереди 127 из 315; LIVE=да
+Следующий: v5_rk_yield (media/v5_rk_yield.mp4)
 ---
-Saba 1, JLT: a 1,000 sq ft office cost AED 638K in 2020. At the median price paid in 2025, the same space is about AED 2.36M.
+Where Dubai office rent pays most, 2026. Gross yield = median Ejari rent ÷ median price paid.
 
-2020: 638 AED per sq ft (15 deals)
-2021: 800 AED per sq ft (16 deals)
-2022: 961 AED per sq ft (17 deals)
-2023: 1,100 AED per sq ft (19 deals)
-2024: 1,884 AED per sq ft (16 deals)
-2025: 2,364 AED per sq ft (17 deals)
+DIP: 12.9%
+International City: 12.9%
+Arjan: 10.4%
+Silicon Oasis: 9.3%
+JVC: 8.0%
+Business Bay: 7.9%
+JLT: 7.5%
+Barsha Heights: 6.8%
+Downtown: 5.5%
 
-Growth: +271% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+Before service charge and vacancy. International City and Motor City are thin markets.
 
-Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
+Full data by district and building: osnova.property, link in bio. Or comment YIELD and we will send you the table.
 
-Source: DLD ready office sales, median price per sq ft, 2020-2025, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
+Source: DLD sales and Ejari new leases, offices, 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928491007242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4d96e28b04f8004a087fc5363be6cfeeafed7481/property/media/v5p_ln_12.jpg
-Опубликовано: v5p_ln_12 → 18121973122997697
-exit=0 2026-12-06T14:21:10.037892+00:00
+Контейнер 17928533913242274, загрузка 0.3 МБ
+Опубликовано: v5_rk_yield → 18159860950525475
+exit=0 2026-12-06T17:02:34.464520+00:00
