@@ -1,0 +1,41 @@
+{
+ "collected_at": "2026-12-06T04:27:04Z",
+ "day": "2026-12-06",
+ "rows": [
+  {
+   "platform": "instagram",
+   "handle": "osnova_finance",
+   "day": "2026-12-06",
+   "followers": 58,
+   "posts": 179,
+   "views": null,
+   "reach": null,
+   "notes": "api"
+  },
+  {
+   "platform": "threads",
+   "handle": "osnova_finance",
+   "day": "2026-12-06",
+   "followers": 8,
+   "views": 5486,
+   "notes": "w7 v=1231; w90 v=16349; api"
+  },
+  {
+   "platform": "threads",
+   "handle": "osnova_report",
+   "day": "2026-12-06",
+   "followers": 85,
+   "views": 6838,
+   "notes": "w7 v=1459; w90 v=7211; api"
+  }
+ ],
+ "errors": [
+  "instagram osnova_finance 7д: (#10) Application does not have permission for this action",
+  "instagram osnova_finance 30д: (#10) Application does not have permission for this action",
+  "instagram osnova_finance 90д: (#10) Application does not have permission for this action",
+  "instagram osnova.property: нет секрета IG_USER_ID_PROP",
+  "instagram aleksandr_markets: нет секрета IG_USER_ID_AM",
+  "instagram osnovatrade: нет секрета IG_USER_ID_TRADE"
+ ],
+ "crm": null
+}
