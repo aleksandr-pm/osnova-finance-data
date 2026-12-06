@@ -1,26 +1,26 @@
 {
- "collected_at": "2026-12-06T06:05:30Z",
+ "collected_at": "2026-12-06T18:11:01Z",
  "day": "2026-12-06",
  "rows": [
   {
    "platform": "instagram",
    "handle": "osnova_finance",
    "day": "2026-12-06",
-   "followers": 58,
-   "posts": 179,
-   "views": 58191,
-   "reach": 36806,
-   "notes": "w7 v=16190 r=10977; w90 v=63024; api"
+   "followers": 61,
+   "posts": 185,
+   "views": 59613,
+   "reach": 37263,
+   "notes": "w7 v=14754 r=10249; w90 v=64463; api"
   },
   {
    "platform": "instagram",
    "handle": "osnova.property",
    "day": "2026-12-06",
    "followers": 1,
-   "posts": 56,
-   "views": 2244,
-   "reach": 1765,
-   "notes": "w7 v=495 r=380; w90 v=2244; api"
+   "posts": 60,
+   "views": 2293,
+   "reach": 1801,
+   "notes": "w7 v=544 r=422; w90 v=2293; api"
   },
   {
    "platform": "instagram",
@@ -28,35 +28,35 @@
    "day": "2026-12-06",
    "followers": 776,
    "posts": 73,
-   "views": 51334,
-   "reach": 32384,
-   "notes": "w7 v=12095 r=8704; w90 v=112578; api"
+   "views": 48986,
+   "reach": 31391,
+   "notes": "w7 v=9973 r=7173; w90 v=111623; api"
   },
   {
    "platform": "instagram",
    "handle": "osnovatrade",
    "day": "2026-12-06",
-   "followers": 0,
-   "posts": 0,
-   "views": 0,
-   "reach": 0,
-   "notes": "w7 v=0 r=0; w90 v=0; api"
+   "followers": 1,
+   "posts": 4,
+   "views": 124,
+   "reach": 110,
+   "notes": "w7 v=124 r=110; w90 v=124; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_finance",
    "day": "2026-12-06",
    "followers": 8,
-   "views": 5496,
-   "notes": "w7 v=1241; w90 v=16359; api"
+   "views": 5255,
+   "notes": "w7 v=1317; w90 v=16456; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
    "day": "2026-12-06",
    "followers": 85,
-   "views": 6839,
-   "notes": "w7 v=1460; w90 v=7212; api"
+   "views": 6313,
+   "notes": "w7 v=1536; w90 v=7277; api"
   },
   {
    "platform": "telegram",
@@ -74,13 +74,9 @@
    "followers": 81,
    "posts": 6,
    "views": 33,
-   "notes": "w7 v=33; w90 v=55; api"
+   "notes": "w7 v=34; w90 v=55; api"
   }
  ],
- "errors": [
-  "youtube unclesasha_ru: нет доступа (секреты YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_PERSONAL)",
-  "youtube osnovafin: нет доступа (секреты YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_FINANCE)",
-  "youtube osnovatrade: нет доступа (секреты YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TRADE)"
- ],
+ "errors": [],
  "crm": null
 }
