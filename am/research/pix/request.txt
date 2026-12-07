@@ -1,3 +1,5 @@
-video|india crowd street|2
-video|shanghai skyline|2
-video|mumbai city|1
+video|food delivery scooter|3
+video|oil tanker ship|3
+video|oil refinery|2
+video|dubai sunny day|3
+video|stock market screen|2
