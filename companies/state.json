@@ -47,7 +47,8 @@
   "yeti",
   "mccormick",
   "planetfitness",
-  "churchdwight"
+  "churchdwight",
+  "garmin"
  ],
  "log": [
   {
@@ -326,6 +327,12 @@
    "post": "17914013955665640",
    "t": "2026-12-06 22:27",
    "ts": 1796596033
+  },
+  {
+   "id": "garmin",
+   "post": "18001178316068468",
+   "t": "2026-12-07 20:05",
+   "ts": 1796673922
   }
  ],
  "finance_done": [
