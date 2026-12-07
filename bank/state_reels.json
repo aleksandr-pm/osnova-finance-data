@@ -811,6 +811,15 @@
    "post": "18142441411713322",
    "music": "sub_clair-trap-instrumental-629686.mp3",
    "slot": "stocks"
+  },
+  {
+   "id": "duel_ny_gdp_pcap_cd_ru_us",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-07T22:11:33.856659+00:00",
+   "post": "18103183724463370",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "markets"
   }
  ]
 }
