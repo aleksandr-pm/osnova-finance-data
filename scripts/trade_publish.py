@@ -147,6 +147,10 @@ def main():
     if not due:
         log(f"Нечего публиковать сейчас. В очереди {left}.")
         return 0
+    last = st.get("last_at")
+    if last and (now - dt.datetime.fromisoformat(last)).total_seconds() < 40 * 60:
+        log(f"Прошлая публикация в {last}, ждём 40 минут. Готово к выходу: {len(due)}")
+        return 0
     item = min(due, key=lambda p: p["at"])
     log(f"Публикация {item['id']} ({item['kind']}, по плану {item['at']}), в очереди {left}\n---\n{item['caption']}\n---")
     if dry:
@@ -194,6 +198,7 @@ def main():
         pid = check(requests.post(f"{IG}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60),
                     "публикация")["id"]
         st["posted"][item["id"]] = pid
+        st["last_at"] = now.isoformat(timespec="minutes")
         log(f"Опубликовано: {pid}")
     except RuntimeError as e:
         st["posted"][item["id"]] = "error"
