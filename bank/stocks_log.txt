@@ -1,75 +1,75 @@
-  US top 10: NVIDIA в 57 раз, AMD в 37 раз, Micron Technology в 30 раз, Arista Networks в 29 раз, Tesla в 28 раз
-  US top 15: NVIDIA в 475 раз, Tesla в 210 раз, Broadcom в 152 раза, Micron Technology в 105 раз, AMD в 79 раз
-  US top 20: NVIDIA в 267 раз, Netflix в 165 раз, Apple в 141 раз, Amazon в 129 раз, Mastercard в 75 раз
-  дуэль 20: Apple $141 402, Microsoft $23 527
-  дуэль 20: NVIDIA $266 725, AMD $20 862, Intel $4 742
-  дуэль 20: Coca-Cola $7 352, PepsiCo $4 156
-  дуэль 20: Chipotle $32 737, McDonald's $10 998, Starbucks $8 425
+  US top 10: NVIDIA в 53 раза, AMD в 40 раз, Micron Technology в 34 раза, Arista Networks в 32 раза, Tesla в 29 раз
+  US top 15: NVIDIA в 439 раз, Tesla в 216 раз, Broadcom в 155 раз, Micron Technology в 119 раз, AMD в 84 раза
+  US top 20: NVIDIA в 246 раз, Netflix в 157 раз, Apple в 136 раз, Amazon в 129 раз, Mastercard в 75 раз
+  дуэль 20: Apple $136 405, Microsoft $21 481
+  дуэль 20: NVIDIA $246 417, AMD $22 169, Intel $4 833
+  дуэль 20: Coca-Cola $7 266, PepsiCo $4 014
+  дуэль 20: Chipotle $33 904, McDonald's $11 154, Starbucks $8 469
   дуэль ['NFLX', 'DIS', 'PARA'] мало данных
-  дуэль 15: Tesla $210 084, Toyota $4 685, Ford $2 333
-  дуэль 20: Amazon $128 799, Walmart $12 861, Target $5 040
-  дуэль 10: Mastercard $6 849, Visa $5 907, PayPal $1 515
-  дуэль 10: Google $7 006, Meta $5 519
-  дуэль 20: JPMorgan $11 118, Goldman Sachs $5 634, Bank of America $1 374
-  дуэль 20: Chevron $6 252, ExxonMobil $4 154, Shell $3 661
-  дуэль 20: Costco $31 299, Walmart $12 861
-  дуэль 20: Microsoft $23 527, Oracle $7 901, IBM $5 018
-  дуэль 20: General Electric $2 876, Boeing $2 606
-  дуэль 20: Eli Lilly $46 644, Novo Nordisk $14 851, Pfizer $2 794
-  дуэль 20: TSMC $60 248, Intel $4 742
-  дуэль 20: Home Depot $14 925, Lowe's $10 839
-  дуэль 20: FedEx $4 426, UPS $2 983
+  дуэль 15: Tesla $215 678, Toyota $4 733, Ford $2 267
+  дуэль 20: Amazon $129 002, Walmart $12 246, Target $5 182
+  дуэль 10: Mastercard $6 860, Visa $5 926, PayPal $1 477
+  дуэль 10: Google $7 271, Meta $5 491
+  дуэль 20: JPMorgan $10 942, Goldman Sachs $5 714, Bank of America $1 320
+  дуэль 20: Chevron $6 248, ExxonMobil $4 209, Shell $3 753
+  дуэль 20: Costco $31 505, Walmart $12 246
+  дуэль 20: Microsoft $21 481, Oracle $7 192, IBM $5 474
+  дуэль 20: General Electric $2 991, Boeing $2 641
+  дуэль 20: Eli Lilly $47 705, Novo Nordisk $14 909, Pfizer $2 827
+  дуэль 20: TSMC $61 113, Intel $4 833
+  дуэль 20: Home Depot $14 801, Lowe's $10 980
+  дуэль 20: FedEx $4 606, UPS $3 154
   дуэль ['MAR', 'HLT', 'ABNB'] мало данных
-  дуэль 15: Delta Air Lines $12 263, United Airlines $5 728, American Airlines $2 680
-  дуэль 15: Deckers $6 903, Lululemon $2 315, Nike $1 901
-  US worst 10: American Airlines −72%, Kraft Heinz −52%, Campbell's −43%, Carnival −38%, Nike −15%
-  Japan 10: Advantest в 47 раз, Tokyo Electron в 11 раз, Recruit в 8,5 раза, Itōchū Shōji в 7,5 раза, Hitachi в 7,5 раза
-  Germany 10: Rheinmetall в 15 раз, RWE в 6,7 раза, Deutsche Börse в 5,3 раза, Munich RE в 5,1 раза, Allianz в 4,9 раза
-  United Kingdom 10: Rolls-Royce в 6,1 раза, Linde в 5,3 раза, NatWest в 4,8 раза, AstraZeneca в 4,4 раза, Rio Tinto в 4,2 раза
-  France 10: Safran в 5,1 раза, Schneider Electric в 4,2 раза, ENGIE в 3,9 раза, Hermès в 3,7 раза, Air Liquide в 3,7 раза
-  Switzerland 10: Garmin в 7,6 раза, Lonza в 5,4 раза, ABB в 5,3 раза, Zurich Insurance в 4,9 раза, Compagnie Financière Richemont в 4 раза
-  India 10: Adani Power в 25 раз, Titan в 11 раз, Bajaj Finance в 9,8 раза, Bharti Airtel в 5,9 раза, ICICI Bank в 5,6 раза
-  China 10: China Shenhua Energy в 6,8 раза, Kweichow Moutai в 5,6 раза, CNOOC в 4,7 раза, Agricultural Bank of China в 4,4 раза, CM Bank в 4,2 раза
-  South Korea 10: SK Hynix в 28 раз, Hanwha Aerospace в 14 раз, Samsung в 6,1 раза, Hana Financial в 5,9 раза, Samsung Biologics в 5,3 раза
-  Taiwan 10: Unimicron в 69 раз, Accton Technology в 41 раз, Yageo в 30 раз, MediaTek в 29 раз, TSMC в 16 раз
-  Saudi Arabia 10: Al Rajhi Bank в 5 раза, Ma'aden в 4,4 раза, Alinma Bank в 3,9 раза, Riyad Bank в 3,7 раза, Etihad Etisalat в 3 раза
+  дуэль 15: Delta Air Lines $12 055, United Airlines $5 668, American Airlines $2 565
+  дуэль 15: Deckers $6 376, Lululemon $2 198, Nike $1 790
+  US worst 10: American Airlines −73%, Kraft Heinz −53%, Campbell's −45%, Carnival −37%, Nike −20%
+  Japan 10: Advantest в 47 раз, Tokyo Electron в 11 раз, Recruit в 8,3 раза, Hitachi в 7,8 раза, Itōchū Shōji в 7,4 раза
+  Germany 10: Rheinmetall в 15 раз, RWE в 7 раза, Deutsche Börse в 5,3 раза, Munich RE в 5 раза, Allianz в 4,9 раза
+  United Kingdom 10: Rolls-Royce в 6,5 раза, Linde в 5,3 раза, NatWest в 4,6 раза, AstraZeneca в 4,5 раза, Rio Tinto в 4,4 раза
+  France 10: Safran в 5,1 раза, Schneider Electric в 4,4 раза, ENGIE в 4,1 раза, Hermès в 3,8 раза, Air Liquide в 3,7 раза
+  Switzerland 10: Garmin в 7,6 раза, ABB в 5,5 раза, Lonza в 5,4 раза, Zurich Insurance в 4,9 раза, STMicroelectronics в 4,1 раза
+  India 10: Titan в 11 раз, Bajaj Finance в 9,5 раза, ICICI Bank в 5,8 раза, Bharti Airtel в 5,7 раза, Adani Ports & SEZ в 5,5 раза
+  China 10: China Shenhua Energy в 6,8 раза, Kweichow Moutai в 5,9 раза, CNOOC в 4,7 раза, Agricultural Bank of China в 4,4 раза, CM Bank в 4,1 раза
+  South Korea 10: SK Hynix в 29 раз, Hanwha Aerospace в 15 раз, Samsung Electro-Mechanics в 14 раз, Hana Financial в 6,2 раза, Samsung в 6,1 раза
+  Taiwan 10: Global Unichip в 91 раз, Unimicron в 68 раз, Accton Technology в 36 раз, MediaTek в 27 раз, TSMC в 16 раз
+  Saudi Arabia 10: Al Rajhi Bank в 5 раза, Ma'aden в 4,4 раза, Alinma Bank в 3,8 раза, Riyad Bank в 3,7 раза, Bank Albilad в 3,1 раза
   United Arab Emirates: мало данных (4)
-  Canada 10: Shopify в 33 раза, Wheaton Precious Metals в 7,7 раза, Loblaw в 5,5 раза, Agnico Eagle Mines в 4,9 раза, Canadian Natural Resources в 4,6 раза
-  Brazil 10: BTG Pactual в 15 раз, WEG в 5,9 раза, Petrobras в 5,9 раза, Sabesp в 4,1 раза, Embraer в 4 раза
+  Canada 10: Shopify в 33 раза, Wheaton Precious Metals в 8,2 раза, Agnico Eagle Mines в 5,2 раза, Canadian Natural Resources в 4,7 раза, Imperial Oil в 4,5 раза
+  Brazil 10: BTG Pactual в 14 раз, Petrobras в 5,8 раза, WEG в 5,7 раза, Embraer в 4,1 раза, Sabesp в 3,8 раза
   Turkey 10: Aselsan в 7,6 раза, Türkiye Petrol Rafinerileri в 4,9 раза, Turkish Airlines в 4,5 раза, QNB Finansbank в 3,5 раза, İsdemir в 3,4 раза
-  Netherlands 10: ASM International в 18 раз, ASML в 13 раз, ASR Nederland в 6,5 раза, Euronext в 6,4 раза, NN в 4,7 раза
-  Italy 10: Unipol Assicurazioni в 14 раз, Banco BPM в 10 раз, UniCredit в 8,3 раза, Ferrari в 7,7 раза, Poste Italiane в 7,3 раза
-  Spain 10: CaixaBank в 6,2 раза, Banco Bilbao Vizcaya Argentaria в 6 раза, Iberdrola в 5,9 раза, Banco Sabadell в 5 раза, Grupo ACS в 5 раза
-  Denmark 10: Ascendis Pharma в 14 раз, AL Sydbank в 5,5 раза, ALK-Abelló в 5,4 раза, Maersk в 4,2 раза, Jyske Bank в 3,8 раза
-  Sweden 10: SAAB в 8 раза, Investor в 5,4 раза, Volvo в 4,7 раза, Swedish Orphan Biovitrum в 4,4 раза, Atlas Copco в 4 раза
-  Australia 10: Northern Star в 7,8 раза, Seven Group в 6,1 раза, Atlassian в 6,1 раза, Fortescue в 6 раза, Aristocrat в 4,5 раза
-  Mexico 10: Grupo México в 5,4 раза, Grupo Aeroportuario Centro Norte в 5,1 раза, Grupo Aeroportuario del Pacífico в 4,4 раза, Banorte в 4 раза, Arca Continental в 3,4 раза
-  Indonesia 10: Bayan Resources в 18 раз, Indoritel в 6,7 раза, Adaro Energy в 4,5 раза, Barito Pacific в 4 раза, Merdeka Copper Gold в 3,9 раза
-  Hong Kong 10: SITC International в 21 раз, Lenovo в 6,2 раза, Techtronic Industries в 6,1 раза, Chow Tai Fook в 3,4 раза, Bank of China в 2,8 раза
-  Singapore 10: DBS в 7,9 раза, Flex в 6,4 раза, Sembcorp в 6,1 раза, OCBC Bank в 5,4 раза, Singapore Exchange в 4,5 раза
-  Japan 20: Fast Retailing в 21 раз, Itōchū Shōji в 17 раз, Tokyo Electron в 16 раз, Advantest в 16 раз, Keyence в 10 раз
-  Germany 20: Rheinmetall в 17 раз, Munich RE в 9,1 раза, Allianz в 6,2 раза, Siemens в 6,2 раза, SAP в 5,5 раза
-  United Kingdom 20: Linde в 13 раз, Aon в 12 раз, AstraZeneca в 7,3 раза, British American Tobacco в 6,5 раза, Compass в 6,4 раза
-  France 20: Safran в 20 раз, Hermès в 14 раз, Thales в 8 раза, Schneider Electric в 7,7 раза, Dior в 6,9 раза
-  Switzerland 20: Lonza в 14 раз, Garmin в 9,6 раза, Chubb в 9,3 раза, Zurich Insurance в 9,2 раза, Givaudan в 8,6 раза
-  India 20: Bajaj Finance в 165 раз, Titan в 58 раз, Kotak Mahindra Bank в 12 раз, Sun Pharmaceutical в 12 раз, Mahindra & Mahindra в 9,3 раза
-  China 20: Kweichow Moutai в 37 раз, China Yangtze Power в 11 раз, CNOOC в 8,9 раза, CM Bank в 8,4 раза, ICBC в 4,5 раза
-  South Korea 20: Celltrion в 48 раз, SK Hynix в 30 раз, Samsung в 15 раз, Hanwha Aerospace в 14 раз, Kia в 7,8 раза
-  Taiwan 20: Accton Technology в 201 раз, Yageo в 67 раз, TSMC в 60 раз, MediaTek в 31 раз, Unimicron в 27 раз
+  Netherlands 10: ASM International в 19 раз, ASML в 13 раз, ASR Nederland в 6,7 раза, Euronext в 6,5 раза, NN в 4,7 раза
+  Italy 10: Unipol Assicurazioni в 14 раз, Banco BPM в 9,7 раза, UniCredit в 8,3 раза, Ferrari в 7,5 раза, Poste Italiane в 7,1 раза
+  Spain 10: Iberdrola в 6 раза, CaixaBank в 6 раза, Banco Bilbao Vizcaya Argentaria в 5,8 раза, Grupo ACS в 5,1 раза, Banco Sabadell в 4,9 раза
+  Denmark 10: Ascendis Pharma в 14 раз, ALK-Abelló в 5,7 раза, AL Sydbank в 5,5 раза, Maersk в 4,6 раза, Jyske Bank в 3,8 раза
+  Sweden 10: SAAB в 8,5 раза, Investor в 5,3 раза, Volvo в 4,8 раза, Swedish Orphan Biovitrum в 4,6 раза, Atlas Copco в 4,1 раза
+  Australia 10: Northern Star в 8,3 раза, Seven Group в 6,2 раза, Fortescue в 6,1 раза, Atlassian в 5,7 раза, Aristocrat в 4,6 раза
+  Mexico 10: Grupo México в 5,3 раза, Grupo Aeroportuario Centro Norte в 5 раза, Grupo Aeroportuario del Pacífico в 4,4 раза, Banorte в 3,8 раза, Arca Continental в 3,4 раза
+  Indonesia 10: Bayan Resources в 17 раз, Indoritel в 6,5 раза, Adaro Energy в 4,7 раза, Merdeka Copper Gold в 4 раза, Barito Pacific в 3,6 раза
+  Hong Kong 10: SITC International в 23 раза, Orient Overseas Container Line в 23 раза, Lenovo в 6,3 раза, Techtronic Industries в 6,2 раза, Chow Tai Fook в 3,3 раза
+  Singapore 10: Kenon в 74 раза, DBS в 7,8 раза, Flex в 6,8 раза, Sembcorp в 6,2 раза, OCBC Bank в 5,3 раза
+  Japan 20: Fast Retailing в 19 раз, Itōchū Shōji в 17 раз, Advantest в 16 раз, Tokyo Electron в 15 раз, Keyence в 10 раз
+  Germany 20: Rheinmetall в 17 раз, Munich RE в 8,8 раза, Siemens в 6,5 раза, Allianz в 6,2 раза, SAP в 5,3 раза
+  United Kingdom 20: Linde в 13 раз, Aon в 12 раз, AstraZeneca в 7,5 раза, RELX в 6,6 раза, British American Tobacco в 6,5 раза
+  France 20: Safran в 20 раз, Hermès в 14 раз, Thales в 8,7 раза, Schneider Electric в 8 раза, L'Oréal в 7,1 раза
+  Switzerland 20: Lonza в 14 раз, Garmin в 9,7 раза, Chubb в 9,3 раза, Zurich Insurance в 9,2 раза, Givaudan в 8,8 раза
+  India 20: Bajaj Finance в 161 раз, Titan в 57 раз, HCL Technologies в 15 раз, Kotak Mahindra Bank в 13 раз, Sun Pharmaceutical в 11 раз
+  China 20: Kweichow Moutai в 39 раз, China Yangtze Power в 11 раз, CNOOC в 8,9 раза, CM Bank в 8,3 раза, ICBC в 4,5 раза
+  South Korea 20: Celltrion в 47 раз, SK Hynix в 31 раз, Samsung Electro-Mechanics в 17 раз, Hanwha Aerospace в 15 раз, Samsung в 15 раз
+  Taiwan 20: Accton Technology в 178 раз, Global Unichip в 68 раз, TSMC в 61 раз, MediaTek в 29 раз, Unimicron в 27 раз
   Saudi Arabia: мало данных (0)
   United Arab Emirates: мало данных (0)
-  Canada 20: Wheaton Precious Metals в 15 раз, CPKC в 11 раз, Loblaw в 8,5 раза, Brookfield в 8,5 раза, Toronto Dominion Bank в 8,4 раза
-  Brazil 20: WEG в 15 раз, Sabesp в 8,8 раза, Itaú Unibanco в 3,7 раза, Ambev в 3,4 раза, Itaúsa в 3 раза
-  Turkey 20: Aselsan в 65 раз, Türkiye Petrol Rafinerileri в 14 раз, Turkish Airlines в 13 раз, BİM Birleşik Mağazalar в 11 раз, Ford Otosan в 7,4 раза
-  Netherlands 20: ASML в 57 раз, ASM International в 51 раз, Airbus в 8,1 раза, Wolters Kluwer в 6 раза, Heineken в 2,8 раза
+  Canada 20: Wheaton Precious Metals в 16 раз, CPKC в 11 раз, Brookfield в 8,9 раза, Canadian National Railway в 8,5 раза, Royal Bank Of Canada в 8,4 раза
+  Brazil 20: WEG в 15 раз, Sabesp в 8,2 раза, Itaú Unibanco в 3,5 раза, Ambev в 3,3 раза, Petrobras в 2,9 раза
+  Turkey 20: Aselsan в 65 раз, Türkiye Petrol Rafinerileri в 14 раз, Turkish Airlines в 13 раз, BİM Birleşik Mağazalar в 11 раз, Ford Otosan в 7,2 раза
+  Netherlands 20: ASML в 57 раз, ASM International в 52 раза, Airbus в 8,2 раза, Wolters Kluwer в 6,2 раза, Heineken в 2,8 раза
   подозрительный рост BMPS.MI 0.0
-  Italy 20: Banca Mediolanum в 8,5 раза, Terna в 8,4 раза, Snam в 4,5 раза, Enel в 3,8 раза, Leonardo в 3,1 раза
-  Spain 20: Inditex в 17 раз, Bankinter в 11 раз, Endesa в 7,9 раза, Ferrovial в 7,5 раза, Iberdrola в 5,8 раза
-  Denmark 20: Novo Nordisk в 15 раз, Coloplast в 6,5 раза, Tryg в 5 раза, Maersk в 4,9 раза, Copenhagen Airport в 4,5 раза
-  Sweden 20: SAAB в 13 раз, Investor в 12 раз, Atlas Copco в 10 раз, Assa Abloy в 7,8 раза, Alfa Laval в 7 раза
-  Australia 20: Northern Star в 287 раз, Fortescue в 28 раз, CSL в 11 раз, Wesfarmers в 8,5 раза, Commonwealth Bank в 7,9 раза
-  Mexico 20: Grupo Aeroportuario del Pacífico в 16 раз, Grupo Aeroportuario del Sureste в 13 раз, Grupo Aeroportuario Centro Norte в 13 раз, Grupo Carso в 11 раз, Arca Continental в 7,4 раза
-  Indonesia 20: Indoritel в 127 раз, Bank Central Asia в 8,6 раза, Barito Pacific в 8,6 раза, Indofood CBP в 7,4 раза, Bank Rakyat Indonesia в 6,8 раза
-  Hong Kong 20: Techtronic Industries в 19 раз, Lenovo в 12 раз, Hong Kong Exchanges & Clearing в 7,6 раза, CK Infrastructure в 6,5 раза, Jardine Matheson в 6,4 раза
-  Singapore 20: Sembcorp в 10 раз, OCBC Bank в 9,7 раза, DBS в 9,3 раза, Singapore Exchange в 8,9 раза, Flex в 8,1 раза
+  Italy 20: Terna в 8,5 раза, Banca Mediolanum в 8,4 раза, Snam в 4,6 раза, Enel в 3,8 раза, Leonardo в 3,3 раза
+  Spain 20: Inditex в 17 раз, Bankinter в 11 раз, Endesa в 8 раза, Ferrovial в 7,6 раза, Iberdrola в 5,9 раза
+  Denmark 20: Novo Nordisk в 15 раз, Coloplast в 6,4 раза, Maersk в 5,4 раза, Tryg в 5 раза, Copenhagen Airport в 4,5 раза
+  Sweden 20: SAAB в 13 раз, Investor в 11 раз, Atlas Copco в 10 раз, Assa Abloy в 8 раза, Alfa Laval в 7,2 раза
+  Australia 20: Northern Star в 309 раз, Fortescue в 29 раз, CSL в 11 раз, Wesfarmers в 8,3 раза, Commonwealth Bank в 7,9 раза
+  Mexico 20: Grupo Aeroportuario del Pacífico в 15 раз, Grupo Aeroportuario del Sureste в 13 раз, Grupo Aeroportuario Centro Norte в 13 раз, Grupo Carso в 11 раз, Arca Continental в 7,5 раза
+  Indonesia 20: Indoritel в 123 раза, Bank Central Asia в 8,6 раза, Barito Pacific в 7,8 раза, Indofood CBP в 7,4 раза, Bank Rakyat Indonesia в 6,8 раза
+  Hong Kong 20: Techtronic Industries в 19 раз, Orient Overseas Container Line в 18 раз, Lenovo в 12 раз, Hong Kong Exchanges & Clearing в 7,4 раза, CK Infrastructure в 6,9 раза
+  Singapore 20: Sembcorp в 10 раз, OCBC Bank в 9,4 раза, DBS в 9,1 раза, Singapore Exchange в 9 раза, Flex в 8,6 раза
 Итого: 68
