@@ -1,15 +1,21 @@
-threads: duel_ny_gdp_pcap_pp_cd_ru_de_fr (economy, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/25827e66b634/bank/covers/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/25827e66b634/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg
+threads: mkt_world_rev (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e33bb4588dde/bank/cards_markets/mkt_world_rev.jpg
 ---
-ВВП на человека по паритету: Россия, Германия, Франция, 2000-2025:
-1. 🇩🇪 Германия · $75 407, в 2,7 раза
-2. 🇫🇷 Франция · $63 975, в 2,5 раза
-3. 🇷🇺 Россия · $49 568, в 7,3 раза
-Россия: ВВП на человека по паритету вырос в 7,3 раза с 2000 года.
+Крупнейшие компании мира по выручке за 12 месяцев, декабрь 2026:
+1. 🇺🇸 Amazon · $777 млрд
+2. 🇺🇸 Walmart · $736 млрд
+3. 🇸🇦 Saudi Aramco · $524 млрд
+4. 🇺🇸 Apple · $479 млрд
+5. 🇺🇸 Alphabet (Google) · $471 млрд
+6. 🇺🇸 UnitedHealth · $450 млрд
+7. 🇨🇳 Sinopec · $445 млрд
+8. 🇨🇳 PetroChina · $441 млрд
+9. 🇺🇸 CVS Health · $421 млрд
+10. 🇺🇸 Berkshire Hathaway · $420 млрд
+Kaspi.kz (Казахстан) на 1399-м месте.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18141556192648585
-Опубликовано: 18124201477982755. Осталось новых рейтингов: 167
-exit=0 2026-12-06T22:55:17Z
+Threads: с картинкой
+Ответ со ссылкой: 18112616966287619
+Опубликовано: 17887451409528988. Осталось новых рейтингов: 163
+exit=0 2026-12-07T17:29:33Z
