@@ -1657,6 +1657,15 @@ const KICK = [
   ['11:47', 'reels.yml', { dry_run: 'no', slot: 'stocks' }],
   ['14:47', 'reels.yml', { dry_run: 'no', slot: 'insiders' }],
   ['17:47', 'reels.yml', { dry_run: 'no', slot: 'cis' }],
+  // OSNOVA Trade (@osnovatrade): публикатор сам берёт запись, время которой пришло, не чаще раза в 40 минут
+  ['06:16', 'trade.yml', { dry_run: 'no' }],
+  ['07:00', 'trade.yml', { dry_run: 'no' }],
+  ['11:16', 'trade.yml', { dry_run: 'no' }],
+  ['12:00', 'trade.yml', { dry_run: 'no' }],
+  ['13:46', 'trade.yml', { dry_run: 'no' }],
+  ['14:30', 'trade.yml', { dry_run: 'no' }],
+  ['16:16', 'trade.yml', { dry_run: 'no' }],
+  ['17:00', 'trade.yml', { dry_run: 'no' }],
 ];
 
 async function ghKick(env) {
