@@ -793,6 +793,15 @@
    "post": "18034130078875032",
    "music": "nastelbom-breaking-news-news-629327.mp3",
    "slot": "world"
+  },
+  {
+   "id": "duel_fi_res_totl_cd_ch_ru_in",
+   "block": "money",
+   "fmt": "line",
+   "at": "2026-12-07T08:51:18.852568+00:00",
+   "post": "18651016873018877",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "markets"
   }
  ]
 }
