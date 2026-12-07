@@ -802,6 +802,15 @@
    "post": "18651016873018877",
    "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
    "slot": "markets"
+  },
+  {
+   "id": "mkt_country_cap_ru",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-07T11:55:22.430274+00:00",
+   "post": "18142441411713322",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "stocks"
   }
  ]
 }
