@@ -521,6 +521,14 @@
    "type": "post",
    "dubai_time": "20:54",
    "timeset": "manual"
+  },
+  {
+   "id": "v7_fx_t2",
+   "at": "2026-12-07T21:49:08.275001+00:00",
+   "post": "18069379532795983",
+   "type": "reel",
+   "dubai_time": "01:49",
+   "timeset": "manual"
   }
  ]
 }
