@@ -784,6 +784,15 @@
    "post": "18120137234027295",
    "music": "mixkit-driving-ambition-32.mp3",
    "slot": "cis"
+  },
+  {
+   "id": "duel_ny_gdp_pcap_pp_cd_ru_cn_br",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-07T04:51:10.975403+00:00",
+   "post": "18034130078875032",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "world"
   }
  ]
 }
