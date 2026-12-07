@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-03-BTC-USD",
-  "caption": "📊 <b>Биткоин</b> −9,92% за день\nЗа полгода: −17,20%, цена $53 005\n\n#графикдня",
-  "t": 1796307639,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-03-BTC-USD.png"
- },
- {
   "id": "alert-2026-12-03-CRM-d",
   "caption": "⚡️🔻 <b>Salesforce</b> (CRM) −10,54% за день, $172,09\n\n#алерт",
   "t": 1796311397
@@ -156,5 +150,11 @@
   "caption": "📊 Акции <b>Oracle</b> упали на 9,44% за 4 декабря\nЗа полгода: −54,36%, цена $97,52\n\n#графикдня",
   "t": 1796650111,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-07-ORCL.png"
+ },
+ {
+  "id": "chart-2026-12-07-TSLA",
+  "caption": "📊 Акции <b>Tesla</b> упали на 10,71% за день\nЗа полгода: −10,30%, цена $366,84\n\n#графикдня",
+  "t": 1796665551,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-07-TSLA.png"
  }
 ]
