@@ -1,10 +1,5 @@
 [
  {
-  "id": "calendar-2026-12-03",
-  "caption": "🗓 <b>Экономический календарь на 3 декабря</b>\n\n13:00 🇪🇺 Выступление главы ЕЦБ (Lagarde)\n19:00 🇺🇸 Деловая активность в услугах (ISM) (прогноз 54,6 · ранее 54,5)\n\nСпокойный день: важной статистики нет.\n\nВремя по Дубаю · #календарь",
-  "t": 1796278986
- },
- {
   "id": "chart-2026-12-03-BTC-USD",
   "caption": "📊 <b>Биткоин</b> −9,92% за день\nЗа полгода: −17,20%, цена $53 005\n\n#графикдня",
   "t": 1796307639,
@@ -155,5 +150,11 @@
   "caption": "📈 <b>Итоги дня 4 декабря</b>\n\nS&P 500 −1,47%, Nasdaq −2,37%, Dow Jones −0,77%\nНефть Brent −1,61%, Золото +1,30%\n\n#итогидня",
   "t": 1796422348,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-04.png"
+ },
+ {
+  "id": "chart-2026-12-07-ORCL",
+  "caption": "📊 Акции <b>Oracle</b> упали на 9,44% за 4 декабря\nЗа полгода: −54,36%, цена $97,52\n\n#графикдня",
+  "t": 1796650111,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-07-ORCL.png"
  }
 ]
