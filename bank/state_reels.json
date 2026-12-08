@@ -820,6 +820,15 @@
    "post": "18103183724463370",
    "music": "vaitsez-vlog-vlog-beat-620108.mp3",
    "slot": "markets"
+  },
+  {
+   "id": "bil_country_fr",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-08T00:51:17.108150+00:00",
+   "post": "18226190791345124",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "stocks"
   }
  ]
 }
