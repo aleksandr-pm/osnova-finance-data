@@ -847,6 +847,15 @@
    "post": "18026640428721906",
    "music": "mixkit-driving-ambition-32.mp3",
    "slot": "world"
+  },
+  {
+   "id": "cty_ru",
+   "block": "country",
+   "fmt": "country",
+   "at": "2026-12-08T05:50:24.939490+00:00",
+   "post": "18390785410233119",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "cis"
   }
  ]
 }
