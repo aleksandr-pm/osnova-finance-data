@@ -1111,6 +1111,28 @@ def novidx():
     json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1); print(rep)
 
 
+def dfmbtc():
+    """DFM дневная история 2025-12..сейчас (CNBC chart API, варианты) + BTC (CoinMetrics)"""
+    out = os.path.join(OUTD, "idx"); os.makedirs(out, exist_ok=True); rep = {}
+    H = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+    urls = {"cnbc_ytd": "https://ts-api.cnbc.com/harmony/app/charts/YTD.json?symbol=.DFMGI",
+            "cnbc_1y": "https://ts-api.cnbc.com/harmony/app/charts/1Y.json?symbol=.DFMGI",
+            "cnbc_bars": "https://ts-api.cnbc.com/harmony/app/bars/.DFMGI/1D/20251201000000/20261208000000/adjusted/EST5EDT.json",
+            "inv_dfm": "https://api.investing.com/api/financialdata/historical/954876?start-date=2025-12-01&end-date=2026-12-08&time-frame=Daily&add-missing-rows=false"}
+    for k, u in urls.items():
+        try:
+            r = requests.get(u, headers={**H, "domain-id": "www"}, timeout=40); rep[k] = [r.status_code, len(r.content)]
+            open(os.path.join(out, k + ".json"), "wb").write(r.content[:3000000])
+        except Exception as e:  # noqa: BLE001
+            rep[k] = str(e)[:80]
+    try:
+        r = requests.get("https://community-api.coinmetrics.io/v4/timeseries/asset-metrics", params={"assets": "btc", "metrics": "PriceUSD", "frequency": "1d", "start_time": "2025-12-25", "page_size": 10000}, timeout=60).json()
+        json.dump([[x["time"][:10], x.get("PriceUSD")] for x in r.get("data", [])], open(os.path.join(out, "btc_ytd.json"), "w")); rep["btc"] = len(r.get("data", []))
+    except Exception as e:  # noqa: BLE001
+        rep["btc"] = str(e)[:80]
+    json.dump(rep, open(os.path.join(out, "rep2.json"), "w"), indent=1); print(rep)
+
+
 if __name__ == "__main__":
     task = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(OUTD, "request.txt")).read().split()[0]
-    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3, "novidx": novidx}[task]()
+    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3, "novidx": novidx, "dfmbtc": dfmbtc}[task]()
