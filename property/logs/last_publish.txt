@@ -1,27 +1,14 @@
-Слот reel: в очереди 123 из 315; LIVE=да
-Следующий: v5_rk_ask (media/v5_rk_ask.mp4)
+Слот post: в очереди 124 из 315; LIVE=да
+Следующий: v7p_fx_wh_ial_1 (media/v7p_fx_wh_ial_1.jpg)
 ---
-Office rent: how far listings ask above what tenants actually sign.
+Warehouse rent in Jebel Ali Industrial 1: AED 40 per sq ft a year in 2025, AED 49 in 2026.
 
-Al Quoz: +143%
-Deira: +111%
-Barsha Heights: +104%
-Sheikh Zayed Rd: +59%
-Bur Dubai: +53%
-Downtown: +37%
-JLT: +32%
-Business Bay: +30%
-Internet City: +28%
-DIP: +17%
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment WAREHOUSE with the building name and we will send you the deals.
 
-Barsha Heights: asked 274, paid 134 AED per sq ft a year. Negotiating a lease? Start from Ejari, not from the listing.
-
-Full data by district and building: osnova.property, link in bio. Or comment RENT and we will send you the table.
-
-Source: portal listings Nov 2026, Ejari new leases 2026. Market statistics, not an offer or investment advice.
+Source: Ejari new leases, 2026 vs 2025. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928846249242274, загрузка 0.3 МБ
-Опубликовано: v5_rk_ask → 18015713658005369
-exit=0 2026-12-08T00:47:54.921296+00:00
+Контейнер 17928868002242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e9295dfab063190bce4367b48aa3270f5b9b4a36/property/media/v7p_fx_wh_ial_1.jpg
+Опубликовано: v7p_fx_wh_ial_1 → 17973039251964863
+exit=0 2026-12-08T02:57:29.817518+00:00
