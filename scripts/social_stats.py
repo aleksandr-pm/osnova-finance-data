@@ -1,6 +1,6 @@
 """Статистика соцсетей через официальные API (без браузера). v1 06.12.2026
 Instagram Graph API: 4 аккаунта (подписчики, публикации, просмотры и охват за 7/30/90 дней).
-Threads API: 2 аккаунта.
+Threads API: 3 аккаунта.
 Пишет bank/logs/social_stats.json. Если заданы CRM_URL и CRM_KEY, сразу отправляет в CRM (/v1/social/save).
 """
 import os, json, time, datetime as dt
@@ -32,7 +32,8 @@ def find_uid(handle, tok):
     r = get(f"{IG}/{KNOWN_UID['osnova_finance']}", fields=f"business_discovery.username({handle}){{id}}", access_token=tok)
     return (r.get("business_discovery") or {}).get("id")
 
-TH_ACCOUNTS = [("osnova_finance", "THREADS_TOKEN"), ("osnova_report", "THREADS_TOKEN_REPORT")]
+TH_ACCOUNTS = [("osnova_finance", "THREADS_TOKEN"), ("osnova_report", "THREADS_TOKEN_REPORT"),
+               ("aleksandr_markets", "THREADS_TOKEN_AM")]
 
 def get(url, **params):
     try:
