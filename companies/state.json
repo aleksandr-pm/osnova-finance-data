@@ -49,7 +49,8 @@
   "planetfitness",
   "churchdwight",
   "garmin",
-  "vail"
+  "vail",
+  "acushnet"
  ],
  "log": [
   {
@@ -340,6 +341,12 @@
    "post": "18138526771708247",
    "t": "2026-12-08 04:33",
    "ts": 1796704414
+  },
+  {
+   "id": "acushnet",
+   "post": "18105262868425104",
+   "t": "2026-12-08 18:57",
+   "ts": 1796756263
   }
  ],
  "finance_done": [
