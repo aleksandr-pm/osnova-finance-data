@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "id": "2026-12-08-AUD-Cash Rate",
+  "t": 1796700600,
+  "country": "AUD",
+  "flag": "🇦🇺",
+  "title": "Cash Rate",
+  "name_ru": "Решение РБА по ставке",
+  "forecast": "4.85%",
+  "previous": "4.85%",
+  "forecast_ru": "4,85%",
+  "previous_ru": "4,85%"
+ }
+]
