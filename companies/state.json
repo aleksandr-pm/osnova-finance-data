@@ -48,7 +48,8 @@
   "mccormick",
   "planetfitness",
   "churchdwight",
-  "garmin"
+  "garmin",
+  "vail"
  ],
  "log": [
   {
@@ -333,6 +334,12 @@
    "post": "18001178316068468",
    "t": "2026-12-07 20:05",
    "ts": 1796673922
+  },
+  {
+   "id": "vail",
+   "post": "18138526771708247",
+   "t": "2026-12-08 04:33",
+   "ts": 1796704414
   }
  ],
  "finance_done": [
