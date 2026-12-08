@@ -6838,6 +6838,31 @@
    "cap": 63.318753,
    "name": "Jiayin Group Inc",
    "ind": "Financial Services"
+  },
+  "MOMO": {
+   "cap": 564.488248,
+   "name": "Hello Group Inc.",
+   "ind": "Media"
+  },
+  "ODC": {
+   "cap": 868.6873135561789,
+   "name": "Oil-Dri Corporation of America",
+   "ind": "Consumer products"
+  },
+  "SGU": {
+   "cap": 421.62410955745344,
+   "name": "Star Group LP",
+   "ind": "Utilities"
+  },
+  "TOL": {
+   "cap": 13328.14231550206,
+   "name": "Toll Brothers Inc",
+   "ind": "Consumer products"
+  },
+  "VIRC": {
+   "cap": 97.74,
+   "name": "Virco Mfg Corp",
+   "ind": "Commercial Services & Supplies"
   }
  },
  "earn_done": [
