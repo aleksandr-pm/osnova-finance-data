@@ -1,20 +1,27 @@
-Слот reel: в очереди 124 из 315; LIVE=да
-Следующий: v7_fx_t2 (media/v7_fx_t2.mp4)
+Слот reel: в очереди 123 из 315; LIVE=да
+Следующий: v5_rk_ask (media/v5_rk_ask.mp4)
 ---
-Waited since 2020? Offices in JBC 1, JLT, now sell for 4.7x the 2020 price.
+Office rent: how far listings ask above what tenants actually sign.
 
-Median price paid per sq ft, ready offices:
-2020: AED 558
-2026: AED 2,649
+Al Quoz: +143%
+Deira: +111%
+Barsha Heights: +104%
+Sheikh Zayed Rd: +59%
+Bur Dubai: +53%
+Downtown: +37%
+JLT: +32%
+Business Bay: +30%
+Internet City: +28%
+DIP: +17%
 
-A 1,000 sq ft office: AED 558K then, AED 2.65M now.
+Barsha Heights: asked 274, paid 134 AED per sq ft a year. Negotiating a lease? Start from Ejari, not from the listing.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Full data by district and building: osnova.property, link in bio. Or comment RENT and we will send you the table.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: portal listings Nov 2026, Ejari new leases 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928823641242274, загрузка 1.8 МБ
-Опубликовано: v7_fx_t2 → 18069379532795983
-exit=0 2026-12-07T21:49:08.276219+00:00
+Контейнер 17928846249242274, загрузка 0.3 МБ
+Опубликовано: v5_rk_ask → 18015713658005369
+exit=0 2026-12-08T00:47:54.921296+00:00

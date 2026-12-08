@@ -529,6 +529,14 @@
    "type": "reel",
    "dubai_time": "01:49",
    "timeset": "manual"
+  },
+  {
+   "id": "v5_rk_ask",
+   "at": "2026-12-08T00:47:54.920169+00:00",
+   "post": "18015713658005369",
+   "type": "reel",
+   "dubai_time": "04:47",
+   "timeset": "manual"
   }
  ]
 }
