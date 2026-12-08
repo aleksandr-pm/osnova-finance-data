@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-bil_country_cn",
-  "t": 1796389086,
-  "caption": "📈 <b>Самые богатые люди Китая: №1 Чжан Имин, $84 млрд</b>\n\n<b>Топ-10</b>\n1. 🇨🇳 Чжан Имин: $84 млрд\n2. 🇨🇳 Чжун Шаньшань: $66,1 млрд\n3. 🇨🇳 Лян Вэньфэн: $59,5 млрд\n4. 🇨🇳 Ма Хуатэн: $39,8 млрд\n5. 🇨🇳 Хэ Сянцзянь с семьёй: $39,7 млрд\n6. 🇨🇳 Уильям Дин: $36,7 млрд\n7. 🇨🇳 Колин Хуан: $31,2 млрд\n8. 🇨🇳 Chen Tianshi: $30,1 млрд\n9. 🇨🇳 Чэнь Цзяньхуа: $24,8 млрд\n10. 🇨🇳 Джек Ма: $24,4 млрд\n\nИсточник: Forbes Real-Time Billionaires, на 30 ноября 2026.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/bil_country_cn.jpg"
- },
- {
   "id": "report-ngi",
   "t": 1796401826,
   "caption": "📊 <b>National General Insurance: страховщик из Дубая</b>\n\nNational General Insurance страхует жизнь, здоровье, машины и имущество в ОАЭ\n\nВыручка: 690 млн AED, +10% за год, +54% за два года\nЧистая прибыль: 119 млн AED, −7%\n\nДанные с 2023 года: раньше страховщики считали выручку по другому стандарту\n\n<b>Выручка · чистая прибыль по годам</b>\n2023: 449 млн AED · 75 млн AED\n2024: 627 млн AED · 127 млн AED\n2025: 690 млн AED · 119 млн AED\n\n#разбор",
@@ -115,5 +109,11 @@
   "t": 1796681493,
   "caption": "📈 <b>Россия: ВВП на человека вырос в 9,9 раза с 2000 года</b>\n\n<b>ВВП на человека: Россия и США, 2025 год и рост с 2000</b>\n1. 🇺🇸 США: $90 027, рост в 2,5 раза\n2. 🇷🇺 Россия: $17 547, рост в 9,9 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_pcap_cd_ru_us.jpg"
+ },
+ {
+  "id": "reel-bil_country_fr",
+  "t": 1796691077,
+  "caption": "📈 <b>Самые богатые люди Франции: №1 Бернар Арно с семьёй, $117 млрд</b>\n\n<b>Топ-10</b>\n1. 🇫🇷 Бернар Арно с семьёй: $117 млрд\n2. 🇫🇷 Франсуаза Беттанкур-Майерс с семьёй: $105 млрд\n3. 🇫🇷 Ален Вертхаймер: $39,4 млрд\n4. 🇫🇷 Жерар Вертхаймер: $39,4 млрд\n5. 🇫🇷 Эмманюэль Беснье: $24,7 млрд\n6. 🇫🇷 Франсуа Пино с семьёй: $21,5 млрд\n7. 🇫🇷 Ксавье Ниль с семьёй: $13,9 млрд\n8. 🇫🇷 Кэрри Перродо с семьёй: $11,4 млрд\n9. 🇫🇷 Laurent Dassault: $8,8 млрд\n10. 🇫🇷 Marie-Hélène Habert-Dassault: $8,8 млрд\n\nИсточник: Forbes Real-Time Billionaires, на 7 декабря 2026.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/bil_country_fr.jpg"
  }
 ]
