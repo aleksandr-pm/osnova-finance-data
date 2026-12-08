@@ -1,5 +1,7 @@
 {
- "earn_seen": {},
+ "earn_seen": {
+  "AZO-2027Q1": 1796765991
+ },
  "caps": {
   "ACRE": {
    "cap": 188.63578552706554,
@@ -6863,6 +6865,71 @@
    "cap": 97.74,
    "name": "Virco Mfg Corp",
    "ind": "Commercial Services & Supplies"
+  },
+  "ANTA": {
+   "cap": 26.631693500000004,
+   "name": "Antalpha Platform Holding Co",
+   "ind": "Financial Services"
+  },
+  "ASO": {
+   "cap": 3819.7387954175197,
+   "name": "Academy Sports and Outdoors, Inc.",
+   "ind": "Retail"
+  },
+  "AZO": {
+   "cap": 52098.348215637554,
+   "name": "AutoZone, Inc.",
+   "ind": "Retail"
+  },
+  "BRC": {
+   "cap": 3613.1152399801567,
+   "name": "Brady Corporation",
+   "ind": "Commercial Services & Supplies"
+  },
+  "CNM": {
+   "cap": 7211.37300770822,
+   "name": "Core & Main Inc",
+   "ind": "Trading Companies & Distributors"
+  },
+  "GIII": {
+   "cap": 1242.132382801201,
+   "name": "G-III Apparel Group Ltd",
+   "ind": "Textiles, Apparel & Luxury Goods"
+  },
+  "KFY": {
+   "cap": 3940.7858807531925,
+   "name": "Korn Ferry",
+   "ind": "Professional Services"
+  },
+  "OLLI": {
+   "cap": 5496.503947758953,
+   "name": "Ollie's Bargain Outlet Holdings, Inc.",
+   "ind": "Retail"
+  },
+  "SAIL": {
+   "cap": 13456.387143235248,
+   "name": "SailPoint, Inc.",
+   "ind": "Technology"
+  },
+  "SUNB": {
+   "cap": 33043.4415517059,
+   "name": "Sunbelt Rentals Holdings Inc",
+   "ind": "Trading Companies & Distributors"
+  },
+  "UNFI": {
+   "cap": 2766.744637,
+   "name": "United Natural Foods Inc",
+   "ind": "Retail"
+  },
+  "WLY": {
+   "cap": 2597.23,
+   "name": "John Wiley & Sons, Inc.",
+   "ind": "Media"
+  },
+  "YEXT": {
+   "cap": 711.66,
+   "name": "Yext, Inc.",
+   "ind": "Technology"
   }
  },
  "earn_done": [
@@ -6937,6 +7004,7 @@
   "MRVL-2027Q3",
   "CRM-2027Q3",
   "SNOW-2027Q3",
-  "VEEV-2027Q3"
+  "VEEV-2027Q3",
+  "AZO-2027Q1"
  ]
 }
