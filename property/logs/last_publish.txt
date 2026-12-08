@@ -1,14 +1,20 @@
-Слот post: в очереди 124 из 315; LIVE=да
-Следующий: v7p_fx_wh_ial_1 (media/v7p_fx_wh_ial_1.jpg)
+Слот reel: в очереди 122 из 315; LIVE=да
+Следующий: v7_fx_t3 (media/v7_fx_t3.mp4)
 ---
-Warehouse rent in Jebel Ali Industrial 1: AED 40 per sq ft a year in 2025, AED 49 in 2026.
+Waited since 2020? Offices in AG Tower, JLT, now sell for 4.6x the 2020 price.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment WAREHOUSE with the building name and we will send you the deals.
+Median price paid per sq ft, ready offices:
+2020: AED 666
+2026: AED 3,033
 
-Source: Ejari new leases, 2026 vs 2025. Market statistics, not an offer or investment advice.
+A 1,000 sq ft office: AED 666K then, AED 3.03M now.
+
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17928868002242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e9295dfab063190bce4367b48aa3270f5b9b4a36/property/media/v7p_fx_wh_ial_1.jpg
-Опубликовано: v7p_fx_wh_ial_1 → 17973039251964863
-exit=0 2026-12-08T02:57:29.817518+00:00
+Контейнер 17928892821242274, загрузка 2.4 МБ
+Опубликовано: v7_fx_t3 → 18135776248874219
+exit=0 2026-12-08T05:25:31.362175+00:00
