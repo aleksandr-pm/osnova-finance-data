@@ -838,6 +838,15 @@
    "post": "18176439346461171",
    "music": "leberch-dark-documentary-628700.mp3",
    "slot": "insiders"
+  },
+  {
+   "id": "duel_ny_gdp_mktp_cd_ru_de_fr",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-08T04:50:36.450299+00:00",
+   "post": "18026640428721906",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "world"
   }
  ]
 }
