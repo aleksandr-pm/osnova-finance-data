@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-03-CRM-d",
-  "caption": "⚡️🔻 <b>Salesforce</b> (CRM) −10,54% за день, $172,09\n\n#алерт",
-  "t": 1796311397
- },
- {
   "id": "alert-2026-12-03-PANW-u",
   "caption": "⚡️🔺 <b>Palo Alto Networks</b> (PANW) +14,58% за день, $463,58\n\n#алерт",
   "t": 1796311397
@@ -156,5 +151,11 @@
   "caption": "📊 Акции <b>Tesla</b> упали на 10,71% за день\nЗа полгода: −10,30%, цена $366,84\n\n#графикдня",
   "t": 1796665551,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-07-TSLA.png"
+ },
+ {
+  "id": "evening-2026-12-07",
+  "caption": "📈 <b>Итоги дня 7 декабря</b>\n\nS&P 500 −1,02%, Nasdaq −1,49%, Dow Jones −0,67%\nНефть Brent −0,50%, Золото +0,73%\n\n#итогидня",
+  "t": 1796713814,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-07.png"
  }
 ]
