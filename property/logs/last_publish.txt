@@ -1,24 +1,23 @@
-Слот reel: в очереди 121 из 315; LIVE=да
-Следующий: v5_ln_2 (media/v5_ln_2.mp4)
+Слот post: в очереди 123 из 315; LIVE=да
+Следующий: v5p_ln_10 (media/v5p_ln_10.jpg)
 ---
-JLT: a 1,000 sq ft office cost AED 550K in 2020. At the median price paid today, the same space is about AED 1.65M.
+Gold Tower, JLT: a 1,000 sq ft office cost AED 666K in 2020. At the median price paid in 2025, the same space is about AED 2.53M.
 
-2020: 550 AED per sq ft (287 deals)
-2021: 616 AED per sq ft (756 deals)
-2022: 731 AED per sq ft (744 deals)
-2023: 915 AED per sq ft (857 deals)
-2024: 1,133 AED per sq ft (920 deals)
-2025: 1,425 AED per sq ft (1068 deals)
-2026: 1,650 AED per sq ft (382 deals)
+2020: 666 AED per sq ft (11 deals)
+2021: 980 AED per sq ft (17 deals)
+2022: 1,020 AED per sq ft (46 deals)
+2023: 1,300 AED per sq ft (62 deals)
+2024: 1,920 AED per sq ft (26 deals)
+2025: 2,532 AED per sq ft (32 deals)
 
-Growth: +200% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+Growth: +280% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
 
 Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, median price per sq ft, 2020-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median price per sq ft, 2020-2025, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17929014819242274, загрузка 0.5 МБ
-Опубликовано: v5_ln_2 → 18136061626830086
-exit=0 2026-12-08T15:53:24.702466+00:00
+Контейнер 17929023165242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/42be4a71a684573b13c7c95674d27976a5651b7d/property/media/v5p_ln_10.jpg
+Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "AAdmLTLffcGN8hc6HhCPiGB"}}
+exit=1 2026-12-08T16:36:42.781393+00:00
