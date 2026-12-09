@@ -1,6 +1,7 @@
 {
  "earn_seen": {
-  "AZO-2027Q1": 1796765991
+  "AZO-2027Q1": 1796765991,
+  "SNPS-2026Q4": 1796793636
  },
  "caps": {
   "ACRE": {
@@ -6930,6 +6931,56 @@
    "cap": 711.66,
    "name": "Yext, Inc.",
    "ind": "Technology"
+  },
+  "AVAV": {
+   "cap": 5317.878019630887,
+   "name": "AeroVironment, Inc.",
+   "ind": "Aerospace & Defense"
+  },
+  "BNED": {
+   "cap": 469.01720704643964,
+   "name": "Barnes & Noble Education Inc",
+   "ind": "Retail"
+  },
+  "BRZE": {
+   "cap": 5350.503675160516,
+   "name": "Braze, Inc.",
+   "ind": "Technology"
+  },
+  "CASY": {
+   "cap": 26629.7998212908,
+   "name": "Caseys General Stores Inc",
+   "ind": "Retail"
+  },
+  "GLOO": {
+   "cap": 225.16635093385216,
+   "name": "Gloo Holdings, Inc.",
+   "ind": "Technology"
+  },
+  "MAMA": {
+   "cap": 560.1119270713043,
+   "name": "Mama's Creations Inc",
+   "ind": "Food Products"
+  },
+  "MIND": {
+   "cap": 23.358870795497186,
+   "name": "Mind Technology Inc",
+   "ind": "Energy"
+  },
+  "NAVN": {
+   "cap": 7493.270139763779,
+   "name": "Navan, Inc.",
+   "ind": "Hotels, Restaurants & Leisure"
+  },
+  "SNPS": {
+   "cap": 80450.97764208975,
+   "name": "Synopsys, Inc.",
+   "ind": "Technology"
+  },
+  "WOOF": {
+   "cap": 846.19,
+   "name": "Petco Health and Wellness Company Inc",
+   "ind": "Retail"
   }
  },
  "earn_done": [
@@ -7005,6 +7056,7 @@
   "CRM-2027Q3",
   "SNOW-2027Q3",
   "VEEV-2027Q3",
-  "AZO-2027Q1"
+  "AZO-2027Q1",
+  "SNPS-2026Q4"
  ]
 }
