@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-03-MSTR-d",
-  "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −14,30% за день, $71,96\n\n#алерт",
-  "t": 1796311397
- },
- {
   "id": "alert-2026-12-03-CSCO-u",
   "caption": "⚡️🔺 <b>Cisco</b> (CSCO) +9,62% за день, $111,2\n\n#алерт",
   "t": 1796319177
@@ -159,5 +154,11 @@
   "caption": "📊 Акции <b>CrowdStrike</b> упали на 8,17% за 7 декабря\nЗа полгода: +52,25%, цена $245,47\n\n#графикдня",
   "t": 1796782279,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-09-CRWD.png"
+ },
+ {
+  "id": "evening-2026-12-08",
+  "caption": "📈 <b>Итоги дня 8 декабря</b>\n\nS&P 500 +0,48%, Nasdaq +0,84%, Dow Jones +0,63%\nНефть Brent −2,53%, Золото −0,38%\n\n#итогидня",
+  "t": 1796795890,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-08.png"
  }
 ]
