@@ -50,7 +50,8 @@
   "churchdwight",
   "garmin",
   "vail",
-  "acushnet"
+  "acushnet",
+  "texasroadhouse"
  ],
  "log": [
   {
@@ -347,6 +348,12 @@
    "post": "18105262868425104",
    "t": "2026-12-08 18:57",
    "ts": 1796756263
+  },
+  {
+   "id": "texasroadhouse",
+   "post": "18082636598771117",
+   "t": "2026-12-09 01:24",
+   "ts": 1796779441
   }
  ],
  "finance_done": [
