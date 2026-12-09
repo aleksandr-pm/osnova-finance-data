@@ -1,14 +1,21 @@
-Слот post: в очереди 122 из 315; LIVE=да
-Следующий: v7p_fx_rent_Mankhool (media/v7p_fx_rent_Mankhool.jpg)
+Слот reel: в очереди 119 из 315; LIVE=да
+Следующий: v5_tb_x2020 (media/v5_tb_x2020.mp4)
 ---
-Office rent in Mankhool: AED 73 per sq ft a year in 2025, AED 100 in 2026 (median new Ejari lease).
+How many times Dubai office prices grew since 2020. Ready offices, median price paid per sq ft.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment RENT with the building name and we will send you the deals.
+Barsha Heights: 543 to 2,000, x3.7
+JLT: 550 to 1,650, x3.0
+Silicon Oasis: 386 to 1,074, x2.8
+Business Bay: 748 to 2,084, x2.8
+Tamani Arts: 720 to 2,049, x2.8
+DIP: 395 to 713, x1.8
 
-Source: Ejari new leases, 2026 vs 2025. Market statistics, not an offer or investment advice.
+Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
+
+Source: DLD ready office sales, 2020 vs 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17929097847242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/2723e875c7322b8fcecce85d6d7ff78408c17ff1/property/media/v7p_fx_rent_Mankhool.jpg
-Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "AxSKQXmKXVrqrnWuAOkn5uG"}}
-exit=1 2026-12-09T00:03:05.558736+00:00
+Контейнер 17929118922242274, загрузка 0.3 МБ
+Опубликовано: v5_tb_x2020 → 17959057419037744
+exit=0 2026-12-09T02:06:05.005172+00:00
