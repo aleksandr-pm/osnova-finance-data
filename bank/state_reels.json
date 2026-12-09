@@ -865,6 +865,15 @@
    "post": "18122757376962743",
    "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
    "slot": "world"
+  },
+  {
+   "id": "mkt_day_2026-12-08",
+   "block": "markets",
+   "fmt": "markets",
+   "at": "2026-12-09T08:51:12.092138+00:00",
+   "post": "18157384102526705",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "markets"
   }
  ]
 }
