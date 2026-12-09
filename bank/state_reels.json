@@ -892,6 +892,15 @@
    "post": "18031035311923895",
    "music": "hot_dope-epic-4-625768.mp3",
    "slot": "insiders"
+  },
+  {
+   "id": "one_line_cis_ny_gdp_pcap_cd",
+   "block": "cis",
+   "fmt": "bignum",
+   "at": "2026-12-09T17:51:47.413912+00:00",
+   "post": "17997611913117913",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "cis"
   }
  ]
 }
