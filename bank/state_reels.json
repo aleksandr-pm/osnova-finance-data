@@ -874,6 +874,15 @@
    "post": "18157384102526705",
    "music": "sub_clair-trap-instrumental-629686.mp3",
    "slot": "markets"
+  },
+  {
+   "id": "inv_nvda_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-09T11:50:43.517544+00:00",
+   "post": "17947608882369839",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "stocks"
   }
  ]
 }
