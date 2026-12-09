@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-03-CSCO-u",
-  "caption": "⚡️🔺 <b>Cisco</b> (CSCO) +9,62% за день, $111,2\n\n#алерт",
-  "t": 1796319177
- },
- {
   "id": "alert-2026-12-03-IBM-u",
   "caption": "⚡️🔺 <b>IBM</b> (IBM) +7,37% за день, $271,29\n\n#алерт",
   "t": 1796319177
@@ -160,5 +155,11 @@
   "caption": "📈 <b>Итоги дня 8 декабря</b>\n\nS&P 500 +0,48%, Nasdaq +0,84%, Dow Jones +0,63%\nНефть Brent −2,53%, Золото −0,38%\n\n#итогидня",
   "t": 1796795890,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-08.png"
+ },
+ {
+  "id": "calendar-2026-12-09",
+  "caption": "🗓 <b>Экономический календарь на 9 декабря</b>\n\nГлавное:\n18:45 🇨🇦 Решение Банка Канады по ставке\n23:00 🇺🇸 Решение ФРС по ставке\n23:00 🇺🇸 Прогнозы ФРС\n23:00 🇺🇸 Заявление ФРС\n23:30 🇺🇸 Пресс-конференция ФРС\n\nВремя по Дубаю · #календарь",
+  "t": 1796838619,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-09.png"
  }
 ]
