@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "TXN",
   "INTC",
   "AMAT",
   "ORCL",
@@ -19,7 +18,8 @@
   "ARM",
   "ORCL",
   "TSLA",
-  "IBM"
+  "IBM",
+  "CRWD"
  ],
  "alerts": {
   "NVDA:down": "2026-12-04",

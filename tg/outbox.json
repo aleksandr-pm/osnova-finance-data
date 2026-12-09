@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-03-COIN-d",
-  "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −9,01% за день, $98,36\n\n#алерт",
-  "t": 1796311397
- },
- {
   "id": "alert-2026-12-03-MSTR-d",
   "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −14,30% за день, $71,96\n\n#алерт",
   "t": 1796311397
@@ -158,5 +153,11 @@
   "caption": "📊 Акции <b>IBM</b> выросли на 6,76% за день\nЗа полгода: +3,14%, цена $286,19\n\n#графикдня",
   "t": 1796772662,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-09-IBM.png"
+ },
+ {
+  "id": "chart-2026-12-09-CRWD",
+  "caption": "📊 Акции <b>CrowdStrike</b> упали на 8,17% за 7 декабря\nЗа полгода: +52,25%, цена $245,47\n\n#графикдня",
+  "t": 1796782279,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-09-CRWD.png"
  }
 ]
