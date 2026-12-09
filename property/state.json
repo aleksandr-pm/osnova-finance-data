@@ -597,6 +597,12 @@
    "type": "reel",
    "dubai_time": "22:22",
    "timeset": "manual"
+  },
+  {
+   "id": "v5p_ln_9",
+   "at": "2026-12-09T18:53:18.016157+00:00",
+   "post": "error",
+   "err": "media_publish: HTTP 403 {\"error\": {\"message\": \"Application request limit reached\", \"code\": 4, \"type\": \"OAuthException\", \"error_subcode\": 2207051, \"is_transient\": false, \"error_user_msg\": \"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произош"
   }
  ]
 }
