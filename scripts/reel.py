@@ -497,7 +497,7 @@ def pick(rankings, st):
         cr = country_pick(st, cis=slot == "cis")
         if cr:
             return cr
-    want_block = {"stocks": ["stocks", "companies", "billionaires", "invest"][yday % 4], "insiders": ["billionaires", "companies"][yday % 2]}.get(slot)
+    want_block = {"stocks": ["stocks", "companies", "billionaires", "invest"][yday % 4], }.get(slot)  # 10.12: insiders больше не берёт рейтинги-полосы
     if want_block == "invest":
         iv = invest_pick(st)
         if iv:
@@ -509,6 +509,29 @@ def pick(rankings, st):
             home = ("_world", "_us", "_ru", "_kz")  # сначала мир, США, Россия, Казахстан
             return min(c, key=lambda r: (0 if r["id"].endswith(home) or "_world_" in r["id"] else 1, order[r["id"]]))
     is_cis = lambda r: r["block"] == "cis" or (r.get("hook_text") or "").split(":")[0].split(" ")[0] in CIS_NAMES  # noqa: E731
+    # 10.12: замер 53 Reels за 24.11-08.12. Медиана просмотров: «X обогнал Y» 1 364, рост показателя страны бывшего СССР 1 288,
+    # линии по годам 1 206; рейтинги-полосы 139, «Рынки за день» 126, «Инсайдеры» 126. Три рубрики из пяти (world, markets, cis)
+    # теперь берут только сюжет с движением во времени: кто кого обогнал и во сколько раз выросло. Рубрика insiders проверяет
+    # «гонку по годам» (лучший ролик, 3 038 просмотров, был один). Акции (stocks) без изменений.
+    def tier(r):
+        h = r.get("hook_text") or ""
+        if r["fmt"] not in ("line", "columns", "race", "bignum") or r["block"] in ("stocks", "companies", "billionaires"):
+            return None
+        if r["block"] == "agro" and not is_cis(r):
+            return None
+        if "обогнал" in h:
+            return 0 if cis_hit(r) else 2
+        if "вырос" in h:
+            return 1 if is_cis(r) else 3
+        return None
+    if slot in ("world", "markets", "cis", "insiders"):
+        tiers = {"world": [0, 2, 1, 3], "markets": [2, 0, 3, 1], "cis": [1, 0, 3, 2], "insiders": [1, 3, 0, 2]}[slot]
+        cand = [r for r in pool if tier(r) is not None]
+        if slot == "insiders":
+            cand = [r for r in cand if r["fmt"] == "race"] or cand
+        last_ids = {p["block"] for p in st["posted"][-1:]}
+        if cand:
+            return min(cand, key=lambda r: (tiers.index(tier(r)), 1 if r["block"] in last_ids else 0, order[r["id"]]))
     if slot in ("world", "markets"):
         grp = [r for r in pool if r["block"] in ("economy", "money") and r["fmt"] in ("line", "columns", "race", "bignum", "slope", "table", "radial", "donutyr")]
         ru = [r for r in grp if any(x.get("name") in ("Россия", "США") for x in r.get("series", []))]
@@ -2506,6 +2529,12 @@ def caption(r, n):
             f"{i + 1}. {x['flag']} {x['name']}: {x['text']}" + (f", рост {x['growth']}" if x.get("growth") else "")
             for i, x in enumerate(r.get("series_all", r["series"])))
         lead = next((x for x in r["series"] if x.get("hl")), r["series"][0])["name"]
+        # 10.12: вопрос на спор, а не общий: на 53 ролика было 16 комментариев и 30 репостов
+        if " обогнал" in r["hook_text"]:
+            q = f"{r['hook_text'].split(' обогнал')[0]} впереди. Кого удастся обогнать следующим?"
+        elif "вырос" in r["hook_text"] and r["block"] not in ("stocks", "companies", "billionaires"):
+            q = ["Удержится ли такой рост ещё 10 лет?", "Какая страна вырастет сильнее за следующие 10 лет?",
+                 "Это заслуга экономики или эффект низкой базы?"][n % 3]
     elif r["fmt"] == "donut":
         hook = r["hook_text"] + f". На остальные {r['countries'] - 5} стран приходится {num1(r['rest'])}%."
         rows = "Доли лидеров:\n" + "\n".join(f"{x['rank']}. {x['flag']} {x['name']}: {x['text']}" for x in r.get("top10", r["top"]))
@@ -2774,8 +2803,9 @@ def main():
         r = next((x for x in variants(rankings) if x["id"] == want), None)
     else:
         # 01.12: в 12:47 «Рынки за день» (после торгового дня США), в 18:47 «Инсайдеры за сутки» (в будни), иначе рубрика по времени
-        sl = slot_now()
-        r = (markets_reel(st) if sl == "markets" else insiders_reel(st) if sl == "insiders" else None) or pick(rankings, st)
+        # 10.12: «Рынки за день» и «Инсайдеры за сутки» из Reels убраны (медиана 126 просмотров против 1 200-1 400 у сюжетов
+        # про страны), в Telegram они остаются. Ручной запуск --id markets / insiders работает.
+        r = pick(rankings, st)
     if not r:
         log("Нет рейтинга для ролика: " + (f"{want} не найден" if want else "все публиковались за 90 дней"))
         return 1
