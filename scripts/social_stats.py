@@ -35,6 +35,37 @@ def find_uid(handle, tok):
 TH_ACCOUNTS = [("osnova_finance", "THREADS_TOKEN"), ("osnova_report", "THREADS_TOKEN_REPORT"),
                ("aleksandr_markets", "THREADS_TOKEN_AM")]
 
+# Разница «профиль минус API» по Threads. Начальное значение 10.12.2026: профиль 785, API 777. Обновляется сама, когда страница профиля читается.
+TH_OFFSET_FILE = "bank/logs/threads_offset.json"
+try:
+    TH_OFFSET = json.load(open(TH_OFFSET_FILE))
+except Exception:
+    TH_OFFSET = {"aleksandr_markets": 8}
+
+def threads_public_followers(handle):
+    """Подписчики с публичной страницы профиля Threads (как в приложении). None, если страница не отдалась."""
+    import re
+    ua = {"user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+          "accept-language": "en-US,en;q=0.9"}
+    for host in ("www.threads.com", "www.threads.net"):
+        try:
+            t = requests.get(f"https://{host}/@{handle}", headers=ua, timeout=30).text
+        except Exception:
+            continue
+        m = re.search(r'"follower_count"\s*:\s*(\d+)', t) or re.search(r'content="([\d.,]+)\s*([KkMm]?)\s+Followers', t)
+        if not m:
+            continue
+        if len(m.groups()) == 1:
+            return int(m.group(1))
+        num, suf = m.group(1).replace(",", ""), m.group(2).lower()
+        if suf:  # 1.2K округлено, точного числа нет
+            continue
+        try:
+            return int(float(num))
+        except ValueError:
+            continue
+    return None
+
 def get(url, **params):
     try:
         return requests.get(url, params=params, timeout=40).json()
@@ -104,6 +135,14 @@ for handle, tvar in TH_ACCOUNTS:
     if not res: continue
     fol = next((res[d].get("followers_count") for d in res if res[d].get("followers_count") is not None), None)
     notes = "; ".join(f"w{d} v={res[d].get('views')}" for d in (7, 90) if d in res)
+    # 10.12.2026: API Threads отдаёт подписчиков меньше, чем профиль в приложении (по-видимому, без подписчиков из Fediverse).
+    # Берём цифру с публичной страницы профиля; если страница не отдалась, API + последняя известная разница.
+    pub = threads_public_followers(handle)
+    if pub is not None:
+        if fol is not None: TH_OFFSET[handle] = pub - fol
+        fol, notes = pub, notes + "; профиль"
+    elif fol is not None and TH_OFFSET.get(handle):
+        fol, notes = fol + TH_OFFSET[handle], notes + f"; API+{TH_OFFSET[handle]}"
     rows.append({"platform": "threads", "handle": handle, "day": DAY, "followers": fol,
                  "views": res.get(30, {}).get("views"), "notes": (notes + "; api").strip("; ")})
 
@@ -176,5 +215,6 @@ if url and key:
     out["crm"] = sent
 
 os.makedirs("bank/logs", exist_ok=True)
+json.dump(TH_OFFSET, open(TH_OFFSET_FILE, "w"), ensure_ascii=False)
 json.dump(out, open("bank/logs/social_stats.json", "w"), ensure_ascii=False, indent=1)
 print(json.dumps(out, ensure_ascii=False, indent=1))

@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name osnova-bot
           git config user.email osnova-bot@users.noreply.github.com
-          git add bank/logs/social_stats.json 2>/dev/null || true
+          git add bank/logs/social_stats.json bank/logs/threads_offset.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "social-stats [skip ci]"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
