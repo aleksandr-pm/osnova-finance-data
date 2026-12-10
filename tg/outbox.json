@@ -1,25 +1,5 @@
 [
  {
-  "id": "alert-2026-12-04-MU-d",
-  "caption": "⚡️🔻 <b>Micron</b> (MU) −6,83% за день, $709,11\n\n#алерт",
-  "t": 1796398161
- },
- {
-  "id": "alert-2026-12-04-COIN-d",
-  "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −5,09% за день, $92,42\n\n#алерт",
-  "t": 1796398161
- },
- {
-  "id": "alert-2026-12-04-MSTR-d",
-  "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −6,55% за день, $66,31\n\n#алерт",
-  "t": 1796398161
- },
- {
-  "id": "alert-2026-12-04-SMCI-d",
-  "caption": "⚡️🔻 <b>Super Micro</b> (SMCI) −7,71% за день, $23,93\n\n#алерт",
-  "t": 1796398161
- },
- {
   "id": "alert-2026-12-04-ARM-d",
   "caption": "⚡️🔻 <b>Arm</b> (ARM) −10,12% за день, $161,46\n\n#алерт",
   "t": 1796398161
@@ -162,5 +142,25 @@
   "caption": "📊 Акции <b>Applied Materials</b> упали на 6,38% за день\nЗа полгода: −38,59%, цена $305,21\n\n#графикдня",
   "t": 1796921308,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-AMAT.png"
+ },
+ {
+  "id": "alert-2026-12-10-NVDA-d",
+  "caption": "⚡️🔻 <b>Nvidia</b> (NVDA) −5,09% за день, $126,07\n\n#алерт",
+  "t": 1796926295
+ },
+ {
+  "id": "alert-2026-12-10-AMD-d",
+  "caption": "⚡️🔻 <b>AMD</b> (AMD) −5,43% за день, $414,07\n\n#алерт",
+  "t": 1796926295
+ },
+ {
+  "id": "alert-2026-12-10-SMCI-d",
+  "caption": "⚡️🔻 <b>Super Micro</b> (SMCI) −5,19% за день, $22,63\n\n#алерт",
+  "t": 1796926295
+ },
+ {
+  "id": "alert-2026-12-10-SHOP-d",
+  "caption": "⚡️🔻 <b>Shopify</b> (SHOP) −5,24% за день, $146,01\n\n#алерт",
+  "t": 1796926295
  }
 ]
