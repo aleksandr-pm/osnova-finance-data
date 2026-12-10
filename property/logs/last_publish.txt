@@ -1,3 +1,14 @@
-Слот reel: в очереди 116 из 315; LIVE=да
-Пропуск: прошлый ролик 2 ч назад
-exit=0 2026-12-10T01:45:26.775727+00:00
+Слот post: в очереди 120 из 315; LIVE=да
+Следующий: v7p_fx_rent_Sheikh_Zayed_Rd (media/v7p_fx_rent_Sheikh_Zayed_Rd.jpg)
+---
+Office rent in Sheikh Zayed Rd: AED 130 per sq ft a year in 2025, AED 150 in 2026 (median new Ejari lease).
+
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment RENT with the building name and we will send you the deals.
+
+Source: Ejari new leases, 2026 vs 2025. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+---
+Контейнер 17929418535242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8a982f8cd2947b1b239fa2496d95a77c1447bade/property/media/v7p_fx_rent_Sheikh_Zayed_Rd.jpg
+Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "AL1jyLsXEme4mas85OW7Nt9"}}
+exit=1 2026-12-10T04:06:12.329405+00:00
