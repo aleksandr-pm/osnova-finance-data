@@ -24,7 +24,10 @@
  "alerts": {
   "AVGO:up": "2026-12-10",
   "CAT:down": "2026-12-10",
-  "MSTR:down": "2026-12-10"
+  "MSTR:down": "2026-12-10",
+  "AMAT:down": "2026-12-10",
+  "INTC:down": "2026-12-10",
+  "COIN:down": "2026-12-10"
  },
  "chart_slots": [
   "2026-12-10-a"
