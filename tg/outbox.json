@@ -1,16 +1,5 @@
 [
  {
-  "id": "chart-2026-12-04-PANW",
-  "caption": "📊 Акции <b>Palo Alto Networks</b> выросли на 14,17% за 3 декабря\nЗа полгода: +65,41%, цена $461,91\n\n#графикдня",
-  "t": 1796390941,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-04-PANW.png"
- },
- {
-  "id": "alert-2026-12-04-NVDA-d",
-  "caption": "⚡️🔻 <b>Nvidia</b> (NVDA) −8,83% за день, $137,28\n\n#алерт",
-  "t": 1796398161
- },
- {
   "id": "alert-2026-12-04-AVGO-d",
   "caption": "⚡️🔻 <b>Broadcom</b> (AVGO) −8,90% за день, $313,44\n\n#алерт",
   "t": 1796398161
@@ -162,5 +151,15 @@
   "id": "alert-2026-12-10-AVGO-u",
   "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +8,80% за день, $344,22\n\n#алерт",
   "t": 1796914293
+ },
+ {
+  "id": "alert-2026-12-10-CAT-d",
+  "caption": "⚡️🔻 <b>Caterpillar</b> (CAT) −6,36% за день, $538,29\n\n#алерт",
+  "t": 1796915499
+ },
+ {
+  "id": "alert-2026-12-10-MSTR-d",
+  "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −5,55% за день, $66,21\n\n#алерт",
+  "t": 1796915499
  }
 ]
