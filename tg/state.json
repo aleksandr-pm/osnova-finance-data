@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "MU",
   "SI=F",
   "SHOP",
   "DELL",
@@ -19,7 +18,8 @@
   "CRWD",
   "MU",
   "MSTR",
-  "COIN"
+  "COIN",
+  "AMAT"
  ],
  "alerts": {
   "AVGO:up": "2026-12-10",
@@ -31,6 +31,7 @@
   "HOOD:down": "2026-12-10"
  },
  "chart_slots": [
-  "2026-12-10-a"
+  "2026-12-10-a",
+  "2026-12-10-b"
  ]
 }

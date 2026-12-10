@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-04-INTC-d",
-  "caption": "⚡️🔻 <b>Intel</b> (INTC) −8,28% за день, $57,84\n\n#алерт",
-  "t": 1796398161
- },
- {
   "id": "alert-2026-12-04-MU-d",
   "caption": "⚡️🔻 <b>Micron</b> (MU) −6,83% за день, $709,11\n\n#алерт",
   "t": 1796398161
@@ -161,5 +156,11 @@
   "id": "alert-2026-12-10-HOOD-d",
   "caption": "⚡️🔻 <b>Robinhood</b> (HOOD) −5,08% за день, $70,57\n\n#алерт",
   "t": 1796919105
+ },
+ {
+  "id": "chart-2026-12-10-AMAT",
+  "caption": "📊 Акции <b>Applied Materials</b> упали на 6,38% за день\nЗа полгода: −38,59%, цена $305,21\n\n#графикдня",
+  "t": 1796921308,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-AMAT.png"
  }
 ]
