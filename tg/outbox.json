@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-04-ARM",
-  "caption": "📊 Акции <b>Arm</b> упали на 9,58% за день\nЗа полгода: −58,71%, цена $162,43\n\n#графикдня",
-  "t": 1796406213,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-04-ARM.png"
- },
- {
   "id": "alert-2026-12-04-HOOD-d",
   "caption": "⚡️🔻 <b>Robinhood</b> (HOOD) −5,42% за день, $69,23\n\n#алерт",
   "t": 1796417393
@@ -162,5 +156,10 @@
   "id": "alert-2026-12-10-DELL-d",
   "caption": "⚡️🔻 <b>Dell</b> (DELL) −5,28% за день, $335,32\n\n#алерт",
   "t": 1796927500
+ },
+ {
+  "id": "alert-2026-12-10-CRWD-d",
+  "caption": "⚡️🔻 <b>CrowdStrike</b> (CRWD) −5,08% за день, $233,86\n\n#алерт",
+  "t": 1796933522
  }
 ]
