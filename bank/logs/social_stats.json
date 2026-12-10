@@ -1,75 +1,75 @@
 {
- "collected_at": "2026-12-09T02:54:56Z",
- "day": "2026-12-09",
+ "collected_at": "2026-12-10T00:20:52Z",
+ "day": "2026-12-10",
  "rows": [
   {
    "platform": "instagram",
    "handle": "osnova_finance",
-   "day": "2026-12-09",
-   "followers": 83,
-   "posts": 199,
-   "views": 68196,
-   "reach": 40933,
-   "notes": "w7 v=20512 r=13738; w90 v=73711; api"
+   "day": "2026-12-10",
+   "followers": 88,
+   "posts": 206,
+   "views": 69821,
+   "reach": 41722,
+   "notes": "w7 v=19194 r=12938; w90 v=75569; api"
   },
   {
    "platform": "instagram",
    "handle": "osnova.property",
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "followers": 1,
-   "posts": 73,
-   "views": 2568,
-   "reach": 2006,
-   "notes": "w7 v=819 r=617; w90 v=2568; api"
+   "posts": 76,
+   "views": 2612,
+   "reach": 2036,
+   "notes": "w7 v=793 r=600; w90 v=2612; api"
   },
   {
    "platform": "instagram",
    "handle": "aleksandr_markets",
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "followers": 772,
-   "posts": 74,
-   "views": 41722,
-   "reach": 26894,
-   "notes": "w7 v=7061 r=4837; w90 v=109176; api"
+   "posts": 76,
+   "views": 33092,
+   "reach": 21840,
+   "notes": "w7 v=7124 r=5142; w90 v=108745; api"
   },
   {
    "platform": "instagram",
    "handle": "osnovatrade",
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "followers": 2,
-   "posts": 11,
-   "views": 384,
-   "reach": 347,
-   "notes": "w7 v=384 r=347; w90 v=384; api"
+   "posts": 12,
+   "views": 535,
+   "reach": 476,
+   "notes": "w7 v=535 r=476; w90 v=535; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_finance",
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "followers": 8,
-   "views": 4578,
-   "notes": "w7 v=1338; w90 v=16666; api"
+   "views": 4310,
+   "notes": "w7 v=1185; w90 v=16678; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "followers": 85,
-   "views": 5663,
-   "notes": "w7 v=1684; w90 v=7533; api"
+   "views": 4358,
+   "notes": "w7 v=1525; w90 v=7570; api"
   },
   {
    "platform": "threads",
    "handle": "aleksandr_markets",
-   "day": "2026-12-09",
-   "followers": 778,
-   "views": 17452,
-   "notes": "w7 v=1871; w90 v=73653; api"
+   "day": "2026-12-10",
+   "followers": 777,
+   "views": 16630,
+   "notes": "w7 v=1845; w90 v=73774; api"
   },
   {
    "platform": "telegram",
    "handle": "osnovafin",
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "followers": 9,
    "posts": 300,
    "views": 4,
@@ -78,11 +78,11 @@
   {
    "platform": "telegram",
    "handle": "aleksandr_markets",
-   "day": "2026-12-09",
+   "day": "2026-12-10",
    "followers": 81,
    "posts": 8,
-   "views": 34,
-   "notes": "w7 v=25; w90 v=54; api"
+   "views": 35,
+   "notes": "w7 v=28; w90 v=55; api"
   }
  ],
  "errors": [],
