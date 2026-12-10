@@ -58,6 +58,19 @@ NAMES = {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon
 
 OUTBOX = os.environ.get("OUTBOX_FILE", "tg/outbox.json")
 STATE = os.environ.get("STATE_FILE", "tg/state.json")
+NY = ZoneInfo("America/New_York")
+# 10.12: cron GitHub с 06.12 опаздывает на 8-14 часов. «Итоги дня 10 декабря» вышли 10.12 в 13:48 по Дубаю с цифрами за 9-е,
+# календарь дня в 21:50, график дня ночью. Теперь каждый режим публикует только в своё окно, опоздавший запуск пропускается.
+# Точное время даёт воркер Cloudflare (KICK в worker/feed-worker.js), cron GitHub остался запасным.
+DRY = os.environ.get("DRY_RUN") == "yes"
+
+
+def late(what, ok):
+    """True = запуск вне своего окна, публиковать нельзя (пробный запуск проходит всегда)."""
+    if ok or DRY:
+        return False
+    print(f"{what}: запуск вне окна ({dt.datetime.now(DXB):%d.%m %H:%M} по Дубаю), пропуск")
+    return True
 
 
 # ───────── форматирование ─────────
@@ -201,8 +214,16 @@ def push_out(item_id, img_path, caption):
 def evening():
     tick = [t for t, _, _ in INDICES + COMMOD + OTHER]
     data = closes(tick)
-    now = dt.datetime.now(DXB)
-    us_day = (now - dt.timedelta(hours=12)).date()  # торговый день США, закрытие около 01:00 по Дубаю
+    # 10.12: день берётся из последней свечи S&P 500, а не из часов. Итоги выходят только в день торгов
+    # с 16:05 до 21:00 по Нью-Йорку (01:05-06:00 по Дубаю зимой). В выходной и праздник США итогов нет.
+    ny = dt.datetime.now(NY)
+    if "^GSPC" not in data:
+        print("итоги дня: нет данных S&P 500, пропуск")
+        return False
+    bar = data["^GSPC"].index[-1]
+    us_day = dt.date(bar.year, bar.month, bar.day)
+    if late("итоги дня", us_day == ny.date() and dt.time(16, 5) <= ny.time() <= dt.time(21, 0)):
+        return False
     im, d = canvas("Итоги дня", f"{day_ru(us_day)}, {WD[us_day.weekday()]} · изменение к прошлому закрытию")
     y = 290
     y = section(d, y, "Индексы")
@@ -360,6 +381,9 @@ def calendar():
     json.dump(macro, open(MACRO_FILE, "w"), ensure_ascii=False, indent=1)
     print("макро-событий на сегодня:", len(macro))
     print("без перевода, пропущено:", skipped)
+    # 10.12: календарь дня имеет смысл только утром (до 12:00 по Дубаю). Файл макро-событий выше пишется всегда.
+    if late("календарь", dt.datetime.now(DXB).hour < 12):
+        return False
     if not rows:
         print("важных событий сегодня нет")
         return False
@@ -420,10 +444,20 @@ def calendar():
 
 def chart():
     import yfinance as yf
+    # 10.12: два окна по Дубаю, в каждом один график в день: 16:00-18:30 и 20:30-23:30
+    nowd = dt.datetime.now(DXB)
+    hm = nowd.hour * 60 + nowd.minute
+    slot = "a" if 16 * 60 <= hm < 18 * 60 + 30 else "b" if 20 * 60 + 30 <= hm < 23 * 60 + 30 else None
+    if late("график дня", slot is not None):
+        return False
+    st = load(STATE, {})
+    slot_key = f"{nowd.date().isoformat()}-{slot}"
+    if slot and slot_key in st.get("chart_slots", []):
+        print("график дня: в этом окне уже выходил, пропуск")
+        return False
     pool = BIG + ["BTC-USD", "GC=F", "BZ=F", "SI=F"]
     data = closes(pool, period="7d")
     moves = sorted(((abs(last_change(s)[1]), t) for t, s in data.items()), reverse=True)
-    st = load(STATE, {})
     used = st.get("chart_used", [])
     pick = next((t for _, t in moves if t not in used[-6:]), moves[0][1])
     hist = yf.download(pick, period="6mo", interval="1d", progress=False, auto_adjust=False)["Close"].dropna()
@@ -482,7 +516,11 @@ def chart():
         head = f"Акции <b>{name}</b> {'выросли' if c > 0 else 'упали'} на {pct(abs(c)).lstrip('+')} {when}"
     cap = f"📊 {head}\nЗа полгода: {pct(half)}, цена ${price(vals[-1])}\n\n#графикдня"
     ok = push_out(item, path, cap)
+    if DRY:
+        return ok
     st["chart_used"] = (used + [pick])[-20:]
+    if slot:
+        st["chart_slots"] = (st.get("chart_slots", []) + [slot_key])[-10:]
     json.dump(st, open(STATE, "w"), ensure_ascii=False, indent=1)
     return ok
 

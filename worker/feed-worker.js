@@ -1,4 +1,5 @@
-// OSNOVA Finance · лента v2.9 (06.12.2026): запуск публикаций GitHub по точному времени (6.12 cron GitHub молчал 14 часов)
+// OSNOVA Finance · лента v2.10 (10.12.2026): рыночные посты (календарь, график дня, алерты, итоги дня) и сводки Threads тоже запускает воркер: cron GitHub опаздывал на 8-14 часов, итоги дня вышли в 13:48
+// v2.9 (06.12.2026): запуск публикаций GitHub по точному времени (6.12 cron GitHub молчал 14 часов)
 // v2.8 (01.12.2026): открытая страница /pub/stats со счётчиками вступлений и кликов по источникам (без ключа, только числа)
 // v2.7 (01.12.2026): повторы сюжетов отсекаются кодом и выпускающим редактором (36 часов), около 50 постов в сутки вместо 100, без мелких компаний и REIT, «Главное за день» в 21:00
 // v2.6 (11.11.2026): разборы компаний из tg/outbox_report.json (#разбор)
@@ -817,7 +818,7 @@ async function linkStats(env) {
 
 async function pubStats(env) {
   const now = Date.now();
-  const out = { t: new Date(now).toISOString(), version: 'v2.8', sources: {} };
+  const out = { t: new Date(now).toISOString(), version: 'v2.10', sources: {} };
   for (const src of Object.keys(LINKS)) {
     out.sources[src] = { clicks: Number(await meta(env, 'clicks_' + src) || 0), joins: Number(await meta(env, 'joins_' + src) || 0) };
   }
@@ -1540,7 +1541,7 @@ async function status(env) {
     .map(r => ({ cik: r.k.slice(4), ...JSON.parse(r.v) }));
   const posted24 = (await env.DB.prepare(`SELECT COUNT(*) AS n FROM items WHERE status='posted' AND posted > ?`).bind(day).first()).n;
   return {
-    version: 'v2.8 01.12.2026', dubai_hour: dubaiHour(now), target: target(env), alert: env.ALERT_CHAT || null,
+    version: 'v2.10 10.12.2026', dubai_hour: dubaiHour(now), target: target(env), alert: env.ALERT_CHAT || null,
     posted_24h: posted24, day_cap: Number(env.DAY_CAP || CFG.dayCap), gap_min: Number(env.GAP_MIN || CFG.minGapMin),
     last_post_min_ago: (await meta(env, 'last_post')) ? Math.round((now - Number(await meta(env, 'last_post'))) / 60000) : null,
     counts_24h: counts, mix_24h: mix, sources, queue, posted, bad_numbers: bad, rejected: rej,
@@ -1649,6 +1650,7 @@ async function ensureSchema(env) {
 // v2.9: расписание публикаций соцсетей. Время UTC. Окно 40 минут: при цикле раз в 5-15 минут запуск не пропадёт.
 // GitHub-cron в workflow оставлен запасным: повтор рубрики и карусели за день скрипты пропускают сами.
 const GH_REPO = 'aleksandr-pm/osnova-finance-data';
+const WEEKDAYS = [1, 2, 3, 4, 5];
 const KICK = [
   ['04:47', 'reels.yml', { dry_run: 'no', slot: 'world' }],
   ['05:40', 'conversion.yml', null],
@@ -1666,13 +1668,27 @@ const KICK = [
   ['14:30', 'trade.yml', { dry_run: 'no' }],
   ['16:16', 'trade.yml', { dry_run: 'no' }],
   ['17:00', 'trade.yml', { dry_run: 'no' }],
+  // v2.10: рыночные посты Telegram (scripts/market.py), только пн-пт по UTC. Скрипт сам пропускает запуск вне своего окна.
+  ['04:05', 'market.yml', { mode: 'calendar', dry_run: 'no' }, WEEKDAYS],  // 08:05 Дубай
+  ['12:15', 'market.yml', { mode: 'chart', dry_run: 'no' }, WEEKDAYS],     // 16:15 Дубай
+  ['16:45', 'market.yml', { mode: 'chart', dry_run: 'no' }, WEEKDAYS],     // 20:45 Дубай
+  ['21:20', 'market.yml', { mode: 'evening', dry_run: 'no' }, WEEKDAYS],   // 01:20 Дубай, итоги дня
+  // алерты раз в 20 минут, 13:50-21:10 UTC (сессия Нью-Йорка зимой и летом)
+  ...[13, 14, 15, 16, 17, 18, 19, 20, 21].flatMap(h => [10, 30, 50].map(m => [h, m]))
+    .filter(([h, m]) => h * 60 + m >= 13 * 60 + 50 && h * 60 + m <= 21 * 60 + 10)
+    .map(([h, m]) => [`${h}:${m}`, 'market.yml', { mode: 'alerts', dry_run: 'no' }, WEEKDAYS]),
+  // сводки из Telegram в Threads: скрипт не публикует сводку старше 5 часов и не повторяет её
+  ['04:52', 'threads-digest.yml', { mode: 'morning', dry_run: 'no' }],     // 08:52 Дубай, @osnova_finance
+  ['17:22', 'threads-digest.yml', { mode: 'evening', dry_run: 'no' }],     // 21:22 Дубай, @osnova_report
 ];
 
 async function ghKick(env) {
   if (!env.GH_DISPATCH) return;
   const now = Date.now();
   const d = new Date(now).toISOString().slice(0, 10);
-  for (const [hm, wf, inputs] of KICK) {
+  const wd = new Date(now).getUTCDay();
+  for (const [hm, wf, inputs, days] of KICK) {
+    if (days && !days.includes(wd)) continue;
     const [h, m] = hm.split(':').map(Number);
     const t = Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10), h, m);
     if (now < t || now > t + 40 * 60000) continue;
