@@ -1,16 +1,5 @@
 [
  {
-  "id": "alert-2026-12-04-HOOD-d",
-  "caption": "⚡️🔻 <b>Robinhood</b> (HOOD) −5,42% за день, $69,23\n\n#алерт",
-  "t": 1796417393
- },
- {
-  "id": "evening-2026-12-04",
-  "caption": "📈 <b>Итоги дня 4 декабря</b>\n\nS&P 500 −1,47%, Nasdaq −2,37%, Dow Jones −0,77%\nНефть Brent −1,61%, Золото +1,30%\n\n#итогидня",
-  "t": 1796422348,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-04.png"
- },
- {
   "id": "chart-2026-12-07-ORCL",
   "caption": "📊 Акции <b>Oracle</b> упали на 9,44% за 4 декабря\nЗа полгода: −54,36%, цена $97,52\n\n#графикдня",
   "t": 1796650111,
@@ -161,5 +150,15 @@
   "id": "alert-2026-12-10-CRWD-d",
   "caption": "⚡️🔻 <b>CrowdStrike</b> (CRWD) −5,08% за день, $233,86\n\n#алерт",
   "t": 1796933522
+ },
+ {
+  "id": "alert-2026-12-10-QCOM-d",
+  "caption": "⚡️🔻 <b>Qualcomm</b> (QCOM) −5,60% за день, $151,96\n\n#алерт",
+  "t": 1796937096
+ },
+ {
+  "id": "alert-2026-12-10-TSM-d",
+  "caption": "⚡️🔻 <b>TSMC</b> (TSM) −5,03% за день, $324,27\n\n#алерт",
+  "t": 1796937096
  }
 ]
