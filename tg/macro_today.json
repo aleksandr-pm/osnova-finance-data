@@ -1,26 +1,50 @@
 [
  {
-  "id": "2026-12-09-CAD-Overnight Rate",
-  "t": 1796827500,
-  "country": "CAD",
-  "flag": "🇨🇦",
-  "title": "Overnight Rate",
-  "name_ru": "Решение Банка Канады по ставке",
-  "forecast": "2.75%",
-  "previous": "2.50%",
-  "forecast_ru": "2,75%",
-  "previous_ru": "2,50%"
- },
- {
-  "id": "2026-12-09-USD-Federal Funds Rate",
-  "t": 1796842800,
+  "id": "2026-12-10-USD-Core CPI m/m",
+  "t": 1796909400,
   "country": "USD",
   "flag": "🇺🇸",
-  "title": "Federal Funds Rate",
-  "name_ru": "Решение ФРС по ставке",
-  "forecast": "4.25%",
-  "previous": "4.00%",
-  "forecast_ru": "4,25%",
-  "previous_ru": "4,00%"
+  "title": "Core CPI m/m",
+  "name_ru": "Базовая инфляция (CPI), м/м",
+  "forecast": "0.2%",
+  "previous": "0.3%",
+  "forecast_ru": "0,2%",
+  "previous_ru": "0,3%"
+ },
+ {
+  "id": "2026-12-10-USD-Core CPI y/y",
+  "t": 1796909400,
+  "country": "USD",
+  "flag": "🇺🇸",
+  "title": "Core CPI y/y",
+  "name_ru": "Базовая инфляция (CPI), г/г",
+  "forecast": "2.9%",
+  "previous": "2.6%",
+  "forecast_ru": "2,9%",
+  "previous_ru": "2,6%"
+ },
+ {
+  "id": "2026-12-10-USD-CPI m/m",
+  "t": 1796909400,
+  "country": "USD",
+  "flag": "🇺🇸",
+  "title": "CPI m/m",
+  "name_ru": "Инфляция (CPI), м/м",
+  "forecast": "-0.1%",
+  "previous": "0.4%",
+  "forecast_ru": "−0,1%",
+  "previous_ru": "0,4%"
+ },
+ {
+  "id": "2026-12-10-USD-CPI y/y",
+  "t": 1796909400,
+  "country": "USD",
+  "flag": "🇺🇸",
+  "title": "CPI y/y",
+  "name_ru": "Инфляция (CPI), г/г",
+  "forecast": "3.7%",
+  "previous": "3.7%",
+  "forecast_ru": "3,7%",
+  "previous_ru": "3,7%"
  }
 ]
