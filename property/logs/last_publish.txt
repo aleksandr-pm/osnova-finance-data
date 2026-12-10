@@ -1,20 +1,19 @@
-Слот reel: в очереди 116 из 315; LIVE=да
-Следующий: v7_fx_t6 (media/v7_fx_t6.mp4)
+Слот reel: в очереди 115 из 315; LIVE=да
+Следующий: v5_ls_top (media/v5_ls_top.mp4)
 ---
-Waited since 2020? Offices in Business Avenue AA1, JLT, now sell for 4.3x the 2020 price.
+Five Dubai offices sold for over AED 60 million in 2026.
 
-Median price paid per sq ft, ready offices:
-2020: AED 408
-2026: AED 1,770
+Enara by Omniyat: AED 70.4M, 13,768 sq ft
+Lumena by Omniyat: AED 69.0M
+Bureau Lamar: AED 68.0M and AED 66.1M
+Shahrukhz by Danube: AED 62.4M
 
-A 1,000 sq ft office: AED 408K then, AED 1.77M now.
+Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
-
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: DLD registered office sales, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17929441506242274, загрузка 3.6 МБ
-Опубликовано: v7_fx_t6 → 18112043230964177
-exit=0 2026-12-10T06:26:33.213343+00:00
+Контейнер 17929623345242274, загрузка 0.2 МБ
+Опубликовано: v5_ls_top → 18351495925254576
+exit=0 2026-12-10T20:08:15.336713+00:00
