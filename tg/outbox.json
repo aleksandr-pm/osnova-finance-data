@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-03-MSTR",
-  "caption": "📊 Акции <b>Strategy</b> упали на 16,78% за день\nЗа полгода: −44,79%, цена $69,86\n\n#графикдня",
-  "t": 1796323279,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-03-MSTR.png"
- },
- {
   "id": "evening-2026-12-03",
   "caption": "📈 <b>Итоги дня 3 декабря</b>\n\nS&P 500 +0,06%, Nasdaq +0,34%, Dow Jones −0,20%\nНефть Brent −5,43%, Золото +2,16%\n\n#итогидня",
   "t": 1796338729,
@@ -163,5 +157,11 @@
   "caption": "📊 Акции <b>Strategy</b> выросли на 8,85% за 9 декабря\nЗа полгода: −39,23%, цена $70,1\n\n#графикдня",
   "t": 1796884138,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-MSTR.png"
+ },
+ {
+  "id": "evening-2026-12-10",
+  "caption": "📈 <b>Итоги дня 10 декабря</b>\n\nS&P 500 +0,01%, Nasdaq +0,16%, Dow Jones −0,01%\nНефть Brent +0,36%, Золото −0,45%\n\n#итогидня",
+  "t": 1796896091,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-10.png"
  }
 ]
