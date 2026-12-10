@@ -1,7 +1,9 @@
 {
  "earn_seen": {
   "AZO-2027Q1": 1796765991,
-  "SNPS-2026Q4": 1796793636
+  "SNPS-2026Q4": 1796793636,
+  "ADBE-2026Q4": 1796862504,
+  "AVGO-2026Q4": 1796862507
  },
  "caps": {
   "ACRE": {
@@ -6981,6 +6983,86 @@
    "cap": 846.19,
    "name": "Petco Health and Wellness Company Inc",
    "ind": "Retail"
+  },
+  "ADBE": {
+   "cap": 80992.52321235153,
+   "name": "Adobe Inc",
+   "ind": "Technology"
+  },
+  "ASYS": {
+   "cap": 198.541884,
+   "name": "Amtech Systems Inc",
+   "ind": "Semiconductors"
+  },
+  "AVGO": {
+   "cap": 1510233.3273816004,
+   "name": "Broadcom Inc",
+   "ind": "Semiconductors"
+  },
+  "CGNT": {
+   "cap": 615.869314637717,
+   "name": "COGNYTE SOFTWARE LTD.",
+   "ind": "Technology"
+  },
+  "CHWY": {
+   "cap": 10602.840681228,
+   "name": "Chewy Inc",
+   "ind": "Retail"
+  },
+  "CPB": {
+   "cap": 6510.462916250768,
+   "name": "Campbell's Co",
+   "ind": "Food Products"
+  },
+  "CULP": {
+   "cap": 40.11626965909091,
+   "name": "Culp Inc",
+   "ind": "Textiles, Apparel & Luxury Goods"
+  },
+  "DAKT": {
+   "cap": 805.0709487703097,
+   "name": "Daktronics Inc",
+   "ind": "Electrical Equipment"
+  },
+  "DLHC": {
+   "cap": 34.783284581497796,
+   "name": "DLH Holdings Corp",
+   "ind": "Professional Services"
+  },
+  "FEIM": {
+   "cap": 684.739443594374,
+   "name": "Frequency Electronics Inc",
+   "ind": "Electrical Equipment"
+  },
+  "HNNA": {
+   "cap": 78.56984047142856,
+   "name": "Hennessy Advisors Inc",
+   "ind": "Financial Services"
+  },
+  "JACK": {
+   "cap": 236.48114533734943,
+   "name": "Jack in the Box Inc",
+   "ind": "Hotels, Restaurants & Leisure"
+  },
+  "KEQU": {
+   "cap": 103.33493023117647,
+   "name": "Kewaunee Scientific Corp",
+   "ind": "Health Care"
+  },
+  "MTN": {
+   "cap": 4898.662456341641,
+   "name": "Vail Resorts, Inc.",
+   "ind": "Hotels, Restaurants & Leisure"
+  },
+  "PLAB": {
+   "cap": 1150.4447702964428,
+   "name": "Photronics, Inc.",
+   "ind": "Semiconductors"
+  },
+  "PPIH": {
+   "cap": 271.34237103952864,
+   "name": "Perma-Pipe International Holdings Inc",
+   "ind": "Machinery"
   }
  },
  "earn_done": [
@@ -7057,6 +7139,8 @@
   "SNOW-2027Q3",
   "VEEV-2027Q3",
   "AZO-2027Q1",
-  "SNPS-2026Q4"
+  "SNPS-2026Q4",
+  "ADBE-2026Q4",
+  "AVGO-2026Q4"
  ]
 }
