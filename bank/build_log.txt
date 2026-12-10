@@ -10,7 +10,6 @@ WDI: стран 217
   wdi_fi_res_totl_cd_desc: 2025, стран 132
   wdi_cm_mkt_lcap_cd_desc: 2025, стран 68
   wdi_bx_klt_dinv_cd_wd_desc: 2025, стран 200
-  ошибка HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120) https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?format=json&per_page=20000&date=2000:2025
   wdi_bx_trf_pwkr_cd_dt_desc: 2025, стран 132
   wdi_bm_trf_pwkr_cd_dt_desc: 2025, стран 135
   wdi_bx_trf_pwkr_dt_gd_zs_desc: 2025, стран 111
@@ -240,4 +239,4 @@ FAO TCL: строк после фильтра 55124
 Итого рейтингов: 180
 Обложки: 180 из 180
 По блокам: agro 92, cis 30, economy 44, money 14
-exit=0 2026-12-10T10:25:37Z
+exit=0 2026-12-10T11:05:38Z
