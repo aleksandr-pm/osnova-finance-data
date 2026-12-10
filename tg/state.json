@@ -1,6 +1,5 @@
 {
  "chart_used": [
-  "ORCL",
   "MU",
   "SI=F",
   "SHOP",
@@ -19,7 +18,8 @@
   "IBM",
   "CRWD",
   "MU",
-  "MSTR"
+  "MSTR",
+  "COIN"
  ],
  "alerts": {
   "NVDA:down": "2026-12-04",
@@ -36,5 +36,8 @@
   "DELL:down": "2026-12-04",
   "TSM:down": "2026-12-04",
   "HOOD:down": "2026-12-04"
- }
+ },
+ "chart_slots": [
+  "2026-12-10-a"
+ ]
 }
