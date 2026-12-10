@@ -1,26 +1,26 @@
 {
- "collected_at": "2026-12-10T00:20:52Z",
+ "collected_at": "2026-12-10T07:06:42Z",
  "day": "2026-12-10",
  "rows": [
   {
    "platform": "instagram",
    "handle": "osnova_finance",
    "day": "2026-12-10",
-   "followers": 88,
-   "posts": 206,
-   "views": 69821,
-   "reach": 41722,
-   "notes": "w7 v=19194 r=12938; w90 v=75569; api"
+   "followers": 90,
+   "posts": 208,
+   "views": 70581,
+   "reach": 42138,
+   "notes": "w7 v=19954 r=13380; w90 v=76329; api"
   },
   {
    "platform": "instagram",
    "handle": "osnova.property",
    "day": "2026-12-10",
    "followers": 1,
-   "posts": 76,
-   "views": 2612,
-   "reach": 2036,
-   "notes": "w7 v=793 r=600; w90 v=2612; api"
+   "posts": 78,
+   "views": 2619,
+   "reach": 2038,
+   "notes": "w7 v=800 r=604; w90 v=2619; api"
   },
   {
    "platform": "instagram",
@@ -28,27 +28,27 @@
    "day": "2026-12-10",
    "followers": 772,
    "posts": 76,
-   "views": 33092,
+   "views": 33113,
    "reach": 21840,
-   "notes": "w7 v=7124 r=5142; w90 v=108745; api"
+   "notes": "w7 v=7144 r=5144; w90 v=108385; api"
   },
   {
    "platform": "instagram",
    "handle": "osnovatrade",
    "day": "2026-12-10",
    "followers": 2,
-   "posts": 12,
-   "views": 535,
-   "reach": 476,
-   "notes": "w7 v=535 r=476; w90 v=535; api"
+   "posts": 13,
+   "views": 654,
+   "reach": 583,
+   "notes": "w7 v=654 r=583; w90 v=654; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_finance",
    "day": "2026-12-10",
    "followers": 8,
-   "views": 4310,
-   "notes": "w7 v=1185; w90 v=16678; api"
+   "views": 4315,
+   "notes": "w7 v=1190; w90 v=16683; api"
   },
   {
    "platform": "threads",
@@ -56,15 +56,15 @@
    "day": "2026-12-10",
    "followers": 85,
    "views": 4358,
-   "notes": "w7 v=1525; w90 v=7570; api"
+   "notes": "w7 v=1525; w90 v=7557; api"
   },
   {
    "platform": "threads",
    "handle": "aleksandr_markets",
    "day": "2026-12-10",
    "followers": 777,
-   "views": 16630,
-   "notes": "w7 v=1845; w90 v=73774; api"
+   "views": 16643,
+   "notes": "w7 v=1858; w90 v=73761; api"
   },
   {
    "platform": "telegram",
