@@ -1,11 +1,5 @@
 [
  {
-  "id": "calendar-2026-12-04",
-  "caption": "🗓 <b>Экономический календарь на 4 декабря</b>\n\nГлавное:\n17:30 🇨🇦 Уровень безработицы\n17:30 🇺🇸 Средняя почасовая зарплата, м/м\n17:30 🇺🇸 Новые рабочие места вне сельского хозяйства (NFP)\n17:30 🇺🇸 Уровень безработицы\n\nВремя по Дубаю · #календарь",
-  "t": 1796361274,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-04.png"
- },
- {
   "id": "chart-2026-12-04-PANW",
   "caption": "📊 Акции <b>Palo Alto Networks</b> выросли на 14,17% за 3 декабря\nЗа полгода: +65,41%, цена $461,91\n\n#графикдня",
   "t": 1796390941,
@@ -163,5 +157,10 @@
   "caption": "📊 Акции <b>Coinbase</b> выросли на 8,84% за 9 декабря\nЗа полгода: −30,25%, цена $107,39\n\n#графикдня",
   "t": 1796905056,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-COIN.png"
+ },
+ {
+  "id": "alert-2026-12-10-AVGO-u",
+  "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +8,80% за день, $344,22\n\n#алерт",
+  "t": 1796914293
  }
 ]

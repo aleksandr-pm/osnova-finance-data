@@ -22,20 +22,7 @@
   "COIN"
  ],
  "alerts": {
-  "NVDA:down": "2026-12-04",
-  "AVGO:down": "2026-12-04",
-  "ORCL:down": "2026-12-04",
-  "AMD:down": "2026-12-04",
-  "AMAT:down": "2026-12-04",
-  "INTC:down": "2026-12-04",
-  "MU:down": "2026-12-04",
-  "COIN:down": "2026-12-04",
-  "MSTR:down": "2026-12-04",
-  "SMCI:down": "2026-12-04",
-  "ARM:down": "2026-12-04",
-  "DELL:down": "2026-12-04",
-  "TSM:down": "2026-12-04",
-  "HOOD:down": "2026-12-04"
+  "AVGO:up": "2026-12-10"
  },
  "chart_slots": [
   "2026-12-10-a"
