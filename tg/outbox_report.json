@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-duel_ny_gdp_mktp_cd_by_uz",
-  "t": 1796579459,
-  "caption": "📈 <b>Узбекистан: ВВП вырос в 10,7 раза с 2000 года</b>\n\n<b>ВВП: Беларусь и Узбекистан, 2025 год и рост с 2000</b>\n1. 🇺🇿 Узбекистан: $147 млрд, рост в 10,7 раза\n2. 🇧🇾 Беларусь: $93,4 млрд, рост в 7,3 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_by_uz.jpg"
- },
- {
   "id": "reel-bil_country_de",
   "t": 1796594869,
   "caption": "📈 <b>Самые богатые люди Германии: №1 Дитер Шварц, $61,9 млрд</b>\n\n<b>Топ-10</b>\n1. 🇩🇪 Дитер Шварц: $61,9 млрд\n2. 🇩🇪 Андреас фон Бехтольсхайм с семьёй: $35,4 млрд\n3. 🇩🇪 Райнхольд Вюрт с семьёй: $27,5 млрд\n4. 🇩🇪 Сюзанне Клаттен: $23,5 млрд\n5. 🇩🇪 Штефан Квандт: $22,7 млрд\n6. 🇩🇪 Беате Хайстер: $18,1 млрд\n7. 🇩🇪 Карл Альбрехт-младший с семьёй: $18,1 млрд\n8. 🇩🇪 Тео Альбрехт-младший с семьёй: $17,2 млрд\n9. 🇩🇪 Людвиг Меркле: $16,8 млрд\n10. 🇩🇪 Георг Шеффлер: $14,4 млрд\n\nИсточник: Forbes Real-Time Billionaires, на 30 ноября 2026.\n#рейтинг",
@@ -115,5 +109,11 @@
   "t": 1796878282,
   "caption": "📈 <b>Россия обогнала Испанию в 2008 году</b>\n\n<b>ВВП: Россия, Италия, Испания, 2025 год и рост с 2000</b>\n1. 🇷🇺 Россия: $2,6 трлн, рост в 9,9 раза\n2. 🇮🇹 Италия: $2,6 трлн, рост в 2,2 раза\n3. 🇪🇸 Испания: $1,9 трлн, рост в 3,2 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_ru_it_es.jpg"
+ },
+ {
+  "id": "reel-duel_ny_gdp_mktp_cd_ru_in_kr",
+  "t": 1796892663,
+  "caption": "📈 <b>Россия обогнала Южную Корею в 2007 году</b>\n\n<b>ВВП: Россия, Индия, Южная Корея, 2025 год и рост с 2000</b>\n1. 🇮🇳 Индия: $4 трлн, рост в 8,4 раза\n2. 🇷🇺 Россия: $2,6 трлн, рост в 9,9 раза\n3. 🇰🇷 Южная Корея: $1,9 трлн, рост в 3,1 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_ru_in_kr.jpg"
  }
 ]
