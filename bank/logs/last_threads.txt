@@ -1,21 +1,14 @@
-threads: mkt_sector_food (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4bd2ce53592f/bank/cards_markets/mkt_sector_food.jpg
+threads: duel_ne_exp_gnfs_cd_ru_de (economy, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/9ef157c2e5bc/bank/covers/duel_ne_exp_gnfs_cd_ru_de.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/9ef157c2e5bc/bank/cards/duel_ne_exp_gnfs_cd_ru_de.jpg
 ---
-Крупнейшие производители еды по капитализации, декабрь 2026:
-1. 🇨🇭 Nestlé · $266 млрд
-2. 🇺🇸 McDonald · $201 млрд
-3. 🇬🇧 Unilever · $144 млрд
-4. 🇺🇸 Mondelez International · $84,2 млрд
-5. 🇺🇸 DoorDash · $74,7 млрд
-6. 🇬🇧 Compass Group · $62,9 млрд
-7. 🇮🇳 Hindustan Unilever · $55,8 млрд
-8. 🇺🇸 Chipotle Mexican Grill · $48,9 млрд
-9. 🇫🇷 Danone · $48,3 млрд
-10. 🇺🇸 Yum! Brands · $45,2 млрд
-№1: Nestlé, $266 млрд.
+Экспорт: Россия и Германия, 2000-2025:
+1. 🇩🇪 Германия · $2 трлн, в 3,5 раза
+2. 🇷🇺 Россия · $466 млрд, в 4,1 раза
+Россия: экспорт вырос в 4,1 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 17996131689091792
-Опубликовано: 18061963901569927. Осталось новых рейтингов: 164
-exit=0 2026-12-09T19:21:36Z
+Threads: с картинкой
+Ответ со ссылкой: 17924416464460801
+Опубликовано: 18193930528412562. Осталось новых рейтингов: 163
+exit=0 2026-12-10T21:16:42Z
