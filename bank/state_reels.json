@@ -910,6 +910,15 @@
    "post": "18458015659123111",
    "music": "mixkit-driving-ambition-32.mp3",
    "slot": "world"
+  },
+  {
+   "id": "duel_ny_gdp_mktp_cd_ru_in_kr",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-10T08:51:03.543241+00:00",
+   "post": "17872971042662746",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "markets"
   }
  ]
 }
