@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-03-DELL-u",
-  "caption": "⚡️🔺 <b>Dell</b> (DELL) +8,25% за день, $386,61\n\n#алерт",
-  "t": 1796319177
- },
- {
   "id": "chart-2026-12-03-MSTR",
   "caption": "📊 Акции <b>Strategy</b> упали на 16,78% за день\nЗа полгода: −44,79%, цена $69,86\n\n#графикдня",
   "t": 1796323279,
@@ -162,5 +157,11 @@
   "caption": "📊 Акции <b>Micron</b> выросли на 11,11% за день\nЗа полгода: −17,13%, цена $739,08\n\n#графикдня",
   "t": 1796871449,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-MU.png"
+ },
+ {
+  "id": "chart-2026-12-10-MSTR",
+  "caption": "📊 Акции <b>Strategy</b> выросли на 8,85% за 9 декабря\nЗа полгода: −39,23%, цена $70,1\n\n#графикдня",
+  "t": 1796884138,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-MSTR.png"
  }
 ]
