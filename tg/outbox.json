@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-07-TSLA",
-  "caption": "📊 Акции <b>Tesla</b> упали на 10,71% за день\nЗа полгода: −10,30%, цена $366,84\n\n#графикдня",
-  "t": 1796665551,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-07-TSLA.png"
- },
- {
   "id": "evening-2026-12-07",
   "caption": "📈 <b>Итоги дня 7 декабря</b>\n\nS&P 500 −1,02%, Nasdaq −1,49%, Dow Jones −0,67%\nНефть Brent −0,50%, Золото +0,73%\n\n#итогидня",
   "t": 1796713814,
@@ -159,5 +153,11 @@
   "id": "calendar-2026-12-11",
   "caption": "🗓 <b>Экономический календарь на 11 декабря</b>\n\n11:00 🇬🇧 ВВП, м/м (прогноз 0,1% · ранее 0,2%)\n23:00 🇺🇸 Выступление члена ФРС (Waller)\n\nСпокойный день: важной статистики нет.\n\nВремя по Дубаю · #календарь",
   "t": 1796962038
+ },
+ {
+  "id": "chart-2026-12-11-CAT",
+  "caption": "📊 Акции <b>Caterpillar</b> упали на 7,77% за 10 декабря\nЗа полгода: −40,93%, цена $530,2\n\n#графикдня",
+  "t": 1796991463,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-11-CAT.png"
  }
 ]
