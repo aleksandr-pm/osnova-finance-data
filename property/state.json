@@ -661,6 +661,14 @@
    "at": "2026-12-11T06:34:55.310172+00:00",
    "post": "error",
    "err": "media_publish: HTTP 403 {\"error\": {\"message\": \"Application request limit reached\", \"code\": 4, \"type\": \"OAuthException\", \"error_subcode\": 2207051, \"is_transient\": false, \"error_user_msg\": \"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произош"
+  },
+  {
+   "id": "v7_fx_t8",
+   "at": "2026-12-11T08:13:10.053601+00:00",
+   "post": "18084788192384062",
+   "type": "reel",
+   "dubai_time": "12:13",
+   "timeset": "manual"
   }
  ]
 }
