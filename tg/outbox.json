@@ -1,23 +1,5 @@
 [
  {
-  "id": "evening-2026-12-08",
-  "caption": "📈 <b>Итоги дня 8 декабря</b>\n\nS&P 500 +0,48%, Nasdaq +0,84%, Dow Jones +0,63%\nНефть Brent −2,53%, Золото −0,38%\n\n#итогидня",
-  "t": 1796795890,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-08.png"
- },
- {
-  "id": "calendar-2026-12-09",
-  "caption": "🗓 <b>Экономический календарь на 9 декабря</b>\n\nГлавное:\n18:45 🇨🇦 Решение Банка Канады по ставке\n23:00 🇺🇸 Решение ФРС по ставке\n23:00 🇺🇸 Прогнозы ФРС\n23:00 🇺🇸 Заявление ФРС\n23:30 🇺🇸 Пресс-конференция ФРС\n\nВремя по Дубаю · #календарь",
-  "t": 1796838619,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-09.png"
- },
- {
-  "id": "chart-2026-12-10-MU",
-  "caption": "📊 Акции <b>Micron</b> выросли на 11,11% за день\nЗа полгода: −17,13%, цена $739,08\n\n#графикдня",
-  "t": 1796871449,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-MU.png"
- },
- {
   "id": "chart-2026-12-10-MSTR",
   "caption": "📊 Акции <b>Strategy</b> выросли на 8,85% за 9 декабря\nЗа полгода: −39,23%, цена $70,1\n\n#графикдня",
   "t": 1796884138,
@@ -156,5 +138,20 @@
   "id": "alert-2026-12-11-MSTR-d",
   "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −5,24% за день, $60,96\n\n#алерт",
   "t": 1797001910
+ },
+ {
+  "id": "alert-2026-12-11-AVGO-u",
+  "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +7,54% за день, $346,99\n\n#алерт",
+  "t": 1797006733
+ },
+ {
+  "id": "alert-2026-12-11-MU-u",
+  "caption": "⚡️🔺 <b>Micron</b> (MU) +7,53% за день, $763,23\n\n#алерт",
+  "t": 1797006733
+ },
+ {
+  "id": "alert-2026-12-11-SHOP-u",
+  "caption": "⚡️🔺 <b>Shopify</b> (SHOP) +8,16% за день, $158,13\n\n#алерт",
+  "t": 1797006733
  }
 ]
