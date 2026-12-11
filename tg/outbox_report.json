@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-duel_ny_gdp_pcap_pp_cd_ru_cn_br",
-  "t": 1796619070,
-  "caption": "📈 <b>Россия обогнала Бразилию в 2005 году</b>\n\n<b>ВВП на человека по паритету: Россия, Китай, Бразилия, 2025 год и рост с 2000</b>\n1. 🇷🇺 Россия: $49 568, рост в 7,3 раза\n2. 🇨🇳 Китай: $29 333, рост в 9,9 раза\n3. 🇧🇷 Бразилия: $23 433, рост в 2,6 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg"
- },
- {
   "id": "reel-duel_fi_res_totl_cd_ch_ru_in",
   "t": 1796633478,
   "caption": "📈 <b>Россия: резервы выросли в 22 раза с 2000 года</b>\n\n<b>Резервы: Швейцария, Россия, Индия, 2024 год и рост с 2000</b>\n1. 🇨🇭 Швейцария: $909 млрд, рост в 17 раз\n2. 🇮🇳 Индия: $643 млрд, рост в 15,7 раза\n3. 🇷🇺 Россия: $608 млрд, рост в 22 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2024.\n#рейтинг",
@@ -114,5 +108,11 @@
   "t": 1796925089,
   "caption": "📈 <b>Армения: ВВП вырос в 15,3 раза с 2000 года</b>\n\n<b>ВВП: Азербайджан, Грузия, Армения, 2025 год и рост с 2000</b>\n1. 🇦🇿 Азербайджан: $75,9 млрд, рост в 14,4 раза\n2. 🇬🇪 Грузия: $38,1 млрд, рост в 12,5 раза\n3. 🇦🇲 Армения: $29,2 млрд, рост в 15,3 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_az_ge_am.jpg"
+ },
+ {
+  "id": "reel-duel_ne_exp_gnfs_cd_ru_sa_ae",
+  "t": 1796964664,
+  "caption": "📈 <b>ОАЭ обогнали Саудовскую Аравию в 2013 году</b>\n\n<b>Экспорт: Россия, Саудовская Аравия, ОАЭ, 2023 год и рост с 2001</b>\n1. 🇦🇪 ОАЭ: $558 млрд, рост в 11 раз\n2. 🇷🇺 Россия: $466 млрд, рост в 4,1 раза\n3. 🇸🇦 Саудовская Аравия: $375 млрд, рост в 5,1 раза\n\nИсточник: World Bank, World Development Indicators, 2001-2023.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ne_exp_gnfs_cd_ru_sa_ae.jpg"
  }
 ]
