@@ -982,6 +982,15 @@
    "post": "18044037173850460",
    "music": "nastelbom-breaking-news-news-629327.mp3",
    "slot": "insiders"
+  },
+  {
+   "id": "cty_kz",
+   "block": "country",
+   "fmt": "country",
+   "at": "2026-12-11T17:53:14.213261+00:00",
+   "post": "18026194346955592",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "cis"
   }
  ]
 }
