@@ -1,14 +1,1 @@
-[
- {
-  "id": "2026-12-11-GBP-GDP m/m",
-  "t": 1796972400,
-  "country": "GBP",
-  "flag": "🇬🇧",
-  "title": "GDP m/m",
-  "name_ru": "ВВП, м/м",
-  "forecast": "0.1%",
-  "previous": "0.2%",
-  "forecast_ru": "0,1%",
-  "previous_ru": "0,2%"
- }
-]
+[]
