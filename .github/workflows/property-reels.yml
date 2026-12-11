@@ -3,11 +3,8 @@ name: property-reels
 # Публикация только при наличии property/LIVE. Пауза: дата в property/pause_until.txt.
 on:
   schedule:
-    # По Дубаю: Reels 08:41, пост 09:11, Reels 12:11, Reels 15:41, пост 17:11, Reels 20:41
-    - cron: "41 4 * * *"
-    - cron: "41 11 * * *"
+    # По Дубаю: пост 09:11, пост 17:11, Reels 20:41 (сюжетный ролик через день, в остальные дни короткий)
     - cron: "11 5 * * *"
-    - cron: "11 8 * * *"
     - cron: "11 13 * * *"
     - cron: "41 16 * * *"
   push:

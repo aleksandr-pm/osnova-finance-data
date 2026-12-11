@@ -1,0 +1,27 @@
+name: property-voice
+# Озвучка сюжетных роликов @osnova.property через ElevenLabs. Тексты: property/voice/<id>.txt, результат: property/voice/<id>.mp3.
+# Нужен секрет ELEVENLABS_API_KEY. Голос: property/voice/voice_id.txt (id голоса из библиотеки ElevenLabs).
+on:
+  push:
+    branches: [main]
+    paths: ["property/voice/*.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: property-voice
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python property/voice/gen.py
+      - name: Save
+        run: |
+          git config user.name "osnova-bot"
+          git config user.email "osnova-bot@users.noreply.github.com"
+          git add property/voice
+          git commit -m "property: voice [skip ci]" || true
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
