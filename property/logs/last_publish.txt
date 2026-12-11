@@ -1,20 +1,25 @@
-Слот reel: в очереди 112 из 315; LIVE=да
-Следующий: v7_fx_t8 (media/v7_fx_t8.mp4)
+Слот reel: в очереди 111 из 315; LIVE=да
+Следующий: v5_rk_traded (media/v5_rk_traded.mp4)
 ---
-Waited since 2020? Offices in The Opus, Business Bay, now sell for 4.2x the 2020 price.
+The most traded ready office towers in Dubai, 2026.
 
-Median price paid per sq ft, ready offices:
-2020: AED 1,300
-2026: AED 5,397
+Bay Square: 62 sales
+Tamani Arts: 57 sales
+JBC 5, JLT: 39 sales
+The One Tower: 38 sales
+JBC 1, JLT: 37 sales
+Burlington Tower: 36 sales
+Churchill Tower: 34 sales
+Dubai Star, JLT: 34 sales
 
-A 1,000 sq ft office: AED 1,300K then, AED 5.40M now.
+Liquidity matters when you sell. These towers have buyers every month.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17929735821242274, загрузка 2.3 МБ
-Опубликовано: v7_fx_t8 → 18084788192384062
-exit=0 2026-12-11T08:13:10.054866+00:00
+Контейнер 17929737324242274, загрузка 0.2 МБ
+Опубликовано: v5_rk_traded → 18109668824199700
+exit=0 2026-12-11T08:28:30.532904+00:00
