@@ -946,6 +946,15 @@
    "post": "17971093125236235",
    "music": "vaitsez-vlog-vlog-beat-620108.mp3",
    "slot": "cis"
+  },
+  {
+   "id": "duel_ne_exp_gnfs_cd_ru_sa_ae",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-11T04:51:04.414608+00:00",
+   "post": "17982573381160402",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "world"
   }
  ]
 }
