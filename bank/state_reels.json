@@ -964,6 +964,15 @@
    "post": "18107125559647583",
    "music": "leberch-dark-documentary-628700.mp3",
    "slot": "markets"
+  },
+  {
+   "id": "mkt_country_cap_kz",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-11T11:51:10.495900+00:00",
+   "post": "18156682057558513",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "stocks"
   }
  ]
 }
