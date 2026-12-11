@@ -1,11 +1,5 @@
 [
  {
-  "id": "evening-2026-12-10",
-  "caption": "📈 <b>Итоги дня 10 декабря</b>\n\nS&P 500 +0,01%, Nasdaq +0,16%, Dow Jones −0,01%\nНефть Brent +0,36%, Золото −0,45%\n\n#итогидня",
-  "t": 1796896091,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-10.png"
- },
- {
   "id": "chart-2026-12-10-COIN",
   "caption": "📊 Акции <b>Coinbase</b> выросли на 8,84% за 9 декабря\nЗа полгода: −30,25%, цена $107,39\n\n#графикдня",
   "t": 1796905056,
@@ -153,5 +147,10 @@
   "caption": "📊 <b>Нефть Brent</b> −7,49% за день\nЗа полгода: −7,69%, цена $83,43\n\n#графикдня",
   "t": 1797007670,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-11-BZF.png"
+ },
+ {
+  "id": "alert-2026-12-11-SNOW-d",
+  "caption": "⚡️🔻 <b>Snowflake</b> (SNOW) −5,90% за день, $262,89\n\n#алерт",
+  "t": 1797007918
  }
 ]
