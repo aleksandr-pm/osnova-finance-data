@@ -1,25 +1,23 @@
-Слот reel: в очереди 111 из 315; LIVE=да
-Следующий: v5_rk_traded (media/v5_rk_traded.mp4)
+Слот post: в очереди 117 из 329; LIVE=да
+Следующий: v5p_ln_7 (media/v5p_ln_7.jpg)
 ---
-The most traded ready office towers in Dubai, 2026.
+Silicon Oasis: a 1,000 sq ft office cost AED 364K in 2021. At the median price paid today, the same space is about AED 1.07M.
 
-Bay Square: 62 sales
-Tamani Arts: 57 sales
-JBC 5, JLT: 39 sales
-The One Tower: 38 sales
-JBC 1, JLT: 37 sales
-Burlington Tower: 36 sales
-Churchill Tower: 34 sales
-Dubai Star, JLT: 34 sales
+2021: 364 AED per sq ft (56 deals)
+2022: 406 AED per sq ft (51 deals)
+2023: 451 AED per sq ft (118 deals)
+2024: 642 AED per sq ft (178 deals)
+2025: 850 AED per sq ft (151 deals)
+2026: 1,074 AED per sq ft (67 deals)
 
-Liquidity matters when you sell. These towers have buyers every month.
+Growth: +195% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
 
 Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, 2026. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median price per sq ft, 2021-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17929737324242274, загрузка 0.2 МБ
-Опубликовано: v5_rk_traded → 18109668824199700
-exit=0 2026-12-11T08:28:30.532904+00:00
+Контейнер 17929902102242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/aa2350e02ec21b0eda099242202f6f518c7f5542/property/media/v5p_ln_7.jpg
+Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "AFa0Q5qWcKD7l0KXuS2x9Bc"}}
+exit=1 2026-12-11T21:54:44.841780+00:00
