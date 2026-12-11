@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-10-MSTR",
-  "caption": "📊 Акции <b>Strategy</b> выросли на 8,85% за 9 декабря\nЗа полгода: −39,23%, цена $70,1\n\n#графикдня",
-  "t": 1796884138,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-MSTR.png"
- },
- {
   "id": "evening-2026-12-10",
   "caption": "📈 <b>Итоги дня 10 декабря</b>\n\nS&P 500 +0,01%, Nasdaq +0,16%, Dow Jones −0,01%\nНефть Brent +0,36%, Золото −0,45%\n\n#итогидня",
   "t": 1796896091,
@@ -153,5 +147,11 @@
   "id": "alert-2026-12-11-SHOP-u",
   "caption": "⚡️🔺 <b>Shopify</b> (SHOP) +8,16% за день, $158,13\n\n#алерт",
   "t": 1797006733
+ },
+ {
+  "id": "chart-2026-12-11-BZF",
+  "caption": "📊 <b>Нефть Brent</b> −7,49% за день\nЗа полгода: −7,69%, цена $83,43\n\n#графикдня",
+  "t": 1797007670,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-11-BZF.png"
  }
 ]
