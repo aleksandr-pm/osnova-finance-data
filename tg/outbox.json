@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-10-AVGO-u",
-  "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +8,80% за день, $344,22\n\n#алерт",
-  "t": 1796914293
- },
- {
   "id": "alert-2026-12-10-CAT-d",
   "caption": "⚡️🔻 <b>Caterpillar</b> (CAT) −6,36% за день, $538,29\n\n#алерт",
   "t": 1796915499
@@ -151,5 +146,11 @@
   "id": "alert-2026-12-11-NOW-d",
   "caption": "⚡️🔻 <b>ServiceNow</b> (NOW) −5,04% за день, $75,92\n\n#алерт",
   "t": 1797022321
+ },
+ {
+  "id": "evening-2026-12-11",
+  "caption": "📈 <b>Итоги дня 11 декабря</b>\n\nS&P 500 +0,28%, Nasdaq +1,09%, Dow Jones −0,31%\nНефть Brent −8,07%, Золото +0,04%\n\n#итогидня",
+  "t": 1797024109,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-11.png"
  }
 ]
