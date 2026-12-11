@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-10-COIN",
-  "caption": "📊 Акции <b>Coinbase</b> выросли на 8,84% за 9 декабря\nЗа полгода: −30,25%, цена $107,39\n\n#графикдня",
-  "t": 1796905056,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-COIN.png"
- },
- {
   "id": "alert-2026-12-10-AVGO-u",
   "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +8,80% за день, $344,22\n\n#алерт",
   "t": 1796914293
@@ -152,5 +146,10 @@
   "id": "alert-2026-12-11-SNOW-d",
   "caption": "⚡️🔻 <b>Snowflake</b> (SNOW) −5,90% за день, $262,89\n\n#алерт",
   "t": 1797007918
+ },
+ {
+  "id": "alert-2026-12-11-NOW-d",
+  "caption": "⚡️🔻 <b>ServiceNow</b> (NOW) −5,04% за день, $75,92\n\n#алерт",
+  "t": 1797022321
  }
 ]
