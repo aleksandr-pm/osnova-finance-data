@@ -22,7 +22,10 @@
   "CAT"
  ],
  "alerts": {
-  "DELL:down": "2026-12-11"
+  "DELL:down": "2026-12-11",
+  "XOM:down": "2026-12-11",
+  "CVX:down": "2026-12-11",
+  "MSTR:down": "2026-12-11"
  },
  "chart_slots": [
   "2026-12-10-a",
