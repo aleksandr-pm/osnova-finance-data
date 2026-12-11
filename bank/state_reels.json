@@ -955,6 +955,15 @@
    "post": "17982573381160402",
    "music": "hot_dope-epic-4-625768.mp3",
    "slot": "world"
+  },
+  {
+   "id": "duel_cm_mkt_lcap_cd_us_cn_jp",
+   "block": "money",
+   "fmt": "line",
+   "at": "2026-12-11T08:53:03.914124+00:00",
+   "post": "18107125559647583",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "markets"
   }
  ]
 }
