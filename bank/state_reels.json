@@ -973,6 +973,15 @@
    "post": "18156682057558513",
    "music": "mixkit-driving-ambition-32.mp3",
    "slot": "stocks"
+  },
+  {
+   "id": "race_line_economy_ne_exp_gnfs_cd",
+   "block": "economy",
+   "fmt": "race",
+   "at": "2026-12-11T14:51:00.590382+00:00",
+   "post": "18044037173850460",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "insiders"
   }
  ]
 }
