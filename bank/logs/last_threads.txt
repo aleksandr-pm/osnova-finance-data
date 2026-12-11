@@ -1,14 +1,21 @@
-threads: duel_ne_exp_gnfs_cd_ru_de (economy, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/9ef157c2e5bc/bank/covers/duel_ne_exp_gnfs_cd_ru_de.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/9ef157c2e5bc/bank/cards/duel_ne_exp_gnfs_cd_ru_de.jpg
+threads: mkt_country_earn_br (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/2fdae80d916c/bank/cards_markets/mkt_country_earn_br.jpg
 ---
-Экспорт: Россия и Германия, 2000-2025:
-1. 🇩🇪 Германия · $2 трлн, в 3,5 раза
-2. 🇷🇺 Россия · $466 млрд, в 4,1 раза
-Россия: экспорт вырос в 4,1 раза с 2000 года.
+Самые прибыльные компании Бразилии, декабрь 2026:
+1. 🇧🇷 Petrobras · $37,7 млрд
+2. 🇧🇷 Itaú Unibanco · $10,5 млрд
+3. 🇧🇷 Vale · $6,9 млрд
+4. 🇧🇷 BTG Pactual · $5 млрд
+5. 🇧🇷 Banco Bradesco · $4,9 млрд
+6. 🇧🇷 Nu Holdings · $4,4 млрд
+7. 🇧🇷 Suzano · $4,3 млрд
+8. 🇧🇷 Ambev · $3,9 млрд
+9. 🇧🇷 Itaúsa · $3,8 млрд
+10. 🇧🇷 Banco Santander Brasil · $3,1 млрд
+Petrobras: прибыль $37,7 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 17924416464460801
-Опубликовано: 18193930528412562. Осталось новых рейтингов: 163
-exit=0 2026-12-10T21:16:42Z
+Threads: текстом
+Ответ со ссылкой: 18149750188571092
+Опубликовано: 17877108903697068. Осталось новых рейтингов: 162
+exit=0 2026-12-11T22:19:57Z
