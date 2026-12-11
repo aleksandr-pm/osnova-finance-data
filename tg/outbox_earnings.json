@@ -1,11 +1,5 @@
 [
  {
-  "id": "earn-OXY-2026Q3",
-  "caption": "📊 <b>Occidental Petroleum</b> (OXY), отчёт за 3 кв. 2026 фин. года\n\nВыручка: $6,77 млрд · прогноз $6,86 млрд ❌\nПрибыль на акцию: $1,91 · прогноз $1,48 ✅\n\n#отчёт",
-  "t": 1794307484,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-OXY-2026Q3.png"
- },
- {
   "id": "earn-TDG-2026Q4",
   "caption": "📊 <b>TransDigm Group Incorporated</b> (TDG), отчёт за 4 кв. 2026 фин. года\n\nВыручка: $2,99 млрд · прогноз $2,98 млрд ➖\nПрибыль на акцию: $12,44 · прогноз $12,33 ✅\n\n#отчёт",
   "t": 1794313927,
@@ -178,5 +172,11 @@
   "caption": "📊 <b>Broadcom</b> (AVGO), отчёт за 4 кв. 2026 фин. года\n\nВыручка: $35,44 млрд · прогноз $35,59 млрд ➖\nПрибыль на акцию: $3,91 · прогноз $3,89 ➖\n\n#отчёт",
   "t": 1796862507,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-AVGO-2026Q4.png"
+ },
+ {
+  "id": "earn-COST-2027Q1",
+  "caption": "📊 <b>Costco</b> (COST), отчёт за 1 кв. 2027 фин. года\n\nВыручка: $75,77 млрд · прогноз $75,98 млрд ➖\nПрибыль на акцию: $4,93 · прогноз $5,02 ❌\n\n#отчёт",
+  "t": 1796957903,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-COST-2027Q1.png"
  }
 ]

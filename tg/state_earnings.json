@@ -3,7 +3,8 @@
   "AZO-2027Q1": 1796765991,
   "SNPS-2026Q4": 1796793636,
   "ADBE-2026Q4": 1796862504,
-  "AVGO-2026Q4": 1796862507
+  "AVGO-2026Q4": 1796862507,
+  "COST-2027Q1": 1796957903
  },
  "caps": {
   "ACRE": {
@@ -7063,6 +7064,81 @@
    "cap": 271.34237103952864,
    "name": "Perma-Pipe International Holdings Inc",
    "ind": "Machinery"
+  },
+  "BIRK": {
+   "cap": 4448.974312789232,
+   "name": "Birkenstock Holding PLC",
+   "ind": "Textiles, Apparel & Luxury Goods"
+  },
+  "CIEN": {
+   "cap": 33122.21898629669,
+   "name": "Ciena Corporation",
+   "ind": "Communications"
+  },
+  "COST": {
+   "cap": 473245.62433603767,
+   "name": "Costco Wholesale Corp",
+   "ind": "Retail"
+  },
+  "DLTH": {
+   "cap": 114.20442705852416,
+   "name": "Duluth Holdings Inc",
+   "ind": "Retail"
+  },
+  "HOFT": {
+   "cap": 124.67101607043286,
+   "name": "Hooker Furnishings Corp",
+   "ind": "Consumer products"
+  },
+  "LAKE": {
+   "cap": 78.65626111292202,
+   "name": "Lakeland Industries Inc",
+   "ind": "Textiles, Apparel & Luxury Goods"
+  },
+  "LEE": {
+   "cap": 160.5027254127199,
+   "name": "Lee Enterprises Inc",
+   "ind": "Media"
+  },
+  "LIVE": {
+   "cap": 18.9674758,
+   "name": "Live Ventures Inc",
+   "ind": "Consumer products"
+  },
+  "LOVE": {
+   "cap": 169.042631,
+   "name": "Lovesac Co",
+   "ind": "Consumer products"
+  },
+  "MITK": {
+   "cap": 749.0314119829878,
+   "name": "Mitek Systems Inc",
+   "ind": "Technology"
+  },
+  "NX": {
+   "cap": 773.0881020705755,
+   "name": "Quanex Building Products Corp",
+   "ind": "Building"
+  },
+  "PL": {
+   "cap": 4497.160953746192,
+   "name": "Planet Labs PBC",
+   "ind": "Professional Services"
+  },
+  "RENT": {
+   "cap": 59.1047108695652,
+   "name": "Rent the Runway, Inc.",
+   "ind": "Retail"
+  },
+  "UEC": {
+   "cap": 2931.3832018314147,
+   "name": "Uranium Energy Corp.",
+   "ind": "Energy"
+  },
+  "VRA": {
+   "cap": 189.35,
+   "name": "Vera Bradley Inc",
+   "ind": "Textiles, Apparel & Luxury Goods"
   }
  },
  "earn_done": [
@@ -7141,6 +7217,7 @@
   "AZO-2027Q1",
   "SNPS-2026Q4",
   "ADBE-2026Q4",
-  "AVGO-2026Q4"
+  "AVGO-2026Q4",
+  "COST-2027Q1"
  ]
 }
