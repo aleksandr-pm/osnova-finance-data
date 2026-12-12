@@ -1,6 +1,5 @@
 {
  "earn_seen": {
-  "AZO-2027Q1": 1796765991,
   "SNPS-2026Q4": 1796793636,
   "ADBE-2026Q4": 1796862504,
   "AVGO-2026Q4": 1796862507,
@@ -7139,6 +7138,16 @@
    "cap": 189.35,
    "name": "Vera Bradley Inc",
    "ind": "Textiles, Apparel & Luxury Goods"
+  },
+  "JOUT": {
+   "cap": 314.992006991324,
+   "name": "Johnson Outdoors Inc",
+   "ind": "Leisure Products"
+  },
+  "PFX": {
+   "cap": 80.3409577017498,
+   "name": "PhenixFIN Corp",
+   "ind": "Financial Services"
   }
  },
  "earn_done": [
