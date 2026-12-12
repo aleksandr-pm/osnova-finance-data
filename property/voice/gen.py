@@ -15,7 +15,7 @@ if not key:
     log.append("Нет секрета ELEVENLABS_API_KEY")
 else:
     try:
-        for j in sorted(glob.glob(os.path.join(D, "st_*.json"))):
+        for j in sorted(glob.glob(os.path.join(D, "st10_*.json"))):
             spec = json.load(open(j, encoding="utf-8")); base = j[:-5]
             for n, text in enumerate(spec["parts"]):
                 out = f"{base}_{n}.mp3"
