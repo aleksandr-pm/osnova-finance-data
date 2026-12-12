@@ -1000,6 +1000,15 @@
    "post": "17925545340458749",
    "music": "sub_clair-trap-instrumental-629686.mp3",
    "slot": "world"
+  },
+  {
+   "id": "duel_ny_gdp_mktp_cd_jp_cn",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-12T08:53:26.536725+00:00",
+   "post": "18005533223812911",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "markets"
   }
  ]
 }
