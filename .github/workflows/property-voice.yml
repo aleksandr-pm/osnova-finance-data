@@ -4,7 +4,7 @@ name: property-voice
 on:
   push:
     branches: [main]
-    paths: ["property/voice/*.txt"]
+    paths: ["property/voice/*.json"]
   workflow_dispatch:
 permissions:
   contents: write
