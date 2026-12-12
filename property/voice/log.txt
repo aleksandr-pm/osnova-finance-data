@@ -1,1 +1,1 @@
-Нет секрета ELEVENLABS_API_KEY
+ok st_the_binary.mp3
