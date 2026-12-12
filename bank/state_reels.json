@@ -1027,6 +1027,15 @@
    "post": "18224055595358643",
    "music": "leberch-dark-documentary-628700.mp3",
    "slot": "insiders"
+  },
+  {
+   "id": "duel_ny_gdp_pcap_cd_pl_ru",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-12T17:51:11.358286+00:00",
+   "post": "18112914506214381",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "cis"
   }
  ]
 }
