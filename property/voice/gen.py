@@ -7,7 +7,11 @@ log = []
 if not key:
     log.append("Нет секрета ELEVENLABS_API_KEY")
 else:
+    only = os.path.join(D, "only.txt")
+    pick = [l.strip() for l in open(only)] if os.path.exists(only) else None
     for t in sorted(glob.glob(os.path.join(D, "st_*.txt"))):
+        if pick and os.path.basename(t)[:-4] not in pick:
+            continue
         out = t[:-4] + ".mp3"
         if os.path.exists(out):
             continue
