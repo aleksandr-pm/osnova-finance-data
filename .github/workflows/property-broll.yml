@@ -1,0 +1,29 @@
+name: property-broll
+# OSNOVA Property: Dubai stock footage from Pixabay -> branch property-media (broll/). Runs on change of the script or manually.
+on:
+  push:
+    branches: [main]
+    paths: [scripts/property_broll.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  broll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg && pip install requests
+      - env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: python main/scripts/property_broll.py out/broll
+      - run: |
+          cd out
+          git init -q -b property-media
+          git config user.name osnova-bot
+          git config user.email osnova-bot@users.noreply.github.com
+          git add broll && git commit -qm "property: Pixabay b-roll"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" property-media
