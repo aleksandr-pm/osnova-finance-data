@@ -1,23 +1,20 @@
-Слот post: в очереди 117 из 329; LIVE=да
-Следующий: v5p_ln_7 (media/v5p_ln_7.jpg)
+Слот post: в очереди 116 из 329; LIVE=да
+Следующий: v7p_fx_big (media/v7p_fx_big.jpg)
 ---
-Silicon Oasis: a 1,000 sq ft office cost AED 364K in 2021. At the median price paid today, the same space is about AED 1.07M.
+The biggest office deals in Dubai in 2026:
 
-2021: 364 AED per sq ft (56 deals)
-2022: 406 AED per sq ft (51 deals)
-2023: 451 AED per sq ft (118 deals)
-2024: 642 AED per sq ft (178 deals)
-2025: 850 AED per sq ft (151 deals)
-2026: 1,074 AED per sq ft (67 deals)
+Enara by Omniyat: AED 70.4M
+Lumena by Omniyat: AED 69.0M
+Bureau Lamar: AED 68.0M
+Bureau Lamar: AED 66.1M
+Shahrukhz by Danube: AED 62.4M
 
-Growth: +195% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment DATA with the building name and we will send you the deals.
 
-Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
-
-Source: DLD ready office sales, median price per sq ft, 2021-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
+Source: DLD registered office sales, 1 Jan to 4 Dec 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17929902102242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/aa2350e02ec21b0eda099242202f6f518c7f5542/property/media/v5p_ln_7.jpg
-Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "AFa0Q5qWcKD7l0KXuS2x9Bc"}}
-exit=1 2026-12-11T21:54:44.841780+00:00
+Контейнер 17929987872242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/08eb43582a6f4d1242e79a4ca2eb4e5e889c5122/property/media/v7p_fx_big.jpg
+Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "Aw6CzHcL68uJT3vVjeB-MSn"}}
+exit=1 2026-12-12T06:32:32.570787+00:00

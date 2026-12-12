@@ -683,6 +683,12 @@
    "at": "2026-12-11T21:54:44.839905+00:00",
    "post": "error",
    "err": "media_publish: HTTP 403 {\"error\": {\"message\": \"Application request limit reached\", \"code\": 4, \"type\": \"OAuthException\", \"error_subcode\": 2207051, \"is_transient\": false, \"error_user_msg\": \"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произош"
+  },
+  {
+   "id": "v7p_fx_big",
+   "at": "2026-12-12T06:32:32.569039+00:00",
+   "post": "error",
+   "err": "media_publish: HTTP 403 {\"error\": {\"message\": \"Application request limit reached\", \"code\": 4, \"type\": \"OAuthException\", \"error_subcode\": 2207051, \"is_transient\": false, \"error_user_msg\": \"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произош"
   }
  ]
 }
