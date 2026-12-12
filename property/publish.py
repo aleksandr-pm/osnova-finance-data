@@ -15,7 +15,7 @@ import requests
 
 IG = "https://graph.facebook.com/v25.0"
 USERNAME = "osnova.property"
-SLOT_OF = {"reel": "reel", "post": "post", "carousel": "post"}
+SLOT_OF = {"reel": "reel", "post": "post", "carousel": "post", "vreel": "vreel"}
 BUSINESS_ID = "167573054295268"  # бизнес-портфолио «Александр Максименко», как в scripts/publish.py
 HERE = os.path.dirname(os.path.abspath(__file__))
 QUEUE, STATE = os.path.join(HERE, "queue.json"), os.path.join(HERE, "state.json")
