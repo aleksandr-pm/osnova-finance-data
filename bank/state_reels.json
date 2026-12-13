@@ -1067,6 +1067,17 @@
    "slot": "stocks",
    "prog": "invest_stock",
    "voice": false
+  },
+  {
+   "id": "inv_gcf_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-13T14:50:54.570551+00:00",
+   "post": "17981293892935406",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "insiders",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
