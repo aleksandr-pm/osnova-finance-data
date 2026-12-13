@@ -721,6 +721,12 @@
    "at": "2026-12-13T06:38:31.484688+00:00",
    "post": "failed",
    "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+  },
+  {
+   "id": "v5p_rk_10y",
+   "at": "2026-12-13T19:53:37.220331+00:00",
+   "post": "error",
+   "err": "media_publish: HTTP 403 {\"error\": {\"message\": \"Application request limit reached\", \"code\": 4, \"type\": \"OAuthException\", \"error_subcode\": 2207051, \"is_transient\": false, \"error_user_msg\": \"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произош"
   }
  ]
 }
