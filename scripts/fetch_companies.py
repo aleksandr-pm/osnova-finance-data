@@ -9,6 +9,8 @@ ADNOCLS.AD TECOM.AE DFM.AE""".split()
 
 ROWS = {
     "revenue": ["Total Revenue", "Operating Revenue"],
+    "gross_profit": ["Gross Profit"],  # 13.12: для ролика «Как зарабатывает компания» (из $100 выручки)
+    "pretax_income": ["Pretax Income"],
     "net_income": ["Net Income Common Stockholders", "Net Income"],
     "operating_income": ["Operating Income"],
     "ebitda": ["EBITDA", "Normalized EBITDA"],
