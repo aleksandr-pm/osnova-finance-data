@@ -445,6 +445,64 @@ def topic(r):
     return b
 
 
+# ---------- программы и самообучение (13.12.2026) ----------
+# Решение Александра 13.12: в @osnova_finance страны 50%, компании 25%, прочие финансы 25%.
+# Каждая рубрика дня относится к категории, внутри категории программа выбирается по весам из bank/learn.json
+# (scripts/learn.py раз в неделю считает их по статистике Instagram: просмотры, репосты, подписки с ролика).
+# Сильная программа выходит чаще, слабая реже, но не реже LEARN_FLOOR от лучшей: иначе новое не проверить.
+CATEGORY = {"world": "countries", "markets": "countries", "cis": "countries", "stocks": "companies", "insiders": "finance"}
+PROGRAMS = {"countries": ["country", "overtake", "growth", "race"],
+            "companies": ["stocks1000", "invest_stock", "company_top"],
+            "finance": ["invest_asset", "billionaires"]}
+LEARN = os.path.join(BANK, "learn.json")
+LEARN_FLOOR = 0.2
+INV_ASSET = {"index", "metal", "crypto", "bonds"}
+
+
+def prog_of(pid, fmt, block, hook=""):
+    """Программа ролика по его записи. Общая для выбора (reel.py) и статистики (learn.py)."""
+    if fmt == "country":
+        return "country"
+    if fmt == "invest" or pid.startswith("inv_"):
+        cat = next((x.get("category") for x in load_invest() if x["id"] == pid), "stock")
+        return "invest_asset" if cat in INV_ASSET else "invest_stock"
+    if fmt in ("markets", "insiders"):
+        return fmt
+    if block == "stocks":
+        return "stocks1000"
+    if block == "companies":
+        return "company_top"
+    if block == "billionaires":
+        return "billionaires"
+    if fmt == "race":
+        return "race"
+    if "обогнал" in hook:
+        return "overtake"
+    if "вырос" in hook:
+        return "growth"
+    return "other"
+
+
+def learn_weights():
+    try:
+        return {k: float(v.get("weight", 1)) for k, v in json.load(open(LEARN, encoding="utf-8")).get("programs", {}).items()}
+    except Exception:  # noqa: BLE001  файла нет до первого замера: все программы равны
+        return {}
+
+
+def program_order(cat, st, by_id):
+    """Программы категории по очереди показа: меньше всех получила относительно своего веса за 14 дней, та и выходит."""
+    w = learn_weights()
+    now = dt.datetime.now(dt.timezone.utc)
+    served = {}
+    for p in st["posted"]:
+        if p.get("post") == "failed" or dt.datetime.fromisoformat(p["at"]) < now - dt.timedelta(days=14):
+            continue
+        g = p.get("prog") or prog_of(p["id"], p.get("fmt") or "", p.get("block") or "", (by_id.get(p["id"]) or {}).get("hook_text") or "")
+        served[g] = served.get(g, 0) + 1
+    return sorted(PROGRAMS[cat], key=lambda g: (served.get(g, 0) / max(LEARN_FLOOR, w.get(g, 0.6)), PROGRAMS[cat].index(g)))
+
+
 def slot_now():
     """Рубрика ролика. 02.12: GitHub запускает расписание с опозданием 2-3 часа (cron 04:47 UTC сработал в 06:50),
     поэтому рубрику задаёт сам cron через REEL_SLOT (reels.yml), а не часы. Часы остаются для ручного запуска."""
@@ -493,11 +551,12 @@ def pick(rankings, st):
     # 15:47: по дням акции ($1 000 за 10 лет) / компании / миллиардеры. 18:47 без сводки инсайдеров: миллиардеры или компании.
     tops = [r for r in pool_all if r["fmt"] == "bars" and r["block"] in ("companies", "billionaires")]
     yday = dt.datetime.now(dt.timezone.utc).timetuple().tm_yday
-    if (slot == "cis" and yday % 3 == 0) or (slot == "world" and yday % 3 == 1):
-        cr = country_pick(st, cis=slot == "cis")
+    # 13.12: «Экономика страны за минуту» с диктором через день в вечерней рубрике (21:47), в остальные дни очередь программ.
+    if slot == "cis" and yday % 2 == 0:
+        cr = country_pick(st)
         if cr:
             return cr
-    want_block = {"stocks": ["stocks", "companies", "billionaires", "invest"][yday % 4], }.get(slot)  # 10.12: insiders больше не берёт рейтинги-полосы
+    want_block = None  # 13.12: рубрику stocks ведут программы (stocks1000, invest_stock, company_top); было: по дням по кругу  # 10.12: insiders больше не берёт рейтинги-полосы
     if want_block == "invest":
         iv = invest_pick(st)
         if iv:
@@ -524,6 +583,44 @@ def pick(rankings, st):
         if "вырос" in h:
             return 1 if is_cis(r) else 3
         return None
+    # 13.12: категория рубрики → программа по весам (program_order). Если у программы нет свежих тем, берётся следующая,
+    # если пусто у всех, работает прежняя логика ниже.
+    cat = CATEGORY.get(slot)
+    if slot == "markets":  # ровно 50/25/25 за 4 дня: дневная рубрика 12:47 два дня страны, день компании, день финансы
+        cat = ["countries", "companies", "countries", "finance"][yday % 4]
+    last_block = {p["block"] for p in st["posted"][-1:]}
+    for g in (program_order(cat, st, by_id) if cat else []):
+        c = []
+        if g == "country":
+            day = lambda a: (dt.datetime.fromisoformat(a) + dt.timedelta(hours=4)).date()  # noqa: E731
+            today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date()
+            if any(p.get("fmt") == "country" and p.get("post") != "failed" and day(p["at"]) == today for p in st["posted"]) \
+                    or (slot != "cis" and yday % 2 == 0):  # не больше одной страны в день; в чётные дни она выходит вечером
+                continue
+            cr = country_pick(st)
+            if cr:
+                return cr
+        elif g in ("overtake", "growth", "race"):
+            c = [r for r in pool if tier(r) is not None and prog_of(r["id"], r["fmt"], r["block"], r.get("hook_text") or "") == g]
+            if c:
+                return min(c, key=lambda r: (tier(r) % 2 if slot != "cis" else 1 - tier(r) % 2, 1 if r["block"] in last_block else 0, order[r["id"]]))
+        elif g in ("invest_stock", "invest_asset"):
+            used = {p["id"] for p in st["posted"]}
+            recent_inv = {p["id"].rsplit("_", 1)[0] for p in st["posted"][-40:] if p["id"].startswith("inv_")}
+            c = [x for x in load_invest() if x["id"] not in used and x["id"].rsplit("_", 1)[0] not in recent_inv
+                 and (x.get("category") in INV_ASSET) == (g == "invest_asset")]
+            if c:
+                rank = {s_: i for i, s_ in enumerate(INV_ORDER)}
+                return dict(min(c, key=lambda x: (-x["years"], rank.get(x["symbol"], 99))), fmt="invest")
+        elif g == "stocks1000":
+            c = [r for r in pool if r["block"] == "stocks"]
+        elif g in ("company_top", "billionaires"):
+            c = [r for r in tops if r["block"] == ("companies" if g == "company_top" else "billionaires")]
+            if c:
+                home = ("_world", "_us", "_ru", "_kz")
+                return min(c, key=lambda r: (0 if r["id"].endswith(home) or "_world_" in r["id"] else 1, order[r["id"]]))
+        if c:
+            return min(c, key=lambda r: order[r["id"]])
     if slot in ("world", "markets", "cis", "insiders"):
         tiers = {"world": [0, 2, 1, 3], "markets": [2, 0, 3, 1], "cis": [1, 0, 3, 2], "insiders": [1, 3, 0, 2]}[slot]
         cand = [r for r in pool if tier(r) is not None]
@@ -1909,11 +2006,14 @@ def load_country():
     return json.load(open(COUNTRY, encoding="utf-8"))
 
 
-def country_pick(st, cis):
+def country_pick(st, cis=None):
+    """cis=None: любая страна по порядку банка (13.12: формат дал больше всего подписок, идёт с диктором)."""
     recent = {p["id"] for p in st["posted"][-150:]}
-    pool = [r for r in load_country() if r["cis"] == cis and r["id"] not in recent]
+    pool = [r for r in load_country() if (cis is None or r["cis"] == cis) and r["id"] not in recent]
     used = {p["id"]: p["at"] for p in st["posted"]}
-    pool.sort(key=lambda r: used.get(r["id"], ""))
+    # сначала страны, которых ещё не было, по размеру экономики (место по ВВП), затем давно не выходившие
+    gdp_rank = lambda r: next((c.get("rank") or 999 for c in r["chapters"] if c["code"] == "NY.GDP.MKTP.CD"), 999)  # noqa: E731
+    pool.sort(key=lambda r: (used.get(r["id"], ""), gdp_rank(r)))
     return dict(pool[0], fmt="country") if pool else None
 
 
@@ -1973,8 +2073,17 @@ def make_frames_country(r):
     chs = r["chapters"]
     # 06.12: Instagram API не принимает ролик длиннее примерно 50 секунд (проверено: 45 с проходит, 52 и 56 с нет,
     # ProcessingFailedError на загрузке). Поэтому 6 глав по 5,5 с, всего около 44 с.
-    T_IN, T_CH, T_SUM = int(3.5 * FPS), int(5.5 * FPS), int(3 * FPS)
-    total = T_IN + T_CH * len(chs) + T_SUM + T_END
+    T_IN, T_SUM = int(3.5 * FPS), int(3 * FPS)
+    T_CHS = [int(5.5 * FPS)] * len(chs)
+    # 13.12: с голосом диктора (scripts/voice.py) длина заставки, глав и финала подстраивается под реплики.
+    vd = r.get("_voice")
+    if vd and len(vd) == len(chs) + 2:
+        T_IN = max(int(3.0 * FPS), int((vd[0] + 0.45) * FPS))
+        T_CHS = [max(int(3.6 * FPS), int((x + 0.55) * FPS)) for x in vd[1:-1]]
+        T_SUM = max(int(2.5 * FPS), int((vd[-1] + 0.5) * FPS) - T_END)
+    CH0 = [T_IN + sum(T_CHS[:j]) for j in range(len(chs) + 1)]  # кадр начала каждой главы, последний: начало итога
+    total = CH0[-1] + T_SUM + T_END
+    r["_voice_at"] = [0.25] + [(c + 8) / FPS for c in CH0]  # когда звучит каждая реплика, секунды
     vid = StockVideo(os.path.join(STOCK, f"{r['iso2']}.mp4"))
     src = f"Источник: {r['source_full']}, 2000-{max(c['year'] for c in chs)}."
     state = {"theme": None, "prev": None}
@@ -2058,12 +2167,12 @@ def make_frames_country(r):
                 d.text((cx, top - 8 if val >= 0 else bot + 8), lab, font=F(22, 600), fill=hexa(C["ink"], a), anchor="mb" if val >= 0 else "mt")
                 d.text((cx, y1 + 54), f"'{str(yr)[2:]}", font=F(22, 500), fill=C["smoke"], anchor="mt")
             d.line([x0, zero, x1, zero], fill=C["smoke"], width=2)
-        a = ease((f - 2.9 * FPS) / 10)
+        a = ease((f - min(2.9 * FPS, T_CHS[j] - 1.6 * FPS)) / 10)
         if a > 0:
             note = c_note(ch)
             d.rectangle([LX, BOTTOM - 96, LX + d.textlength(note, font=F(38, 600)) + 48, BOTTOM - 20], fill=hexa(C["graphite"], a))
             d.text((LX + 24, BOTTOM - 58), note, font=F(38, 600), fill=hexa(C["bone"], a), anchor="lm")
-        chrome(im, d, T_IN + j * T_CH + f, total, src)
+        chrome(im, d, CH0[j] + f, total, src)
         return im
 
     def summary(f):
@@ -2080,14 +2189,15 @@ def make_frames_country(r):
             d.text((x + 24, y + 28), ch["title"], font=fit(d, ch["title"], 28, 400, cw - 48), fill=hexa(C["smoke"], a))
             d.text((x + 24, y + 80), c_val(ch, ch["value"]), font=fit(d, c_val(ch, ch["value"]), 64, 600, cw - 48), fill=hexa(C["ink"], a))
             d.text((x + 24, y + 175), c_sub(ch).replace(" · ", ", "), font=fit(d, c_sub(ch).replace(" · ", ", "), 24, 400, cw - 48), fill=hexa(C["smoke"], a))
-        chrome(im, d, T_IN + T_CH * len(chs) + f, total, src)
+        chrome(im, d, CH0[-1] + f, total, src)
         return im
 
     def frame(f):
         if f < T_IN:
             im = intro(f)
-        elif f < T_IN + T_CH * len(chs):
-            j, k = divmod(f - T_IN, T_CH)
+        elif f < CH0[-1]:
+            j = max(i for i in range(len(chs)) if CH0[i] <= f)
+            k, T_CH = f - CH0[j], T_CHS[j]
             im = chapter(j, k)
             if k < WIPE and state["prev"] is not None:  # шторка: новая глава поднимается снизу
                 cut = int(H * (1 - ease((k + 1) / WIPE)))
@@ -2096,7 +2206,7 @@ def make_frames_country(r):
             if k == T_CH - 1:
                 state["prev"] = im.copy()
         elif f < total - T_END:
-            im = summary(f - T_IN - T_CH * len(chs))
+            im = summary(f - CH0[-1])
         else:
             theme("dark")
             im = Image.new("RGBA", (W, H), C["bone"])
@@ -2575,6 +2685,22 @@ def render(r, out, n, theme=None):
     # 05.12: просьба Александра: белое с красным преобладает. 2 ролика из 3 на светлом фоне с красным акцентом.
     theme = {"country": "dark"}.get(r.get("fmt"), theme)
     set_theme(theme or ("dark" if n % 3 == 2 else "light"))
+    voice_parts = []
+    # Голос включён, когда есть файл assets/voice/on.txt (ставится после того, как Александр утвердит голос), либо VOICE_ON=1 (пробная сборка).
+    if r.get("fmt") == "country" and (os.environ.get("VOICE_ON") or os.path.exists(os.path.join(ASSETS, "voice", "on.txt"))):
+        # 13.12: «Экономика страны за минуту» с диктором (ElevenLabs). Без ключа или при ошибке ролик выходит с музыкой, как раньше.
+        try:
+            import voice
+            for speed in (1.08, 1.18):
+                voice_parts = voice.speak(r["id"], voice.country_script(r), speed)
+                if sum(x[1] for x in voice_parts) <= 41.5:  # Instagram API не принимает ролики длиннее ~50 с
+                    break
+            r["_voice"] = [x[1] for x in voice_parts]
+            log(f"Голос: {len(voice_parts)} реплик, {sum(r['_voice']):.1f} с")
+        except Exception as e:  # noqa: BLE001
+            voice_parts = []
+            r.pop("_voice", None)
+            log(f"Голос пропущен: {e!r}")
     total, frame = {"bars": make_frames, "line": make_frames_line2, "donut": make_frames_donut,
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
@@ -2594,12 +2720,23 @@ def render(r, out, n, theme=None):
     dur = total / FPS
     music = tracks()[n % len(tracks())]
     log(f"Рендер {r['id']}: {dur:.1f} с, тема {'dark' if C['bone'] == DARK['bone'] else 'light'}, музыка {os.path.basename(music)}")
+    mus = (f"[1:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=0.4,"
+           f"afade=t=out:st={dur - 2.5:.2f}:d=2.5,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000")
+    vin, fc = [], mus + "[a]"
+    if voice_parts:
+        # голос поверх музыки: музыка на 20 дБ тише, реплики стоят на начале своих глав
+        at = r["_voice_at"]
+        fc = mus + ",volume=-20dB[m];"
+        for i, (vf, _) in enumerate(voice_parts):
+            vin += ["-i", vf]
+            fc += f"[{i + 2}:a]aresample=48000,adelay={int(at[i] * 1000)}:all=1[v{i}];"
+        fc += "".join(f"[v{i}]" for i in range(len(voice_parts))) + f"amix=inputs={len(voice_parts)}:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[vv];"
+        fc += "[m][vv]amix=inputs=2:normalize=0:duration=first[a]"
     p = subprocess.Popen([
         "ffmpeg", "-y", "-loglevel", "error",
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-        "-i", music,
-        "-filter_complex", f"[1:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=0.4,"
-                           f"afade=t=out:st={dur - 2.5:.2f}:d=2.5,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]",
+        "-i", music, *vin,
+        "-filter_complex", fc,
         "-map", "0:v", "-map", "[a]", "-t", f"{dur:.2f}",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",  # 13.11: Instagram отклонял ролики с пиковым битрейтом выше 25 Мбит/с
         "-pix_fmt", "yuv420p", "-profile:v", "high",
@@ -2862,7 +2999,8 @@ def main():
     if not pid:
         raise RuntimeError("Reels: Instagram не принял ролик и замену")
     st["posted"].append({"id": r["id"], "block": r["block"], "fmt": r["fmt"], "at": dt.datetime.now(dt.timezone.utc).isoformat(),
-                         "post": pid, "music": music, "slot": slot_env or None})
+                         "post": pid, "music": music, "slot": slot_env or None,
+                         "prog": prog_of(r["id"], r["fmt"], r["block"], r.get("hook_text") or ""), "voice": bool(r.get("_voice"))})
     save_state(st)
     log(f"Опубликовано: {pid}")
     try:

@@ -36,8 +36,35 @@ COUNTRIES = {
     "DE": ("Германия", "Германии", "frankfurt skyline"),
     "IN": ("Индия", "Индии", "mumbai"),
     "JP": ("Япония", "Японии", "tokyo"),
+    # 13.12: формат дал больше всего подписок с ролика, банк расширен до 42 стран (очередь на 2-3 месяца)
+    "GB": ("Великобритания", "Великобритании", "london"),
+    "FR": ("Франция", "Франции", "paris"),
+    "SA": ("Саудовская Аравия", "Саудовской Аравии", "riyadh"),
+    "KR": ("Южная Корея", "Южной Кореи", "seoul"),
+    "BR": ("Бразилия", "Бразилии", "rio de janeiro"),
+    "CH": ("Швейцария", "Швейцарии", "zurich"),
+    "IL": ("Израиль", "Израиля", "tel aviv"),
+    "PL": ("Польша", "Польши", "warsaw"),
+    "IT": ("Италия", "Италии", "milan"),
+    "ES": ("Испания", "Испании", "madrid"),
+    "CA": ("Канада", "Канады", "toronto"),
+    "AU": ("Австралия", "Австралии", "sydney"),
+    "MX": ("Мексика", "Мексики", "mexico city"),
+    "ID": ("Индонезия", "Индонезии", "jakarta"),
+    "IR": ("Иран", "Ирана", "tehran"),
+    "EG": ("Египет", "Египта", "cairo"),
+    "SG": ("Сингапур", "Сингапура", "singapore"),
+    "NO": ("Норвегия", "Норвегии", "oslo"),
+    "VN": ("Вьетнам", "Вьетнама", "vietnam city"),
+    "TH": ("Таиланд", "Таиланда", "bangkok"),
+    "AR": ("Аргентина", "Аргентины", "buenos aires"),
+    "RS": ("Сербия", "Сербии", "belgrade"),
+    "MD": ("Молдавия", "Молдавии", "chisinau"),
+    "TM": ("Туркмения", "Туркмении", "ashgabat"),
+    "MN": ("Монголия", "Монголии", "mongolia"),
+    "QA": ("Катар", "Катара", "doha"),
 }
-CIS = {"RU", "KZ", "UZ", "BY", "AZ", "GE", "AM", "KG", "TJ"}
+CIS = {"RU", "KZ", "UZ", "BY", "AZ", "GE", "AM", "KG", "TJ", "MD", "TM"}
 # код: (название главы, единица, вид графика)
 IND = [
     ("NY.GDP.MKTP.CD", "Размер экономики, ВВП", "usd", "line"),
@@ -145,7 +172,9 @@ def safe_stock(iso, q):
 # 05.12: проверено глазами, на Pixabay нет подходящего видео этих городов (мех, лес, поле, ночные горы).
 # Заставка у них без видео, на тёмном фоне с флагом.
 NO_VIDEO = {"AM", "BY", "DE", "GE"}
-MUST = {"US": ["new york", "manhattan"], "DE": ["frankfurt"], "IN": ["mumbai"], "AM": ["yerevan", "armenia"],
+MUST = {"BR": ["rio", "brazil"], "IL": ["tel aviv", "israel"], "MX": ["mexico"], "VN": ["vietnam", "saigon", "hanoi"],
+        "AR": ["buenos", "argentina"], "MN": ["mongolia", "ulaanbaatar"], "SA": ["riyadh", "saudi"],
+        "US": ["new york", "manhattan"], "DE": ["frankfurt"], "IN": ["mumbai"], "AM": ["yerevan", "armenia"],
         "AZ": ["baku"], "BY": ["minsk"], "GE": ["tbilisi"], "KG": ["kyrgyz", "bishkek"], "TJ": ["tajik", "dushanbe"],
         "wallstreet": ["skyscraper", "skyline", "downtown"], "gold": ["gold bar", "bullion", "gold bars"],
         "bonds": ["business", "office", "city"], "money": ["money", "dollar"], "crypto": ["bitcoin", "crypto"],
