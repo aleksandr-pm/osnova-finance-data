@@ -36,6 +36,9 @@ CO = {
 BILL = lambda v: (f"${v / 1e12:.1f} трлн" if v >= 1e12 else f"${v / 1e9:.0f} млрд").replace(".", ",")  # noqa: E731
 
 
+DOL = lambda n: V.card(n) + " " + V.plural(n, "доллар", "доллара", "долларов")  # noqa: E731  13.12: «пятьдесят шесть» без «долларов» звучало коряво
+
+
 def build(t):
     name, say, say_gen, logo, topics = CO[t]
     d = json.load(open(os.path.join(ROOT, "companies", "data", f"{t}.json"), encoding="utf-8"))
@@ -70,23 +73,23 @@ def build(t):
     # диктор
     m = round(margin)
     if margin >= 15:
-        hook = f"Из каждых ста долларов выручки {say} оставляет себе {V.card(m)} чистой прибыли."
+        hook = f"Из каждых ста долларов выручки {say} оставляет себе {DOL(m)} чистой прибыли."
     elif margin < 0:
         hook = f"{say} теряет {V.card(-m)} {V.plural(-m, 'доллар', 'доллара', 'долларов')} на каждые сто долларов выручки."
     elif k >= 1.5:
         hook = f"Выручка {say_gen} выросла {V.times_round(k) if k >= 2 else 'на ' + V.pct(round((k - 1) * 100), acc=True)} за {V.years_w(n)}."
     else:
-        hook = f"Из каждых ста долларов выручки {say} оставляет себе только {V.card(max(m, 0))}."
+        hook = f"Из каждых ста долларов выручки {say} оставляет себе только {DOL(max(m, 0))}."
     script = [hook + f" Как зарабатывает {say}: за минуту.",
               f"Выручка за год: {V.money(rev[y])}. " + (f"За {V.years_w(n)} она выросла {V.times_round(k)}." if k >= 2 else
                                                          f"За {V.years_w(n)} она выросла на {V.pct(round((k - 1) * 100), acc=True)}." if k >= 1.03 else
                                                          f"За {V.years_w(n)} она почти не изменилась." if k >= 0.97 else
                                                          f"За {V.years_w(n)} она снизилась на {V.pct(round((1 - k) * 100), acc=True)}.")]
     if cost is not None and 100 - cost - net100 >= 0:
-        script.append(f"Из ста долларов выручки: {V.card(round(cost))} себестоимость, {V.card(round(100 - cost - net100))} остальные расходы и налоги. "
-                      + (f"Остаётся {V.card(m)}." if m > 0 else "Прибыли не остаётся."))
+        script.append(f"Куда уходят сто долларов выручки. Себестоимость: {DOL(round(cost))}. Остальные расходы и налоги: {DOL(round(100 - cost - net100))}. "
+                      + (f"Остаётся {DOL(m)}." if m > 0 else "Прибыли не остаётся."))
     else:
-        script.append(f"Из ста долларов выручки {V.card(round(100 - net100))} уходит на расходы и налоги. Остаётся {V.card(m)}.")
+        script.append(f"Куда уходят сто долларов выручки. Расходы и налоги: {DOL(round(100 - net100))}. Остаётся {DOL(m)}.")
     script.append(f"Чистая прибыль: {V.money(ni[y])} за год." if ni[y] >= 0 else f"Чистый убыток: {V.money(-ni[y])} за год.")
     if inv:
         script.append(f"Десять тысяч долларов в акциях за десять лет: сегодня это {V.money(round(inv['value'], -3))}. "

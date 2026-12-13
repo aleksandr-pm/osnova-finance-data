@@ -2781,9 +2781,9 @@ def render(r, out, n, theme=None):
            f"afade=t=out:st={dur - 2.5:.2f}:d=2.5,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000")
     vin, fc = [], mus + "[a]"
     if voice_parts:
-        # голос поверх музыки: музыка на 20 дБ тише, реплики стоят на начале своих глав
+        # голос поверх музыки: музыка на 14 дБ тише, реплики стоят на начале своих глав
         at = r["_voice_at"]
-        fc = mus + ",volume=-20dB[m];"
+        fc = mus + ",volume=-14dB[m];"  # 13.12: было −20 дБ, Александр попросил музыку громче
         for i, (vf, _) in enumerate(voice_parts):
             vin += ["-i", vf]
             fc += f"[{i + 2}:a]aresample=48000,adelay={int(at[i] * 1000)}:all=1[v{i}];"
