@@ -1036,6 +1036,15 @@
    "post": "18112914506214381",
    "music": "mixkit-driving-ambition-32.mp3",
    "slot": "cis"
+  },
+  {
+   "id": "duel_ne_exp_gnfs_cd_kz_uz_az",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-13T04:53:15.982897+00:00",
+   "post": "18201795790399076",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "world"
   }
  ]
 }
