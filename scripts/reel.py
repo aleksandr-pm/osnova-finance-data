@@ -552,7 +552,12 @@ def pick(rankings, st):
     tops = [r for r in pool_all if r["fmt"] == "bars" and r["block"] in ("companies", "billionaires")]
     yday = dt.datetime.now(dt.timezone.utc).timetuple().tm_yday
     # 13.12: «Экономика страны за минуту» с диктором через день в вечерней рубрике (21:47), в остальные дни очередь программ.
-    if slot == "cis" and yday % 2 == 0:
+    # 13.12 (решение Александра): каждый день один ролик с диктором на одном из двух аккаунтов. @osnovatrade: 13, 15, 17.12 и далее
+    # через день (bank/trade_plan.json), @osnova_finance: 14, 16, 18.12 и далее. Чётность по номеру дня, а не по дню года,
+    # чтобы в январе дни не совпали.
+    today_dxb = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date()
+    voice_day = (today_dxb.toordinal() - dt.date(2026, 12, 14).toordinal()) % 2 == 0
+    if slot == "cis" and voice_day:
         cr = country_pick(st)
         if cr:
             return cr
@@ -594,8 +599,7 @@ def pick(rankings, st):
         if g == "country":
             day = lambda a: (dt.datetime.fromisoformat(a) + dt.timedelta(hours=4)).date()  # noqa: E731
             today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date()
-            if any(p.get("fmt") == "country" and p.get("post") != "failed" and day(p["at"]) == today for p in st["posted"]) \
-                    or (slot != "cis" and yday % 2 == 0):  # не больше одной страны в день; в чётные дни она выходит вечером
+            if True:  # страна с диктором выходит только в свой день в 21:47 (см. voice_day выше), в очереди программ не участвует
                 continue
             cr = country_pick(st)
             if cr:
