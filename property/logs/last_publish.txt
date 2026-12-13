@@ -1,14 +1,21 @@
-Слот post: в очереди 114 из 346; LIVE=да
-Следующий: v7p_fx_offplan (media/v7p_fx_offplan.jpg)
+Слот vreel: в очереди 30 из 346; LIVE=да
+Следующий: st10_a1 (media/st10_a1.mp4)
 ---
-65% of office deals in Dubai in 2026 were off-plan. Buyers are paying for towers that are not finished yet.
+Homes are getting cheaper. Offices are not.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment DATA with the building name and we will send you the deals.
+Apartment rents in Dubai fell 12-18% since February 2026 (JLL). Office rents held at about AED 241 per sq ft (Savills), with 20,000+ leases a quarter.
 
-Source: DLD registered office sales, 1 Jan to 4 Dec 2026. Market statistics, not an offer or investment advice.
+The reason is supply: 20,000 new homes due in Q4 vs 0.7% new office stock.
 
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+Want the details? Send us a DM. More data on osnova.property, link in bio.
+
+Source: JLL UAE Real Estate Market Overview Q3 2026; Savills Dubai Office Q3 2026. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17930258157242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/5f4c725428f5262ca9da7b176ee9033518134634/property/media/v7p_fx_offplan.jpg
-Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "AepI6H95ouaUx9FjKSdFGCl"}}
-exit=1 2026-12-13T05:12:40.906763+00:00
+Контейнер 17930275338242274, загрузка 13.7 МБ
+Ролик st10_a1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Замена: st10_b1
+Контейнер 17930275428242274, загрузка 10.2 МБ
+Ролик st10_b1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+exit=1 2026-12-13T06:38:31.487309+00:00
