@@ -1078,6 +1078,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "race_line_cis_bx_trf_pwkr_cd_dt",
+   "block": "cis",
+   "fmt": "race",
+   "at": "2026-12-13T17:51:30.444793+00:00",
+   "post": "18086750480344807",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "cis",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
