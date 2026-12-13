@@ -1,22 +1,21 @@
-threads: line_cis_ny_gdp_pcap_pp_cd (cis, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/3672faf3a67e/bank/covers/line_cis_ny_gdp_pcap_pp_cd.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/3672faf3a67e/bank/cards/line_cis_ny_gdp_pcap_pp_cd.jpg
+threads: mkt_sector_auto (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4a668f64f682/bank/cards_markets/mkt_sector_auto.jpg
 ---
-ВВП на человека по паритету покупательной способности: страны бывшего СССР, 2005-2025:
-1. 🇱🇹 Литва · в 4,1 раза
-2. 🇪🇪 Эстония · в 3,1 раза
-3. 🇷🇺 Россия · в 4,2 раза
-4. 🇱🇻 Латвия · в 3,6 раза
-5. 🇰🇿 Казахстан · в 3,3 раза
-6. 🇧🇾 Беларусь · в 3,6 раза
-7. 🇬🇪 Грузия · в 5,6 раза
-8. 🇦🇿 Азербайджан · в 3,8 раза
-9. 🇦🇲 Армения · в 4,8 раза
-10. 🇹🇲 Туркменистан · в 4,1 раза
-Грузия: ВВП на человека по паритету вырос в 5,6 раза с 2005 года.
+Самые дорогие автопроизводители по капитализации, декабрь 2026:
+1. 🇺🇸 Tesla · $1,6 трлн
+2. 🇯🇵 Toyota · $255 млрд
+3. 🇨🇳 BYD · $100 млрд
+4. 🇨🇳 Xiaomi · $79,9 млрд
+5. 🇺🇸 General Motors · $71,2 млрд
+6. 🇮🇹 Ferrari · $71 млрд
+7. 🇰🇷 Hyundai · $53,9 млрд
+8. 🇺🇸 Ford · $47,8 млрд
+9. 🇮🇳 Maruti Suzuki India · $45,7 млрд
+10. 🇩🇪 Porsche · $45 млрд
+№1: Tesla, $1,6 трлн.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 17921607528259921
-Опубликовано: 18164950339503994. Осталось новых рейтингов: 161
-exit=0 2026-12-12T21:00:58Z
+Threads: с картинкой
+Ответ со ссылкой: 17873550384659563
+Опубликовано: 18134562358770548. Осталось новых рейтингов: 160
+exit=0 2026-12-13T20:17:27Z
