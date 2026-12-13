@@ -5,9 +5,9 @@
  "sector": "Technology",
  "industry": "Semiconductors",
  "summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
- "market_cap": 4506795900928,
- "price": 186.64,
- "dividend_yield": 0.54,
+ "market_cap": 3060719943680,
+ "price": 127.53,
+ "dividend_yield": 0.78,
  "employees": 42000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2025": 130497000000.0,
   "2024": 60922000000.0,
   "2023": 26974000000.0
+ },
+ "gross_profit": {
+  "2026": 153463000000.0,
+  "2025": 97858000000.0,
+  "2024": 44301000000.0,
+  "2023": 15356000000.0
+ },
+ "pretax_income": {
+  "2026": 141450000000.0,
+  "2025": 84026000000.0,
+  "2024": 33818000000.0,
+  "2023": 4181000000.0
  },
  "net_income": {
   "2026": 120067000000.0,
@@ -32,7 +44,7 @@
   "2026": 144552000000.0,
   "2025": 86137000000.0,
   "2024": 35583000000.0,
-  "2023": 5986000000.0
+  "2023": 7339000000.0
  },
  "total_debt": {
   "2026": 11040000000.0,

@@ -5,16 +5,28 @@
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "summary": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates through two segments, Family of Apps (FoA) and Reality Labs (RL). The FoA segment offers Facebook, which enables people to build community through feed, reels, stories, groups, marketplace, and other; Instagram that brings people closer through Instagram feed, stories, reels, live, and messaging; Messenger, a messaging application for people to connect with friends, family, communities, and businesses across platforms and devices through text, audio, and video calls; Meta AI, an assistant that's available across apps, as a stand-alone app, on AI glasses, and on the web; Threads, an application for text-based updates and public conversations; and WhatsApp, a messaging application that is used by people and businesses to communicate and transact. The RL segment provides virtual and augmented reality products, including consumer hardware, software, and content that help people feel connected, as well as Meta Quest devices that enable social experiences across gaming, fitness, entertainment, and more. The segment also includes wearables such as AI glasses like Ray Ban Meta and Oakley Meta glasses; and the Meta Ray Ban Display, which combines AI glasses with an integrated lens display an",
- "market_cap": 1560051712000,
- "price": 610.15,
- "dividend_yield": 0.34,
+ "market_cap": 1757006921728,
+ "price": 687.34,
+ "dividend_yield": 0.31,
  "employees": 66775,
  "source": "Yahoo Finance",
  "revenue": {
-  "2025": 200966000000.0,
-  "2024": 164501000000.0,
-  "2023": 134902000000.0,
-  "2022": 116609000000.0
+  "2025": 198382000000.0,
+  "2024": 162779000000.0,
+  "2023": 133844000000.0,
+  "2022": 115801000000.0
+ },
+ "gross_profit": {
+  "2025": 164791000000.0,
+  "2024": 134340000000.0,
+  "2023": 108943000000.0,
+  "2022": 91360000000.0
+ },
+ "pretax_income": {
+  "2025": 85932000000.0,
+  "2024": 70663000000.0,
+  "2023": 47428000000.0,
+  "2022": 28819000000.0
  },
  "net_income": {
   "2025": 60458000000.0,
@@ -29,10 +41,10 @@
   "2022": 28944000000.0
  },
  "ebitda": {
-  "2025": 105713000000.0,
-  "2024": 86876000000.0,
-  "2023": 59052000000.0,
-  "2022": 37690000000.0
+  "2025": 105361000000.0,
+  "2024": 87566000000.0,
+  "2023": 59418000000.0,
+  "2022": 37771000000.0
  },
  "total_debt": {
   "2025": 83897000000.0,

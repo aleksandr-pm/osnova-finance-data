@@ -1,0 +1,67 @@
+{
+ "ticker": "GOOGL",
+ "name": "Alphabet Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
+ "market_cap": 3305241837568,
+ "price": 268.85,
+ "dividend_yield": 0.33,
+ "employees": 204757,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 402836000000.0,
+  "2024": 350018000000.0,
+  "2023": 307394000000.0,
+  "2022": 282836000000.0
+ },
+ "gross_profit": {
+  "2025": 240301000000.0,
+  "2024": 203712000000.0,
+  "2023": 174062000000.0,
+  "2022": 156633000000.0
+ },
+ "pretax_income": {
+  "2025": 158826000000.0,
+  "2024": 119815000000.0,
+  "2023": 85717000000.0,
+  "2022": 71328000000.0
+ },
+ "net_income": {
+  "2025": 132170000000.0,
+  "2024": 100118000000.0,
+  "2023": 73795000000.0,
+  "2022": 59972000000.0
+ },
+ "operating_income": {
+  "2025": 129039000000.0,
+  "2024": 112390000000.0,
+  "2023": 84293000000.0,
+  "2022": 74842000000.0
+ },
+ "ebitda": {
+  "2025": 156460000000.0,
+  "2024": 133132000000.0,
+  "2023": 100032000000.0,
+  "2022": 91333000000.0
+ },
+ "total_debt": {
+  "2025": 59291000000.0,
+  "2024": 22574000000.0,
+  "2023": 27121000000.0,
+  "2022": 29679000000.0
+ },
+ "cash": {
+  "2025": 30708000000.0,
+  "2024": 23466000000.0,
+  "2023": 24048000000.0,
+  "2022": 21879000000.0
+ },
+ "equity": {
+  "2025": 415265000000.0,
+  "2024": 325084000000.0,
+  "2023": 283379000000.0,
+  "2022": 256144000000.0
+ }
+}

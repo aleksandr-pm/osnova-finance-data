@@ -1,0 +1,67 @@
+{
+ "ticker": "AMZN",
+ "name": "Amazon.com, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Internet Retail",
+ "summary": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington.",
+ "market_cap": 2729127968768,
+ "price": 252.39,
+ "dividend_yield": 0.0,
+ "employees": 1638000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 716924000000.0,
+  "2024": 637959000000.0,
+  "2023": 574785000000.0,
+  "2022": 513983000000.0
+ },
+ "gross_profit": {
+  "2025": 360510000000.0,
+  "2024": 311671000000.0,
+  "2023": 270046000000.0,
+  "2022": 225152000000.0
+ },
+ "pretax_income": {
+  "2025": 97311000000.0,
+  "2024": 68614000000.0,
+  "2023": 37557000000.0,
+  "2022": -5936000000.0
+ },
+ "net_income": {
+  "2025": 77670000000.0,
+  "2024": 59248000000.0,
+  "2023": 30425000000.0,
+  "2022": -2722000000.0
+ },
+ "operating_income": {
+  "2025": 79975000000.0,
+  "2024": 68593000000.0,
+  "2023": 36852000000.0,
+  "2022": 12248000000.0
+ },
+ "ebitda": {
+  "2025": 150021000000.0,
+  "2024": 125651000000.0,
+  "2023": 88352000000.0,
+  "2022": 54618000000.0
+ },
+ "total_debt": {
+  "2025": 152987000000.0,
+  "2024": 130900000000.0,
+  "2023": 135611000000.0,
+  "2022": 140118000000.0
+ },
+ "cash": {
+  "2025": 86810000000.0,
+  "2024": 78779000000.0,
+  "2023": 73387000000.0,
+  "2022": 53888000000.0
+ },
+ "equity": {
+  "2025": 411065000000.0,
+  "2024": 285970000000.0,
+  "2023": 201875000000.0,
+  "2022": 146043000000.0
+ }
+}

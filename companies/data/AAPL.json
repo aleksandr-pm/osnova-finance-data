@@ -1,0 +1,67 @@
+{
+ "ticker": "AAPL",
+ "name": "Apple Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Consumer Electronics",
+ "summary": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company oper",
+ "market_cap": 4921323159552,
+ "price": 338.65,
+ "dividend_yield": 0.32,
+ "employees": 167000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 478834000000.0,
+  "2025": 416161000000.0,
+  "2024": 391035000000.0,
+  "2023": 383285000000.0
+ },
+ "gross_profit": {
+  "2026": 233602000000.0,
+  "2025": 195201000000.0,
+  "2024": 180683000000.0,
+  "2023": 169148000000.0
+ },
+ "pretax_income": {
+  "2026": 159237000000.0,
+  "2025": 132729000000.0,
+  "2024": 123485000000.0,
+  "2023": 113736000000.0
+ },
+ "net_income": {
+  "2026": 132175000000.0,
+  "2025": 112010000000.0,
+  "2024": 93736000000.0,
+  "2023": 96995000000.0
+ },
+ "operating_income": {
+  "2026": 158063000000.0,
+  "2025": 133050000000.0,
+  "2024": 123216000000.0,
+  "2023": 114301000000.0
+ },
+ "ebitda": {
+  "2026": 171486000000.0,
+  "2025": 144748000000.0,
+  "2024": 134661000000.0,
+  "2023": 125820000000.0
+ },
+ "total_debt": {
+  "2026": 80111000000.0,
+  "2025": 98657000000.0,
+  "2024": 106629000000.0,
+  "2023": 111088000000.0
+ },
+ "cash": {
+  "2026": 36305000000.0,
+  "2025": 35934000000.0,
+  "2024": 29943000000.0,
+  "2023": 29965000000.0
+ },
+ "equity": {
+  "2026": 112093000000.0,
+  "2025": 73733000000.0,
+  "2024": 56950000000.0,
+  "2023": 62146000000.0
+ }
+}

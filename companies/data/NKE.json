@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Footwear & Accessories",
  "summary": "NIKE, Inc., together with its subsidiaries, designs, develops, markets, and sells athletic footwear, apparel, equipment, accessories, and services for men, women, and kids in North America, Europe, the Middle East, Africa, Greater China, the Asia Pacific, and Latin America. The company offers its products under the NIKE, Jordan, Converse, Jumpman, Chuck Taylor, All Star, One Star, Star Chevron, and Jack Purcell trademarks. It also provides a line of performance equipment and accessories, including bags, socks, sport balls, eyewear, timepieces, digital devices, bats, gloves, protective equipment, and other equipment for sports activities; and sports apparel, as well as sells products to wholesale customers and directly to consumers through NIKE Direct operations; distributes and licenses casual sneakers, apparel, and accessories; and markets apparel with licensed college and professional team and league logos. In addition, the company offers consumer services and experiences, including sport focused events and activations; fitness and activity apps; sport, fitness, and wellness content; and digital services and features in retail stores. It sells its products to footwear stores; sporting goods stores; athletic specialty stores; department stores; skate, tennis, and golf shops; and other wholesale accounts through NIKE-owned retail stores, independent distributors, licensees, sales representatives, and digital platforms. The company was formerly known as Blue Ribbon Sports, Inc",
- "market_cap": 57318068224,
- "price": 38.59,
- "dividend_yield": 4.25,
+ "market_cap": 50738147328,
+ "price": 34.16,
+ "dividend_yield": 4.8,
  "employees": 73000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2025": 46309000000.0,
   "2024": 51362000000.0,
   "2023": 51217000000.0
+ },
+ "gross_profit": {
+  "2026": 19911000000.0,
+  "2025": 19790000000.0,
+  "2024": 22887000000.0,
+  "2023": 22292000000.0
+ },
+ "pretax_income": {
+  "2026": 3900000000.0,
+  "2025": 3885000000.0,
+  "2024": 6700000000.0,
+  "2023": 6201000000.0
  },
  "net_income": {
   "2026": 3108000000.0,

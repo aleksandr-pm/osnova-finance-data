@@ -5,8 +5,8 @@
  "sector": "Consumer Cyclical",
  "industry": "Travel Services",
  "summary": "Airbnb, Inc., together with its subsidiaries, operates a platform for stays, experiences, and services worldwide. The company's marketplace connects hosts and guests online or through mobile devices to book spaces, experiences, and services. It also offers gift cards. The company was formerly known as AirBed & Breakfast, Inc. and changed its name to Airbnb, Inc. in November 2010. Airbnb, Inc. was founded in 2007 and is headquartered in San Francisco, California.",
- "market_cap": 113375051776,
- "price": 189.99,
+ "market_cap": 113148289024,
+ "price": 189.61,
  "dividend_yield": 0.0,
  "employees": 8200,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 11102000000.0,
   "2023": 9917000000.0,
   "2022": 8399000000.0
+ },
+ "gross_profit": {
+  "2025": 10155000000.0,
+  "2024": 9224000000.0,
+  "2023": 8214000000.0,
+  "2022": 6900000000.0
+ },
+ "pretax_income": {
+  "2025": 3137000000.0,
+  "2024": 3331000000.0,
+  "2023": 2102000000.0,
+  "2022": 1989000000.0
  },
  "net_income": {
   "2025": 2511000000.0,
@@ -32,7 +44,7 @@
   "2025": 2544000000.0,
   "2024": 2553000000.0,
   "2023": 1518000000.0,
-  "2022": 1972000000.0
+  "2022": 2061000000.0
  },
  "total_debt": {
   "2025": 2067000000.0,

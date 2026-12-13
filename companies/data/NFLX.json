@@ -4,9 +4,9 @@
  "currency": "USD",
  "sector": "Communication Services",
  "industry": "Entertainment",
- "summary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
- "market_cap": 260382130176,
- "price": 63.41,
+ "summary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
+ "market_cap": 254140514304,
+ "price": 61.89,
  "dividend_yield": 0.0,
  "employees": 16000,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 39000966000.0,
   "2023": 33723297000.0,
   "2022": 31615550000.0
+ },
+ "gross_profit": {
+  "2025": 21907707000.0,
+  "2024": 17962502000.0,
+  "2023": 14007929000.0,
+  "2022": 12447265000.0
+ },
+ "pretax_income": {
+  "2025": 12722552000.0,
+  "2024": 9965657000.0,
+  "2023": 6205405000.0,
+  "2022": 5263929000.0
  },
  "net_income": {
   "2025": 10981201000.0,
