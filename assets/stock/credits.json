@@ -124,5 +124,166 @@
   "user": "TonyDias7",
   "page": "https://pixabay.com/videos/id-309734/",
   "query": "mumbai"
+ },
+ "GB": {
+  "source": "Pixabay",
+  "id": 145582,
+  "user": "Nick_the_Photographer",
+  "page": "https://pixabay.com/videos/id-145582/",
+  "query": "london"
+ },
+ "FR": {
+  "source": "Pixabay",
+  "id": 181977,
+  "user": "Shayea_Kim",
+  "page": "https://pixabay.com/videos/id-181977/",
+  "query": "paris"
+ },
+ "KR": {
+  "source": "Pixabay",
+  "id": 218013,
+  "user": "MagicTV",
+  "page": "https://pixabay.com/videos/id-218013/",
+  "query": "seoul"
+ },
+ "BR": {
+  "source": "Pixabay",
+  "id": 274237,
+  "user": "AVISOtaON",
+  "page": "https://pixabay.com/videos/id-274237/",
+  "query": "rio de janeiro"
+ },
+ "CH": {
+  "source": "Pixabay",
+  "id": 40663,
+  "user": "andreamerten",
+  "page": "https://pixabay.com/videos/id-40663/",
+  "query": "zurich"
+ },
+ "IL": {
+  "source": "Pixabay",
+  "id": 86343,
+  "user": "samirsmier",
+  "page": "https://pixabay.com/videos/id-86343/",
+  "query": "tel aviv"
+ },
+ "PL": {
+  "source": "Pixabay",
+  "id": 152178,
+  "user": "KM007_",
+  "page": "https://pixabay.com/videos/id-152178/",
+  "query": "warsaw"
+ },
+ "IT": {
+  "source": "Pixabay",
+  "id": 35259,
+  "user": "VReel",
+  "page": "https://pixabay.com/videos/id-35259/",
+  "query": "milan"
+ },
+ "ES": {
+  "source": "Pixabay",
+  "id": 110665,
+  "user": "Josem80",
+  "page": "https://pixabay.com/videos/id-110665/",
+  "query": "madrid"
+ },
+ "CA": {
+  "source": "Pixabay",
+  "id": 258101,
+  "user": "Hamzeh_Dauod",
+  "page": "https://pixabay.com/videos/id-258101/",
+  "query": "toronto"
+ },
+ "AU": {
+  "source": "Pixabay",
+  "id": 205119,
+  "user": "sangphotography",
+  "page": "https://pixabay.com/videos/id-205119/",
+  "query": "sydney"
+ },
+ "MX": {
+  "source": "Pixabay",
+  "id": 310086,
+  "user": "CDanyLT",
+  "page": "https://pixabay.com/videos/id-310086/",
+  "query": "mexico city"
+ },
+ "ID": {
+  "source": "Pixabay",
+  "id": 155109,
+  "user": "rendy_g",
+  "page": "https://pixabay.com/videos/id-155109/",
+  "query": "jakarta"
+ },
+ "IR": {
+  "source": "Pixabay",
+  "id": 377374,
+  "user": "mostafa_meraji",
+  "page": "https://pixabay.com/videos/id-377374/",
+  "query": "tehran"
+ },
+ "EG": {
+  "source": "Pixabay",
+  "id": 223546,
+  "user": "Peggy_Marco",
+  "page": "https://pixabay.com/videos/id-223546/",
+  "query": "cairo"
+ },
+ "SG": {
+  "source": "Pixabay",
+  "id": 256521,
+  "user": "MagicTV",
+  "page": "https://pixabay.com/videos/id-256521/",
+  "query": "singapore"
+ },
+ "NO": {
+  "source": "Pixabay",
+  "id": 28534,
+  "user": "BreakDownPictures",
+  "page": "https://pixabay.com/videos/id-28534/",
+  "query": "oslo"
+ },
+ "VN": {
+  "source": "Pixabay",
+  "id": 220480,
+  "user": "ductammedia",
+  "page": "https://pixabay.com/videos/id-220480/",
+  "query": "vietnam city"
+ },
+ "TH": {
+  "source": "Pixabay",
+  "id": 86350,
+  "user": "skyscrappers",
+  "page": "https://pixabay.com/videos/id-86350/",
+  "query": "bangkok"
+ },
+ "AR": {
+  "source": "Pixabay",
+  "id": 269960,
+  "user": "Aleksandr_F",
+  "page": "https://pixabay.com/videos/id-269960/",
+  "query": "buenos aires"
+ },
+ "RS": {
+  "source": "Pixabay",
+  "id": 200933,
+  "user": "antonlukin",
+  "page": "https://pixabay.com/videos/id-200933/",
+  "query": "belgrade"
+ },
+ "MN": {
+  "source": "Pixabay",
+  "id": 1368,
+  "user": "Activedia",
+  "page": "https://pixabay.com/videos/id-1368/",
+  "query": "mongolia"
+ },
+ "QA": {
+  "source": "Pixabay",
+  "id": 281828,
+  "user": "AtKinani",
+  "page": "https://pixabay.com/videos/id-281828/",
+  "query": "doha"
  }
 }
