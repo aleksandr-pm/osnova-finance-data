@@ -2029,8 +2029,10 @@ class StockVideo:
         if self.p is None or k < self.k:
             if self.p:
                 self.p.kill()
-            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", self.path, "-f", "rawvideo", "-pix_fmt", "rgb24",
-                                       "-s", f"{W}x{H}", "-"], stdout=subprocess.PIPE)
+            # 13.12: горизонтальные вставки обрезаются по центру до 9:16 (раньше растягивались), короткие зацикливаются
+            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", self.path, "-an", "-f", "rawvideo",
+                                       "-pix_fmt", "rgb24", "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+                                       "-"], stdout=subprocess.PIPE)
             self.k = -1
         while self.k < k:
             buf = self.p.stdout.read(W * H * 3)
@@ -2150,7 +2152,7 @@ def make_frames_country(r):
         if ch["kind"] == "split":
             # из $100 выручки: строки «куда ушло», последняя (прибыль) выделена
             parts_ = ch["parts"]
-            rh_ = min(150, (y1 - y0) / len(parts_))
+            rh_ = min(230, (y1 - y0) / len(parts_))
             mx = max(abs(p_[1]) for p_ in parts_) or 1
             for i, (lab_, val_) in enumerate(parts_):
                 a = ease(g * len(parts_) * 1.4 - i)
@@ -2158,11 +2160,11 @@ def make_frames_country(r):
                     continue
                 yy = y0 + i * rh_
                 last = i == len(parts_) - 1
-                d.text((x0, yy + 6), lab_, font=F(34, 600 if last else 400), fill=hexa(C["ink"], a))
-                bw_ = (x1 - x0 - 190) * abs(val_) / mx * a
-                col = (RISE if val_ >= 0 else FALL) if last else C["bar"]
-                d.rectangle([x0, yy + 58, x0 + max(6, bw_), yy + 58 + 46], fill=hexa(col, 1))
-                d.text((x0 + max(6, bw_) + 18, yy + 81), ("−$" if val_ < 0 else "$") + str(int(round(abs(val_) * a))), font=F(40, 600), fill=hexa(C["ink"], a), anchor="lm")
+                d.text((x0, yy + 6), lab_, font=F(44, 600 if last else 400), fill=hexa(C["ink"], a))
+                bw_ = (x1 - x0 - 230) * abs(val_) / mx * a
+                col = (RISE if val_ >= 0 else FALL) if last else C["smoke"]
+                d.rectangle([x0, yy + 74, x0 + max(6, bw_), yy + 74 + 84], fill=hexa(col, 1))
+                d.text((x0 + max(6, bw_) + 22, yy + 116), ("−$" if val_ < 0 else "$") + str(int(round(abs(val_) * a))), font=F(64, 600), fill=hexa(C["ink"], a), anchor="lm")
         elif ch["kind"] == "line":
             lo, hi = min(0, min(vals)), max(vals)
             X = lambda i: x0 + (x1 - x0) * i / (len(pts) - 1)  # noqa: E731
@@ -2250,8 +2252,10 @@ def make_frames_country(r):
             chrome(im, d, f, total, src)
         if f == T_IN - 1:
             state["prev"] = im.copy()
-        if f == total - 1 and vid.p:
-            vid.p.kill()
+        if f == total - 1:
+            for b_ in broll:
+                if b_.p:
+                    b_.p.kill()
         return im.convert("RGB")
     return total, frame
 
@@ -2268,6 +2272,19 @@ def caption_country(r, n):
     lines += ["Какую страну разобрать следующей? Пишите в комментариях.", CTA_TEXT.replace(", там же полная таблица этого выпуска", ""),
               f"Источник: {r['source_full']}. Видео: Pixabay. Не индивидуальная инвестиционная рекомендация.",
               "#экономика #ввп #инфляция #финансы #инвестиции #мироваяэкономика #статистика"]
+    return re.sub(r"-(?=\d)", "−", "\n\n".join(lines).replace(NB, " "))
+
+
+def caption_company(r):
+    """Подпись ролика «Как зарабатывает компания» (@osnovatrade): крючок, цифры глав, вопрос, Telegram."""
+    rows = []
+    for ch in r["chapters"]:
+        rows.append(f"• {ch['title']}: {c_val(ch, ch['value'])}" + (f". {ch['note']}" if ch.get("note") else "") + ".")
+    lines = [r["hook_text"] + ".", "\n".join(rows), "Какую компанию разобрать следующей? Пишите в комментариях.",
+             "Разборы компаний и главное на рынках утром и вечером: Telegram @osnovafin, ссылка в профиле.",
+             "Источник: Yahoo Finance, годовая отчётность и цены с учётом дивидендов. Прошлая доходность не гарантирует будущую. "
+             "Не индивидуальная инвестиционная рекомендация.",
+             "#инвестиции #акции #фондовыйрынок #бизнес #финансы"]
     return re.sub(r"-(?=\d)", "−", "\n\n".join(lines).replace(NB, " "))
 
 
@@ -2663,6 +2680,8 @@ def caption(r, n):
         return caption_insiders(r, n)
     if r["fmt"] == "invest":
         return caption_invest(r, n)
+    if r["fmt"] == "company":
+        return caption_company(r)
     if r["fmt"] == "country":
         return caption_country(r, n)
     if r["fmt"] == "bars":
@@ -2974,6 +2993,9 @@ def main():
         r = next((dict(x, fmt="country") for x in load_country() if x["id"] == want), None)
     elif want and want.startswith("how_"):
         r = next((dict(x, fmt="company") for x in json.load(open(os.path.join(BANK, "company.json"), encoding="utf-8")) if x["id"] == want), None)
+        if r:  # вставки: по одному ролику на тему из ветки trade-media (папка broll), путь в TRADE_BROLL
+            bd = os.environ.get("TRADE_BROLL", os.path.join(ROOT, "..", "trade-media", "broll"))
+            r["broll"] = [f_ for t_ in r.get("topics", []) for f_ in [os.path.join(bd, f"{t_}_0.mp4")] if os.path.exists(f_)]
     elif want and want.startswith("inv_"):
         r = next((dict(x, fmt="invest") for x in load_invest() if x["id"] == want), None)
     elif want:
@@ -3003,7 +3025,7 @@ def main():
                 return 1
     cap = caption(r, n)
     log(f"reels: {r['id']} ({r['block']}, {r['fmt']})\n---\n{cap}\n---")
-    if r["fmt"] not in ("markets", "insiders"):
+    if r["fmt"] not in ("markets", "insiders", "company"):
         log("Telegram:\n" + tg_caption(r) + "\n---")
     token = os.environ.get("IG_TOKEN", "")
     if dry or not token:

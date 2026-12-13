@@ -33,7 +33,7 @@ CO = {
     "UBER": ("Uber", "Убер", "Убер", "Uber", ["taxi", "phoneapp", "city"]),
     "ABNB": ("Airbnb", "Эйрбиэнби", "Эйрбиэнби", "Airbnb", ["travel", "apartment", "city"]),
 }
-BILL = lambda v: f"${v / 1e9:,.1f}".replace(",", " ").replace(".", ",") + " млрд"  # noqa: E731
+BILL = lambda v: (f"${v / 1e12:.1f} трлн" if v >= 1e12 else f"${v / 1e9:.0f} млрд").replace(".", ",")  # noqa: E731
 
 
 def build(t):
@@ -50,7 +50,7 @@ def build(t):
     ch = [{"code": "rev", "title": "Выручка за год", "unit": "usd", "kind": "cols", "points": [[int(a), rev[a] / 1e9] for a in yrs],
            "year": int(y), "value": rev[y], "sub": fy + ", столбцы в млрд $",
            "note": (f"За {n} {V.plural(n, 'год', 'года', 'лет')}: " +
-                    (f"рост в {str(round(k, 1)).replace('.', ',')} раза" if k >= 2 else f"{'+' if k >= 1 else '−'}{abs(round((k - 1) * 100))}%"))}]
+                    ((f"рост в {round(k)} {V.plural(round(k), 'раз', 'раза', 'раз')}" if abs(k - round(k)) < 0.05 else f"рост в {str(round(k, 1)).replace('.', ',')} раза") if k >= 2 else f"{'+' if k >= 1 else '−'}{abs(round((k - 1) * 100))}%"))}]
     # из $100 выручки
     cost = (rev[y] - gp) / rev[y] * 100 if gp else None
     net100 = margin
@@ -96,7 +96,7 @@ def build(t):
             "intro_label": f"КОМПАНИЯ ЗА МИНУТУ · {len(ch)} ГРАФИКА", "intro_lines": ["Как зарабатывает", name],
             "intro_sub": "Выручка, расходы, прибыль, акции", "sum_title": f"{name} в цифрах", "chapters": ch, "script": script,
             "hook_text": f"{name}: из $100 выручки ${m} чистой прибыли" if margin >= 0 else f"{name}: убыток ${-m} на $100 выручки",
-            "src_line": f"Источник: Yahoo Finance, годовая отчётность компании, {fy}. Прошлая доходность не гарантирует будущую.",
+            "src_line": f"Источник: Yahoo Finance, отчётность за {fy}.",
             "source": "Yahoo Finance", "source_full": "Yahoo Finance, годовая отчётность и цены с учётом дивидендов"}
 
 
