@@ -37,7 +37,7 @@ NAMES = {"country": "Экономика страны за минуту", "overta
          "invest_asset": "$10 000 в индекс, золото, биткоин", "company_top": "Рейтинг компаний", "billionaires": "Миллиардеры",
          "markets": "Рынки за день", "insiders": "Инсайдеры за сутки", "carousel": "Карусель", "other": "Прочее",
          "clip": "Клип спикера", "co_reel": "Компания: $10 000 за 10 лет", "co_carousel": "Компания: карусель за 5 лет",
-         "co_voice": "Компания за минуту с диктором", "post": "Пост"}
+         "co_voice": "Как зарабатывает компания, с диктором", "post": "Пост"}
 
 
 def fetch(uid):
@@ -93,12 +93,12 @@ def trade_rows():
     ours = {str(v): k for k, v in json.load(open("bank/state_trade.json"))["posted"].items()}
 
     def g(rid):
-        return ("clip" if rid.startswith("clip_") else "co_voice" if rid.startswith("co_min_") else
+        return ("clip" if rid.startswith("clip_") else "co_voice" if rid.startswith("how_") else
                 "co_reel" if rid.startswith("co_inv_") and rid.endswith("_10y") else "co_carousel" if rid.startswith("co_inv_") else "post" if rid else "other")
     rows = fetch(os.environ.get("IG_USER_ID_TRADE") or "17841472627156756")
     for r in rows:
         r["id"] = ours.get(r["post"], "")
-        r["prog"], r["voice"], r["acc"] = g(r["id"]), r["id"].startswith("co_min_"), "trade"
+        r["prog"], r["voice"], r["acc"] = g(r["id"]), r["id"].startswith("how_"), "trade"
     return rows
 
 
