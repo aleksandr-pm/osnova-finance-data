@@ -1,0 +1,24 @@
+name: voice
+# Озвучка сценариев «Как зарабатывает компания» (bank/company.json) через ElevenLabs → assets/voice/<id>/. С 13.12.2026.
+# Ролики для @osnovatrade Claude собирает у себя, ключа ElevenLabs у него нет, поэтому голос делается здесь.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["bank/company.json"]
+permissions:
+  contents: write
+concurrency: { group: voice, cancel-in-progress: false }
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python scripts/voice.py --gen-company | tee bank/logs/voice.txt
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add assets/voice bank/logs/voice.txt; git commit -m "voice: компании [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

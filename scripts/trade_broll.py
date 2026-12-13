@@ -58,20 +58,54 @@ TOPICS = {
     "graduation": "graduation ceremony",
     "family": "family home dinner",
     "young": "young people working laptop",
+    # 13.12: вставки для роликов «Как зарабатывает компания» (темы в scripts/build_company.py)
+    "chips": "microchip circuit board",
+    "datacenter": "data center servers",
+    "tech": "technology computer code",
+    "smartphone": "smartphone hand screen",
+    "warehouse": "warehouse logistics",
+    "delivery": "delivery parcel courier",
+    "social": "social media phone scrolling",
+    "evcar": "electric car charging",
+    "factory": "factory production",
+    "streaming": "watching tv remote",
+    "cinema": "cinema movie theater",
+    "soda": "soda drink cans",
+    "shop": "shopping mall store",
+    "burger": "burger fries",
+    "fastfood": "fast food restaurant",
+    "supermarket": "supermarket shopping cart",
+    "sneakers": "sneakers shoes",
+    "running": "running athlete",
+    "coffee": "coffee barista",
+    "cafe": "cafe people",
+    "taxi": "taxi city night",
+    "travel": "airport travel suitcase",
+    "apartment": "apartment interior living room",
+    "city": "city traffic timelapse",
 }
+
+
+NEW = {"chips", "datacenter", "tech", "smartphone", "warehouse", "delivery", "social", "evcar", "factory", "streaming", "cinema", "soda",
+       "shop", "burger", "fastfood", "supermarket", "sneakers", "running", "coffee", "cafe", "taxi", "travel", "apartment", "city"}
 
 
 def main(out):
     key = os.environ["PIXABAY_KEY"]
     os.makedirs(out, exist_ok=True)
-    credits = {}
+    cp = os.path.join(out, "credits.json")
+    credits = json.load(open(cp)) if os.path.exists(cp) else {}
     for name, q in TOPICS.items():
+        if os.path.exists(os.path.join(out, f"{name}_0.mp4")):  # 13.12: тема уже скачана, повторно не качаем
+            continue
         r = requests.get("https://pixabay.com/api/videos/", params={"key": key, "q": q, "per_page": 10, "safesearch": "true"}, timeout=60)
         r.raise_for_status()
         n = 0
         for h in r.json().get("hits", []):
             v = h["videos"].get("medium") or h["videos"].get("small")
             if not v or not v.get("url") or h.get("duration", 0) < 5:
+                continue
+            if name in NEW and not any(w in h.get("tags", "").lower() for w in q.split()[:2]):  # случайные ролики не берём
                 continue
             path = os.path.join(out, f"{name}_{n}.mp4")
             with requests.get(v["url"], stream=True, timeout=120) as d:
@@ -88,7 +122,7 @@ def main(out):
                 break
         print(name, n, flush=True)
         time.sleep(1)
-    json.dump(credits, open(os.path.join(out, "credits.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(credits, open(cp, "w"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":

@@ -2043,12 +2043,18 @@ class StockVideo:
 
 def c_val(ch, v):
     u = {"people": "num"}.get(ch["unit"], ch["unit"])
+    if u == "usd100":  # «из $100 выручки»
+        return "$" + str(int(round(v)))
+    if u == "usd_int":
+        return "$" + f"{int(round(v)):,}".replace(",", NB)
     if u == "pct":
         return ("+" if v > 0 and ch["kind"] == "cols" and "Рост" in ch["title"] else "") + num1(round(v, 1)).replace("-", "−") + "%"
     return fmt(round(v) if u == "usd_pc" else v, u)
 
 
 def c_sub(ch):
+    if ch.get("sub"):
+        return ch["sub"]
     pts = ch["points"]
     if ch.get("rank"):
         return f"{ch['rank']}-е место в мире · {ch['rank_year']} год"
@@ -2056,6 +2062,8 @@ def c_sub(ch):
 
 
 def c_note(ch):
+    if "note" in ch:
+        return ch["note"]
     pts = ch["points"]
     if ch["kind"] == "line":
         y0, v0 = pts[0]
@@ -2084,8 +2092,11 @@ def make_frames_country(r):
     CH0 = [T_IN + sum(T_CHS[:j]) for j in range(len(chs) + 1)]  # кадр начала каждой главы, последний: начало итога
     total = CH0[-1] + T_SUM + T_END
     r["_voice_at"] = [0.25] + [(c + 8) / FPS for c in CH0]  # когда звучит каждая реплика, секунды
-    vid = StockVideo(os.path.join(STOCK, f"{r['iso2']}.mp4"))
-    src = f"Источник: {r['source_full']}, 2000-{max(c['year'] for c in chs)}."
+    # 13.12: тот же движок глав собирает «Как зарабатывает компания» (bank/company.json): тексты заставки и итога,
+    # логотип вместо флага и стоковые вставки приходят из записи. broll: видео под тёмными главами, затемнённые цветом фона.
+    broll = [StockVideo(p_) for p_ in (r.get("broll") or [os.path.join(STOCK, f"{r.get('iso2', '')}.mp4")]) if os.path.exists(p_)]
+    vid = broll[0] if broll else StockVideo("")
+    src = r.get("src_line") or f"Источник: {r['source_full']}, 2000-{max(c['year'] for c in chs)}."
     state = {"theme": None, "prev": None}
     WIPE = 10
 
@@ -2103,14 +2114,16 @@ def make_frames_country(r):
             im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 0.62)))
         d = ImageDraw.Draw(im)
         a = ease(f / 12)
-        label(d, (LX, HEAD_Y + 20), f"ЭКОНОМИКА ЗА МИНУТУ · {len(chs)} ГРАФИКОВ", 28, hexa(C["ink"], a))
-        fl = flag(r["iso2"], 96)
-        im.alpha_composite(fade(fl, a), (LX, 560))
+        label(d, (LX, HEAD_Y + 20), r.get("intro_label") or f"ЭКОНОМИКА ЗА МИНУТУ · {len(chs)} ГРАФИКОВ", 28, hexa(C["ink"], a))
+        lg = logo_img(r["logo"]) if r.get("logo") else None
+        fl = on_white(lg, 150, 150, 18) if lg else flag(r["iso2"], 96) if r.get("iso2") else None
+        if fl:
+            im.alpha_composite(fade(fl, a), (LX, 500 if lg else 560))
         big = F(132, 600)
-        for i, ln in enumerate(["Экономика", r["gen"]]):
+        for i, ln in enumerate(r.get("intro_lines") or ["Экономика", r["gen"]]):
             d.text((LX, 700 + i * 150), ln, font=fit(d, ln, 132, 600, W - 2 * LX), fill=hexa(C["ink"], ease((f - 6 - i * 6) / 12)))
         d.rectangle([LX, 1030, LX + 420 * ease((f - 20) / 20), 1036], fill=C["graphite"])
-        d.text((LX, 1070), "ВВП, доходы, инфляция, экспорт, резервы", font=F(36, 400), fill=hexa(C["ink"], ease((f - 26) / 12)))
+        d.text((LX, 1070), r.get("intro_sub") or "ВВП, доходы, инфляция, экспорт, резервы", font=F(36, 400), fill=hexa(C["ink"], ease((f - 26) / 12)))
         chrome(im, d, f, total, src)
         return im
 
@@ -2118,6 +2131,11 @@ def make_frames_country(r):
         ch = chs[j]
         theme("light" if j % 2 == 0 else "dark")
         im = Image.new("RGBA", (W, H), C["bone"])
+        if j % 2 == 1 and len(broll) > 0:  # вставка: стоковое видео под тёмной главой
+            bgv = broll[(j // 2 + 1) % len(broll)].frame(f)
+            if bgv:
+                im = bgv.convert("RGBA")
+                im.alpha_composite(Image.new("RGBA", (W, H), hexa(C["bone"], 0.80)))
         d = ImageDraw.Draw(im)
         label(d, (LX, HEAD_Y + 10), f"{j + 1:02d} / {len(chs):02d} · {r['name'].upper()}", 26, C["smoke"])
         d.text((LX, HEAD_Y + 50), ch["title"], font=fit(d, ch["title"], 60, 600, W - 2 * LX), fill=C["ink"])
@@ -2126,10 +2144,26 @@ def make_frames_country(r):
         d.text((LX - 6, HEAD_Y + 140), c_val(ch, v), font=fit(d, c_val(ch, ch["value"]), 150, 600, W - 2 * LX), fill=C["ink"])
         d.text((LX, HEAD_Y + 330), c_sub(ch), font=F(36, 400), fill=C["smoke"])
         x0, x1, y0, y1 = LX, W - LX, HEAD_Y + 430, BOTTOM - 150
-        pts = ch["points"] if ch["kind"] == "line" else ch["points"][-12:]
-        vals = [p[1] for p in pts]
+        pts = ch["points"] if ch["kind"] == "line" else ch.get("points", [])[-12:]
+        vals = [p[1] for p in pts] or [0]
         g = ease((f - 8) / (2.6 * FPS))
-        if ch["kind"] == "line":
+        if ch["kind"] == "split":
+            # из $100 выручки: строки «куда ушло», последняя (прибыль) выделена
+            parts_ = ch["parts"]
+            rh_ = min(150, (y1 - y0) / len(parts_))
+            mx = max(abs(p_[1]) for p_ in parts_) or 1
+            for i, (lab_, val_) in enumerate(parts_):
+                a = ease(g * len(parts_) * 1.4 - i)
+                if a <= 0:
+                    continue
+                yy = y0 + i * rh_
+                last = i == len(parts_) - 1
+                d.text((x0, yy + 6), lab_, font=F(34, 600 if last else 400), fill=hexa(C["ink"], a))
+                bw_ = (x1 - x0 - 190) * abs(val_) / mx * a
+                col = (RISE if val_ >= 0 else FALL) if last else C["bar"]
+                d.rectangle([x0, yy + 58, x0 + max(6, bw_), yy + 58 + 46], fill=hexa(col, 1))
+                d.text((x0 + max(6, bw_) + 18, yy + 81), ("−$" if val_ < 0 else "$") + str(int(round(abs(val_) * a))), font=F(40, 600), fill=hexa(C["ink"], a), anchor="lm")
+        elif ch["kind"] == "line":
             lo, hi = min(0, min(vals)), max(vals)
             X = lambda i: x0 + (x1 - x0) * i / (len(pts) - 1)  # noqa: E731
             Y = lambda v_: y1 - (y1 - y0) * (v_ - lo) / ((hi - lo) or 1)  # noqa: E731
@@ -2147,13 +2181,13 @@ def make_frames_country(r):
                 d.ellipse([hx - 13, hy - 13, hx + 13, hy + 13], fill=C["graphite"])
             d.line([x0, y1, x1, y1], fill=C["line"], width=2)
             for i in (0, len(pts) - 1):
-                d.text((X(i), y1 + 14), str(pts[i][0]), font=F(26, 500), fill=C["smoke"], anchor="lt" if i == 0 else "rt")
+                d.text((X(i), y1 + 14), str(pts[i][0])[:4], font=F(26, 500), fill=C["smoke"], anchor="lt" if i == 0 else "rt")
         else:
             y1 = y1 - 40  # место под подписи отрицательных столбцов
             pos, neg = max(0, max(vals)), max(0, -min(vals))
             zero = y0 + (y1 - y0) * pos / ((pos + neg) or 1)
             bw = (x1 - x0) / len(pts)
-            growth = "Рост" in ch["title"]
+            growth = "Рост" in ch["title"] or ch.get("signed")
             for i, (yr, val) in enumerate(pts):
                 a = ease(g * len(pts) - i)
                 if a <= 0:
@@ -2168,8 +2202,8 @@ def make_frames_country(r):
                 d.text((cx, y1 + 54), f"'{str(yr)[2:]}", font=F(22, 500), fill=C["smoke"], anchor="mt")
             d.line([x0, zero, x1, zero], fill=C["smoke"], width=2)
         a = ease((f - min(2.9 * FPS, T_CHS[j] - 1.6 * FPS)) / 10)
-        if a > 0:
-            note = c_note(ch)
+        note = c_note(ch)
+        if a > 0 and note:
             d.rectangle([LX, BOTTOM - 96, LX + d.textlength(note, font=F(38, 600)) + 48, BOTTOM - 20], fill=hexa(C["graphite"], a))
             d.text((LX + 24, BOTTOM - 58), note, font=F(38, 600), fill=hexa(C["bone"], a), anchor="lm")
         chrome(im, d, CH0[j] + f, total, src)
@@ -2180,7 +2214,8 @@ def make_frames_country(r):
         im = Image.new("RGBA", (W, H), C["bone"])
         d = ImageDraw.Draw(im)
         label(d, (LX, HEAD_Y + 10), f"{r['name'].upper()} · ИТОГ", 26, C["smoke"])
-        d.text((LX, HEAD_Y + 50), f"Экономика {r['gen']} в цифрах", font=fit(d, f"Экономика {r['gen']} в цифрах", 58, 600, W - 2 * LX), fill=C["ink"])
+        st_ = r.get("sum_title") or f"Экономика {r['gen']} в цифрах"
+        d.text((LX, HEAD_Y + 50), st_, font=fit(d, st_, 58, 600, W - 2 * LX), fill=C["ink"])
         cw, rh = (W - 2 * LX - 24) / 2, 250
         for j, ch in enumerate(chs):
             a = ease((f - j * 4) / 10)
@@ -2676,6 +2711,9 @@ def render(r, out, n, theme=None):
                    l2="Рынки за день" if mk else "Сделки инсайдеров" if ins else None,
                    end=["Утром и вечером:", "главное на рынках в 6 строк", "Итоги дня и новости рынков уже там"] if mk
                    else ["Каждый день:", "сделки инсайдеров из отчётов SEC", "и главное на рынках утром и вечером"] if ins else None)
+    if r.get("fmt") == "company":
+        EPISODE.update(l1=f"Как зарабатывает · {r['name']}", l2="Компания за минуту",
+                       end=["Разборы компаний и рынки:", "утром и вечером главное в 6 строк", "Акции, крипта, облигации: всё там"])
     if r.get("fmt") == "country":
         EPISODE.update(l1=f"{len(r['chapters'])} графиков · {r['name']}", l2="Экономика за минуту",
                        end=["Утром и вечером:", "главное на рынках в 6 строк", "Акции, крипта, облигации: всё там"])
@@ -2683,16 +2721,16 @@ def render(r, out, n, theme=None):
         EPISODE.update(l1=f"Если бы вы вложили · {r['name']}", l2="Деньги в графиках",
                        end=["Утром и вечером:", "главное на рынках в 6 строк", "Акции, крипта, облигации: всё там"])
     # 05.12: просьба Александра: белое с красным преобладает. 2 ролика из 3 на светлом фоне с красным акцентом.
-    theme = {"country": "dark"}.get(r.get("fmt"), theme)
+    theme = {"country": "dark", "company": "dark"}.get(r.get("fmt"), theme)
     set_theme(theme or ("dark" if n % 3 == 2 else "light"))
     voice_parts = []
     # Голос включён, когда есть файл assets/voice/on.txt (ставится после того, как Александр утвердит голос), либо VOICE_ON=1 (пробная сборка).
-    if r.get("fmt") == "country" and (os.environ.get("VOICE_ON") or os.path.exists(os.path.join(ASSETS, "voice", "on.txt"))):
+    if r.get("fmt") in ("country", "company") and (os.environ.get("VOICE_ON") or os.path.exists(os.path.join(ASSETS, "voice", "on.txt"))):
         # 13.12: «Экономика страны за минуту» с диктором (ElevenLabs). Без ключа или при ошибке ролик выходит с музыкой, как раньше.
         try:
             import voice
             for speed in (1.08, 1.18):
-                voice_parts = voice.speak(r["id"], voice.country_script(r), speed)
+                voice_parts = voice.speak(r["id"], r.get("script") or voice.country_script(r), speed)
                 if sum(x[1] for x in voice_parts) <= 41.5:  # Instagram API не принимает ролики длиннее ~50 с
                     break
             r["_voice"] = [x[1] for x in voice_parts]
@@ -2704,7 +2742,7 @@ def render(r, out, n, theme=None):
     total, frame = {"bars": make_frames, "line": make_frames_line2, "donut": make_frames_donut,
                     "compare": make_frames_compare, "race": make_frames_race, "columns": make_frames_columns,
                     "bignum": make_frames_bignum, "radial": make_frames_radial, "table": make_frames_table,
-                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest, "country": make_frames_country}[r.get("fmt", "bars")](r)
+                    "donutyr": make_frames_donutyr, "slope": make_frames_slope, "markets": make_frames_markets, "insiders": make_frames_insiders, "invest": make_frames_invest, "country": make_frames_country, "company": make_frames_country}[r.get("fmt", "bars")](r)
     if r.get("fmt") == "invest":
         parts = [("Если бы вы вложили", False), (r["amount_text"], True), (f"в {r['acc']} {r['years']} лет назад,", False),
                  ("сколько было бы сейчас?", False)]
@@ -2712,7 +2750,7 @@ def render(r, out, n, theme=None):
         parts = [(t.strip(), h) for t, h in r["hook"] if t.strip()]
     else:
         parts = [(r.get("hook_text") or r.get("title") or "", False)]
-    if r.get("fmt") != "country":
+    if r.get("fmt") not in ("country", "company"):
         try:
             total, frame = with_stock_intro(r, total, frame, parts, stock_path(r))
         except Exception as e:  # noqa: BLE001  заставка не должна ломать ролик
@@ -2934,6 +2972,8 @@ def main():
         r = insiders_reel(st, max_age_h=10 ** 6) or None
     elif want and want.startswith("cty_"):
         r = next((dict(x, fmt="country") for x in load_country() if x["id"] == want), None)
+    elif want and want.startswith("how_"):
+        r = next((dict(x, fmt="company") for x in json.load(open(os.path.join(BANK, "company.json"), encoding="utf-8")) if x["id"] == want), None)
     elif want and want.startswith("inv_"):
         r = next((dict(x, fmt="invest") for x in load_invest() if x["id"] == want), None)
     elif want:

@@ -263,8 +263,24 @@ def country_script(r):
     return parts
 
 
+def gen_company():
+    """Озвучка всех сценариев bank/company.json (workflow voice). Уже озвученные реплики берутся из кеша."""
+    for r in json.load(open(os.path.join(ROOT, "bank", "company.json"), encoding="utf-8")):
+        try:
+            for speed in (1.08, 1.18):
+                parts = speak(r["id"], r["script"], speed)
+                if sum(x[1] for x in parts) <= 41.5:
+                    break
+            print(r["id"], f"{sum(x[1] for x in parts):.1f} с, скорость {speed}", flush=True)
+        except Exception as e:  # noqa: BLE001
+            print(r["id"], "ошибка", repr(e)[:200], flush=True)
+
+
 if __name__ == "__main__":
     import sys
+    if "--gen-company" in sys.argv:
+        gen_company()
+        sys.exit(0)
     bank = json.load(open(os.path.join(ROOT, "bank", "country.json"), encoding="utf-8"))
     for r in bank:
         if len(sys.argv) < 2 or r["id"] in sys.argv[1:]:
