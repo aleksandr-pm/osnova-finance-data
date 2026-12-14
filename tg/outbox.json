@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-10-AMAT",
-  "caption": "📊 Акции <b>Applied Materials</b> упали на 6,38% за день\nЗа полгода: −38,59%, цена $305,21\n\n#графикдня",
-  "t": 1796921308,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-10-AMAT.png"
- },
- {
   "id": "alert-2026-12-10-NVDA-d",
   "caption": "⚡️🔻 <b>Nvidia</b> (NVDA) −5,09% за день, $126,07\n\n#алерт",
   "t": 1796926295
@@ -154,5 +148,11 @@
   "caption": "📊 Акции <b>PDD (Temu)</b> упали на 5,49% за день\nЗа полгода: +3,53%, цена $86,5\n\n#графикдня",
   "t": 1797266887,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-14-PDD.png"
+ },
+ {
+  "id": "calendar-2026-12-15",
+  "caption": "🗓 <b>Экономический календарь на 15 декабря</b>\n\nГлавное:\n11:00 🇬🇧 Уровень безработицы\n17:30 🇺🇸 Базовые цены производителей (PPI), м/м\n17:30 🇺🇸 Цены производителей (PPI), м/м\n\nВремя по Дубаю · #календарь",
+  "t": 1797281120,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-15.png"
  }
 ]

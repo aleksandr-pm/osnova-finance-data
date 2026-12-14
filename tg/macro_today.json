@@ -1,14 +1,38 @@
 [
  {
-  "id": "2026-12-14-CAD-CPI m/m",
-  "t": 1797255000,
-  "country": "CAD",
-  "flag": "🇨🇦",
-  "title": "CPI m/m",
-  "name_ru": "Инфляция (CPI), м/м",
-  "forecast": "-0.4%",
-  "previous": "0.2%",
-  "forecast_ru": "−0,4%",
-  "previous_ru": "0,2%"
+  "id": "2026-12-15-GBP-Unemployment Rate",
+  "t": 1797318000,
+  "country": "GBP",
+  "flag": "🇬🇧",
+  "title": "Unemployment Rate",
+  "name_ru": "Уровень безработицы",
+  "forecast": "4.6%",
+  "previous": "4.6%",
+  "forecast_ru": "4,6%",
+  "previous_ru": "4,6%"
+ },
+ {
+  "id": "2026-12-15-USD-Core PPI m/m",
+  "t": 1797341400,
+  "country": "USD",
+  "flag": "🇺🇸",
+  "title": "Core PPI m/m",
+  "name_ru": "Базовые цены производителей (PPI), м/м",
+  "forecast": "0.2%",
+  "previous": "0.3%",
+  "forecast_ru": "0,2%",
+  "previous_ru": "0,3%"
+ },
+ {
+  "id": "2026-12-15-USD-PPI m/m",
+  "t": 1797341400,
+  "country": "USD",
+  "flag": "🇺🇸",
+  "title": "PPI m/m",
+  "name_ru": "Цены производителей (PPI), м/м",
+  "forecast": "-0.2%",
+  "previous": "0.3%",
+  "forecast_ru": "−0,2%",
+  "previous_ru": "0,3%"
  }
 ]
