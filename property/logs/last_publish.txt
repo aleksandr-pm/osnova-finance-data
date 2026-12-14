@@ -1,19 +1,14 @@
-Слот vreel: в очереди 28 из 346; LIVE=да
-Следующий: st10_c1 (media/st10_c1.mp4)
+Слот post: в очереди 110 из 346; LIVE=да
+Следующий: v7p_fx_vol (media/v7p_fx_vol.jpg)
 ---
-AHS Tower, Sheikh Zayed Road.
+AED 24.2 billion of offices sold in Dubai in 2026, 4,755 deals.
 
-AHS Tower (Trade Centre Second): 77 off-plan office deals in 2026, AED 1.70bn, median 3,415 sq ft, median AED 4,776/sq ft (range 3,916 to 6,526). DLD to 4 Dec 2026.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment DATA with the building name and we will send you the deals.
 
-Want the details? Send us a DM. More data on osnova.property, link in bio.
+Source: DLD registered office sales, 1 Jan to 4 Dec 2026. Market statistics, not an offer or investment advice.
 
-Source: DLD off-plan office sales 2026 to 4 Dec, AHS Tower; developer payment plan. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17930618184242274, загрузка 12.5 МБ
-Ролик st10_c1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Замена: st10_d1
-Контейнер 17930618421242274, загрузка 12.6 МБ
-Ролик st10_d1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-exit=1 2026-12-14T06:46:00.641142+00:00
+Контейнер 17930839251242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/cbf2c62a675305b5151f54da9dceb55ac00058fd/property/media/v7p_fx_vol.jpg
+Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "AEIlsmx5EDfG8pUsQsFSam9"}}
+exit=1 2026-12-14T22:26:35.812939+00:00
