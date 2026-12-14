@@ -1129,6 +1129,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "cty_de",
+   "block": "country",
+   "fmt": "country",
+   "at": "2026-12-14T17:51:41.404009+00:00",
+   "post": "18121892513157242",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "cis",
+   "prog": "country",
+   "voice": true
   }
  ]
 }
