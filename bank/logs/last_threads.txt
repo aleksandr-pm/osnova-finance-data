@@ -1,21 +1,14 @@
-threads: mkt_sector_auto (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4a668f64f682/bank/cards_markets/mkt_sector_auto.jpg
+threads: duel_ny_gdp_pcap_cd_ge_uz (cis, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/6a7866546bfe/bank/covers/duel_ny_gdp_pcap_cd_ge_uz.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/6a7866546bfe/bank/cards/duel_ny_gdp_pcap_cd_ge_uz.jpg
 ---
-Самые дорогие автопроизводители по капитализации, декабрь 2026:
-1. 🇺🇸 Tesla · $1,6 трлн
-2. 🇯🇵 Toyota · $255 млрд
-3. 🇨🇳 BYD · $100 млрд
-4. 🇨🇳 Xiaomi · $79,9 млрд
-5. 🇺🇸 General Motors · $71,2 млрд
-6. 🇮🇹 Ferrari · $71 млрд
-7. 🇰🇷 Hyundai · $53,9 млрд
-8. 🇺🇸 Ford · $47,8 млрд
-9. 🇮🇳 Maruti Suzuki India · $45,7 млрд
-10. 🇩🇪 Porsche · $45 млрд
-№1: Tesla, $1,6 трлн.
+ВВП на человека: Грузия и Узбекистан, 2000-2025:
+1. 🇬🇪 Грузия · $9 692, в 12,9 раза
+2. 🇺🇿 Узбекистан · $3 968, в 7,1 раза
+Грузия: ВВП на человека вырос в 12,9 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 17873550384659563
-Опубликовано: 18134562358770548. Осталось новых рейтингов: 160
-exit=0 2026-12-13T20:17:27Z
+Threads: текстом
+Ответ со ссылкой: 17879244702660049
+Опубликовано: 18124313807177059. Осталось новых рейтингов: 160
+exit=0 2026-12-14T23:14:45Z
