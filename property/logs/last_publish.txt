@@ -1,20 +1,15 @@
-Слот reel: в очереди 110 из 346; LIVE=да
-Следующий: v7_fx_t9 (media/v7_fx_t9.mp4)
+Слот post: в очереди 112 из 346; LIVE=да
+Следующий: v7p_fx_bb (media/v7p_fx_bb.jpg)
 ---
-Waited since 2020? Offices in The Onyx, The Greens, now sell for 4.0x the 2020 price.
-
-Median price paid per sq ft, ready offices:
-2020: AED 1,000
-2026: AED 3,996
-
-A 1,000 sq ft office: AED 1,000K then, AED 4.00M now.
+About 4 offices a day sell in Business Bay. 1,361 deals in 2026 to 4 Dec.
 
 Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: DLD registered office sales, 1 Jan to 4 Dec 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17930543070242274, загрузка 2.5 МБ
-Опубликовано: v7_fx_t9 → 18222353251360575
-exit=0 2026-12-14T01:23:50.745437+00:00
+Ролик v7p_fx_bb не принят: контейнер поста: HTTP 500 {"error": {"code": 1, "message": "An unknown error occurred", "error_subcode": 99}}
+Замена: v5p_ln_5
+Ролик v5p_ln_5 не принят: контейнер поста: HTTP 500 {"error": {"code": 1, "message": "An unknown error occurred", "error_subcode": 99}}
+exit=1 2026-12-14T04:24:52.908754+00:00
