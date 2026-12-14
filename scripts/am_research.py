@@ -1133,6 +1133,25 @@ def dfmbtc():
     json.dump(rep, open(os.path.join(out, "rep2.json"), "w"), indent=1); print(rep)
 
 
+def bonds():
+    """Разведка: скринер облигаций TradingView (поля и пробная выборка) для роликов про доходности в USD"""
+    out = os.path.join(OUTD, "bonds"); os.makedirs(out, exist_ok=True); rep = {}
+    H = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/"}
+    for k, (m, u, body) in {"meta_get": ("get", "https://scanner.tradingview.com/bond/metainfo", None), "meta_post": ("post", "https://scanner.tradingview.com/bond/metainfo", {}),
+                            "meta_bonds": ("post", "https://scanner.tradingview.com/bonds/metainfo", {}),
+                            "scan_min": ("post", "https://scanner.tradingview.com/bond/scan", {"columns": ["name", "description", "close"], "range": [0, 30]}),
+                            "scan_ytm": ("post", "https://scanner.tradingview.com/bond/scan", {"columns": ["name", "description", "close", "yield_to_maturity", "coupon", "maturity_date", "currency", "country", "issuer"], "range": [0, 30]}),
+                            "scan_bonds": ("post", "https://scanner.tradingview.com/bonds/scan", {"columns": ["name", "description", "close"], "range": [0, 30]}),
+                            "scan_global": ("post", "https://scanner.tradingview.com/global/scan", {"columns": ["name", "description", "close", "type", "subtype"], "filter": [{"left": "type", "operation": "equal", "right": "bond"}], "range": [0, 30]})}.items():
+        try:
+            r = requests.get(u, headers=H, timeout=40) if m == "get" else requests.post(u, json=body, headers=H, timeout=40)
+            rep[k] = [r.status_code, len(r.content), r.text[:300]]
+            open(os.path.join(out, k + ".json"), "wb").write(r.content[:4000000])
+        except Exception as e:  # noqa: BLE001
+            rep[k] = str(e)[:120]
+    json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1, ensure_ascii=False); print(rep)
+
+
 if __name__ == "__main__":
     task = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(OUTD, "request.txt")).read().split()[0]
-    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3, "novidx": novidx, "dfmbtc": dfmbtc}[task]()
+    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3, "novidx": novidx, "dfmbtc": dfmbtc, "bonds": bonds}[task]()
