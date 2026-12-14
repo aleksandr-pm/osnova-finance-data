@@ -1134,24 +1134,46 @@ def dfmbtc():
 
 
 def bonds():
-    """Скринер облигаций TradingView: суверенные и корпоративные США, для роликов про доходности в USD"""
+    """Облигации через поиск TradingView + скринер по тикерам: суверенные и корпоративные США в USD, погашение 2034-2036"""
+    import time
     out = os.path.join(OUTD, "bonds"); os.makedirs(out, exist_ok=True); rep = {}
     H = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/"}
-    cols = ["name", "description", "country", "currency", "coupon_currency", "fundamental_currency_code", "coupon", "coupon_type_general", "maturity_date", "years_to_maturity", "close", "yield_to_maturity", "yield_to_worst",
-            "bond_snp_rating_lt", "composite_rating", "outstanding_amount", "last-price-update-time", "exchange", "bond_issuer_type", "denom_min", "maturity_type", "seniority_level"]
-    qs = {"sov": [{"left": "bond_issuer_type", "operation": "equal", "right": "sovereign"}, {"left": "years_to_maturity", "operation": "in_range", "right": [5, 13]}],
-          "corp_us": [{"left": "bond_issuer_type", "operation": "equal", "right": "corporate"}, {"left": "country", "operation": "equal", "right": "United States"},
-                      {"left": "years_to_maturity", "operation": "in_range", "right": [5, 12]}, {"left": "outstanding_amount", "operation": "greater", "right": 9e8}]}
-    for k, flt in qs.items():
-        try:
-            r = requests.post("https://scanner.tradingview.com/bond/scan", json={"columns": cols, "filter": flt, "range": [0, 6000], "sort": {"sortBy": "outstanding_amount", "sortOrder": "desc"}}, headers=H, timeout=90)
-            j = r.json() if r.status_code == 200 else {}
-            rep[k] = [r.status_code, j.get("totalCount"), len(j.get("data", [])), r.text[:200] if r.status_code != 200 else ""]
-            json.dump({"cols": cols, "data": j.get("data", [])}, open(os.path.join(out, k + ".json"), "w"), ensure_ascii=False)
-        except Exception as e:  # noqa: BLE001
-            rep[k] = str(e)[:200]
-    for f in os.listdir(out):
-        if f.startswith(("meta_", "scan_")): os.remove(os.path.join(out, f))
+    cols = ["name", "description", "country", "coupon_currency", "coupon", "coupon_type_general", "maturity_date", "years_to_maturity", "close", "yield_to_maturity", "yield_to_worst",
+            "bond_snp_rating_lt", "outstanding_amount", "last-price-update-time", "exchange", "bond_issuer_type", "denom_min", "maturity_type", "seniority_level"]
+    sov = ["Turkey", "Egypt", "Saudi Arabia", "Brazil", "Mexico", "Indonesia", "Kazakhstan", "Uzbekistan", "Oman", "Qatar", "Abu Dhabi", "South Africa", "Colombia", "Philippines", "Poland", "Israel",
+           "Nigeria", "Chile", "Peru", "Romania", "Hungary", "Bahrain", "Panama", "Dominican Republic", "Kenya", "Jordan", "Morocco", "Argentina", "Pakistan", "Ukraine"]
+    corp = ["Oracle", "Ford Motor", "Boeing", "Intel", "Apple", "Microsoft", "Amazon", "Alphabet", "Meta Platforms", "Nvidia", "Tesla", "Netflix", "Walt Disney", "Coca-Cola", "McDonald's", "Nike", "Pfizer",
+            "AT&T", "Verizon", "JPMorgan", "Goldman Sachs", "Walmart", "Exxon Mobil", "Paramount", "Warner Bros", "Uber", "Starbucks", "General Motors", "Dell", "Broadcom"]
+    raw = {}
+    for grp, names in (("sov", sov), ("corp", corp)):
+        syms = {}
+        for nm in names:
+            for yr in ("2034", "2035", "2036"):
+                try:
+                    r = requests.get("https://symbol-search.tradingview.com/symbol_search/v3/", params={"text": f"{nm} {yr}", "hl": 0, "lang": "en", "search_type": "bond", "domain": "production"}, headers=H, timeout=30)
+                    js = r.json() if r.status_code == 200 else {}
+                    lst = js.get("symbols", js if isinstance(js, list) else [])
+                    raw.setdefault(grp, {})[f"{nm} {yr}"] = [r.status_code, len(lst)]
+                    for x in lst[:50]:
+                        sy = (x.get("prefix") or x.get("exchange") or "") + ":" + x.get("symbol", "")
+                        syms[sy] = [nm, x.get("description", ""), x.get("currency_code", "")]
+                except Exception as e:  # noqa: BLE001
+                    raw.setdefault(grp, {})[f"{nm} {yr}"] = str(e)[:100]
+                time.sleep(0.25)
+        json.dump(syms, open(os.path.join(out, grp + "_syms.json"), "w"), ensure_ascii=False)
+        tick = list(syms); data = []
+        for a in range(0, len(tick), 200):
+            try:
+                r = requests.post("https://scanner.tradingview.com/bond/scan", json={"symbols": {"tickers": tick[a:a + 200]}, "columns": cols}, headers=H, timeout=90)
+                data += r.json().get("data", []) if r.status_code == 200 else []
+                rep[f"{grp}_scan_{a}"] = [r.status_code, len(data)]
+            except Exception as e:  # noqa: BLE001
+                rep[f"{grp}_scan_{a}"] = str(e)[:150]
+        json.dump({"cols": cols, "data": data}, open(os.path.join(out, grp + ".json"), "w"), ensure_ascii=False)
+        rep[grp] = [len(tick), len(data)]
+    rep["search"] = raw
+    for f in ("corp_us.json",):
+        if os.path.exists(os.path.join(out, f)): os.remove(os.path.join(out, f))
     json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1, ensure_ascii=False); print(rep)
 
 
