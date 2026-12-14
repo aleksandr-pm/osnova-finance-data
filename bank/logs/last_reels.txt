@@ -1,44 +1,38 @@
-Заставка: Pixabay https://pixabay.com/videos/id-169619/
-Рендер duel_ny_gdp_mktp_cd_jp_de: 38.3 с, тема light, музыка leberch-dark-documentary-628700.mp3
-Файл: 2.3 МБ, 0.5 Мбит/с в среднем
-reels: duel_ny_gdp_mktp_cd_jp_de (economy, line)
+Рендер duel_ny_gdp_pcap_pp_cd_ru_tr_pl: 39.9 с, тема light, музыка mixkit-driving-ambition-32.mp3
+Файл: 3.9 МБ, 0.8 Мбит/с в среднем
+reels: duel_ny_gdp_pcap_pp_cd_ru_tr_pl (cis, line)
 ---
-Германия обогнала Японию в 2023 году.
+Россия обогнала Турцию в 2005 году.
 
-Экономика в графиках, выпуск №121. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №122. Подписывайтесь: новые выпуски каждый день.
 
-ВВП: Япония и Германия, 2025 год и рост с 2000:
-1. 🇩🇪 Германия: $5,1 трлн, рост в 2,6 раза
-2. 🇯🇵 Япония: $4,4 трлн
+ВВП на человека по паритету: Россия, Турция, Польша, 2025 год и рост с 2000:
+1. 🇵🇱 Польша: $54 262, рост в 5,1 раза
+2. 🇷🇺 Россия: $49 568, рост в 7,3 раза
+3. 🇹🇷 Турция: $45 288, рост в 4,9 раза
 
-Германия впереди. Кого удастся обогнать следующим?
+Россия впереди. Кого удастся обогнать следующим?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
 Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
 
-#экономика #мироваяэкономика #ввп #макроэкономика #германия #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#снг #экономикаснг #казахстан #узбекистан #россия #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Германия обогнала Японию в 2023 году</b>
+📈 <b>Россия обогнала Турцию в 2005 году</b>
 
-<b>ВВП: Япония и Германия, 2025 год и рост с 2000</b>
-1. 🇩🇪 Германия: $5,1 трлн, рост в 2,6 раза
-2. 🇯🇵 Япония: $4,4 трлн
+<b>ВВП на человека по паритету: Россия, Турция, Польша, 2025 год и рост с 2000</b>
+1. 🇵🇱 Польша: $54 262, рост в 5,1 раза
+2. 🇷🇺 Россия: $49 568, рост в 7,3 раза
+3. 🇹🇷 Турция: $45 288, рост в 4,9 раза
 
 Источник: World Bank, World Development Indicators, 2000-2025.
 #рейтинг
 ---
-Ошибка публикации duel_ny_gdp_mktp_cd_jp_de (попытка 1): Instagram контейнер Reels: HTTP 500 {"message": "An unknown error has occurred.", "code": 1, "type": "OAuthException", "fbtrace_id": "AqICNMZd9iMYjhiqRi9lmpV"}
-Рендер duel_ny_gdp_pcap_pp_cd_ru_tr_pl: 39.9 с, тема light, музыка leberch-dark-documentary-628700.mp3
-Файл: 3.9 МБ, 0.8 Мбит/с в среднем
-reels (замена): duel_ny_gdp_pcap_pp_cd_ru_tr_pl (cis, line)
-Ошибка публикации duel_ny_gdp_pcap_pp_cd_ru_tr_pl (попытка 1): Instagram контейнер Reels: HTTP 500 {"message": "An unknown error has occurred.", "type": "OAuthException", "code": 1, "fbtrace_id": "AclgfSrAkaJ3J998kG588V7"}
-Traceback (most recent call last):
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3081, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3066, in main
-    raise RuntimeError("Reels: Instagram не принял ролик и замену")
-RuntimeError: Reels: Instagram не принял ролик и замену
-exit=1 2026-12-14T04:51:09Z
+Загрузка: 3.9 МБ
+Ошибка публикации duel_ny_gdp_pcap_pp_cd_ru_tr_pl (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 3.9 МБ
+Опубликовано: 18407398885200953
+В Telegram: reel-duel_ny_gdp_pcap_pp_cd_ru_tr_pl с карточкой
+exit=0 2026-12-14T08:53:14Z

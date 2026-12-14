@@ -1096,6 +1096,17 @@
    "fmt": "line",
    "post": "failed",
    "at": "2026-12-14T04:50:25.676850+00:00"
+  },
+  {
+   "id": "duel_ny_gdp_pcap_pp_cd_ru_tr_pl",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-14T08:53:14.958225+00:00",
+   "post": "18407398885200953",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "markets",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
