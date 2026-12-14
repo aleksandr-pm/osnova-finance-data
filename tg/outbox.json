@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-10-HOOD-d",
-  "caption": "⚡️🔻 <b>Robinhood</b> (HOOD) −5,08% за день, $70,57\n\n#алерт",
-  "t": 1796919105
- },
- {
   "id": "chart-2026-12-10-AMAT",
   "caption": "📊 Акции <b>Applied Materials</b> упали на 6,38% за день\nЗа полгода: −38,59%, цена $305,21\n\n#графикдня",
   "t": 1796921308,
@@ -153,5 +148,11 @@
   "id": "alert-2026-12-14-PDD-d",
   "caption": "⚡️🔻 <b>PDD (Temu)</b> (PDD) −5,26% за день, $86,71\n\n#алерт",
   "t": 1797262361
+ },
+ {
+  "id": "chart-2026-12-14-PDD",
+  "caption": "📊 Акции <b>PDD (Temu)</b> упали на 5,49% за день\nЗа полгода: +3,53%, цена $86,5\n\n#графикдня",
+  "t": 1797266887,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-14-PDD.png"
  }
 ]
