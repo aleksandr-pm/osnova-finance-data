@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-14T01:19:30Z",
+ "collected_at": "2026-12-14T07:11:31Z",
  "day": "2026-12-14",
  "rows": [
   {
@@ -7,30 +7,30 @@
    "handle": "osnova_finance",
    "day": "2026-12-14",
    "followers": 110,
-   "posts": 229,
-   "views": 74782,
-   "reach": 42874,
-   "notes": "w7 v=24210 r=14932; w90 v=92373; api"
+   "posts": 230,
+   "views": 74956,
+   "reach": 42938,
+   "notes": "w7 v=24384 r=15002; w90 v=92547; api"
   },
   {
    "platform": "instagram",
    "handle": "osnova.property",
    "day": "2026-12-14",
    "followers": 1,
-   "posts": 91,
-   "views": 2969,
-   "reach": 2279,
-   "notes": "w7 v=574 r=424; w90 v=2969; api"
+   "posts": 92,
+   "views": 2987,
+   "reach": 2291,
+   "notes": "w7 v=592 r=441; w90 v=2987; api"
   },
   {
    "platform": "instagram",
    "handle": "aleksandr_markets",
    "day": "2026-12-14",
-   "followers": 772,
+   "followers": 773,
    "posts": 77,
-   "views": 28591,
-   "reach": 18500,
-   "notes": "w7 v=2334 r=1791; w90 v=107901; api"
+   "views": 28619,
+   "reach": 18517,
+   "notes": "w7 v=2362 r=1811; w90 v=107773; api"
   },
   {
    "platform": "instagram",
@@ -47,24 +47,24 @@
    "handle": "osnova_finance",
    "day": "2026-12-14",
    "followers": 8,
-   "views": 4457,
-   "notes": "w7 v=806; w90 v=17173; api"
+   "views": 4469,
+   "notes": "w7 v=818; w90 v=17185; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
    "day": "2026-12-14",
    "followers": 85,
-   "views": 3630,
-   "notes": "w7 v=850; w90 v=7981; api"
+   "views": 3648,
+   "notes": "w7 v=868; w90 v=7988; api"
   },
   {
    "platform": "threads",
    "handle": "aleksandr_markets",
    "day": "2026-12-14",
    "followers": 786,
-   "views": 16139,
-   "notes": "w7 v=1979; w90 v=73003; API+8; api"
+   "views": 16140,
+   "notes": "w7 v=1980; w90 v=72830; API+8; api"
   },
   {
    "platform": "telegram",
@@ -82,7 +82,7 @@
    "followers": 81,
    "posts": 8,
    "views": 38,
-   "notes": "w7 v=26; w90 v=55; api"
+   "notes": "w7 v=28; w90 v=55; api"
   }
  ],
  "errors": [],
