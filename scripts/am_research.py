@@ -1134,21 +1134,24 @@ def dfmbtc():
 
 
 def bonds():
-    """Разведка: скринер облигаций TradingView (поля и пробная выборка) для роликов про доходности в USD"""
+    """Скринер облигаций TradingView: суверенные и корпоративные США, для роликов про доходности в USD"""
     out = os.path.join(OUTD, "bonds"); os.makedirs(out, exist_ok=True); rep = {}
     H = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/"}
-    for k, (m, u, body) in {"meta_get": ("get", "https://scanner.tradingview.com/bond/metainfo", None), "meta_post": ("post", "https://scanner.tradingview.com/bond/metainfo", {}),
-                            "meta_bonds": ("post", "https://scanner.tradingview.com/bonds/metainfo", {}),
-                            "scan_min": ("post", "https://scanner.tradingview.com/bond/scan", {"columns": ["name", "description", "close"], "range": [0, 30]}),
-                            "scan_ytm": ("post", "https://scanner.tradingview.com/bond/scan", {"columns": ["name", "description", "close", "yield_to_maturity", "coupon", "maturity_date", "currency", "country", "issuer"], "range": [0, 30]}),
-                            "scan_bonds": ("post", "https://scanner.tradingview.com/bonds/scan", {"columns": ["name", "description", "close"], "range": [0, 30]}),
-                            "scan_global": ("post", "https://scanner.tradingview.com/global/scan", {"columns": ["name", "description", "close", "type", "subtype"], "filter": [{"left": "type", "operation": "equal", "right": "bond"}], "range": [0, 30]})}.items():
+    cols = ["name", "description", "country", "currency", "coupon_currency", "fundamental_currency_code", "coupon", "coupon_type_general", "maturity_date", "years_to_maturity", "close", "yield_to_maturity", "yield_to_worst",
+            "bond_snp_rating_lt", "composite_rating", "outstanding_amount", "last-price-update-time", "exchange", "bond_issuer_type", "denom_min", "maturity_type", "seniority_level"]
+    qs = {"sov": [{"left": "bond_issuer_type", "operation": "equal", "right": "sovereign"}, {"left": "years_to_maturity", "operation": "in_range", "right": [5, 13]}],
+          "corp_us": [{"left": "bond_issuer_type", "operation": "equal", "right": "corporate"}, {"left": "country", "operation": "equal", "right": "United States"},
+                      {"left": "years_to_maturity", "operation": "in_range", "right": [5, 12]}, {"left": "outstanding_amount", "operation": "greater", "right": 9e8}]}
+    for k, flt in qs.items():
         try:
-            r = requests.get(u, headers=H, timeout=40) if m == "get" else requests.post(u, json=body, headers=H, timeout=40)
-            rep[k] = [r.status_code, len(r.content), r.text[:300]]
-            open(os.path.join(out, k + ".json"), "wb").write(r.content[:4000000])
+            r = requests.post("https://scanner.tradingview.com/bond/scan", json={"columns": cols, "filter": flt, "range": [0, 6000], "sort": {"sortBy": "outstanding_amount", "sortOrder": "desc"}}, headers=H, timeout=90)
+            j = r.json() if r.status_code == 200 else {}
+            rep[k] = [r.status_code, j.get("totalCount"), len(j.get("data", [])), r.text[:200] if r.status_code != 200 else ""]
+            json.dump({"cols": cols, "data": j.get("data", [])}, open(os.path.join(out, k + ".json"), "w"), ensure_ascii=False)
         except Exception as e:  # noqa: BLE001
-            rep[k] = str(e)[:120]
+            rep[k] = str(e)[:200]
+    for f in os.listdir(out):
+        if f.startswith(("meta_", "scan_")): os.remove(os.path.join(out, f))
     json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1, ensure_ascii=False); print(rep)
 
 
