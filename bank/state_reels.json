@@ -1107,6 +1107,17 @@
    "slot": "markets",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "inv_nke_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-14T11:52:00.207853+00:00",
+   "post": "17986828035137299",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "stocks",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
