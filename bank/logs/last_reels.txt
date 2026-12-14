@@ -1,58 +1,44 @@
-Заставка: Pixabay https://pixabay.com/videos/id-49049/
-Рендер race_line_cis_bx_trf_pwkr_cd_dt: 34.7 с, тема dark, музыка hot_dope-epic-4-625768.mp3
-Файл: 2.5 МБ, 0.6 Мбит/с в среднем
-reels: race_line_cis_bx_trf_pwkr_cd_dt (cis, race)
+Заставка: Pixabay https://pixabay.com/videos/id-169619/
+Рендер duel_ny_gdp_mktp_cd_jp_de: 38.3 с, тема light, музыка leberch-dark-documentary-628700.mp3
+Файл: 2.3 МБ, 0.5 Мбит/с в среднем
+reels: duel_ny_gdp_mktp_cd_jp_de (economy, line)
 ---
-Узбекистан: переводы мигрантов выросли в 20,6 раза с 2005 года.
+Германия обогнала Японию в 2023 году.
 
-Экономика в графиках, выпуск №120. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №121. Подписывайтесь: новые выпуски каждый день.
 
-Переводы мигрантов: страны бывшего СССР, 2025 год и рост с 2005:
-1. 🇺🇿 Узбекистан: $21,1 млрд, рост в 20,6 раза
-2. 🇹🇯 Таджикистан: $10,2 млрд, рост в 18 раз
-3. 🇺🇦 Украина: $9,9 млрд, рост в 4,1 раза
-4. 🇬🇪 Грузия: $4,3 млрд, рост в 9,6 раза
-5. 🇧🇾 Беларусь: $2,4 млрд, рост в 11,9 раза
-6. 🇲🇩 Молдова: $1,9 млрд, рост в 2,1 раза
-7. 🇷🇺 Россия: $1,6 млрд
-8. 🇦🇲 Армения: $1,6 млрд, рост в 1,7 раза
-9. 🇦🇿 Азербайджан: $1,5 млрд, рост в 2,4 раза
-10. 🇱🇻 Латвия: $1,4 млрд, рост в 3,8 раза
+ВВП: Япония и Германия, 2025 год и рост с 2000:
+1. 🇩🇪 Германия: $5,1 трлн, рост в 2,6 раза
+2. 🇯🇵 Япония: $4,4 трлн
 
-Это заслуга экономики или эффект низкой базы?
+Германия впереди. Кого удастся обогнать следующим?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: World Bank, World Development Indicators, 2005-2025. Не индивидуальная инвестиционная рекомендация.
+Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
 
-#снг #экономикаснг #казахстан #узбекистан #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#экономика #мироваяэкономика #ввп #макроэкономика #германия #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Узбекистан: переводы мигрантов выросли в 20,6 раза с 2005 года</b>
+📈 <b>Германия обогнала Японию в 2023 году</b>
 
-<b>Переводы мигрантов: страны бывшего СССР, 2025 год и рост с 2005</b>
-1. 🇺🇿 Узбекистан: $21,1 млрд, рост в 20,6 раза
-2. 🇹🇯 Таджикистан: $10,2 млрд, рост в 18 раз
-3. 🇺🇦 Украина: $9,9 млрд, рост в 4,1 раза
-4. 🇬🇪 Грузия: $4,3 млрд, рост в 9,6 раза
-5. 🇧🇾 Беларусь: $2,4 млрд, рост в 11,9 раза
-6. 🇲🇩 Молдова: $1,9 млрд, рост в 2,1 раза
-7. 🇷🇺 Россия: $1,6 млрд
-8. 🇦🇲 Армения: $1,6 млрд, рост в 1,7 раза
-9. 🇦🇿 Азербайджан: $1,5 млрд, рост в 2,4 раза
-10. 🇱🇻 Латвия: $1,4 млрд, рост в 3,8 раза
+<b>ВВП: Япония и Германия, 2025 год и рост с 2000</b>
+1. 🇩🇪 Германия: $5,1 трлн, рост в 2,6 раза
+2. 🇯🇵 Япония: $4,4 трлн
 
-Источник: World Bank, World Development Indicators, 2005-2025.
+Источник: World Bank, World Development Indicators, 2000-2025.
 #рейтинг
 ---
-Загрузка: 2.5 МБ
-Опубликовано: 18086750480344807
-В Telegram: reel-race_line_cis_bx_trf_pwkr_cd_dt с карточкой
-[vost#0:0/rawvideo @ 0x5adac8384980] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5adac8384600] Error muxing a packet
-[out#0/rawvideo @ 0x5adac8384600] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5adac8384600] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5adac8384600] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5adac8384600] Error closing file: Broken pipe
-exit=0 2026-12-13T17:51:30Z
+Ошибка публикации duel_ny_gdp_mktp_cd_jp_de (попытка 1): Instagram контейнер Reels: HTTP 500 {"message": "An unknown error has occurred.", "code": 1, "type": "OAuthException", "fbtrace_id": "AqICNMZd9iMYjhiqRi9lmpV"}
+Рендер duel_ny_gdp_pcap_pp_cd_ru_tr_pl: 39.9 с, тема light, музыка leberch-dark-documentary-628700.mp3
+Файл: 3.9 МБ, 0.8 Мбит/с в среднем
+reels (замена): duel_ny_gdp_pcap_pp_cd_ru_tr_pl (cis, line)
+Ошибка публикации duel_ny_gdp_pcap_pp_cd_ru_tr_pl (попытка 1): Instagram контейнер Reels: HTTP 500 {"message": "An unknown error has occurred.", "type": "OAuthException", "code": 1, "fbtrace_id": "AclgfSrAkaJ3J998kG588V7"}
+Traceback (most recent call last):
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3081, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3066, in main
+    raise RuntimeError("Reels: Instagram не принял ролик и замену")
+RuntimeError: Reels: Instagram не принял ролик и замену
+exit=1 2026-12-14T04:51:09Z

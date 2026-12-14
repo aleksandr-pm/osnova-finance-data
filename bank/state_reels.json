@@ -1089,6 +1089,13 @@
    "slot": "cis",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "duel_ny_gdp_mktp_cd_jp_de",
+   "block": "economy",
+   "fmt": "line",
+   "post": "failed",
+   "at": "2026-12-14T04:50:25.676850+00:00"
   }
  ]
 }
