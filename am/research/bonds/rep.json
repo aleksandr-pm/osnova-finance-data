@@ -1,37 +1,14 @@
 {
- "meta_get": [
+ "sov": [
   200,
-  244613,
-  "{\"financial_currency\":\"USD\",\"fields\":[{\"n\":\"popularity_rank\",\"t\":\"number\",\"r\":null},{\"n\":\"issue_status\",\"t\":\"text\",\"r\":[\"current\"]},{\"n\":\"accrued_coupon_interest\",\"t\":\"fundamental_price\",\"r\":null},{\"n\":\"minute-bar.time\",\"t\":\"number\",\"r\":null},{\"n\":\"subsessions\",\"t\":\"interface\",\"r\":null},{\"n\":\"prices"
+  36283,
+  10,
+  ""
  ],
- "meta_post": [
+ "corp_us": [
   200,
-  244613,
-  "{\"financial_currency\":\"USD\",\"fields\":[{\"n\":\"update-time\",\"t\":\"number\",\"r\":null},{\"n\":\"nominal_value\",\"t\":\"fundamental_price\",\"r\":null},{\"n\":\"outstanding_amount\",\"t\":\"fundamental_price\",\"r\":null},{\"n\":\"put_frequency\",\"t\":\"text\",\"r\":[\"discrete\",\"on-effective-pmt-date\",\"every-coupon\",\"semi-annual\",\"con"
- ],
- "meta_bonds": [
-  200,
-  11846,
-  "{\"financial_currency\":null,\"fields\":[{\"n\":\"fractional\",\"t\":\"text\",\"r\":[\"false\",\"true\"]},{\"n\":\"all_time_low\",\"t\":\"price\",\"r\":null},{\"n\":\"update-time\",\"t\":\"number\",\"r\":null},{\"n\":\"all_time_high_day\",\"t\":\"time\",\"r\":null},{\"n\":\"all_time_low_day\",\"t\":\"time\",\"r\":null},{\"n\":\"rates_fh\",\"t\":\"map\",\"r\":null},{"
- ],
- "scan_min": [
-  200,
-  1026,
-  "{\"totalCount\":36283,\"data\":[{\"s\":\"BONDSCOM:AT0000A2CN04\",\"d\":[\"AT0000A2CN04\",\"Oberbank AG 0.125% 28-JAN-2030 RegS\",101.3021]},{\"s\":\"BONDSCOM:AT0000A3J2F7\",\"d\":[\"AT0000A3J2F7\",\"Oberbank AG 2.875% 20-FEB-2035 RegS\",94.175]},{\"s\":\"BONDSCOM:AT0000A3X198\",\"d\":[\"AT0000A3X198\",\"Oberbank AG 3.625% 11-SEP-20"
- ],
- "scan_ytm": [
-  200,
-  1558,
-  "{\"totalCount\":36283,\"data\":[{\"s\":\"BONDSCOM:AT0000A2CN04\",\"d\":[\"AT0000A2CN04\",\"Oberbank AG 0.125% 28-JAN-2030 RegS\",101.3021,-0.030581482782077174,null,20300128,null,\"Austria\",null]},{\"s\":\"BONDSCOM:AT0000A3J2F7\",\"d\":[\"AT0000A3J2F7\",\"Oberbank AG 2.875% 20-FEB-2035 RegS\",94.175,3.7111993879781258,null,"
- ],
- "scan_bonds": [
-  200,
-  2367,
-  "{\"totalCount\":1238,\"data\":[{\"s\":\"TVC:ES03Y\",\"d\":[\"ES03Y\",\"Spain 3 Year Government Bonds Yield\",3.1282]},{\"s\":\"TVC:GB10\",\"d\":[\"GB10\",\"United Kingdom 10 Year Government Bonds\",99.119]},{\"s\":\"TVC:IN13\",\"d\":[\"IN13\",\"India 13 Year LPS Government Bonds\",96.649]},{\"s\":\"TVC:MY15\",\"d\":[\"MY15\",\"Malaysia 15 Ye"
- ],
- "scan_global": [
-  200,
-  2980,
-  "{\"totalCount\":1238,\"data\":[{\"s\":\"TVC:CN05\",\"d\":[\"CN05\",\"China 5 Year Government Bonds\",100.2428,\"bond\",\"government\"]},{\"s\":\"TVC:RO01\",\"d\":[\"RO01\",\"Romania 1 Year Government Bonds\",94.915,\"bond\",\"government\"]},{\"s\":\"TVC:PH02Y\",\"d\":[\"PH02Y\",\"Philippines 2 Year Government Bonds Yield\",7.275,\"bond\",\"gov"
+  36283,
+  10,
+  ""
  ]
 }
