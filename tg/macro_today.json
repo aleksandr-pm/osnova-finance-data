@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "id": "2026-12-14-CAD-CPI m/m",
+  "t": 1797255000,
+  "country": "CAD",
+  "flag": "🇨🇦",
+  "title": "CPI m/m",
+  "name_ru": "Инфляция (CPI), м/м",
+  "forecast": "-0.4%",
+  "previous": "0.2%",
+  "forecast_ru": "−0,4%",
+  "previous_ru": "0,2%"
+ }
+]
