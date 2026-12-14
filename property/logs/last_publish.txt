@@ -1,15 +1,19 @@
-Слот post: в очереди 112 из 346; LIVE=да
-Следующий: v7p_fx_bb (media/v7p_fx_bb.jpg)
+Слот vreel: в очереди 28 из 346; LIVE=да
+Следующий: st10_c1 (media/st10_c1.mp4)
 ---
-About 4 offices a day sell in Business Bay. 1,361 deals in 2026 to 4 Dec.
+AHS Tower, Sheikh Zayed Road.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+AHS Tower (Trade Centre Second): 77 off-plan office deals in 2026, AED 1.70bn, median 3,415 sq ft, median AED 4,776/sq ft (range 3,916 to 6,526). DLD to 4 Dec 2026.
 
-Source: DLD registered office sales, 1 Jan to 4 Dec 2026. Market statistics, not an offer or investment advice.
+Want the details? Send us a DM. More data on osnova.property, link in bio.
 
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+Source: DLD off-plan office sales 2026 to 4 Dec, AHS Tower; developer payment plan. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
 ---
-Ролик v7p_fx_bb не принят: контейнер поста: HTTP 500 {"error": {"code": 1, "message": "An unknown error occurred", "error_subcode": 99}}
-Замена: v5p_ln_5
-Ролик v5p_ln_5 не принят: контейнер поста: HTTP 500 {"error": {"code": 1, "message": "An unknown error occurred", "error_subcode": 99}}
-exit=1 2026-12-14T04:24:52.908754+00:00
+Контейнер 17930618184242274, загрузка 12.5 МБ
+Ролик st10_c1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Замена: st10_d1
+Контейнер 17930618421242274, загрузка 12.6 МБ
+Ролик st10_d1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+exit=1 2026-12-14T06:46:00.641142+00:00

@@ -747,6 +747,18 @@
    "at": "2026-12-14T04:24:52.906352+00:00",
    "post": "failed",
    "err": "контейнер поста: HTTP 500 {\"error\": {\"code\": 1, \"message\": \"An unknown error occurred\", \"error_subcode\": 99}}"
+  },
+  {
+   "id": "st10_c1",
+   "at": "2026-12-14T06:45:27.442664+00:00",
+   "post": "failed",
+   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+  },
+  {
+   "id": "st10_d1",
+   "at": "2026-12-14T06:46:00.638840+00:00",
+   "post": "failed",
+   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   }
  ]
 }
