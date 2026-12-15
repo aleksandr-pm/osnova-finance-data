@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-duel_cm_mkt_lcap_cd_us_cn_jp",
-  "t": 1796979183,
-  "caption": "📈 <b>Китай обогнал Японию в 2007 году</b>\n\n<b>Капитализация фондового рынка: США, Китай, Япония, 2025 год и рост с 2003</b>\n1. 🇺🇸 США: $68,9 трлн, рост в 4,8 раза\n2. 🇨🇳 Китай: $15,5 трлн, рост в 30,2 раза\n3. 🇯🇵 Япония: $7,6 трлн, рост в 2,6 раза\n\nИсточник: World Bank, World Development Indicators, 2003-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_cm_mkt_lcap_cd_us_cn_jp.jpg"
- },
- {
   "id": "reel-mkt_country_cap_kz",
   "t": 1796989870,
   "caption": "📈 <b>Самые дорогие компании Казахстана: №1 Kaspi.kz, $17,2 млрд</b>\n\n<b>Топ-5</b>\n1. 🇰🇿 Kaspi.kz: $17,2 млрд\n2. 🇰🇿 Казатомпром: $14,8 млрд\n3. 🇰🇿 Халык Банк: $8,6 млрд\n4. 🇰🇿 Freedom Holding: $8,4 млрд\n5. 🇰🇿 Эйр Астана: $515 млн\n\nИсточник: companiesmarketcap.com, на 7 декабря 2026.\n#рейтинг",
@@ -109,5 +103,11 @@
   "id": "reel-stk_us_top_10",
   "t": 1797324665,
   "caption": "📈 <b>NVIDIA: $1 000 за 10 лет превратились в $48 080</b>\n\n<b>$1 000 в акции крупнейших компаний США 10 лет назад: лидеры роста, 2026 год и рост с 2016</b>\n1. 🇺🇸 NVIDIA: $48 080, рост в 48 раз\n2. 🇺🇸 AMD: $36 468, рост в 36 раз\n3. 🇺🇸 Micron Technology: $36 150, рост в 36 раз\n4. 🇺🇸 Arista Networks: $31 664, рост в 32 раза\n5. 🇺🇸 Broadcom: $25 858, рост в 26 раз\n6. 🇺🇸 Tesla: $25 644, рост в 26 раз\n7. 🇺🇸 Dell: $21 767, рост в 22 раза\n8. 🇺🇸 Eli Lilly: $21 614, рост в 22 раза\n9. 🇺🇸 Palo Alto Networks: $20 679, рост в 21 раз\n10. 🇺🇸 KLA: $20 420, рост в 20 раз\n\nИсточник: Yahoo Finance, цены акций с учётом дивидендов, 2016-2026.\n#рейтинг"
+ },
+ {
+  "id": "reel-mkt_country_earn_us",
+  "t": 1797335495,
+  "caption": "📈 <b>Самые прибыльные компании США: №1 Alphabet (Google), $288 млрд</b>\n\n<b>Топ-10</b>\n1. 🇺🇸 Alphabet (Google): $288 млрд\n2. 🇺🇸 NVIDIA: $230 млрд\n3. 🇺🇸 Microsoft: $178 млрд\n4. 🇺🇸 Amazon: $174 млрд\n5. 🇺🇸 Apple: $159 млрд\n6. 🇺🇸 Micron Technology: $99,7 млрд\n7. 🇺🇸 Berkshire Hathaway: $96 млрд\n8. 🇺🇸 JPMorgan Chase: $85,3 млрд\n9. 🇺🇸 Meta: $78,9 млрд\n10. 🇺🇸 Exxon Mobil: $55,7 млрд\n\nИсточник: companiesmarketcap.com, на 14 декабря 2026.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/mkt_country_earn_us.jpg"
  }
 ]
