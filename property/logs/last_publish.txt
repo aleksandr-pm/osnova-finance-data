@@ -1,25 +1,19 @@
-Слот post: в очереди 109 из 346; LIVE=да
-Следующий: v5p_rk_traded (media/v5p_rk_traded.jpg)
+Слот vreel: в очереди 26 из 346; LIVE=да
+Следующий: st10_e1 (media/st10_e1.mp4)
 ---
-The most traded ready office towers in Dubai, 2026.
+The office boom in numbers.
 
-Bay Square: 62 sales
-Tamani Arts: 57 sales
-JBC 5, JLT: 39 sales
-The One Tower: 38 sales
-JBC 1, JLT: 37 sales
-Burlington Tower: 36 sales
-Churchill Tower: 34 sales
-Dubai Star, JLT: 34 sales
+Dubai office sales: 1,645 deals (2016), 912 (2020), 4,755 (2026 to 4 Dec). Value: AED 1.0bn (2020) → 24.2bn (2026) (DLD).
 
-Liquidity matters when you sell. These towers have buyers every month.
+Want the details? Send us a DM. More data on osnova.property, link in bio.
 
-Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
+Source: DLD office sales, 2016 to 4 Dec 2026. Market statistics, not an offer or investment advice.
 
-Source: DLD ready office sales, 2026. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17930980473242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d625bfbf9e06e96a59d4464909569f954161591a/property/media/v5p_rk_traded.jpg
-Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "Ay-gQc8UoXaubU3cAp1gv7s"}}
-exit=1 2026-12-15T10:47:12.956808+00:00
+Контейнер 17931013479242274, загрузка 12.6 МБ
+Ролик st10_e1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Замена: st10_a2
+Контейнер 17931013596242274, загрузка 11.5 МБ
+Ролик st10_a2 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+exit=1 2026-12-15T13:03:00.962786+00:00
