@@ -1,8 +1,6 @@
 {
  "earn_seen": {
-  "ADBE-2026Q4": 1796862504,
-  "AVGO-2026Q4": 1796862507,
-  "COST-2027Q1": 1796957903
+  "ORCL-2027Q2": 1797318800
  },
  "caps": {
   "ACRE": {
@@ -7147,6 +7145,21 @@
    "cap": 80.3409577017498,
    "name": "PhenixFIN Corp",
    "ind": "Financial Services"
+  },
+  "KMTS": {
+   "cap": 1704.0630528093266,
+   "name": "Kestra Medical Technologies, Ltd.",
+   "ind": "Health Care"
+  },
+  "ORCL": {
+   "cap": 306639.4591138383,
+   "name": "Oracle Corporation",
+   "ind": "Technology"
+  },
+  "ZDGE": {
+   "cap": 36.32,
+   "name": "Zedge Inc",
+   "ind": "Media"
   }
  },
  "earn_done": [
@@ -7226,6 +7239,7 @@
   "SNPS-2026Q4",
   "ADBE-2026Q4",
   "AVGO-2026Q4",
-  "COST-2027Q1"
+  "COST-2027Q1",
+  "ORCL-2027Q2"
  ]
 }

@@ -1,11 +1,5 @@
 [
  {
-  "id": "earn-TDG-2026Q4",
-  "caption": "📊 <b>TransDigm Group Incorporated</b> (TDG), отчёт за 4 кв. 2026 фин. года\n\nВыручка: $2,99 млрд · прогноз $2,98 млрд ➖\nПрибыль на акцию: $12,44 · прогноз $12,33 ✅\n\n#отчёт",
-  "t": 1794313927,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-TDG-2026Q4.png"
- },
- {
   "id": "earn-AMAT-2026Q4",
   "caption": "📊 <b>Applied Materials</b> (AMAT), отчёт за 4 кв. 2026 фин. года\n\nВыручка: $10,41 млрд · прогноз $10,5 млрд ❌\nПрибыль на акцию: $4,16 · прогноз $4,13 ✅\n\n#отчёт",
   "t": 1794525238,
@@ -178,5 +172,11 @@
   "caption": "📊 <b>Costco</b> (COST), отчёт за 1 кв. 2027 фин. года\n\nВыручка: $75,77 млрд · прогноз $75,98 млрд ➖\nПрибыль на акцию: $4,93 · прогноз $5,02 ❌\n\n#отчёт",
   "t": 1796957903,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-COST-2027Q1.png"
+ },
+ {
+  "id": "earn-ORCL-2027Q2",
+  "caption": "📊 <b>Oracle</b> (ORCL), отчёт за 2 кв. 2027 фин. года\n\nВыручка: $22,09 млрд · прогноз $21,74 млрд ✅\nПрибыль на акцию: $2,04 · прогноз $1,93 ✅\n\n#отчёт",
+  "t": 1797318800,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-ORCL-2027Q2.png"
  }
 ]
