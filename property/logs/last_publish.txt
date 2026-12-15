@@ -1,24 +1,25 @@
-Слот reel: в очереди 109 из 346; LIVE=да
-Следующий: v5_ln_5 (media/v5_ln_5.mp4)
+Слот post: в очереди 109 из 346; LIVE=да
+Следующий: v5p_rk_traded (media/v5p_rk_traded.jpg)
 ---
-Business Bay: a 1,000 sq ft office cost AED 748K in 2020. At the median price paid today, the same space is about AED 2.08M.
+The most traded ready office towers in Dubai, 2026.
 
-2020: 748 AED per sq ft (414 deals)
-2021: 781 AED per sq ft (726 deals)
-2022: 925 AED per sq ft (947 deals)
-2023: 1,173 AED per sq ft (1246 deals)
-2024: 1,470 AED per sq ft (1238 deals)
-2025: 1,820 AED per sq ft (1235 deals)
-2026: 2,084 AED per sq ft (421 deals)
+Bay Square: 62 sales
+Tamani Arts: 57 sales
+JBC 5, JLT: 39 sales
+The One Tower: 38 sales
+JBC 1, JLT: 37 sales
+Burlington Tower: 36 sales
+Churchill Tower: 34 sales
+Dubai Star, JLT: 34 sales
 
-Growth: +179% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+Liquidity matters when you sell. These towers have buyers every month.
 
 Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, median price per sq ft, 2020-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17930928027242274, загрузка 0.5 МБ
-Опубликовано: v5_ln_5 → 17999994569840265
-exit=0 2026-12-15T07:06:08.191538+00:00
+Контейнер 17930980473242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d625bfbf9e06e96a59d4464909569f954161591a/property/media/v5p_rk_traded.jpg
+Ошибка на media_publish, ролик помечен использованным (пост мог выйти, проверьте в приложении): media_publish: HTTP 403 {"error": {"message": "Application request limit reached", "code": 4, "type": "OAuthException", "error_subcode": 2207051, "is_transient": false, "error_user_msg": "Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.", "error_user_title": "Действие заблокировано", "fbtrace_id": "Ay-gQc8UoXaubU3cAp1gv7s"}}
+exit=1 2026-12-15T10:47:12.956808+00:00
