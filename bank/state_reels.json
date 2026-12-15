@@ -1184,6 +1184,17 @@
    "slot": "insiders",
    "prog": "billionaires",
    "voice": false
+  },
+  {
+   "id": "race_line_agro_prod_267",
+   "block": "agro",
+   "fmt": "race",
+   "at": "2026-12-15T17:51:11.416521+00:00",
+   "post": "18112303943346434",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "cis",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
