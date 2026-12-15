@@ -1,6 +1,8 @@
 name: am-stories
 # Утренние сторис @aleksandr_markets: итоги торгов ОАЭ и США (scripts/am_stories.py)
 # Публикация только при наличии файла am/LIVE и секретов IG_USER_ID_AM + IG_TOKEN_AM (или IG_TOKEN)
+# 15.12.2026: точное время дают trade.yml (ОАЭ, 15:16 Дубай) и market.yml evening (США, 01:20 Дубай), их запускает воркер Cloudflare.
+# cron ниже запасной: опоздавший запуск скрипт сам пропускает, вчерашние итоги не выходят.
 on:
   schedule:
     - cron: "20 11 * * 1-5"  # 15:20 Дубай, после закрытия ADX и DFM (15:00)

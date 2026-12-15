@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # запуск сторис @aleksandr_markets (am-stories.yml)
 
 concurrency:
   group: trade
@@ -54,3 +55,16 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "trade: публикация [skip ci]"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+
+      # 15.12.2026: cron GitHub опаздывал на 9-17 часов, сторис «Итоги торгов ОАЭ» не выходили с 8.12.
+      # Воркер Cloudflare запускает trade.yml точно в 11:16 и 12:00 UTC (15:16 и 16:00 Дубай): отсюда запускаем сторис ОАЭ.
+      # Второй запуск запасной: повтор за день скрипт сторис пропускает сам.
+      - name: Запуск сторис ОАЭ
+        if: always() && github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'no'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(date -u +%H%M); D=$(TZ=Asia/Dubai date +%u)
+          if [ "$D" -le 5 ] && [ "$H" -ge 1110 ] && [ "$H" -le 1230 ]; then
+            gh workflow run am-stories.yml -R "${{ github.repository }}" --ref main -f market=uae -f dry_run=no || echo "запуск сторис не удался"
+          fi
