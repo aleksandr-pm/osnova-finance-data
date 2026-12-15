@@ -1151,6 +1151,17 @@
    "slot": "world",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "stk_us_top_10",
+   "block": "stocks",
+   "fmt": "line",
+   "at": "2026-12-15T08:51:05.162567+00:00",
+   "post": "18100973792255846",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "markets",
+   "prog": "stocks1000",
+   "voice": false
   }
  ]
 }
