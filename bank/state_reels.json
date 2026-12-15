@@ -1173,6 +1173,17 @@
    "slot": "stocks",
    "prog": "company_top",
    "voice": false
+  },
+  {
+   "id": "bil_country_hk",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-15T14:51:43.573667+00:00",
+   "post": "17978735979192929",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "insiders",
+   "prog": "billionaires",
+   "voice": false
   }
  ]
 }
