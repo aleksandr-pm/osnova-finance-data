@@ -1140,6 +1140,17 @@
    "slot": "cis",
    "prog": "country",
    "voice": true
+  },
+  {
+   "id": "race_line_cis_ne_exp_gnfs_cd",
+   "block": "cis",
+   "fmt": "race",
+   "at": "2026-12-15T04:53:28.357652+00:00",
+   "post": "18127910873059021",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "world",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
