@@ -1162,6 +1162,17 @@
    "slot": "markets",
    "prog": "stocks1000",
    "voice": false
+  },
+  {
+   "id": "mkt_country_earn_us",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-15T11:51:35.683194+00:00",
+   "post": "18439051120156965",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "stocks",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
