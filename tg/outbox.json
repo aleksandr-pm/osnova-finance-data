@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-10-CRWD-d",
-  "caption": "⚡️🔻 <b>CrowdStrike</b> (CRWD) −5,08% за день, $233,86\n\n#алерт",
-  "t": 1796933522
- },
- {
   "id": "alert-2026-12-10-QCOM-d",
   "caption": "⚡️🔻 <b>Qualcomm</b> (QCOM) −5,60% за день, $151,96\n\n#алерт",
   "t": 1796937096
@@ -157,5 +152,11 @@
   "id": "alert-2026-12-15-COIN-d",
   "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −5,54% за день, $89,44\n\n#алерт",
   "t": 1797353526
+ },
+ {
+  "id": "evening-2026-12-15",
+  "caption": "📈 <b>Итоги дня 15 декабря</b>\n\nS&P 500 −1,30%, Nasdaq −0,87%, Dow Jones −1,62%\nНефть Brent −3,60%, Золото +1,03%\n\n#итогидня",
+  "t": 1797369702,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-15.png"
  }
 ]
