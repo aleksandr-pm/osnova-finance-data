@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-10-TXN-d",
-  "caption": "⚡️🔻 <b>Texas Instruments</b> (TXN) −5,10% за день, $270,02\n\n#алерт",
-  "t": 1796927500
- },
- {
   "id": "alert-2026-12-10-ARM-d",
   "caption": "⚡️🔻 <b>Arm</b> (ARM) −5,13% за день, $152,87\n\n#алерт",
   "t": 1796927500
@@ -156,5 +151,10 @@
   "caption": "📊 Акции <b>Boeing</b> упали на 5,44% за 14 декабря\nЗа полгода: −33,97%, цена $151,17\n\n#графикдня",
   "t": 1797337090,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-15-BA.png"
+ },
+ {
+  "id": "alert-2026-12-15-ORCL-u",
+  "caption": "⚡️🔺 <b>Oracle</b> (ORCL) +8,41% за день, $106,89\n\n#алерт",
+  "t": 1797346338
  }
 ]
