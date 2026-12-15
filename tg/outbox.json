@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-10-ARM-d",
-  "caption": "⚡️🔻 <b>Arm</b> (ARM) −5,13% за день, $152,87\n\n#алерт",
-  "t": 1796927500
- },
- {
   "id": "alert-2026-12-10-DELL-d",
   "caption": "⚡️🔻 <b>Dell</b> (DELL) −5,28% за день, $335,32\n\n#алерт",
   "t": 1796927500
@@ -156,5 +151,11 @@
   "id": "alert-2026-12-15-ORCL-u",
   "caption": "⚡️🔺 <b>Oracle</b> (ORCL) +8,41% за день, $106,89\n\n#алерт",
   "t": 1797346338
+ },
+ {
+  "id": "chart-2026-12-15-ORCL",
+  "caption": "📊 Акции <b>Oracle</b> выросли на 9,71% за день\nЗа полгода: −43,87%, цена $108,12\n\n#графикдня",
+  "t": 1797353280,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-15-ORCL.png"
  }
 ]
