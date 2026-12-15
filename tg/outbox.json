@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-10-SHOP-d",
-  "caption": "⚡️🔻 <b>Shopify</b> (SHOP) −5,24% за день, $146,01\n\n#алерт",
-  "t": 1796926295
- },
- {
   "id": "alert-2026-12-10-TXN-d",
   "caption": "⚡️🔻 <b>Texas Instruments</b> (TXN) −5,10% за день, $270,02\n\n#алерт",
   "t": 1796927500
@@ -155,5 +150,11 @@
   "caption": "📈 <b>Итоги дня 14 декабря</b>\n\nS&P 500 −1,15%, Nasdaq −1,18%, Dow Jones −1,01%\nНефть Brent +0,07%, Золото −1,54%\n\n#итогидня",
   "t": 1797283355,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-14.png"
+ },
+ {
+  "id": "chart-2026-12-15-BA",
+  "caption": "📊 Акции <b>Boeing</b> упали на 5,44% за 14 декабря\nЗа полгода: −33,97%, цена $151,17\n\n#графикдня",
+  "t": 1797337090,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-15-BA.png"
  }
 ]
