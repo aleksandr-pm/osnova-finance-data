@@ -1,16 +1,20 @@
-Слот post: в очереди 108 из 346; LIVE=да
-Следующий: v7p_fx_every (media/v7p_fx_every.jpg)
+Слот reel: в очереди 108 из 346; LIVE=да
+Следующий: v7_fx_t10 (media/v7_fx_t10.mp4)
 ---
-An office is sold in Dubai every 102 minutes.
+Waited since 2020? Offices in Silver Tower, Business Bay, now sell for 3.8x the 2020 price.
 
-4,755 office deals registered with DLD from 1 Jan to 4 Dec 2026.
+Median price paid per sq ft, ready offices:
+2020: AED 415
+2026: AED 1,594
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment DATA with the building name and we will send you the deals.
+A 1,000 sq ft office: AED 415K then, AED 1.59M now.
 
-Source: DLD registered office sales, 1 Jan to 4 Dec 2026. Market statistics, not an offer or investment advice.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931176121242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d2cfce32da8632177473414a905c221729d0f151/property/media/v7p_fx_every.jpg
-Опубликовано: v7p_fx_every → 17900984859413783
-exit=0 2026-12-16T01:05:37.045659+00:00
+Контейнер 17931212328242274, загрузка 2.5 МБ
+Опубликовано: v7_fx_t10 → 18076201217497429
+exit=0 2026-12-16T04:34:08.976321+00:00
