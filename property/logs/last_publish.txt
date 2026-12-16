@@ -1,19 +1,18 @@
-Слот vreel: в очереди 24 из 346; LIVE=да
-Следующий: st10_b2 (media/st10_b2.mp4)
+Слот post: в очереди 106 из 346; LIVE=да
+Следующий: v7p_fx_wait_Business_Bay (media/v7p_fx_wait_Business_Bay.jpg)
 ---
-Fifty percent on handover.
+Waited one year to buy an office in Business Bay? 1,000 sq ft now costs about AED 145K more.
 
-Typical plan: 5% booking, 20% + 4% DLD on SPA, 25% during construction, 50% on handover. Illustration only, plans differ by project.
+Median price paid per sq ft, ready offices:
+2025: AED 1,820
+2026: AED 1,965
 
-Want the details? Send us a DM. More data on osnova.property, link in bio.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-Source: Typical Dubai off-plan office payment plan; illustration. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931249261242274, загрузка 14.2 МБ
-Ролик st10_b2 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Замена: st10_c2
-Контейнер 17931249282242274, загрузка 14.7 МБ
-Ролик st10_c2 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-exit=1 2026-12-16T07:48:30.062839+00:00
+Контейнер 17931369627242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f35fa05a96f63e8c0f9d1a17d3451c5feb57766c/property/media/v7p_fx_wait_Business_Bay.jpg
+Опубликовано: v7p_fx_wait_Business_Bay → 18455570482132200
+exit=0 2026-12-16T15:56:44.680821+00:00

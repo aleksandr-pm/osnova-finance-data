@@ -827,6 +827,14 @@
    "at": "2026-12-16T07:48:30.060927+00:00",
    "post": "failed",
    "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+  },
+  {
+   "id": "v7p_fx_wait_Business_Bay",
+   "at": "2026-12-16T15:56:44.679133+00:00",
+   "post": "18455570482132200",
+   "type": "post",
+   "dubai_time": "19:56",
+   "timeset": "manual"
   }
  ]
 }
