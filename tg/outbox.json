@@ -1,20 +1,5 @@
 [
  {
-  "id": "alert-2026-12-11-MSTR-d",
-  "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −5,24% за день, $60,96\n\n#алерт",
-  "t": 1797001910
- },
- {
-  "id": "alert-2026-12-11-AVGO-u",
-  "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +7,54% за день, $346,99\n\n#алерт",
-  "t": 1797006733
- },
- {
-  "id": "alert-2026-12-11-MU-u",
-  "caption": "⚡️🔺 <b>Micron</b> (MU) +7,53% за день, $763,23\n\n#алерт",
-  "t": 1797006733
- },
- {
   "id": "alert-2026-12-11-SHOP-u",
   "caption": "⚡️🔺 <b>Shopify</b> (SHOP) +8,16% за день, $158,13\n\n#алерт",
   "t": 1797006733
@@ -160,5 +145,20 @@
   "caption": "📊 Акции <b>Strategy</b> упали на 7,48% за день\nЗа полгода: −57,24%, цена $52,51\n\n#графикдня",
   "t": 1797439678,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-16-MSTR.png"
+ },
+ {
+  "id": "alert-2026-12-16-AMD-u",
+  "caption": "⚡️🔺 <b>AMD</b> (AMD) +9,62% за день, $455,78\n\n#алерт",
+  "t": 1797447123
+ },
+ {
+  "id": "alert-2026-12-16-SMCI-u",
+  "caption": "⚡️🔺 <b>Super Micro</b> (SMCI) +8,28% за день, $22,84\n\n#алерт",
+  "t": 1797447123
+ },
+ {
+  "id": "alert-2026-12-16-DELL-u",
+  "caption": "⚡️🔺 <b>Dell</b> (DELL) +7,77% за день, $321,47\n\n#алерт",
+  "t": 1797447123
  }
 ]
