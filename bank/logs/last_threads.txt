@@ -1,14 +1,19 @@
-threads: duel_ny_gdp_pcap_cd_ge_uz (cis, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/6a7866546bfe/bank/covers/duel_ny_gdp_pcap_cd_ge_uz.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/6a7866546bfe/bank/cards/duel_ny_gdp_pcap_cd_ge_uz.jpg
+threads: mkt_country_earn_ru (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8ce6e7a78894/bank/cards_markets/mkt_country_earn_ru.jpg
 ---
-ВВП на человека: Грузия и Узбекистан, 2000-2025:
-1. 🇬🇪 Грузия · $9 692, в 12,9 раза
-2. 🇺🇿 Узбекистан · $3 968, в 7,1 раза
-Грузия: ВВП на человека вырос в 12,9 раза с 2000 года.
+Самые прибыльные компании России, декабрь 2026:
+1. 🇷🇺 Газпром · $25,3 млрд
+2. 🇷🇺 Роснефть · $9 млрд
+3. 🇷🇺 Лукойл · $7,1 млрд
+4. 🇷🇺 Норникель · $4,8 млрд
+5. 🇷🇺 Полюс · $3,7 млрд
+6. 🇷🇺 Новатэк · $3,3 млрд
+7. 🇷🇺 ФосАгро · $985 млн
+8. 🇷🇺 Сургутнефтегаз · $-4,4 млрд
+Газпром: прибыль $25,3 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
 Threads: текстом
-Ответ со ссылкой: 17879244702660049
-Опубликовано: 18124313807177059. Осталось новых рейтингов: 160
-exit=0 2026-12-14T23:14:45Z
+Ответ со ссылкой: 18123144167080964
+Опубликовано: 18132856775301660. Осталось новых рейтингов: 159
+exit=0 2026-12-16T01:30:37Z
