@@ -791,6 +791,14 @@
    "at": "2026-12-15T13:03:00.960943+00:00",
    "post": "failed",
    "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+  },
+  {
+   "id": "v7p_fx_every",
+   "at": "2026-12-16T01:05:37.044320+00:00",
+   "post": "17900984859413783",
+   "type": "post",
+   "dubai_time": "05:05",
+   "timeset": "manual"
   }
  ]
 }

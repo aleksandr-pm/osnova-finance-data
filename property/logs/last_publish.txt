@@ -1,19 +1,16 @@
-Слот vreel: в очереди 26 из 346; LIVE=да
-Следующий: st10_e1 (media/st10_e1.mp4)
+Слот post: в очереди 108 из 346; LIVE=да
+Следующий: v7p_fx_every (media/v7p_fx_every.jpg)
 ---
-The office boom in numbers.
+An office is sold in Dubai every 102 minutes.
 
-Dubai office sales: 1,645 deals (2016), 912 (2020), 4,755 (2026 to 4 Dec). Value: AED 1.0bn (2020) → 24.2bn (2026) (DLD).
+4,755 office deals registered with DLD from 1 Jan to 4 Dec 2026.
 
-Want the details? Send us a DM. More data on osnova.property, link in bio.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment DATA with the building name and we will send you the deals.
 
-Source: DLD office sales, 2016 to 4 Dec 2026. Market statistics, not an offer or investment advice.
+Source: DLD registered office sales, 1 Jan to 4 Dec 2026. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931013479242274, загрузка 12.6 МБ
-Ролик st10_e1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Замена: st10_a2
-Контейнер 17931013596242274, загрузка 11.5 МБ
-Ролик st10_a2 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-exit=1 2026-12-15T13:03:00.962786+00:00
+Контейнер 17931176121242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d2cfce32da8632177473414a905c221729d0f151/property/media/v7p_fx_every.jpg
+Опубликовано: v7p_fx_every → 17900984859413783
+exit=0 2026-12-16T01:05:37.045659+00:00
