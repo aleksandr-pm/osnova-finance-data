@@ -1,18 +1,24 @@
-Слот post: в очереди 106 из 346; LIVE=да
-Следующий: v7p_fx_wait_Business_Bay (media/v7p_fx_wait_Business_Bay.jpg)
+Слот reel: в очереди 107 из 346; LIVE=да
+Следующий: v5_rk_10y (media/v5_rk_10y.mp4)
 ---
-Waited one year to buy an office in Business Bay? 1,000 sq ft now costs about AED 145K more.
+Dubai office towers that tripled in 10 years.
 
-Median price paid per sq ft, ready offices:
-2025: AED 1,820
-2026: AED 1,965
+JBC 2, JLT: +209%
+The Onyx 1, Greens: +196%
+The Binary, B. Bay: +194%
+Apricot, Silicon Oasis: +175%
+JBC 1, JLT: +164%
+Swiss Tower, JLT: +162%
+Bay Square 8: +152%
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+96 towers compared, the median tower is up 67%.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Full data by district and building: osnova.property, link in bio. Or comment TOWERS and we will send you the table.
+
+Source: DLD registered office sales, 2015-16 vs 2025-26. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931369627242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f35fa05a96f63e8c0f9d1a17d3451c5feb57766c/property/media/v7p_fx_wait_Business_Bay.jpg
-Опубликовано: v7p_fx_wait_Business_Bay → 18455570482132200
-exit=0 2026-12-16T15:56:44.680821+00:00
+Контейнер 17931427413242274, загрузка 0.3 МБ
+Опубликовано: v5_rk_10y → 18006301067812307
+exit=0 2026-12-16T19:40:49.370828+00:00
