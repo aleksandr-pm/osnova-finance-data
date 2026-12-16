@@ -1,8 +1,10 @@
-video|container port cranes|4
-video|cargo ship containers|3
-video|abu dhabi skyline|4
-video|abu dhabi city|3
-video|dubai downtown skyline|3
-video|dubai marina|2
-video|stock exchange trading|3
-video|stock market chart|2
+video|cement plant|3
+video|cement factory|2
+video|construction site crane|3
+video|concrete mixer|2
+video|dubai construction|2
+video|federal reserve|2
+video|dollar bills|3
+video|wall street|3
+video|us capitol|2
+video|trading floor screens|3
