@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-10-QCOM-d",
-  "caption": "⚡️🔻 <b>Qualcomm</b> (QCOM) −5,60% за день, $151,96\n\n#алерт",
-  "t": 1796937096
- },
- {
   "id": "alert-2026-12-10-TSM-d",
   "caption": "⚡️🔻 <b>TSMC</b> (TSM) −5,03% за день, $324,27\n\n#алерт",
   "t": 1796937096
@@ -158,5 +153,11 @@
   "caption": "📈 <b>Итоги дня 15 декабря</b>\n\nS&P 500 −1,30%, Nasdaq −0,87%, Dow Jones −1,62%\nНефть Brent −3,60%, Золото +1,03%\n\n#итогидня",
   "t": 1797369702,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-15.png"
+ },
+ {
+  "id": "calendar-2026-12-16",
+  "caption": "🗓 <b>Экономический календарь на 16 декабря</b>\n\nГлавное:\n11:00 🇬🇧 Инфляция (CPI), г/г\n17:30 🇺🇸 Базовые розничные продажи, м/м\n17:30 🇺🇸 Розничные продажи, м/м\n\nВремя по Дубаю · #календарь",
+  "t": 1797380115,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-16.png"
  }
 ]
