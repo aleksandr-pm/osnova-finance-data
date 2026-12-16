@@ -1239,6 +1239,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "cty_jp",
+   "block": "country",
+   "fmt": "country",
+   "at": "2026-12-16T17:54:30.631804+00:00",
+   "post": "18084665963723084",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "cis",
+   "prog": "country",
+   "voice": true
   }
  ]
 }
