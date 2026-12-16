@@ -1,19 +1,15 @@
-threads: mkt_country_earn_ru (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8ce6e7a78894/bank/cards_markets/mkt_country_earn_ru.jpg
+threads: duel_ne_exp_gnfs_cd_ru_sa_ae (economy, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/a691b1133637/bank/covers/duel_ne_exp_gnfs_cd_ru_sa_ae.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/a691b1133637/bank/cards/duel_ne_exp_gnfs_cd_ru_sa_ae.jpg
 ---
-Самые прибыльные компании России, декабрь 2026:
-1. 🇷🇺 Газпром · $25,3 млрд
-2. 🇷🇺 Роснефть · $9 млрд
-3. 🇷🇺 Лукойл · $7,1 млрд
-4. 🇷🇺 Норникель · $4,8 млрд
-5. 🇷🇺 Полюс · $3,7 млрд
-6. 🇷🇺 Новатэк · $3,3 млрд
-7. 🇷🇺 ФосАгро · $985 млн
-8. 🇷🇺 Сургутнефтегаз · $-4,4 млрд
-Газпром: прибыль $25,3 млрд за год.
+Экспорт: Россия, Саудовская Аравия, ОАЭ, 2001-2023:
+1. 🇦🇪 ОАЭ · $558 млрд, в 11 раз
+2. 🇷🇺 Россия · $466 млрд, в 4,1 раза
+3. 🇸🇦 Саудовская Аравия · $375 млрд, в 5,1 раза
+ОАЭ обогнали Саудовскую Аравию в 2013 году.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18123144167080964
-Опубликовано: 18132856775301660. Осталось новых рейтингов: 159
-exit=0 2026-12-16T01:30:37Z
+Threads: с картинкой
+Ответ со ссылкой: 18128083472064349
+Опубликовано: 17994340680108698. Осталось новых рейтингов: 158
+exit=0 2026-12-16T16:18:14Z
