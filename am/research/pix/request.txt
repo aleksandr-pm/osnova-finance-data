@@ -1,5 +1,8 @@
-video|food delivery scooter|3
-video|oil tanker ship|3
-video|oil refinery|2
-video|dubai sunny day|3
-video|stock market screen|2
+video|container port cranes|4
+video|cargo ship containers|3
+video|abu dhabi skyline|4
+video|abu dhabi city|3
+video|dubai downtown skyline|3
+video|dubai marina|2
+video|stock exchange trading|3
+video|stock market chart|2
