@@ -1,19 +1,16 @@
-Слот post: в очереди 105 из 346; LIVE=да
-Следующий: v5p_ls_top (media/v5p_ls_top.jpg)
+Слот vreel: в очереди 22 из 346; LIVE=да
+Следующий: st10_d2 (media/st10_d2.mp4)
 ---
-Five Dubai offices sold for over AED 60 million in 2026.
+The tower that did not grow.
 
-Enara by Omniyat: AED 70.4M, 13,768 sq ft
-Lumena by Omniyat: AED 69.0M
-Bureau Lamar: AED 68.0M and AED 66.1M
-Shahrukhz by Danube: AED 62.4M
+Indigo Optima, International City: AED 689/sq ft in 2016, 658 in 2026. JLT: 894 → 544 (2020) → 1,727 (DLD, ready office sales).
 
-Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
+Want the details? Send us a DM. More data on osnova.property, link in bio.
 
-Source: DLD registered office sales, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median AED per sq ft. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931456915242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/423171e6540588910089662c7d8c5c220acba02a/property/media/v5p_ls_top.jpg
-Опубликовано: v5p_ls_top → 18001047591061858
-exit=0 2026-12-16T21:42:52.724877+00:00
+Контейнер 17931470895242274, загрузка 17.3 МБ
+Опубликовано: st10_d2 → 18118016228130233
+exit=0 2026-12-16T23:15:34.466274+00:00
