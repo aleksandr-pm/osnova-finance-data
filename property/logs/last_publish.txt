@@ -1,20 +1,24 @@
-Слот reel: в очереди 108 из 346; LIVE=да
-Следующий: v7_fx_t10 (media/v7_fx_t10.mp4)
+Слот post: в очереди 107 из 346; LIVE=да
+Следующий: v5p_ln_4 (media/v5p_ln_4.jpg)
 ---
-Waited since 2020? Offices in Silver Tower, Business Bay, now sell for 3.8x the 2020 price.
+Barsha Heights: a 1,000 sq ft office cost AED 543K in 2020. At the median price paid today, the same space is about AED 2.00M.
 
-Median price paid per sq ft, ready offices:
-2020: AED 415
-2026: AED 1,594
+2020: 543 AED per sq ft (39 deals)
+2021: 562 AED per sq ft (70 deals)
+2022: 700 AED per sq ft (155 deals)
+2023: 803 AED per sq ft (136 deals)
+2024: 1,200 AED per sq ft (148 deals)
+2025: 1,650 AED per sq ft (267 deals)
+2026: 2,000 AED per sq ft (82 deals)
 
-A 1,000 sq ft office: AED 415K then, AED 1.59M now.
+Growth: +268% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median price per sq ft, 2020-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931212328242274, загрузка 2.5 МБ
-Опубликовано: v7_fx_t10 → 18076201217497429
-exit=0 2026-12-16T04:34:08.976321+00:00
+Контейнер 17931235482242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f823b3fbdc646040be13a6d7c24a207cf936bd34/property/media/v5p_ln_4.jpg
+Опубликовано: v5p_ln_4 → 17952887808074229
+exit=0 2026-12-16T06:34:15.495717+00:00
