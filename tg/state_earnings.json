@@ -7185,6 +7185,21 @@
    "cap": 3091.05,
    "name": "Worthington Enterprises, Inc.",
    "ind": "Machinery"
+  },
+  "ABM": {
+   "cap": 3078.438459607459,
+   "name": "ABM Industries Inc",
+   "ind": "Commercial Services & Supplies"
+  },
+  "JBL": {
+   "cap": 24383.57524367379,
+   "name": "Jabil Inc.",
+   "ind": "Electrical Equipment"
+  },
+  "TOUR": {
+   "cap": 39.246022,
+   "name": "Tuniu Corp",
+   "ind": "Hotels, Restaurants & Leisure"
   }
  },
  "earn_done": [
