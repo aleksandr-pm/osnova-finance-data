@@ -1206,6 +1206,17 @@
    "slot": "world",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "duel_ny_gdp_pcap_cd_jp_kr",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-16T08:51:50.222443+00:00",
+   "post": "18133784161986526",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "markets",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
