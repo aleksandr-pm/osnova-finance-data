@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-duel_ny_gdp_mktp_cd_jp_cn",
-  "t": 1797065606,
-  "caption": "📈 <b>Китай обогнал Японию в 2010 году</b>\n\n<b>ВВП: Япония и Китай, 2025 год и рост с 2000</b>\n1. 🇨🇳 Китай: $19,5 трлн, рост в 15,9 раза\n2. 🇯🇵 Япония: $4,4 трлн\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_jp_cn.jpg"
- },
- {
   "id": "reel-bil_country_ca",
   "t": 1797076504,
   "caption": "📈 <b>Самые богатые люди Канады: №1 Чанпэн Чжао, $115 млрд</b>\n\n<b>Топ-10</b>\n1. 🇨🇦 Чанпэн Чжао: $115 млрд\n2. 🇨🇦 Кристофер Ола: $30,2 млрд\n3. 🇨🇦 Стюарт Хегнер: $24,7 млрд\n4. 🇨🇦 Шерри Брайдсон: $12,4 млрд\n5. 🇨🇦 Тоби Лютке: $12,3 млрд\n6. 🇨🇦 Джим Паттисон: $11,9 млрд\n7. 🇨🇦 Джозеф Цай: $11,4 млрд\n8. 🇨🇦 Дэвид Черитон: $10,4 млрд\n9. 🇨🇦 Ален Бушар: $7,8 млрд\n10. 🇨🇦 Daniel Nadler: $7,6 млрд\n\nИсточник: Forbes Real-Time Billionaires, на 7 декабря 2026.\n#рейтинг",
@@ -111,5 +105,11 @@
   "t": 1797411110,
   "caption": "📈 <b>Южная Корея обогнала Японию в 2023 году</b>\n\n<b>ВВП на человека: Япония и Южная Корея, 2025 год и рост с 2000</b>\n1. 🇰🇷 Южная Корея: $36 227, рост в 2,9 раза\n2. 🇯🇵 Япония: $35 951\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_pcap_cd_jp_kr.jpg"
+ },
+ {
+  "id": "reel-mkt_country_earn_ru",
+  "t": 1797422102,
+  "caption": "📈 <b>Самые прибыльные компании России: №1 Газпром, $25,3 млрд</b>\n\n<b>Топ-8</b>\n1. 🇷🇺 Газпром: $25,3 млрд\n2. 🇷🇺 Роснефть: $9 млрд\n3. 🇷🇺 Лукойл: $7,1 млрд\n4. 🇷🇺 Норникель: $4,8 млрд\n5. 🇷🇺 Полюс: $3,7 млрд\n6. 🇷🇺 Новатэк: $3,3 млрд\n7. 🇷🇺 ФосАгро: $985 млн\n8. 🇷🇺 Сургутнефтегаз: $-4,4 млрд\n\nИсточник: companiesmarketcap.com, на 14 декабря 2026.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/mkt_country_earn_ru.jpg"
  }
 ]
