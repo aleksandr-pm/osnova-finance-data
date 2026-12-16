@@ -1,24 +1,19 @@
-Слот reel: в очереди 107 из 346; LIVE=да
-Следующий: v5_rk_10y (media/v5_rk_10y.mp4)
+Слот post: в очереди 105 из 346; LIVE=да
+Следующий: v5p_ls_top (media/v5p_ls_top.jpg)
 ---
-Dubai office towers that tripled in 10 years.
+Five Dubai offices sold for over AED 60 million in 2026.
 
-JBC 2, JLT: +209%
-The Onyx 1, Greens: +196%
-The Binary, B. Bay: +194%
-Apricot, Silicon Oasis: +175%
-JBC 1, JLT: +164%
-Swiss Tower, JLT: +162%
-Bay Square 8: +152%
+Enara by Omniyat: AED 70.4M, 13,768 sq ft
+Lumena by Omniyat: AED 69.0M
+Bureau Lamar: AED 68.0M and AED 66.1M
+Shahrukhz by Danube: AED 62.4M
 
-96 towers compared, the median tower is up 67%.
+Full data by district and building: osnova.property, link in bio. Or comment DATA and we will send you the table.
 
-Full data by district and building: osnova.property, link in bio. Or comment TOWERS and we will send you the table.
-
-Source: DLD registered office sales, 2015-16 vs 2025-26. Market statistics, not an offer or investment advice.
+Source: DLD registered office sales, 2026 to 27 Nov. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931427413242274, загрузка 0.3 МБ
-Опубликовано: v5_rk_10y → 18006301067812307
-exit=0 2026-12-16T19:40:49.370828+00:00
+Контейнер 17931456915242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/423171e6540588910089662c7d8c5c220acba02a/property/media/v5p_ls_top.jpg
+Опубликовано: v5p_ls_top → 18001047591061858
+exit=0 2026-12-16T21:42:52.724877+00:00
