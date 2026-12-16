@@ -1228,6 +1228,17 @@
    "slot": "stocks",
    "prog": "company_top",
    "voice": false
+  },
+  {
+   "id": "inv_sif_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-16T14:51:39.886142+00:00",
+   "post": "18101502767439502",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "insiders",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
