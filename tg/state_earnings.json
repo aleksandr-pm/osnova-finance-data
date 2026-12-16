@@ -7160,6 +7160,31 @@
    "cap": 36.32,
    "name": "Zedge Inc",
    "ind": "Media"
+  },
+  "ATHR": {
+   "cap": 13.584245814159296,
+   "name": "Aether Holdings Inc",
+   "ind": "Financial Services"
+  },
+  "GNSS": {
+   "cap": 61.937129927007305,
+   "name": "Genasys Inc",
+   "ind": "Communications"
+  },
+  "HEI": {
+   "cap": 41585.79479067234,
+   "name": "HEICO Corporation",
+   "ind": "Aerospace & Defense"
+  },
+  "NDSN": {
+   "cap": 17773.110581583045,
+   "name": "Nordson Corporation",
+   "ind": "Machinery"
+  },
+  "WOR": {
+   "cap": 3091.05,
+   "name": "Worthington Enterprises, Inc.",
+   "ind": "Machinery"
   }
  },
  "earn_done": [
