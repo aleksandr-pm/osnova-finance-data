@@ -1,42 +1,49 @@
-Заставка: Pixabay https://pixabay.com/videos/id-337459/
-Рендер duel_ny_gdp_pcap_cd_jp_kr: 38.3 с, тема dark, музыка sub_clair-trap-instrumental-629686.mp3
-Файл: 3.9 МБ, 0.8 Мбит/с в среднем
-reels: duel_ny_gdp_pcap_cd_jp_kr (economy, line)
+Рендер mkt_country_earn_ru: 36.0 с, тема light, музыка vaitsez-vlog-vlog-beat-620108.mp3
+Файл: 3.0 МБ, 0.7 Мбит/с в среднем
+reels: mkt_country_earn_ru (companies, bars)
 ---
-Южная Корея обогнала Японию в 2023 году.
+Самые прибыльные компании России: №1 Газпром, $25,3 млрд. Больше, чем №2, №3 и №4 вместе.
 
-Экономика в графиках, выпуск №132. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №133. Подписывайтесь: новые выпуски каждый день.
 
-ВВП на человека: Япония и Южная Корея, 2025 год и рост с 2000:
-1. 🇰🇷 Южная Корея: $36 227, рост в 2,9 раза
-2. 🇯🇵 Япония: $35 951
+1. 🇷🇺 Газпром: $25,3 млрд
+2. 🇷🇺 Роснефть: $9 млрд
+3. 🇷🇺 Лукойл: $7,1 млрд
+4. 🇷🇺 Норникель: $4,8 млрд
+5. 🇷🇺 Полюс: $3,7 млрд
+6. 🇷🇺 Новатэк: $3,3 млрд
+7. 🇷🇺 ФосАгро: $985 млн
+8. 🇷🇺 Сургутнефтегаз: $-4,4 млрд
 
-Южная Корея впереди. Кого удастся обогнать следующим?
+Какую компанию вы ожидали увидеть выше?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
+Источник: companiesmarketcap.com, на 14 декабря 2026. Не индивидуальная инвестиционная рекомендация.
 
-#экономика #мироваяэкономика #ввп #макроэкономика #южнаякорея #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#акции #компании #капитализация #фондовыйрынок #бизнес #газпром #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Южная Корея обогнала Японию в 2023 году</b>
+📈 <b>Самые прибыльные компании России: №1 Газпром, $25,3 млрд</b>
 
-<b>ВВП на человека: Япония и Южная Корея, 2025 год и рост с 2000</b>
-1. 🇰🇷 Южная Корея: $36 227, рост в 2,9 раза
-2. 🇯🇵 Япония: $35 951
+<b>Топ-8</b>
+1. 🇷🇺 Газпром: $25,3 млрд
+2. 🇷🇺 Роснефть: $9 млрд
+3. 🇷🇺 Лукойл: $7,1 млрд
+4. 🇷🇺 Норникель: $4,8 млрд
+5. 🇷🇺 Полюс: $3,7 млрд
+6. 🇷🇺 Новатэк: $3,3 млрд
+7. 🇷🇺 ФосАгро: $985 млн
+8. 🇷🇺 Сургутнефтегаз: $-4,4 млрд
 
-Источник: World Bank, World Development Indicators, 2000-2025.
+Источник: companiesmarketcap.com, на 14 декабря 2026.
 #рейтинг
 ---
-Загрузка: 3.9 МБ
-Опубликовано: 18133784161986526
-В Telegram: reel-duel_ny_gdp_pcap_cd_jp_kr с карточкой
-[vost#0:0/rawvideo @ 0x5aedbb2d7400] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5aedbb2d7080] Error muxing a packet
-[out#0/rawvideo @ 0x5aedbb2d7080] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5aedbb2d7080] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5aedbb2d7080] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5aedbb2d7080] Error closing file: Broken pipe
-exit=0 2026-12-16T08:51:50Z
+Загрузка: 3.0 МБ
+Ошибка публикации mkt_country_earn_ru (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 3.0 МБ
+Ошибка публикации mkt_country_earn_ru (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 3.0 МБ
+Опубликовано: 18422854636087652
+В Telegram: reel-mkt_country_earn_ru с карточкой
+exit=0 2026-12-16T11:55:02Z

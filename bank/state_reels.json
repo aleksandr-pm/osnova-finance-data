@@ -1217,6 +1217,17 @@
    "slot": "markets",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "mkt_country_earn_ru",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-16T11:55:02.216230+00:00",
+   "post": "18422854636087652",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "stocks",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
