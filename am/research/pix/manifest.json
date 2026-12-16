@@ -1,97 +1,142 @@
 [
  {
-  "file": "food_delivery_scooter_1.mp4",
-  "q": "food delivery scooter",
-  "w": 1920,
-  "h": 1080,
-  "sec": 9,
-  "user": "julientromeur",
-  "page": "https://pixabay.com/videos/id-219615/"
- },
- {
-  "file": "food_delivery_scooter_2.mp4",
-  "q": "food delivery scooter",
-  "w": 1920,
-  "h": 1080,
-  "sec": 15,
-  "user": "whitetara",
-  "page": "https://pixabay.com/videos/id-28146/"
- },
- {
-  "file": "food_delivery_scooter_3.mp4",
-  "q": "food delivery scooter",
-  "w": 1920,
-  "h": 1080,
-  "sec": 17,
-  "user": "GreenCardShow",
-  "page": "https://pixabay.com/videos/id-11323/"
- },
- {
-  "file": "oil_tanker_ship_1.mp4",
-  "q": "oil tanker ship",
-  "w": 1920,
-  "h": 1080,
-  "sec": 17,
-  "user": "wastedgeneration",
-  "page": "https://pixabay.com/videos/id-7338/"
- },
- {
-  "file": "oil_tanker_ship_2.mp4",
-  "q": "oil tanker ship",
-  "w": 1920,
-  "h": 1080,
-  "sec": 30,
-  "user": "extemporalist",
-  "page": "https://pixabay.com/videos/id-79147/"
- },
- {
-  "file": "oil_tanker_ship_3.mp4",
-  "q": "oil tanker ship",
+  "file": "container_port_cranes_1.mp4",
+  "q": "container port cranes",
   "w": 3840,
   "h": 2160,
-  "sec": 61,
-  "user": "Matthias_Groeneveld",
-  "page": "https://pixabay.com/videos/id-95241/"
+  "sec": 26,
+  "user": "bellergy",
+  "page": "https://pixabay.com/videos/id-23232/"
  },
  {
-  "file": "oil_refinery_1.mp4",
-  "q": "oil refinery",
+  "file": "container_port_cranes_2.mp4",
+  "q": "container port cranes",
   "w": 3840,
   "h": 2160,
-  "sec": 30,
-  "user": "ChristianBodhi",
-  "page": "https://pixabay.com/videos/id-67364/"
+  "sec": 32,
+  "user": "bellergy",
+  "page": "https://pixabay.com/videos/id-23544/"
  },
  {
-  "file": "oil_refinery_2.mp4",
-  "q": "oil refinery",
-  "w": 3872,
+  "file": "container_port_cranes_3.mp4",
+  "q": "container port cranes",
+  "w": 3840,
+  "h": 2160,
+  "sec": 18,
+  "user": "conghuynh8",
+  "page": "https://pixabay.com/videos/id-264433/"
+ },
+ {
+  "file": "container_port_cranes_4.mp4",
+  "q": "container port cranes",
+  "w": 1920,
+  "h": 1080,
+  "sec": 20,
+  "user": "MLTD",
+  "page": "https://pixabay.com/videos/id-141044/"
+ },
+ {
+  "file": "cargo_ship_containers_1.mp4",
+  "q": "cargo ship containers",
+  "w": 3840,
+  "h": 2160,
+  "sec": 18,
+  "user": "conghuynh8",
+  "page": "https://pixabay.com/videos/id-264433/"
+ },
+ {
+  "file": "cargo_ship_containers_2.mp4",
+  "q": "cargo ship containers",
+  "w": 3840,
   "h": 2160,
   "sec": 15,
-  "user": "Solarselle77",
-  "page": "https://pixabay.com/videos/id-330501/"
+  "user": "bellergy",
+  "page": "https://pixabay.com/videos/id-23215/"
  },
  {
-  "file": "dubai_sunny_day_1.mp4",
-  "q": "dubai sunny day",
-  "w": 2560,
-  "h": 1440,
-  "sec": 16,
-  "user": "MUHAMMADSAQIB107",
-  "page": "https://pixabay.com/videos/id-111204/"
- },
- {
-  "file": "dubai_sunny_day_2.mp4",
-  "q": "dubai sunny day",
+  "file": "cargo_ship_containers_3.mp4",
+  "q": "cargo ship containers",
   "w": 3840,
   "h": 2160,
-  "sec": 19,
-  "user": "nosolomarcas",
-  "page": "https://pixabay.com/videos/id-17723/"
+  "sec": 26,
+  "user": "thenickmurphy",
+  "page": "https://pixabay.com/videos/id-32052/"
  },
  {
-  "file": "dubai_sunny_day_3.mp4",
-  "q": "dubai sunny day",
+  "file": "abu_dhabi_skyline_1.mp4",
+  "q": "abu dhabi skyline",
+  "w": 1920,
+  "h": 1080,
+  "sec": 50,
+  "user": "TechVideoStack",
+  "page": "https://pixabay.com/videos/id-34950/"
+ },
+ {
+  "file": "abu_dhabi_skyline_2.mp4",
+  "q": "abu dhabi skyline",
+  "w": 3840,
+  "h": 2160,
+  "sec": 18,
+  "user": "UniqueStock",
+  "page": "https://pixabay.com/videos/id-210392/"
+ },
+ {
+  "file": "abu_dhabi_skyline_3.mp4",
+  "q": "abu dhabi skyline",
+  "w": 3840,
+  "h": 2160,
+  "sec": 6,
+  "user": "masterbert0427",
+  "page": "https://pixabay.com/videos/id-47170/"
+ },
+ {
+  "file": "abu_dhabi_skyline_4.mp4",
+  "q": "abu dhabi skyline",
+  "w": 3840,
+  "h": 2160,
+  "sec": 20,
+  "user": "masterbert0427",
+  "page": "https://pixabay.com/videos/id-47052/"
+ },
+ {
+  "file": "abu_dhabi_city_1.mp4",
+  "q": "abu dhabi city",
+  "w": 1920,
+  "h": 1080,
+  "sec": 50,
+  "user": "TechVideoStack",
+  "page": "https://pixabay.com/videos/id-34950/"
+ },
+ {
+  "file": "abu_dhabi_city_2.mp4",
+  "q": "abu dhabi city",
+  "w": 3840,
+  "h": 2160,
+  "sec": 18,
+  "user": "UniqueStock",
+  "page": "https://pixabay.com/videos/id-210392/"
+ },
+ {
+  "file": "abu_dhabi_city_3.mp4",
+  "q": "abu dhabi city",
+  "w": 3840,
+  "h": 2160,
+  "sec": 63,
+  "user": "u_ot4z16fsiy",
+  "page": "https://pixabay.com/videos/id-224828/"
+ },
+ {
+  "file": "dubai_downtown_skyline_1.mp4",
+  "q": "dubai downtown skyline",
+  "w": 1440,
+  "h": 2560,
+  "sec": 25,
+  "user": "engrahmad2653",
+  "page": "https://pixabay.com/videos/id-296958/"
+ },
+ {
+  "file": "dubai_downtown_skyline_2.mp4",
+  "q": "dubai downtown skyline",
   "w": 3840,
   "h": 2160,
   "sec": 16,
@@ -99,21 +144,75 @@
   "page": "https://pixabay.com/videos/id-31956/"
  },
  {
-  "file": "stock_market_screen_1.mp4",
-  "q": "stock market screen",
+  "file": "dubai_downtown_skyline_3.mp4",
+  "q": "dubai downtown skyline",
   "w": 3840,
   "h": 2160,
-  "sec": 11,
-  "user": "Bored_Cat",
-  "page": "https://pixabay.com/videos/id-172192/"
+  "sec": 34,
+  "user": "masterbert0427",
+  "page": "https://pixabay.com/videos/id-46950/"
  },
  {
-  "file": "stock_market_screen_2.mp4",
-  "q": "stock market screen",
+  "file": "dubai_marina_1.mp4",
+  "q": "dubai marina",
   "w": 3840,
   "h": 2160,
-  "sec": 8,
-  "user": "MrWashingt0n",
-  "page": "https://pixabay.com/videos/id-338956/"
+  "sec": 10,
+  "user": "maksoy",
+  "page": "https://pixabay.com/videos/id-203951/"
+ },
+ {
+  "file": "dubai_marina_2.mp4",
+  "q": "dubai marina",
+  "w": 3840,
+  "h": 2160,
+  "sec": 12,
+  "user": "nelemson",
+  "page": "https://pixabay.com/videos/id-254757/"
+ },
+ {
+  "file": "stock_exchange_trading_1.mp4",
+  "q": "stock exchange trading",
+  "w": 3840,
+  "h": 2160,
+  "sec": 14,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204306/"
+ },
+ {
+  "file": "stock_exchange_trading_2.mp4",
+  "q": "stock exchange trading",
+  "w": 3840,
+  "h": 2160,
+  "sec": 15,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204292/"
+ },
+ {
+  "file": "stock_exchange_trading_3.mp4",
+  "q": "stock exchange trading",
+  "w": 3840,
+  "h": 2160,
+  "sec": 5,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204291/"
+ },
+ {
+  "file": "stock_market_chart_1.mp4",
+  "q": "stock market chart",
+  "w": 3840,
+  "h": 2160,
+  "sec": 15,
+  "user": "Natures_Embrace",
+  "page": "https://pixabay.com/videos/id-204292/"
+ },
+ {
+  "file": "stock_market_chart_2.mp4",
+  "q": "stock market chart",
+  "w": 3840,
+  "h": 2160,
+  "sec": 20,
+  "user": "Gam-Ol",
+  "page": "https://pixabay.com/videos/id-33805/"
  }
 ]
