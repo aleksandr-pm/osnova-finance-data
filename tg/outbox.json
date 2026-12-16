@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-11-BZF",
-  "caption": "📊 <b>Нефть Brent</b> −7,49% за день\nЗа полгода: −7,69%, цена $83,43\n\n#графикдня",
-  "t": 1797007670,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-11-BZF.png"
- },
- {
   "id": "alert-2026-12-11-SNOW-d",
   "caption": "⚡️🔻 <b>Snowflake</b> (SNOW) −5,90% за день, $262,89\n\n#алерт",
   "t": 1797007918
@@ -160,5 +154,11 @@
   "id": "alert-2026-12-16-QCOM-u",
   "caption": "⚡️🔺 <b>Qualcomm</b> (QCOM) +7,04% за день, $156,26\n\n#алерт",
   "t": 1797449552
+ },
+ {
+  "id": "evening-2026-12-16",
+  "caption": "📈 <b>Итоги дня 16 декабря</b>\n\nS&P 500 +1,17%, Nasdaq +1,48%, Dow Jones +0,43%\nНефть Brent +2,20%, Золото −1,71%\n\n#итогидня",
+  "t": 1797456118,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-16.png"
  }
 ]
