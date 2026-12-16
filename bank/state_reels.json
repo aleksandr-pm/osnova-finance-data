@@ -1195,6 +1195,17 @@
    "slot": "cis",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "race_line_cis_ny_gdp_pcap_pp_cd",
+   "block": "cis",
+   "fmt": "race",
+   "at": "2026-12-16T04:50:53.035864+00:00",
+   "post": "18133682584895423",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "world",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
