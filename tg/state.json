@@ -21,10 +21,7 @@
   "ORCL",
   "INTC"
  ],
- "alerts": {
-  "ORCL:up": "2026-12-15",
-  "COIN:down": "2026-12-15"
- },
+ "alerts": {},
  "chart_slots": [
   "2026-12-10-a",
   "2026-12-10-b",
