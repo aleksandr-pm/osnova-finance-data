@@ -1250,6 +1250,17 @@
    "slot": "cis",
    "prog": "country",
    "voice": true
+  },
+  {
+   "id": "race_line_agro_prod_1058",
+   "block": "agro",
+   "fmt": "race",
+   "at": "2026-12-17T04:51:17.061475+00:00",
+   "post": "18085520078739795",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "world",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
