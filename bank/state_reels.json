@@ -1261,6 +1261,17 @@
    "slot": "world",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "inv_tlt_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-17T08:50:53.805654+00:00",
+   "post": "18817091890025378",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "markets",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
