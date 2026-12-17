@@ -1,20 +1,25 @@
-Слот reel: в очереди 106 из 346; LIVE=да
-Следующий: v7_fx_t11 (media/v7_fx_t11.mp4)
+Слот post: в очереди 103 из 346; LIVE=да
+Следующий: v5p_ln_3 (media/v5p_ln_3.jpg)
 ---
-Waited since 2020? Offices in Regal Tower, Business Bay, now sell for 3.8x the 2020 price.
+Almas Tower, JLT: a 1,000 sq ft office cost AED 1.25M in 2019. At the median price paid today, the same space is about AED 4.33M.
 
-Median price paid per sq ft, ready offices:
-2020: AED 527
-2026: AED 2,000
+2019: 1,251 AED per sq ft (23 deals)
+2020: 1,568 AED per sq ft (9 deals)
+2021: 1,400 AED per sq ft (55 deals)
+2022: 2,331 AED per sq ft (46 deals)
+2023: 3,161 AED per sq ft (33 deals)
+2024: 3,300 AED per sq ft (31 deals)
+2025: 4,000 AED per sq ft (25 deals)
+2026: 4,325 AED per sq ft (10 deals)
 
-A 1,000 sq ft office: AED 527K then, AED 2.00M now.
+Growth: +246% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median price per sq ft, 2019-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931671832242274, загрузка 2.4 МБ
-Опубликовано: v7_fx_t11 → 18113060009566660
-exit=0 2026-12-17T16:04:39.089013+00:00
+Контейнер 17931707829242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/7a8b28d400821eb5b0fb6ddd2038c3b6529b87bb/property/media/v5p_ln_3.jpg
+Опубликовано: v5p_ln_3 → 18404045305162231
+exit=0 2026-12-17T18:23:20.135571+00:00
