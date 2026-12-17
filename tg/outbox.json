@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-14-TXN-d",
-  "caption": "⚡️🔻 <b>Texas Instruments</b> (TXN) −5,08% за день, $261,85\n\n#алерт",
-  "t": 1797282787
- },
- {
   "id": "alert-2026-12-14-INTC-d",
   "caption": "⚡️🔻 <b>Intel</b> (INTC) −5,11% за день, $51,86\n\n#алерт",
   "t": 1797282787
@@ -158,5 +153,11 @@
   "id": "alert-2026-12-17-INTC-u",
   "caption": "⚡️🔺 <b>Intel</b> (INTC) +7,05% за день, $57,43\n\n#алерт",
   "t": 1797523912
+ },
+ {
+  "id": "chart-2026-12-17-ARM",
+  "caption": "📊 Акции <b>Arm</b> выросли на 11,39% за день\nЗа полгода: −54,59%, цена $190,23\n\n#графикдня",
+  "t": 1797526079,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-17-ARM.png"
  }
 ]
