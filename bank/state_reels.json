@@ -1283,6 +1283,17 @@
    "slot": "stocks",
    "prog": "invest_stock",
    "voice": false
+  },
+  {
+   "id": "inv_urth_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-17T14:50:34.311994+00:00",
+   "post": "18212807260369369",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "insiders",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
