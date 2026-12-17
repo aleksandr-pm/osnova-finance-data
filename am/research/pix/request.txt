@@ -1,10 +1,9 @@
 video|dubai mall|4
-video|shopping mall interior|3
-video|shopping mall escalator|2
-video|people shopping bags|2
-video|oil pump jack|2
-video|empty street lockdown|2
-video|face mask people|2
+video|shopping mall interior|4
+video|shopping mall people|3
 video|dubai fountain|2
-video|dubai tourists|2
-video|luxury store|2
+video|burj khalifa|3
+video|oil pump|3
+video|empty shopping mall|2
+video|face mask people|2
+video|luxury shopping|2
