@@ -1,97 +1,7 @@
 [
  {
-  "file": "cement_plant_1.mp4",
-  "q": "cement plant",
-  "w": 1920,
-  "h": 1080,
-  "sec": 10,
-  "user": "Alberto_Guevara87",
-  "page": "https://pixabay.com/videos/id-124371/"
- },
- {
-  "file": "cement_plant_2.mp4",
-  "q": "cement plant",
-  "w": 1920,
-  "h": 1080,
-  "sec": 13,
-  "user": "Alberto_Guevara87",
-  "page": "https://pixabay.com/videos/id-124369/"
- },
- {
-  "file": "cement_plant_3.mp4",
-  "q": "cement plant",
-  "w": 3840,
-  "h": 2160,
-  "sec": 7,
-  "user": "Joko_Narimo",
-  "page": "https://pixabay.com/videos/id-148540/"
- },
- {
-  "file": "cement_factory_1.mp4",
-  "q": "cement factory",
-  "w": 3840,
-  "h": 2160,
-  "sec": 7,
-  "user": "Joko_Narimo",
-  "page": "https://pixabay.com/videos/id-148540/"
- },
- {
-  "file": "cement_factory_2.mp4",
-  "q": "cement factory",
-  "w": 3840,
-  "h": 2160,
-  "sec": 17,
-  "user": "19168820",
-  "page": "https://pixabay.com/videos/id-199788/"
- },
- {
-  "file": "construction_site_crane_1.mp4",
-  "q": "construction site crane",
-  "w": 1920,
-  "h": 1080,
-  "sec": 10,
-  "user": "RaniRamli",
-  "page": "https://pixabay.com/videos/id-27708/"
- },
- {
-  "file": "construction_site_crane_2.mp4",
-  "q": "construction site crane",
-  "w": 1920,
-  "h": 1080,
-  "sec": 20,
-  "user": "JoteF",
-  "page": "https://pixabay.com/videos/id-19657/"
- },
- {
-  "file": "construction_site_crane_3.mp4",
-  "q": "construction site crane",
-  "w": 3840,
-  "h": 2160,
-  "sec": 19,
-  "user": "fokus_media",
-  "page": "https://pixabay.com/videos/id-206315/"
- },
- {
-  "file": "concrete_mixer_1.mp4",
-  "q": "concrete mixer",
-  "w": 3840,
-  "h": 2160,
-  "sec": 7,
-  "user": "Joko_Narimo",
-  "page": "https://pixabay.com/videos/id-148540/"
- },
- {
-  "file": "concrete_mixer_2.mp4",
-  "q": "concrete mixer",
-  "w": 2560,
-  "h": 1440,
-  "sec": 16,
-  "user": "LadislavBur",
-  "page": "https://pixabay.com/videos/id-41826/"
- },
- {
-  "file": "dubai_construction_1.mp4",
-  "q": "dubai construction",
+  "file": "dubai_mall_1.mp4",
+  "q": "dubai mall",
   "w": 1440,
   "h": 2560,
   "sec": 25,
@@ -99,129 +9,201 @@
   "page": "https://pixabay.com/videos/id-296958/"
  },
  {
-  "file": "dubai_construction_2.mp4",
-  "q": "dubai construction",
+  "file": "dubai_mall_2.mp4",
+  "q": "dubai mall",
   "w": 1920,
   "h": 1080,
-  "sec": 27,
+  "sec": 16,
+  "user": "omarzahid",
+  "page": "https://pixabay.com/videos/id-22205/"
+ },
+ {
+  "file": "dubai_mall_3.mp4",
+  "q": "dubai mall",
+  "w": 3840,
+  "h": 2160,
+  "sec": 13,
   "user": "Galaxy7894",
-  "page": "https://pixabay.com/videos/id-108523/"
+  "page": "https://pixabay.com/videos/id-108527/"
  },
  {
-  "file": "federal_reserve_1.mp4",
-  "q": "federal reserve",
-  "w": 3840,
-  "h": 2160,
-  "sec": 9,
-  "user": "chayka1270",
-  "page": "https://pixabay.com/videos/id-11971/"
- },
- {
-  "file": "federal_reserve_2.mp4",
-  "q": "federal reserve",
-  "w": 3840,
-  "h": 2160,
-  "sec": 50,
-  "user": "JCI21",
-  "page": "https://pixabay.com/videos/id-184784/"
- },
- {
-  "file": "dollar_bills_1.mp4",
-  "q": "dollar bills",
-  "w": 3840,
-  "h": 2160,
-  "sec": 9,
-  "user": "rashed7671",
-  "page": "https://pixabay.com/videos/id-172891/"
- },
- {
-  "file": "dollar_bills_2.mp4",
-  "q": "dollar bills",
-  "w": 3840,
-  "h": 2160,
-  "sec": 10,
-  "user": "Gam-Ol",
-  "page": "https://pixabay.com/videos/id-91260/"
- },
- {
-  "file": "dollar_bills_3.mp4",
-  "q": "dollar bills",
+  "file": "dubai_mall_4.mp4",
+  "q": "dubai mall",
   "w": 1920,
   "h": 1080,
-  "sec": 20,
-  "user": "olenchic",
-  "page": "https://pixabay.com/videos/id-178648/"
- },
- {
-  "file": "wall_street_1.mp4",
-  "q": "wall street",
-  "w": 1920,
-  "h": 1080,
-  "sec": 6,
-  "user": "AdeshSingh",
-  "page": "https://pixabay.com/videos/id-21827/"
- },
- {
-  "file": "wall_street_2.mp4",
-  "q": "wall street",
-  "w": 3840,
-  "h": 2160,
   "sec": 14,
-  "user": "Natures_Embrace",
-  "page": "https://pixabay.com/videos/id-137535/"
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-6387/"
  },
  {
-  "file": "wall_street_3.mp4",
-  "q": "wall street",
+  "file": "shopping_mall_interior_1.mp4",
+  "q": "shopping mall interior",
   "w": 1920,
   "h": 1080,
-  "sec": 26,
-  "user": "ChristianBodhi",
-  "page": "https://pixabay.com/videos/id-135226/"
+  "sec": 25,
+  "user": "Werni",
+  "page": "https://pixabay.com/videos/id-12876/"
  },
  {
-  "file": "us_capitol_1.mp4",
-  "q": "us capitol",
-  "w": 0,
-  "h": 0,
-  "sec": 26,
-  "user": "DistillVideos",
-  "page": "https://pixabay.com/videos/id-32/"
- },
- {
-  "file": "us_capitol_2.mp4",
-  "q": "us capitol",
+  "file": "shopping_mall_interior_2.mp4",
+  "q": "shopping mall interior",
   "w": 1920,
   "h": 1080,
-  "sec": 30,
-  "user": "ArrowheadVenom",
-  "page": "https://pixabay.com/videos/id-26192/"
- },
- {
-  "file": "trading_floor_screens_1.mp4",
-  "q": "trading floor screens",
-  "w": 1920,
-  "h": 1080,
-  "sec": 6,
-  "user": "Videos_Investors",
-  "page": "https://pixabay.com/videos/id-88883/"
- },
- {
-  "file": "trading_floor_screens_2.mp4",
-  "q": "trading floor screens",
-  "w": 3840,
-  "h": 2160,
   "sec": 15,
-  "user": "Natures_Embrace",
-  "page": "https://pixabay.com/videos/id-204292/"
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-1016/"
  },
  {
-  "file": "trading_floor_screens_3.mp4",
-  "q": "trading floor screens",
+  "file": "shopping_mall_interior_3.mp4",
+  "q": "shopping mall interior",
   "w": 3840,
   "h": 2160,
+  "sec": 13,
+  "user": "wcw6900",
+  "page": "https://pixabay.com/videos/id-24114/"
+ },
+ {
+  "file": "shopping_mall_escalator_1.mp4",
+  "q": "shopping mall escalator",
+  "w": 1920,
+  "h": 1080,
+  "sec": 25,
+  "user": "Werni",
+  "page": "https://pixabay.com/videos/id-12876/"
+ },
+ {
+  "file": "shopping_mall_escalator_2.mp4",
+  "q": "shopping mall escalator",
+  "w": 3840,
+  "h": 2160,
+  "sec": 13,
+  "user": "wcw6900",
+  "page": "https://pixabay.com/videos/id-24114/"
+ },
+ {
+  "file": "people_shopping_bags_1.mp4",
+  "q": "people shopping bags",
+  "w": 1920,
+  "h": 1080,
+  "sec": 10,
+  "user": "klimkin",
+  "page": "https://pixabay.com/videos/id-23796/"
+ },
+ {
+  "file": "people_shopping_bags_2.mp4",
+  "q": "people shopping bags",
+  "w": 1920,
+  "h": 1080,
+  "sec": 10,
+  "user": "FlorenceCdeM",
+  "page": "https://pixabay.com/videos/id-44860/"
+ },
+ {
+  "file": "oil_pump_jack_1.mp4",
+  "q": "oil pump jack",
+  "w": 1920,
+  "h": 1080,
+  "sec": 10,
+  "user": "GreenCardShow",
+  "page": "https://pixabay.com/videos/id-43629/"
+ },
+ {
+  "file": "oil_pump_jack_2.mp4",
+  "q": "oil pump jack",
+  "w": 1920,
+  "h": 1080,
+  "sec": 53,
+  "user": "StefWithAnF",
+  "page": "https://pixabay.com/videos/id-13100/"
+ },
+ {
+  "file": "empty_street_lockdown_1.mp4",
+  "q": "empty street lockdown",
+  "w": 3840,
+  "h": 2160,
+  "sec": 37,
+  "user": "aya_takataka",
+  "page": "https://pixabay.com/videos/id-42052/"
+ },
+ {
+  "file": "empty_street_lockdown_2.mp4",
+  "q": "empty street lockdown",
+  "w": 1920,
+  "h": 1080,
+  "sec": 13,
+  "user": "CycleZyklusCiclo",
+  "page": "https://pixabay.com/videos/id-39292/"
+ },
+ {
+  "file": "face_mask_people_1.mp4",
+  "q": "face mask people",
+  "w": 1920,
+  "h": 1080,
+  "sec": 9,
+  "user": "majidvj",
+  "page": "https://pixabay.com/videos/id-146753/"
+ },
+ {
+  "file": "face_mask_people_2.mp4",
+  "q": "face mask people",
+  "w": 1920,
+  "h": 1080,
+  "sec": 21,
+  "user": "SYG_Anime",
+  "page": "https://pixabay.com/videos/id-63241/"
+ },
+ {
+  "file": "dubai_fountain_1.mp4",
+  "q": "dubai fountain",
+  "w": 1440,
+  "h": 2560,
+  "sec": 25,
+  "user": "engrahmad2653",
+  "page": "https://pixabay.com/videos/id-296958/"
+ },
+ {
+  "file": "dubai_fountain_2.mp4",
+  "q": "dubai fountain",
+  "w": 3840,
+  "h": 2160,
+  "sec": 26,
+  "user": "livesmart",
+  "page": "https://pixabay.com/videos/id-163160/"
+ },
+ {
+  "file": "dubai_tourists_1.mp4",
+  "q": "dubai tourists",
+  "w": 1440,
+  "h": 2560,
+  "sec": 25,
+  "user": "engrahmad2653",
+  "page": "https://pixabay.com/videos/id-296958/"
+ },
+ {
+  "file": "dubai_tourists_2.mp4",
+  "q": "dubai tourists",
+  "w": 3840,
+  "h": 2160,
+  "sec": 26,
+  "user": "livesmart",
+  "page": "https://pixabay.com/videos/id-163160/"
+ },
+ {
+  "file": "luxury_store_1.mp4",
+  "q": "luxury store",
+  "w": 1080,
+  "h": 1920,
   "sec": 14,
-  "user": "Natures_Embrace",
-  "page": "https://pixabay.com/videos/id-204306/"
+  "user": "Fiorijewels",
+  "page": "https://pixabay.com/videos/id-249830/"
+ },
+ {
+  "file": "luxury_store_2.mp4",
+  "q": "luxury store",
+  "w": 1920,
+  "h": 1080,
+  "sec": 56,
+  "user": "Luiz-Jorge-Artista",
+  "page": "https://pixabay.com/videos/id-8703/"
  }
 ]
