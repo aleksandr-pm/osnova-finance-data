@@ -1,15 +1,21 @@
-threads: duel_ne_exp_gnfs_cd_kz_uz_az (cis, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/dc825dfa39ee/bank/covers/duel_ne_exp_gnfs_cd_kz_uz_az.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/dc825dfa39ee/bank/cards/duel_ne_exp_gnfs_cd_kz_uz_az.jpg
+threads: mkt_country_earn_de (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/1c53c5c5bc72/bank/cards_markets/mkt_country_earn_de.jpg
 ---
-Экспорт: Казахстан, Узбекистан, Азербайджан, 2000-2025:
-1. 🇰🇿 Казахстан · $90,4 млрд, в 8,7 раза
-2. 🇦🇿 Азербайджан · $32,7 млрд, в 15,4 раза
-3. 🇺🇿 Узбекистан · $32,4 млрд, в 9,5 раза
-Азербайджан обогнал Узбекистан в 2005 году.
+Самые прибыльные компании Германии, декабрь 2026:
+1. 🇩🇪 Deutsche Telekom · $21,5 млрд
+2. 🇩🇪 Talanx · $20,9 млрд
+3. 🇩🇪 Allianz · $20 млрд
+4. 🇩🇪 Siemens · $14,2 млрд
+5. 🇩🇪 SAP · $13,1 млрд
+6. 🇩🇪 Deutsche Bank · $11,8 млрд
+7. 🇩🇪 Munich Re · $9,8 млрд
+8. 🇩🇪 BMW · $9,4 млрд
+9. 🇩🇪 DHL Group · $8,2 млрд
+10. 🇩🇪 Mercedes-Benz · $8,1 млрд
+Deutsche Telekom: прибыль $21,5 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18025458599972144
-Опубликовано: 18172855411482739. Осталось новых рейтингов: 156
-exit=0 2026-12-17T11:53:51Z
+Threads: с картинкой
+Ответ со ссылкой: 17915564976311275
+Опубликовано: 18116575394234376. Осталось новых рейтингов: 155
+exit=0 2026-12-17T20:44:41Z
