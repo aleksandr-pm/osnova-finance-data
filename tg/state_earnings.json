@@ -7200,6 +7200,16 @@
    "cap": 39.246022,
    "name": "Tuniu Corp",
    "ind": "Hotels, Restaurants & Leisure"
+  },
+  "LEN": {
+   "cap": 16567.31769076701,
+   "name": "Lennar Corporation",
+   "ind": "Consumer products"
+  },
+  "MLKN": {
+   "cap": 1138.6365994921875,
+   "name": "MillerKnoll, Inc.",
+   "ind": "Commercial Services & Supplies"
   }
  },
  "earn_done": [
