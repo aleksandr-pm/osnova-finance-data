@@ -1,17 +1,5 @@
 [
  {
-  "id": "earn-AMAT-2026Q4",
-  "caption": "📊 <b>Applied Materials</b> (AMAT), отчёт за 4 кв. 2026 фин. года\n\nВыручка: $10,41 млрд · прогноз $10,5 млрд ❌\nПрибыль на акцию: $4,16 · прогноз $4,13 ✅\n\n#отчёт",
-  "t": 1794525238,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-AMAT-2026Q4.png"
- },
- {
-  "id": "earn-CSCO-2027Q1",
-  "caption": "📊 <b>Cisco</b> (CSCO), отчёт за 1 кв. 2027 фин. года\n\nВыручка: $18,52 млрд · прогноз $18,5 млрд ➖\nПрибыль на акцию: $1,40 · прогноз $1,35 ✅\n\n#отчёт",
-  "t": 1794525259,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-CSCO-2027Q1.png"
- },
- {
   "id": "earn-NU-2026Q3",
   "caption": "📊 <b>Nu Holdings</b> (NU), отчёт за 3 кв. 2026 фин. года\n\nВыручка: $5,82 млрд · прогноз $5,86 млрд ❌\nПрибыль на акцию: $0,22 · прогноз $0,23 ❌\n\n#отчёт",
   "t": 1794525318,
@@ -178,5 +166,17 @@
   "caption": "📊 <b>Oracle</b> (ORCL), отчёт за 2 кв. 2027 фин. года\n\nВыручка: $22,09 млрд · прогноз $21,74 млрд ✅\nПрибыль на акцию: $2,04 · прогноз $1,93 ✅\n\n#отчёт",
   "t": 1797318800,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-ORCL-2027Q2.png"
+ },
+ {
+  "id": "earn-ACN-2027Q1",
+  "caption": "📊 <b>Accenture</b> (ACN), отчёт за 1 кв. 2027 фин. года\n\nВыручка: $19,44 млрд · прогноз $19,55 млрд ❌\nПрибыль на акцию: $4,06 · прогноз $3,98 ✅\n\n#отчёт",
+  "t": 1797523877,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-ACN-2027Q1.png"
+ },
+ {
+  "id": "earn-CTAS-2027Q2",
+  "caption": "📊 <b>Cintas</b> (CTAS), отчёт за 2 кв. 2027 фин. года\n\nВыручка: $3,07 млрд · прогноз $3,09 млрд ❌\nПрибыль на акцию: $1,41 · прогноз $1,39 ✅\n\n#отчёт",
+  "t": 1797523879,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-CTAS-2027Q2.png"
  }
 ]

@@ -1,6 +1,8 @@
 {
  "earn_seen": {
-  "ORCL-2027Q2": 1797318800
+  "ORCL-2027Q2": 1797318800,
+  "ACN-2027Q1": 1797523877,
+  "CTAS-2027Q2": 1797523879
  },
  "caps": {
   "ACRE": {
@@ -7210,6 +7212,31 @@
    "cap": 1138.6365994921875,
    "name": "MillerKnoll, Inc.",
    "ind": "Commercial Services & Supplies"
+  },
+  "ACN": {
+   "cap": 130381.52190342263,
+   "name": "Accenture PLC",
+   "ind": "Technology"
+  },
+  "CTAS": {
+   "cap": 86399.5713396106,
+   "name": "Cintas Corporation",
+   "ind": "Commercial Services & Supplies"
+  },
+  "FDS": {
+   "cap": 10664.781770639673,
+   "name": "FactSet Research Systems Inc.",
+   "ind": "Financial Services"
+  },
+  "IA": {
+   "cap": 359.4154150327456,
+   "name": "Innovative Solutions and Support Inc",
+   "ind": "Aerospace & Defense"
+  },
+  "KMX": {
+   "cap": 7014.813561691989,
+   "name": "Carmax Inc",
+   "ind": "Retail"
   }
  },
  "earn_done": [
@@ -7290,6 +7317,8 @@
   "ADBE-2026Q4",
   "AVGO-2026Q4",
   "COST-2027Q1",
-  "ORCL-2027Q2"
+  "ORCL-2027Q2",
+  "ACN-2027Q1",
+  "CTAS-2027Q2"
  ]
 }
