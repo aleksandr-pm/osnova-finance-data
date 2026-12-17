@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-15-BA",
-  "caption": "📊 Акции <b>Boeing</b> упали на 5,44% за 14 декабря\nЗа полгода: −33,97%, цена $151,17\n\n#графикдня",
-  "t": 1797337090,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-15-BA.png"
- },
- {
   "id": "alert-2026-12-15-ORCL-u",
   "caption": "⚡️🔺 <b>Oracle</b> (ORCL) +8,41% за день, $106,89\n\n#алерт",
   "t": 1797346338
@@ -158,5 +152,10 @@
   "id": "alert-2026-12-17-COIN-u",
   "caption": "⚡️🔺 <b>Coinbase</b> (COIN) +7,01% за день, $92,64\n\n#алерт",
   "t": 1797531439
+ },
+ {
+  "id": "alert-2026-12-17-AVGO-u",
+  "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +7,34% за день, $387,16\n\n#алерт",
+  "t": 1797538283
  }
 ]
