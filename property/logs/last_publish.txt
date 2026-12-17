@@ -1,11 +1,13 @@
-Слот post: в очереди 104 из 346; LIVE=да
-Следующий: v7p_fx_wait_Barsha_Heights (media/v7p_fx_wait_Barsha_Heights.jpg)
+Слот reel: в очереди 106 из 346; LIVE=да
+Следующий: v7_fx_t11 (media/v7_fx_t11.mp4)
 ---
-Waited one year to buy an office in Barsha Heights? 1,000 sq ft now costs about AED 350K more.
+Waited since 2020? Offices in Regal Tower, Business Bay, now sell for 3.8x the 2020 price.
 
 Median price paid per sq ft, ready offices:
-2025: AED 1,650
+2020: AED 527
 2026: AED 2,000
+
+A 1,000 sq ft office: AED 527K then, AED 2.00M now.
 
 Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
@@ -13,6 +15,6 @@ Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market stat
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931604689242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0da58defd0a233bea31b03fc8c83dcc7e65c84e0/property/media/v7p_fx_wait_Barsha_Heights.jpg
-Опубликовано: v7p_fx_wait_Barsha_Heights → 18135390514829469
-exit=0 2026-12-17T11:38:09.134767+00:00
+Контейнер 17931671832242274, загрузка 2.4 МБ
+Опубликовано: v7_fx_t11 → 18113060009566660
+exit=0 2026-12-17T16:04:39.089013+00:00
