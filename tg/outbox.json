@@ -1,11 +1,5 @@
 [
  {
-  "id": "evening-2026-12-15",
-  "caption": "📈 <b>Итоги дня 15 декабря</b>\n\nS&P 500 −1,30%, Nasdaq −0,87%, Dow Jones −1,62%\nНефть Brent −3,60%, Золото +1,03%\n\n#итогидня",
-  "t": 1797369702,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-15.png"
- },
- {
   "id": "calendar-2026-12-16",
   "caption": "🗓 <b>Экономический календарь на 16 декабря</b>\n\nГлавное:\n11:00 🇬🇧 Инфляция (CPI), г/г\n17:30 🇺🇸 Базовые розничные продажи, м/м\n17:30 🇺🇸 Розничные продажи, м/м\n\nВремя по Дубаю · #календарь",
   "t": 1797380115,
@@ -156,5 +150,11 @@
   "id": "alert-2026-12-17-TSM-u",
   "caption": "⚡️🔺 <b>TSMC</b> (TSM) +7,11% за день, $357,11\n\n#алерт",
   "t": 1797541921
+ },
+ {
+  "id": "evening-2026-12-17",
+  "caption": "📈 <b>Итоги дня 17 декабря</b>\n\nS&P 500 +3,19%, Nasdaq +4,14%, Dow Jones +2,21%\nНефть Brent +1,54%, Золото +2,22%\n\n#итогидня",
+  "t": 1797542473,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-17.png"
  }
 ]
