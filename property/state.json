@@ -859,6 +859,14 @@
    "type": "vreel",
    "dubai_time": "03:15",
    "timeset": "manual"
+  },
+  {
+   "id": "v7p_fx_wait_Barsha_Heights",
+   "at": "2026-12-17T11:38:09.133547+00:00",
+   "post": "18135390514829469",
+   "type": "post",
+   "dubai_time": "15:38",
+   "timeset": "manual"
   }
  ]
 }

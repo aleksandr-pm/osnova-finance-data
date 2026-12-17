@@ -1,16 +1,18 @@
-Слот vreel: в очереди 22 из 346; LIVE=да
-Следующий: st10_d2 (media/st10_d2.mp4)
+Слот post: в очереди 104 из 346; LIVE=да
+Следующий: v7p_fx_wait_Barsha_Heights (media/v7p_fx_wait_Barsha_Heights.jpg)
 ---
-The tower that did not grow.
+Waited one year to buy an office in Barsha Heights? 1,000 sq ft now costs about AED 350K more.
 
-Indigo Optima, International City: AED 689/sq ft in 2016, 658 in 2026. JLT: 894 → 544 (2020) → 1,727 (DLD, ready office sales).
+Median price paid per sq ft, ready offices:
+2025: AED 1,650
+2026: AED 2,000
 
-Want the details? Send us a DM. More data on osnova.property, link in bio.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-Source: DLD ready office sales, median AED per sq ft. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931470895242274, загрузка 17.3 МБ
-Опубликовано: st10_d2 → 18118016228130233
-exit=0 2026-12-16T23:15:34.466274+00:00
+Контейнер 17931604689242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0da58defd0a233bea31b03fc8c83dcc7e65c84e0/property/media/v7p_fx_wait_Barsha_Heights.jpg
+Опубликовано: v7p_fx_wait_Barsha_Heights → 18135390514829469
+exit=0 2026-12-17T11:38:09.134767+00:00
