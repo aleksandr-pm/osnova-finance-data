@@ -1,10 +1,10 @@
-video|cement plant|3
-video|cement factory|2
-video|construction site crane|3
-video|concrete mixer|2
-video|dubai construction|2
-video|federal reserve|2
-video|dollar bills|3
-video|wall street|3
-video|us capitol|2
-video|trading floor screens|3
+video|dubai mall|4
+video|shopping mall interior|3
+video|shopping mall escalator|2
+video|people shopping bags|2
+video|oil pump jack|2
+video|empty street lockdown|2
+video|face mask people|2
+video|dubai fountain|2
+video|dubai tourists|2
+video|luxury store|2

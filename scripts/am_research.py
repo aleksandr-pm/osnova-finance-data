@@ -1191,6 +1191,20 @@ def tlt():
     json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1); print(rep)
 
 
+def malls():
+    """Emaar Malls / Emaar Properties / Brent: цены (yfinance) для ролика 17.12.2026"""
+    out = os.path.join(OUTD, "malls"); os.makedirs(out, exist_ok=True); rep = {}
+    for k, t in (("EMAARMALLS", "EMAARMALLS.AE"), ("EMAAR", "EMAAR.AE"), ("BRENT", "BZ=F"), ("DFMGI", "DFMGI.AE")):
+        try:
+            tk = yf.Ticker(t); h = tk.history(start="2014-01-01", end="2022-03-01", interval="1wk", auto_adjust=False)
+            h.to_csv(os.path.join(out, k + ".csv")); rep[k] = [len(h), str(h.index[0]) if len(h) else None, str(h.index[-1]) if len(h) else None]
+            try: tk.dividends.to_csv(os.path.join(out, k + "_div.csv"))
+            except Exception: pass
+        except Exception as e:  # noqa: BLE001
+            rep[k] = str(e)[:150]
+    json.dump(rep, open(os.path.join(out, "rep.json"), "w"), indent=1); print(rep)
+
+
 if __name__ == "__main__":
     task = sys.argv[1] if len(sys.argv) > 1 else open(os.path.join(OUTD, "request.txt")).read().split()[0]
-    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3, "novidx": novidx, "dfmbtc": dfmbtc, "tlt": tlt, "bonds": bonds}[task]()
+    {"losers10y": losers10y, "spincheck": spincheck, "logos": logos, "buildings": buildings, "extra": extra, "salik": salik, "sobha": sobha, "sobhasite": sobhasite, "sobhaimgs": sobhaimgs, "mcap": mcap, "mcap_tv": mcap_tv, "reit": reit, "exch": exch, "sitelogos": sitelogos, "logos3": logos3, "dl": dl, "px": px, "dtclogo": dtclogo, "dtcimg": dtcimg, "series": series, "logos4": logos4, "commons": commons, "brkcash": brkcash, "cashtop": cashtop, "wplogos": wplogos, "wbpop": wbpop, "cmclogos": cmclogos, "races": races, "races2": races2, "races3": races3, "novidx": novidx, "dfmbtc": dfmbtc, "tlt": tlt, "malls": malls, "bonds": bonds}[task]()
