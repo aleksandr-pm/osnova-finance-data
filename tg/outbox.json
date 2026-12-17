@@ -1,21 +1,5 @@
 [
  {
-  "id": "alert-2026-12-15-ORCL-u",
-  "caption": "⚡️🔺 <b>Oracle</b> (ORCL) +8,41% за день, $106,89\n\n#алерт",
-  "t": 1797346338
- },
- {
-  "id": "chart-2026-12-15-ORCL",
-  "caption": "📊 Акции <b>Oracle</b> выросли на 9,71% за день\nЗа полгода: −43,87%, цена $108,12\n\n#графикдня",
-  "t": 1797353280,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-15-ORCL.png"
- },
- {
-  "id": "alert-2026-12-15-COIN-d",
-  "caption": "⚡️🔻 <b>Coinbase</b> (COIN) −5,54% за день, $89,44\n\n#алерт",
-  "t": 1797353526
- },
- {
   "id": "evening-2026-12-15",
   "caption": "📈 <b>Итоги дня 15 декабря</b>\n\nS&P 500 −1,30%, Nasdaq −0,87%, Dow Jones −1,62%\nНефть Brent −3,60%, Золото +1,03%\n\n#итогидня",
   "t": 1797369702,
@@ -157,5 +141,20 @@
   "id": "alert-2026-12-17-AVGO-u",
   "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +7,34% за день, $387,16\n\n#алерт",
   "t": 1797538283
+ },
+ {
+  "id": "alert-2026-12-17-AMAT-u",
+  "caption": "⚡️🔺 <b>Applied Materials</b> (AMAT) +7,11% за день, $326,57\n\n#алерт",
+  "t": 1797541921
+ },
+ {
+  "id": "alert-2026-12-17-MU-u",
+  "caption": "⚡️🔺 <b>Micron</b> (MU) +7,24% за день, $859,81\n\n#алерт",
+  "t": 1797541921
+ },
+ {
+  "id": "alert-2026-12-17-TSM-u",
+  "caption": "⚡️🔺 <b>TSMC</b> (TSM) +7,11% за день, $357,11\n\n#алерт",
+  "t": 1797541921
  }
 ]
