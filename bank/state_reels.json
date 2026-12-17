@@ -1272,6 +1272,17 @@
    "slot": "markets",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "inv_tsla_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-17T11:50:40.051339+00:00",
+   "post": "18142947187646198",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "stocks",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
