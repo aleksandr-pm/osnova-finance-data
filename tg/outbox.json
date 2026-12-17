@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-11-SNOW-d",
-  "caption": "⚡️🔻 <b>Snowflake</b> (SNOW) −5,90% за день, $262,89\n\n#алерт",
-  "t": 1797007918
- },
- {
   "id": "alert-2026-12-11-NOW-d",
   "caption": "⚡️🔻 <b>ServiceNow</b> (NOW) −5,04% за день, $75,92\n\n#алерт",
   "t": 1797022321
@@ -160,5 +155,11 @@
   "caption": "📈 <b>Итоги дня 16 декабря</b>\n\nS&P 500 +1,17%, Nasdaq +1,48%, Dow Jones +0,43%\nНефть Brent +2,20%, Золото −1,71%\n\n#итогидня",
   "t": 1797456118,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-16.png"
+ },
+ {
+  "id": "calendar-2026-12-17",
+  "caption": "🗓 <b>Экономический календарь на 17 декабря</b>\n\nГлавное:\n04:30 🇦🇺 Уровень безработицы\n16:00 🇬🇧 Решение Банка Англии по ставке\n17:15 🇪🇺 Решение ЕЦБ по ставке\n17:45 🇪🇺 Пресс-конференция ЕЦБ\n\nВремя по Дубаю · #календарь",
+  "t": 1797480464,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-17.png"
  }
 ]
