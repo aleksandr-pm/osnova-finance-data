@@ -1294,6 +1294,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "duel_ne_exp_gnfs_cd_us_cn",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-17T17:50:37.373210+00:00",
+   "post": "17899576524621389",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "cis",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
