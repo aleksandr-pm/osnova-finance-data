@@ -63,8 +63,26 @@
   "page": "https://pixabay.com/videos/id-24114/"
  },
  {
-  "file": "shopping_mall_escalator_1.mp4",
-  "q": "shopping mall escalator",
+  "file": "shopping_mall_interior_4.mp4",
+  "q": "shopping mall interior",
+  "w": 1920,
+  "h": 1080,
+  "sec": 40,
+  "user": "Life-Of-Vids",
+  "page": "https://pixabay.com/videos/id-3597/"
+ },
+ {
+  "file": "shopping_mall_people_1.mp4",
+  "q": "shopping mall people",
+  "w": 1920,
+  "h": 1080,
+  "sec": 14,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-6387/"
+ },
+ {
+  "file": "shopping_mall_people_2.mp4",
+  "q": "shopping mall people",
   "w": 1920,
   "h": 1080,
   "sec": 25,
@@ -72,85 +90,13 @@
   "page": "https://pixabay.com/videos/id-12876/"
  },
  {
-  "file": "shopping_mall_escalator_2.mp4",
-  "q": "shopping mall escalator",
-  "w": 3840,
-  "h": 2160,
-  "sec": 13,
-  "user": "wcw6900",
-  "page": "https://pixabay.com/videos/id-24114/"
- },
- {
-  "file": "people_shopping_bags_1.mp4",
-  "q": "people shopping bags",
+  "file": "shopping_mall_people_3.mp4",
+  "q": "shopping mall people",
   "w": 1920,
   "h": 1080,
-  "sec": 10,
-  "user": "klimkin",
-  "page": "https://pixabay.com/videos/id-23796/"
- },
- {
-  "file": "people_shopping_bags_2.mp4",
-  "q": "people shopping bags",
-  "w": 1920,
-  "h": 1080,
-  "sec": 10,
-  "user": "FlorenceCdeM",
-  "page": "https://pixabay.com/videos/id-44860/"
- },
- {
-  "file": "oil_pump_jack_1.mp4",
-  "q": "oil pump jack",
-  "w": 1920,
-  "h": 1080,
-  "sec": 10,
-  "user": "GreenCardShow",
-  "page": "https://pixabay.com/videos/id-43629/"
- },
- {
-  "file": "oil_pump_jack_2.mp4",
-  "q": "oil pump jack",
-  "w": 1920,
-  "h": 1080,
-  "sec": 53,
-  "user": "StefWithAnF",
-  "page": "https://pixabay.com/videos/id-13100/"
- },
- {
-  "file": "empty_street_lockdown_1.mp4",
-  "q": "empty street lockdown",
-  "w": 3840,
-  "h": 2160,
-  "sec": 37,
-  "user": "aya_takataka",
-  "page": "https://pixabay.com/videos/id-42052/"
- },
- {
-  "file": "empty_street_lockdown_2.mp4",
-  "q": "empty street lockdown",
-  "w": 1920,
-  "h": 1080,
-  "sec": 13,
-  "user": "CycleZyklusCiclo",
-  "page": "https://pixabay.com/videos/id-39292/"
- },
- {
-  "file": "face_mask_people_1.mp4",
-  "q": "face mask people",
-  "w": 1920,
-  "h": 1080,
-  "sec": 9,
-  "user": "majidvj",
-  "page": "https://pixabay.com/videos/id-146753/"
- },
- {
-  "file": "face_mask_people_2.mp4",
-  "q": "face mask people",
-  "w": 1920,
-  "h": 1080,
-  "sec": 21,
-  "user": "SYG_Anime",
-  "page": "https://pixabay.com/videos/id-63241/"
+  "sec": 15,
+  "user": "Coverr-Free-Footage",
+  "page": "https://pixabay.com/videos/id-1016/"
  },
  {
   "file": "dubai_fountain_1.mp4",
@@ -171,8 +117,8 @@
   "page": "https://pixabay.com/videos/id-163160/"
  },
  {
-  "file": "dubai_tourists_1.mp4",
-  "q": "dubai tourists",
+  "file": "burj_khalifa_1.mp4",
+  "q": "burj khalifa",
   "w": 1440,
   "h": 2560,
   "sec": 25,
@@ -180,17 +126,89 @@
   "page": "https://pixabay.com/videos/id-296958/"
  },
  {
-  "file": "dubai_tourists_2.mp4",
-  "q": "dubai tourists",
-  "w": 3840,
-  "h": 2160,
-  "sec": 26,
-  "user": "livesmart",
-  "page": "https://pixabay.com/videos/id-163160/"
+  "file": "burj_khalifa_2.mp4",
+  "q": "burj khalifa",
+  "w": 2560,
+  "h": 1440,
+  "sec": 16,
+  "user": "MUHAMMADSAQIB107",
+  "page": "https://pixabay.com/videos/id-111204/"
  },
  {
-  "file": "luxury_store_1.mp4",
-  "q": "luxury store",
+  "file": "burj_khalifa_3.mp4",
+  "q": "burj khalifa",
+  "w": 3840,
+  "h": 2160,
+  "sec": 12,
+  "user": "conghuynh8",
+  "page": "https://pixabay.com/videos/id-265261/"
+ },
+ {
+  "file": "oil_pump_1.mp4",
+  "q": "oil pump",
+  "w": 1920,
+  "h": 1080,
+  "sec": 10,
+  "user": "GreenCardShow",
+  "page": "https://pixabay.com/videos/id-43629/"
+ },
+ {
+  "file": "oil_pump_2.mp4",
+  "q": "oil pump",
+  "w": 1920,
+  "h": 1080,
+  "sec": 5,
+  "user": "temsin_",
+  "page": "https://pixabay.com/videos/id-343874/"
+ },
+ {
+  "file": "oil_pump_3.mp4",
+  "q": "oil pump",
+  "w": 1920,
+  "h": 1080,
+  "sec": 12,
+  "user": "Mohamed_hassan",
+  "page": "https://pixabay.com/videos/id-391489/"
+ },
+ {
+  "file": "empty_shopping_mall_1.mp4",
+  "q": "empty shopping mall",
+  "w": 3840,
+  "h": 2160,
+  "sec": 28,
+  "user": "Matthias_Groeneveld",
+  "page": "https://pixabay.com/videos/id-138498/"
+ },
+ {
+  "file": "empty_shopping_mall_2.mp4",
+  "q": "empty shopping mall",
+  "w": 3840,
+  "h": 2160,
+  "sec": 16,
+  "user": "Matthias_Groeneveld",
+  "page": "https://pixabay.com/videos/id-138501/"
+ },
+ {
+  "file": "face_mask_people_1.mp4",
+  "q": "face mask people",
+  "w": 1920,
+  "h": 1080,
+  "sec": 9,
+  "user": "majidvj",
+  "page": "https://pixabay.com/videos/id-146753/"
+ },
+ {
+  "file": "face_mask_people_2.mp4",
+  "q": "face mask people",
+  "w": 1920,
+  "h": 1080,
+  "sec": 21,
+  "user": "SYG_Anime",
+  "page": "https://pixabay.com/videos/id-63241/"
+ },
+ {
+  "file": "luxury_shopping_1.mp4",
+  "q": "luxury shopping",
   "w": 1080,
   "h": 1920,
   "sec": 14,
@@ -198,12 +216,12 @@
   "page": "https://pixabay.com/videos/id-249830/"
  },
  {
-  "file": "luxury_store_2.mp4",
-  "q": "luxury store",
+  "file": "luxury_shopping_2.mp4",
+  "q": "luxury shopping",
   "w": 1920,
   "h": 1080,
-  "sec": 56,
-  "user": "Luiz-Jorge-Artista",
-  "page": "https://pixabay.com/videos/id-8703/"
+  "sec": 26,
+  "user": "Vimeo-Free-Videos",
+  "page": "https://pixabay.com/videos/id-1331/"
  }
 ]
