@@ -9,12 +9,6 @@
    "timeset": "B"
   },
   {
-   "id": "r_rent_business_bay",
-   "at": "2026-11-15T18:14:31.060273+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
-  },
-  {
    "id": "r_market_october",
    "at": "2026-11-15T18:15:17.725388+00:00",
    "post": "18128596906676292",
@@ -301,12 +295,6 @@
    "type": "reel",
    "dubai_time": "16:43",
    "timeset": "manual"
-  },
-  {
-   "id": "b2_count_cheapest",
-   "at": "2026-11-25T17:54:52.577527+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
   {
    "id": "b2_race_jlt_towers",
@@ -711,18 +699,6 @@
    "err": "media_publish: HTTP 403 {\"error\": {\"message\": \"Application request limit reached\", \"code\": 4, \"type\": \"OAuthException\", \"error_subcode\": 2207051, \"is_transient\": false, \"error_user_msg\": \"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произош"
   },
   {
-   "id": "st10_a1",
-   "at": "2026-12-13T06:37:56.848446+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
-  },
-  {
-   "id": "st10_b1",
-   "at": "2026-12-13T06:38:31.484688+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
-  },
-  {
    "id": "v5p_rk_10y",
    "at": "2026-12-13T19:53:37.220331+00:00",
    "post": "error",
@@ -735,30 +711,6 @@
    "type": "reel",
    "dubai_time": "05:23",
    "timeset": "manual"
-  },
-  {
-   "id": "v7p_fx_bb",
-   "at": "2026-12-14T04:24:22.503469+00:00",
-   "post": "failed",
-   "err": "контейнер поста: HTTP 500 {\"error\": {\"code\": 1, \"message\": \"An unknown error occurred\", \"error_subcode\": 99}}"
-  },
-  {
-   "id": "v5p_ln_5",
-   "at": "2026-12-14T04:24:52.906352+00:00",
-   "post": "failed",
-   "err": "контейнер поста: HTTP 500 {\"error\": {\"code\": 1, \"message\": \"An unknown error occurred\", \"error_subcode\": 99}}"
-  },
-  {
-   "id": "st10_c1",
-   "at": "2026-12-14T06:45:27.442664+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
-  },
-  {
-   "id": "st10_d1",
-   "at": "2026-12-14T06:46:00.638840+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
   {
    "id": "v7p_fx_vol",
@@ -779,18 +731,6 @@
    "at": "2026-12-15T10:47:12.954765+00:00",
    "post": "error",
    "err": "media_publish: HTTP 403 {\"error\": {\"message\": \"Application request limit reached\", \"code\": 4, \"type\": \"OAuthException\", \"error_subcode\": 2207051, \"is_transient\": false, \"error_user_msg\": \"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произош"
-  },
-  {
-   "id": "st10_e1",
-   "at": "2026-12-15T13:02:26.882401+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
-  },
-  {
-   "id": "st10_a2",
-   "at": "2026-12-15T13:03:00.960943+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
   {
    "id": "v7p_fx_every",
@@ -815,18 +755,6 @@
    "type": "post",
    "dubai_time": "10:34",
    "timeset": "manual"
-  },
-  {
-   "id": "st10_b2",
-   "at": "2026-12-16T07:47:56.848420+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
-  },
-  {
-   "id": "st10_c2",
-   "at": "2026-12-16T07:48:30.060927+00:00",
-   "post": "failed",
-   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
   {
    "id": "v7p_fx_wait_Business_Bay",
