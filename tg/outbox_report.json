@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-race_line_cis_bx_trf_pwkr_cd_dt",
-  "t": 1797184290,
-  "caption": "📈 <b>Узбекистан: переводы мигрантов выросли в 20,6 раза с 2005 года</b>\n\n<b>Переводы мигрантов: страны бывшего СССР, 2025 год и рост с 2005</b>\n1. 🇺🇿 Узбекистан: $21,1 млрд, рост в 20,6 раза\n2. 🇹🇯 Таджикистан: $10,2 млрд, рост в 18 раз\n3. 🇺🇦 Украина: $9,9 млрд, рост в 4,1 раза\n4. 🇬🇪 Грузия: $4,3 млрд, рост в 9,6 раза\n5. 🇧🇾 Беларусь: $2,4 млрд, рост в 11,9 раза\n6. 🇲🇩 Молдова: $1,9 млрд, рост в 2,1 раза\n7. 🇷🇺 Россия: $1,6 млрд\n8. 🇦🇲 Армения: $1,6 млрд, рост в 1,7 раза\n9. 🇦🇿 Азербайджан: $1,5 млрд, рост в 2,4 раза\n10. 🇱🇻 Латвия: $1,4 млрд, рост в 3,8 раза\n\nИсточник: World Bank, World Development Indicators, 2005-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/line_cis_bx_trf_pwkr_cd_dt.jpg"
- },
- {
   "id": "reel-duel_ny_gdp_pcap_pp_cd_ru_tr_pl",
   "t": 1797238394,
   "caption": "📈 <b>Россия обогнала Турцию в 2005 году</b>\n\n<b>ВВП на человека по паритету: Россия, Турция, Польша, 2025 год и рост с 2000</b>\n1. 🇵🇱 Польша: $54 262, рост в 5,1 раза\n2. 🇷🇺 Россия: $49 568, рост в 7,3 раза\n3. 🇹🇷 Турция: $45 288, рост в 4,9 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
@@ -109,5 +103,11 @@
   "t": 1797529837,
   "caption": "📈 <b>Китай обогнал США в 2013 году</b>\n\n<b>Экспорт: США и Китай, 2024 год и рост с 2000</b>\n1. 🇨🇳 Китай: $3,8 трлн, рост в 15,1 раза\n2. 🇺🇸 США: $3,2 трлн, рост в 2,9 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2024.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ne_exp_gnfs_cd_us_cn.jpg"
+ },
+ {
+  "id": "reel-duel_cm_mkt_lcap_cd_us_de_in",
+  "t": 1797569682,
+  "caption": "📈 <b>Индия обогнала Германию в 2009 году</b>\n\n<b>Капитализация фондового рынка: США, Германия, Индия, 2025 год и рост с 2000</b>\n1. 🇺🇸 США: $68,9 трлн, рост в 4,6 раза\n2. 🇮🇳 Индия: $10,6 трлн, рост в 46,8 раза\n3. 🇩🇪 Германия: $2,9 трлн, рост в 2,3 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_cm_mkt_lcap_cd_us_de_in.jpg"
  }
 ]
