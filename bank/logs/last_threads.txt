@@ -1,21 +1,14 @@
-threads: mkt_country_earn_de (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/1c53c5c5bc72/bank/cards_markets/mkt_country_earn_de.jpg
+threads: duel_ne_exp_gnfs_cd_mx_ca (economy, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/ba18a7e5d7da/bank/covers/duel_ne_exp_gnfs_cd_mx_ca.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/ba18a7e5d7da/bank/cards/duel_ne_exp_gnfs_cd_mx_ca.jpg
 ---
-Самые прибыльные компании Германии, декабрь 2026:
-1. 🇩🇪 Deutsche Telekom · $21,5 млрд
-2. 🇩🇪 Talanx · $20,9 млрд
-3. 🇩🇪 Allianz · $20 млрд
-4. 🇩🇪 Siemens · $14,2 млрд
-5. 🇩🇪 SAP · $13,1 млрд
-6. 🇩🇪 Deutsche Bank · $11,8 млрд
-7. 🇩🇪 Munich Re · $9,8 млрд
-8. 🇩🇪 BMW · $9,4 млрд
-9. 🇩🇪 DHL Group · $8,2 млрд
-10. 🇩🇪 Mercedes-Benz · $8,1 млрд
-Deutsche Telekom: прибыль $21,5 млрд за год.
+Экспорт: Мексика и Канада, 2000-2025:
+1. 🇨🇦 Канада · $727 млрд, в 2,2 раза
+2. 🇲🇽 Мексика · $727 млрд, в 4 раза
+Мексика: экспорт вырос в 4 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 17915564976311275
-Опубликовано: 18116575394234376. Осталось новых рейтингов: 155
-exit=0 2026-12-17T20:44:41Z
+Threads: текстом
+Ответ со ссылкой: 17888568705522886
+Опубликовано: 18218813026370065. Осталось новых рейтингов: 154
+exit=0 2026-12-18T11:34:53Z
