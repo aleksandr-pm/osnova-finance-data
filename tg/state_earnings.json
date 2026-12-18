@@ -1,6 +1,5 @@
 {
  "earn_seen": {
-  "ORCL-2027Q2": 1797318800,
   "ACN-2027Q1": 1797523877,
   "CTAS-2027Q2": 1797523879,
   "MU-2027Q1": 1797552795
@@ -7258,6 +7257,21 @@
    "cap": 669.1833202238175,
    "name": "Scholastic Corporation",
    "ind": "Media"
+  },
+  "CCL": {
+   "cap": 39450.86097133682,
+   "name": "Carnival Corporation Ltd",
+   "ind": "Hotels, Restaurants & Leisure"
+  },
+  "DRI": {
+   "cap": 26193.788605427257,
+   "name": "Darden Restaurants Inc",
+   "ind": "Hotels, Restaurants & Leisure"
+  },
+  "WGO": {
+   "cap": 870.68,
+   "name": "Winnebago Industries, Inc.",
+   "ind": "Automobiles"
   }
  },
  "earn_done": [
