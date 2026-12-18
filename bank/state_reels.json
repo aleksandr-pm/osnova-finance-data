@@ -1349,6 +1349,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "cty_gb",
+   "block": "country",
+   "fmt": "country",
+   "at": "2026-12-18T17:51:02.138283+00:00",
+   "post": "17951444994389477",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "cis",
+   "prog": "country",
+   "voice": true
   }
  ]
 }
