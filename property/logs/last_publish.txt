@@ -1,24 +1,21 @@
-Слот post: в очереди 103 из 346; LIVE=да
-Следующий: v5p_ln_5 (media/v5p_ln_5.jpg)
+Слот vreel: в очереди 28 из 346; LIVE=да
+Следующий: st10_a1 (media/st10_a1.mp4)
 ---
-Business Bay: a 1,000 sq ft office cost AED 748K in 2020. At the median price paid today, the same space is about AED 2.08M.
+Homes are getting cheaper. Offices are not.
 
-2020: 748 AED per sq ft (414 deals)
-2021: 781 AED per sq ft (726 deals)
-2022: 925 AED per sq ft (947 deals)
-2023: 1,173 AED per sq ft (1246 deals)
-2024: 1,470 AED per sq ft (1238 deals)
-2025: 1,820 AED per sq ft (1235 deals)
-2026: 2,084 AED per sq ft (421 deals)
+Apartment rents in Dubai fell 12-18% since February 2026 (JLL). Office rents held at about AED 241 per sq ft (Savills), with 20,000+ leases a quarter.
 
-Growth: +179% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+The reason is supply: 20,000 new homes due in Q4 vs 0.7% new office stock.
 
-Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
+Want the details? Send us a DM. More data on osnova.property, link in bio.
 
-Source: DLD ready office sales, median price per sq ft, 2020-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
+Source: JLL UAE Real Estate Market Overview Q3 2026; Savills Dubai Office Q3 2026. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17931994776242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/9b7815fd326ab26c701101ea38ba772fba55a226/property/media/v5p_ln_5.jpg
-Опубликовано: v5p_ln_5 → 18096646622228555
-exit=0 2026-12-18T18:05:02.097743+00:00
+Контейнер 17932028193242274, загрузка 13.7 МБ
+Ролик st10_a1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Замена: st10_b1
+Контейнер 17932028277242274, загрузка 10.2 МБ
+Ролик st10_b1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+exit=1 2026-12-18T20:48:07.772944+00:00

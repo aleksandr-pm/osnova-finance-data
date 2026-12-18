@@ -855,6 +855,18 @@
    "type": "post",
    "dubai_time": "22:05",
    "timeset": "manual"
+  },
+  {
+   "id": "st10_a1",
+   "at": "2026-12-18T20:47:32.479199+00:00",
+   "post": "failed",
+   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+  },
+  {
+   "id": "st10_b1",
+   "at": "2026-12-18T20:48:07.770752+00:00",
+   "post": "failed",
+   "err": "загрузка видео: HTTP 400 {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   }
  ]
 }
