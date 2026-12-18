@@ -819,6 +819,18 @@
    "type": "vreel",
    "dubai_time": "00:45",
    "timeset": "manual"
+  },
+  {
+   "id": "r_rent_business_bay",
+   "at": "2026-12-18T08:40:00+00:00",
+   "post": "failed",
+   "err": "old format, not re-queued"
+  },
+  {
+   "id": "b2_count_cheapest",
+   "at": "2026-12-18T08:40:00+00:00",
+   "post": "failed",
+   "err": "old format, not re-queued"
   }
  ]
 }
