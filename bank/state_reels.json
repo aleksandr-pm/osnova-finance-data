@@ -1338,6 +1338,17 @@
    "slot": "stocks",
    "prog": "stocks1000",
    "voice": false
+  },
+  {
+   "id": "inv_eem_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-18T14:50:23.041255+00:00",
+   "post": "18061185371817816",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "insiders",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
