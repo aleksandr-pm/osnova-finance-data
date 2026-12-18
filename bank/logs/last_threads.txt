@@ -1,14 +1,21 @@
-threads: duel_ne_exp_gnfs_cd_mx_ca (economy, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/ba18a7e5d7da/bank/covers/duel_ne_exp_gnfs_cd_mx_ca.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/ba18a7e5d7da/bank/cards/duel_ne_exp_gnfs_cd_mx_ca.jpg
+threads: mkt_sector_gaming (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e827d243f7bb/bank/cards_markets/mkt_sector_gaming.jpg
 ---
-Экспорт: Мексика и Канада, 2000-2025:
-1. 🇨🇦 Канада · $727 млрд, в 2,2 раза
-2. 🇲🇽 Мексика · $727 млрд, в 4 раза
-Мексика: экспорт вырос в 4 раза с 2000 года.
+Крупнейшие компании видеоигр по капитализации, декабрь 2026:
+1. 🇺🇸 Microsoft · $3,2 трлн
+2. 🇨🇳 Tencent · $402 млрд
+3. 🇯🇵 Sony · $150 млрд
+4. 🇨🇳 NetEase · $69,9 млрд
+5. 🇯🇵 Nintendo · $61,7 млрд
+6. 🇺🇸 Roblox · $50,6 млрд
+7. 🇸🇬 Sea · $45,2 млрд
+8. 🇺🇸 Take-Two Interactive · $40,6 млрд
+9. 🇯🇵 Bandai Namco · $28,5 млрд
+10. 🇯🇵 Konami Holdings · $26,6 млрд
+№1: Microsoft, $3,2 трлн.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
 Threads: текстом
-Ответ со ссылкой: 17888568705522886
-Опубликовано: 18218813026370065. Осталось новых рейтингов: 154
-exit=0 2026-12-18T11:34:53Z
+Ответ со ссылкой: 18139255723736555
+Опубликовано: 18080850284479256. Осталось новых рейтингов: 153
+exit=0 2026-12-18T20:46:29Z
