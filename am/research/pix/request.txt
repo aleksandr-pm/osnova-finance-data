@@ -1,13 +1,12 @@
-video|post office|3
-video|mail sorting parcels|3
-video|postman delivery letters|2
-video|mailbox letters|2
-video|moscow city|3
-video|kremlin moscow|2
-video|russian rubles money|3
-video|counting money cash|2
-video|court gavel judge|3
-video|government building|2
-video|signing documents office|2
-video|newspaper printing press|2
-video|bank vault safe|2
+video|business handshake deal|3
+video|signing contract|3
+video|factory production line|3
+video|office skyscrapers|3
+video|business meeting boardroom|3
+video|bank building|2
+video|investors meeting presentation|3
+video|financial charts screen|3
+video|warehouse workers|2
+video|calculator documents finance|3
+video|for sale sign|2
+video|new york skyline|2
