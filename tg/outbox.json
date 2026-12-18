@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-16-MU-u",
-  "caption": "⚡️🔺 <b>Micron</b> (MU) +7,04% за день, $795,58\n\n#алерт",
-  "t": 1797433933
- },
- {
   "id": "alert-2026-12-16-MSTR-d",
   "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −5,34% за день, $53,73\n\n#алерт",
   "t": 1797433933
@@ -155,5 +150,10 @@
   "caption": "📊 Акции <b>Robinhood</b> выросли на 12,12% за 17 декабря\nЗа полгода: −33,03%, цена $72,43\n\n#графикдня",
   "t": 1797596253,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-18-HOOD.png"
+ },
+ {
+  "id": "alert-2026-12-18-MU-d",
+  "caption": "⚡️🔻 <b>Micron</b> (MU) −8,44% за день, $787,27\n\n#алерт",
+  "t": 1797605492
  }
 ]
