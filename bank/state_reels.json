@@ -1305,6 +1305,17 @@
    "slot": "cis",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "duel_cm_mkt_lcap_cd_us_de_in",
+   "block": "money",
+   "fmt": "line",
+   "at": "2026-12-18T04:54:42.384598+00:00",
+   "post": "18113178793959123",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "world",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
