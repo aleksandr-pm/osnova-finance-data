@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-16-MSTR",
-  "caption": "📊 Акции <b>Strategy</b> упали на 7,48% за день\nЗа полгода: −57,24%, цена $52,51\n\n#графикдня",
-  "t": 1797439678,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-16-MSTR.png"
- },
- {
   "id": "alert-2026-12-16-AMD-u",
   "caption": "⚡️🔺 <b>AMD</b> (AMD) +9,62% за день, $455,78\n\n#алерт",
   "t": 1797447123
@@ -156,5 +150,11 @@
   "caption": "📊 Акции <b>Micron</b> упали на 8,28% за день\nЗа полгода: −30,46%, цена $788,54\n\n#графикдня",
   "t": 1797612449,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-18-MU.png"
+ },
+ {
+  "id": "evening-2026-12-18",
+  "caption": "📈 <b>Итоги дня 18 декабря</b>\n\nS&P 500 +1,46%, Nasdaq +1,92%, Dow Jones +1,23%\nНефть Brent −1,70%, Золото −1,70%\n\n#итогидня",
+  "t": 1797628879,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-18.png"
  }
 ]
