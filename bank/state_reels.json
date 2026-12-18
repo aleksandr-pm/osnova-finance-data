@@ -1327,6 +1327,17 @@
    "slot": "markets",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "stk_duel_nvda_intc_amd",
+   "block": "stocks",
+   "fmt": "line",
+   "at": "2026-12-18T11:53:03.997165+00:00",
+   "post": "18121923689096882",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "stocks",
+   "prog": "stocks1000",
+   "voice": false
   }
  ]
 }
