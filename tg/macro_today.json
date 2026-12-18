@@ -1,38 +1,14 @@
 [
  {
-  "id": "2026-12-17-AUD-Unemployment Rate",
-  "t": 1797467400,
-  "country": "AUD",
-  "flag": "🇦🇺",
-  "title": "Unemployment Rate",
-  "name_ru": "Уровень безработицы",
-  "forecast": "4.9%",
-  "previous": "4.9%",
-  "forecast_ru": "4,9%",
-  "previous_ru": "4,9%"
- },
- {
-  "id": "2026-12-17-GBP-Official Bank Rate",
-  "t": 1797508800,
-  "country": "GBP",
-  "flag": "🇬🇧",
-  "title": "Official Bank Rate",
-  "name_ru": "Решение Банка Англии по ставке",
-  "forecast": "4.25%",
-  "previous": "4.00%",
-  "forecast_ru": "4,25%",
-  "previous_ru": "4,00%"
- },
- {
-  "id": "2026-12-17-EUR-Main Refinancing Rate",
-  "t": 1797513300,
-  "country": "EUR",
-  "flag": "🇪🇺",
-  "title": "Main Refinancing Rate",
-  "name_ru": "Решение ЕЦБ по ставке",
-  "forecast": "2.90%",
-  "previous": "2.65%",
-  "forecast_ru": "2,90%",
-  "previous_ru": "2,65%"
+  "id": "2026-12-18-JPY-BOJ Policy Rate",
+  "t": 1797562380,
+  "country": "JPY",
+  "flag": "🇯🇵",
+  "title": "BOJ Policy Rate",
+  "name_ru": "Решение Банка Японии по ставке",
+  "forecast": "<1.50%",
+  "previous": "<1.25%",
+  "forecast_ru": "<1,50%",
+  "previous_ru": "<1,25%"
  }
 ]
