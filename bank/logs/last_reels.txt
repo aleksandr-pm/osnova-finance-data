@@ -1,48 +1,37 @@
-Заставка: Pixabay https://pixabay.com/videos/id-204292/
-Рендер duel_cm_mkt_lcap_cd_us_de_in: 39.9 с, тема dark, музыка hot_dope-epic-4-625768.mp3
-Файл: 3.2 МБ, 0.6 Мбит/с в среднем
-reels: duel_cm_mkt_lcap_cd_us_de_in (money, line)
+Заставка: Pixabay https://pixabay.com/videos/id-234085/
+Рендер duel_ne_exp_gnfs_cd_vn_th: 39.9 с, тема light, музыка leberch-dark-documentary-628700.mp3
+Файл: 3.1 МБ, 0.6 Мбит/с в среднем
+reels: duel_ne_exp_gnfs_cd_vn_th (economy, line)
 ---
-Индия обогнала Германию в 2009 году.
+Вьетнам обогнал Таиланд в 2020 году.
 
-Экономика в графиках, выпуск №141. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №142. Подписывайтесь: новые выпуски каждый день.
 
-Капитализация фондового рынка: США, Германия, Индия, 2025 год и рост с 2000:
-1. 🇺🇸 США: $68,9 трлн, рост в 4,6 раза
-2. 🇮🇳 Индия: $10,6 трлн, рост в 46,8 раза
-3. 🇩🇪 Германия: $2,9 трлн, рост в 2,3 раза
+Экспорт: Вьетнам и Таиланд, 2025 год и рост с 2000:
+1. 🇻🇳 Вьетнам: $506 млрд, рост в 30,1 раза
+2. 🇹🇭 Таиланд: $411 млрд, рост в 5 раз
 
-Индия впереди. Кого удастся обогнать следующим?
+Вьетнам впереди. Кого удастся обогнать следующим?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
 Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
 
-#деньги #капитал #мироваяэкономика #индия #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#экономика #мироваяэкономика #ввп #макроэкономика #вьетнам #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Индия обогнала Германию в 2009 году</b>
+📈 <b>Вьетнам обогнал Таиланд в 2020 году</b>
 
-<b>Капитализация фондового рынка: США, Германия, Индия, 2025 год и рост с 2000</b>
-1. 🇺🇸 США: $68,9 трлн, рост в 4,6 раза
-2. 🇮🇳 Индия: $10,6 трлн, рост в 46,8 раза
-3. 🇩🇪 Германия: $2,9 трлн, рост в 2,3 раза
+<b>Экспорт: Вьетнам и Таиланд, 2025 год и рост с 2000</b>
+1. 🇻🇳 Вьетнам: $506 млрд, рост в 30,1 раза
+2. 🇹🇭 Таиланд: $411 млрд, рост в 5 раз
 
 Источник: World Bank, World Development Indicators, 2000-2025.
 #рейтинг
 ---
-Загрузка: 3.2 МБ
-Ошибка публикации duel_cm_mkt_lcap_cd_us_de_in (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.2 МБ
-Ошибка публикации duel_cm_mkt_lcap_cd_us_de_in (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.2 МБ
-Опубликовано: 18113178793959123
-В Telegram: reel-duel_cm_mkt_lcap_cd_us_de_in с карточкой
-[vost#0:0/rawvideo @ 0x5646e3f66740] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5646e3f663c0] Error muxing a packet
-[out#0/rawvideo @ 0x5646e3f663c0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5646e3f663c0] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5646e3f663c0] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5646e3f663c0] Error closing file: Broken pipe
-exit=0 2026-12-18T04:54:42Z
+Загрузка: 3.1 МБ
+Ошибка публикации duel_ne_exp_gnfs_cd_vn_th (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 3.1 МБ
+Опубликовано: 18351117859161961
+В Telegram: reel-duel_ne_exp_gnfs_cd_vn_th с карточкой
+exit=0 2026-12-18T08:53:02Z

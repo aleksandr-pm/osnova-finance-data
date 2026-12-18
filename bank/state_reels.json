@@ -1316,6 +1316,17 @@
    "slot": "world",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "duel_ne_exp_gnfs_cd_vn_th",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-18T08:53:02.620553+00:00",
+   "post": "18351117859161961",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "markets",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
