@@ -2,7 +2,8 @@
  "earn_seen": {
   "ORCL-2027Q2": 1797318800,
   "ACN-2027Q1": 1797523877,
-  "CTAS-2027Q2": 1797523879
+  "CTAS-2027Q2": 1797523879,
+  "MU-2027Q1": 1797552795
  },
  "caps": {
   "ACRE": {
@@ -7237,6 +7238,26 @@
    "cap": 7014.813561691989,
    "name": "Carmax Inc",
    "ind": "Retail"
+  },
+  "AVO": {
+   "cap": 995.1499300136735,
+   "name": "Mission Produce Inc",
+   "ind": "Food Products"
+  },
+  "BDL": {
+   "cap": 65.12699276515798,
+   "name": "Flanigan's Enterprises Inc",
+   "ind": "Hotels, Restaurants & Leisure"
+  },
+  "MU": {
+   "cap": 1101360.112803808,
+   "name": "Micron Technology, Inc.",
+   "ind": "Semiconductors"
+  },
+  "SCHL": {
+   "cap": 669.1833202238175,
+   "name": "Scholastic Corporation",
+   "ind": "Media"
   }
  },
  "earn_done": [
@@ -7319,6 +7340,7 @@
   "COST-2027Q1",
   "ORCL-2027Q2",
   "ACN-2027Q1",
-  "CTAS-2027Q2"
+  "CTAS-2027Q2",
+  "MU-2027Q1"
  ]
 }

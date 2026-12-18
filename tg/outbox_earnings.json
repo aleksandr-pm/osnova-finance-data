@@ -1,11 +1,5 @@
 [
  {
-  "id": "earn-NU-2026Q3",
-  "caption": "📊 <b>Nu Holdings</b> (NU), отчёт за 3 кв. 2026 фин. года\n\nВыручка: $5,82 млрд · прогноз $5,86 млрд ❌\nПрибыль на акцию: $0,22 · прогноз $0,23 ❌\n\n#отчёт",
-  "t": 1794525318,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-NU-2026Q3.png"
- },
- {
   "id": "earn-HD-2027Q3",
   "caption": "📊 <b>Home Depot</b> (HD), отчёт за 3 кв. 2027 фин. года\n\nВыручка: $43,4 млрд · прогноз $44,08 млрд ❌\nПрибыль на акцию: $3,86 · прогноз $3,95 ❌\n\n#отчёт",
   "t": 1794915538,
@@ -178,5 +172,11 @@
   "caption": "📊 <b>Cintas</b> (CTAS), отчёт за 2 кв. 2027 фин. года\n\nВыручка: $3,07 млрд · прогноз $3,09 млрд ❌\nПрибыль на акцию: $1,41 · прогноз $1,39 ✅\n\n#отчёт",
   "t": 1797523879,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-CTAS-2027Q2.png"
+ },
+ {
+  "id": "earn-MU-2027Q1",
+  "caption": "📊 <b>Micron</b> (MU), отчёт за 1 кв. 2027 фин. года\n\nВыручка: $63,61 млрд · прогноз $63,85 млрд ➖\nПрибыль на акцию: $39,93 · прогноз $39,39 ✅\n\n#отчёт",
+  "t": 1797552795,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/earn-MU-2027Q1.png"
  }
 ]
