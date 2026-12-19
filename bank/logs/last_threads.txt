@@ -1,21 +1,15 @@
-threads: mkt_sector_gaming (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e827d243f7bb/bank/cards_markets/mkt_sector_gaming.jpg
+threads: duel_ny_gdp_pcap_cd_tr_ru_kz (cis, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4d20211c4984/bank/covers/duel_ny_gdp_pcap_cd_tr_ru_kz.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4d20211c4984/bank/cards/duel_ny_gdp_pcap_cd_tr_ru_kz.jpg
 ---
-Крупнейшие компании видеоигр по капитализации, декабрь 2026:
-1. 🇺🇸 Microsoft · $3,2 трлн
-2. 🇨🇳 Tencent · $402 млрд
-3. 🇯🇵 Sony · $150 млрд
-4. 🇨🇳 NetEase · $69,9 млрд
-5. 🇯🇵 Nintendo · $61,7 млрд
-6. 🇺🇸 Roblox · $50,6 млрд
-7. 🇸🇬 Sea · $45,2 млрд
-8. 🇺🇸 Take-Two Interactive · $40,6 млрд
-9. 🇯🇵 Bandai Namco · $28,5 млрд
-10. 🇯🇵 Konami Holdings · $26,6 млрд
-№1: Microsoft, $3,2 трлн.
+ВВП на человека: Турция, Россия, Казахстан, 2000-2025:
+1. 🇹🇷 Турция · $18 599, в 4,4 раза
+2. 🇷🇺 Россия · $17 547, в 9,9 раза
+3. 🇰🇿 Казахстан · $14 692, в 12,5 раза
+Казахстан: ВВП на человека вырос в 12,5 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18139255723736555
-Опубликовано: 18080850284479256. Осталось новых рейтингов: 153
-exit=0 2026-12-18T20:46:29Z
+Threads: с картинкой
+Ответ со ссылкой: 18476346616139727
+Опубликовано: 18117303065128049. Осталось новых рейтингов: 152
+exit=0 2026-12-19T10:59:25Z
