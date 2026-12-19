@@ -1,20 +1,3 @@
-Слот vreel: в очереди 28 из 346; LIVE=да
-Следующий: st10_a1 (media/st10_a1.mp4)
----
-Homes are getting cheaper. Offices are not.
-
-Apartment rents in Dubai fell 12-18% since February 2026 (JLL). Office rents held at about AED 241 per sq ft (Savills), with 20,000+ leases a quarter.
-
-The reason is supply: 20,000 new homes due in Q4 vs 0.7% new office stock.
-
-Want the details? Send us a DM. More data on osnova.property, link in bio.
-
-Source: JLL UAE Real Estate Market Overview Q3 2026; Savills Dubai Office Q3 2026. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
----
-Контейнер 17932332750242274, загрузка 29.2 МБ, попытка 1
-Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Контейнер 17932333221242274, загрузка 29.2 МБ, попытка 2
-Опубликовано: st10_a1 → 17997509622114389
-exit=0 2026-12-19T19:10:14.292742+00:00
+Слот vreel: в очереди 27 из 346; LIVE=да
+Пропуск: прошлый ролик 0 ч назад
+exit=0 2026-12-19T19:56:55.818797+00:00
