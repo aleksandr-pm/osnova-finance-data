@@ -1,11 +1,11 @@
-Слот post: в очереди 102 из 346; LIVE=да
-Следующий: v7p_fx_wait_Silicon_Oasis (media/v7p_fx_wait_Silicon_Oasis.jpg)
+Слот reel: в очереди 104 из 346; LIVE=да
+Следующий: v7_fx_wait_JLT (media/v7_fx_wait_JLT.mp4)
 ---
-Waited one year to buy an office in Silicon Oasis? 1,000 sq ft now costs about AED 199K more.
+Waited one year to buy an office in JLT? 1,000 sq ft now costs about AED 302K more.
 
 Median price paid per sq ft, ready offices:
-2025: AED 850
-2026: AED 1,049
+2025: AED 1,425
+2026: AED 1,727
 
 Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
@@ -13,6 +13,6 @@ Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market stat
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17932194645242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/448d24397db424c6a63625f2fd2f5b1f43980034/property/media/v7p_fx_wait_Silicon_Oasis.jpg
-Опубликовано: v7p_fx_wait_Silicon_Oasis → 17980916466160721
-exit=0 2026-12-19T10:42:31.376529+00:00
+Контейнер 17932267344242274, загрузка 2.7 МБ
+Опубликовано: v7_fx_wait_JLT → 18023139881983091
+exit=0 2026-12-19T15:12:26.715093+00:00
