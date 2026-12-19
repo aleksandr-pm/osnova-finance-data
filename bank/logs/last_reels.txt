@@ -1,44 +1,39 @@
-Рендер duel_sp_pop_totl_cn_in: 36.7 с, тема light, музыка sub_clair-trap-instrumental-629686.mp3
-Файл: 2.1 МБ, 0.5 Мбит/с в среднем
-reels: duel_sp_pop_totl_cn_in (economy, line)
+Рендер mkt_country_earn_kz: 27.0 с, тема light, музыка hot_dope-epic-4-625768.mp3
+Файл: 2.6 МБ, 0.8 Мбит/с в среднем
+reels: mkt_country_earn_kz (companies, bars)
 ---
-Индия обогнала Китай в 2021 году.
+Самые прибыльные компании Казахстана: №1 Kaspi.kz, $5,4 млрд. Больше, чем №2, №3 и №4 вместе.
 
-Экономика в графиках, выпуск №146. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №148. Подписывайтесь: новые выпуски каждый день.
 
-Население: Китай и Индия, 2025 год и рост с 2000:
-1. 🇮🇳 Индия: 1,5 млрд чел., рост на 38%
-2. 🇨🇳 Китай: 1,4 млрд чел., рост на 11%
+1. 🇰🇿 Kaspi.kz: $5,4 млрд
+2. 🇰🇿 Халык Банк: $2,4 млрд
+3. 🇰🇿 Казатомпром: $2,1 млрд
+4. 🇰🇿 Freedom Holding: $216 млн
+5. 🇰🇿 Эйр Астана: $-26,7 тыс.
 
-Индия впереди. Кого удастся обогнать следующим?
+Какую компанию вы ожидали увидеть выше?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
+Источник: companiesmarketcap.com, на 14 декабря 2026. Не индивидуальная инвестиционная рекомендация.
 
-#экономика #мироваяэкономика #ввп #макроэкономика #индия #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#акции #компании #капитализация #фондовыйрынок #бизнес #kaspikz #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Индия обогнала Китай в 2021 году</b>
+📈 <b>Самые прибыльные компании Казахстана: №1 Kaspi.kz, $5,4 млрд</b>
 
-<b>Население: Китай и Индия, 2025 год и рост с 2000</b>
-1. 🇮🇳 Индия: 1,5 млрд чел., рост на 38%
-2. 🇨🇳 Китай: 1,4 млрд чел., рост на 11%
+<b>Топ-5</b>
+1. 🇰🇿 Kaspi.kz: $5,4 млрд
+2. 🇰🇿 Халык Банк: $2,4 млрд
+3. 🇰🇿 Казатомпром: $2,1 млрд
+4. 🇰🇿 Freedom Holding: $216 млн
+5. 🇰🇿 Эйр Астана: $-26,7 тыс.
 
-Источник: World Bank, World Development Indicators, 2000-2025.
+Источник: companiesmarketcap.com, на 14 декабря 2026.
 #рейтинг
 ---
-Загрузка: 2.1 МБ
-Ошибка публикации duel_sp_pop_totl_cn_in (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.1 МБ
-Ошибка публикации duel_sp_pop_totl_cn_in (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.1 МБ
-Ошибка публикации duel_sp_pop_totl_cn_in (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Заставка: Pixabay https://pixabay.com/videos/id-135179/
-Рендер col_duel_ny_gdp_pcap_cd_ge_am_az: 33.0 с, тема light, музыка sub_clair-trap-instrumental-629686.mp3
-Файл: 1.8 МБ, 0.4 Мбит/с в среднем
-reels (замена): col_duel_ny_gdp_pcap_cd_ge_am_az (cis, columns)
-Загрузка: 1.8 МБ
-Опубликовано: 18002381382069737
-В Telegram: reel-col_duel_ny_gdp_pcap_cd_ge_am_az с карточкой
-exit=0 2026-12-19T04:56:21Z
+Загрузка: 2.6 МБ
+Опубликовано: 17958259017357197
+В Telegram: reel-mkt_country_earn_kz с карточкой
+exit=0 2026-12-19T08:50:15Z

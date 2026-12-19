@@ -1378,6 +1378,17 @@
    "slot": "world",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "mkt_country_earn_kz",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-19T08:50:15.813776+00:00",
+   "post": "17958259017357197",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "markets",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
