@@ -127,16 +127,33 @@ def paused():
 
 def publish_reel(tok, uid, item):
     path = os.path.join(HERE, item["file"])
-    c = check(requests.post(f"{IG}/{uid}/media", data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": item["caption"],
-        "share_to_feed": "true", "thumb_offset": str(item.get("thumb_ms", 1500)), "access_token": tok}, timeout=60), "контейнер Reels")
-    cid = c["id"]
     size = os.path.getsize(path)
-    log(f"Контейнер {cid}, загрузка {size / 1e6:.1f} МБ")
-    with open(path, "rb") as f:
-        check(requests.post(f"https://rupload.facebook.com/ig-api-upload/v25.0/{cid}", data=f, headers={
-            "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size),
-            "Content-Type": "application/octet-stream"}, timeout=600), "загрузка видео")
+    repo, sha = os.environ.get("GITHUB_REPOSITORY", "aleksandr-pm/osnova-finance-data"), os.environ.get("GITHUB_SHA", "main")
+    url = f"https://raw.githubusercontent.com/{repo}/{sha}/property/{item['file']}"
+    # 13-18.12: rupload иногда отвечает 400 ProcessingFailedError на исправный файл. 3 попытки: файл, файл, ссылка.
+    last = None
+    for att in range(3):
+        c = check(requests.post(f"{IG}/{uid}/media", data={
+            "media_type": "REELS", "upload_type": "resumable", "caption": item["caption"],
+            "share_to_feed": "true", "thumb_offset": str(item.get("thumb_ms", 1500)), "access_token": tok}, timeout=60), "контейнер Reels")
+        cid = c["id"]
+        log(f"Контейнер {cid}, загрузка {size / 1e6:.1f} МБ, попытка {att + 1}")
+        try:
+            if att < 2:
+                with open(path, "rb") as f:
+                    check(requests.post(f"https://rupload.facebook.com/ig-api-upload/v25.0/{cid}", data=f.read(), headers={
+                        "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size),
+                        "Content-Type": "application/octet-stream"}, timeout=600), "загрузка видео")
+            else:
+                check(requests.post(f"https://rupload.facebook.com/ig-api-upload/v25.0/{cid}", headers={
+                    "Authorization": f"OAuth {tok}", "file_url": url}, timeout=600), "загрузка видео по ссылке")
+            break
+        except Exception as e:  # noqa: BLE001
+            last = e
+            log(f"Загрузка не прошла: {e}")
+            time.sleep(45)
+    else:
+        raise last
     for _ in range(60):
         time.sleep(10)
         s = check(requests.get(f"{IG}/{cid}", params={"fields": "status_code,status", "access_token": tok}, timeout=30), "статус")
