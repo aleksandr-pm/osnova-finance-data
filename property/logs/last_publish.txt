@@ -1,21 +1,18 @@
-Слот vreel: в очереди 28 из 346; LIVE=да
-Следующий: st10_a1 (media/st10_a1.mp4)
+Слот post: в очереди 102 из 346; LIVE=да
+Следующий: v7p_fx_wait_Silicon_Oasis (media/v7p_fx_wait_Silicon_Oasis.jpg)
 ---
-Homes are getting cheaper. Offices are not.
+Waited one year to buy an office in Silicon Oasis? 1,000 sq ft now costs about AED 199K more.
 
-Apartment rents in Dubai fell 12-18% since February 2026 (JLL). Office rents held at about AED 241 per sq ft (Savills), with 20,000+ leases a quarter.
+Median price paid per sq ft, ready offices:
+2025: AED 850
+2026: AED 1,049
 
-The reason is supply: 20,000 new homes due in Q4 vs 0.7% new office stock.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-Want the details? Send us a DM. More data on osnova.property, link in bio.
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
 
-Source: JLL UAE Real Estate Market Overview Q3 2026; Savills Dubai Office Q3 2026. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17932028193242274, загрузка 13.7 МБ
-Ролик st10_a1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Замена: st10_b1
-Контейнер 17932028277242274, загрузка 10.2 МБ
-Ролик st10_b1 не принят: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-exit=1 2026-12-18T20:48:07.772944+00:00
+Контейнер 17932194645242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/448d24397db424c6a63625f2fd2f5b1f43980034/property/media/v7p_fx_wait_Silicon_Oasis.jpg
+Опубликовано: v7p_fx_wait_Silicon_Oasis → 17980916466160721
+exit=0 2026-12-19T10:42:31.376529+00:00
