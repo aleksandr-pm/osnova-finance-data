@@ -13,19 +13,8 @@ Source: JLL UAE Real Estate Market Overview Q3 2026; Savills Dubai Office Q3 202
 
 #dubairealestate #dubaioffice #dubaiproperty #offplan #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17932325304242274, загрузка 13.7 МБ, попытка 1
+Контейнер 17932332750242274, загрузка 29.2 МБ, попытка 1
 Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Контейнер 17932325808242274, загрузка 13.7 МБ, попытка 2
-Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Контейнер 17932325934242274, загрузка 13.7 МБ, попытка 3
-Загрузка не прошла: загрузка видео по ссылке: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Ролик st10_a1 не принят: загрузка видео по ссылке: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Замена: st10_b1
-Контейнер 17932326126242274, загрузка 10.2 МБ, попытка 1
-Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Контейнер 17932326474242274, загрузка 10.2 МБ, попытка 2
-Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Контейнер 17932326627242274, загрузка 10.2 МБ, попытка 3
-Загрузка не прошла: загрузка видео по ссылке: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Ролик st10_b1 не принят: загрузка видео по ссылке: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-exit=1 2026-12-19T18:46:57.018458+00:00
+Контейнер 17932333221242274, загрузка 29.2 МБ, попытка 2
+Опубликовано: st10_a1 → 17997509622114389
+exit=0 2026-12-19T19:10:14.292742+00:00
