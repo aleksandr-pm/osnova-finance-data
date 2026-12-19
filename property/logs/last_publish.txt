@@ -1,18 +1,21 @@
-Слот reel: в очереди 104 из 346; LIVE=да
-Следующий: v7_fx_wait_JLT (media/v7_fx_wait_JLT.mp4)
+Слот post: в очереди 101 из 346; LIVE=да
+Следующий: v5p_tb_x2020 (media/v5p_tb_x2020.jpg)
 ---
-Waited one year to buy an office in JLT? 1,000 sq ft now costs about AED 302K more.
+How many times Dubai office prices grew since 2020. Ready offices, median price paid per sq ft.
 
-Median price paid per sq ft, ready offices:
-2025: AED 1,425
-2026: AED 1,727
+Barsha Heights: 543 to 2,000, x3.7
+JLT: 550 to 1,650, x3.0
+Silicon Oasis: 386 to 1,074, x2.8
+Business Bay: 748 to 2,084, x2.8
+Tamani Arts: 720 to 2,049, x2.8
+DIP: 395 to 713, x1.8
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, 2020 vs 2026 to 14 Aug. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17932267344242274, загрузка 2.7 МБ
-Опубликовано: v7_fx_wait_JLT → 18023139881983091
-exit=0 2026-12-19T15:12:26.715093+00:00
+Контейнер 17932312560242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/686bdfd6c3d97c944bb8f25cb68afdf436bf3a8b/property/media/v5p_tb_x2020.jpg
+Опубликовано: v5p_tb_x2020 → 18122891129596587
+exit=0 2026-12-19T17:36:41.314197+00:00
