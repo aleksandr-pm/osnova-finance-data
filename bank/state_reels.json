@@ -1360,6 +1360,24 @@
    "slot": "cis",
    "prog": "country",
    "voice": true
+  },
+  {
+   "id": "duel_sp_pop_totl_cn_in",
+   "block": "economy",
+   "fmt": "line",
+   "post": "failed",
+   "at": "2026-12-19T04:55:13.111550+00:00"
+  },
+  {
+   "id": "col_duel_ny_gdp_pcap_cd_ge_am_az",
+   "block": "cis",
+   "fmt": "columns",
+   "at": "2026-12-19T04:56:21.342549+00:00",
+   "post": "18002381382069737",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "world",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
