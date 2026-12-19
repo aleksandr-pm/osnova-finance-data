@@ -1411,6 +1411,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "duel_ny_gdp_mktp_pp_cd_us_cn_in",
+   "block": "economy",
+   "fmt": "line",
+   "at": "2026-12-19T17:54:55.306466+00:00",
+   "post": "17919925350509023",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "cis",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
