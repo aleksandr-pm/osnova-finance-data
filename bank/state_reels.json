@@ -1389,6 +1389,17 @@
    "slot": "markets",
    "prog": "company_top",
    "voice": false
+  },
+  {
+   "id": "inv_ko_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-19T11:52:31.479951+00:00",
+   "post": "18164132647511887",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "stocks",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
