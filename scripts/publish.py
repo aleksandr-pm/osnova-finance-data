@@ -352,6 +352,13 @@ def main():
     if os.path.exists(extra):
         with open(extra, encoding="utf-8") as f:
             rankings += json.load(f)
+    # 20.12 (решение Александра): аккаунты Threads разделены по темам.
+    # threads = @osnova_finance, инвесторы и экономика: страны и миллиардеры. threads_report = @osnova_report, компании.
+    report = platform == "threads_report"
+    if report:
+        rankings = [x for x in rankings if x["block"] == "companies" and not x["id"].startswith("mkt_sector_")]
+    elif platform == "threads":
+        rankings = [x for x in rankings if x["block"] != "companies"]
     st = load_state(platform)
     r = pick(rankings, st)
     if not r:
@@ -359,18 +366,19 @@ def main():
         return 1
     img = image_url(r)
     n = len(st["posted"])
-    text = threads_short(r) if platform == "threads" else ig_caption(r, n)
+    text = threads_short(r) if platform.startswith("threads") else ig_caption(r, n)
     log(f"{platform}: {r['id']} ({r['block']}, {r.get('type', 'bars')})\n" + "\n".join(images(r)) + f"\n---\n{text}\n---")
-    token = os.environ.get("THREADS_TOKEN" if platform == "threads" else "IG_TOKEN", "")
+    token = os.environ.get("THREADS_TOKEN_REPORT" if report else "THREADS_TOKEN" if platform == "threads" else "IG_TOKEN", "")
     if dry or not token:
         log("Публикации нет: " + ("dry-run" if dry else "токен не задан"))
         return 0
-    if platform == "threads":
-        with_img = n % 3 == 0  # картинка в каждом третьем посте, остальные текстом
+    if platform.startswith("threads"):
+        with_img = n % 2 == 0  # 20.12: картинка в каждом втором посте (было в каждом третьем)
         log("Threads: " + ("с картинкой" if with_img else "текстом"))
         pid = post_threads(token, text, images(r) if with_img else [])
         try:  # 11.11: первым ответом ссылка-приглашение в Telegram (код th), один клик до канала
-            rid = post_threads(token, "Полная таблица и главное на рынках утром и вечером в Telegram: https://t.me/+sUoaHcDSC5NjNTQ6", [], reply_to=pid)
+            link = "https://t.me/+pfrKty7hzGM0OTli" if report else "https://t.me/+sUoaHcDSC5NjNTQ6"  # коды rp и th
+            rid = post_threads(token, f"Полная таблица и главное на рынках утром и вечером в Telegram: {link}", [], reply_to=pid)
             log(f"Ответ со ссылкой: {rid}")
         except Exception as e:  # noqa: BLE001
             log(f"Ответ со ссылкой не вышел: {e}")

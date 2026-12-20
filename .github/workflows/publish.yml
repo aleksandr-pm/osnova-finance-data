@@ -5,9 +5,16 @@ on:
   schedule:
     # Threads @osnova_finance, рейтинги 2 в день: 09:37 и 20:37 (Дубай). С 11.11 вместо 12: медиана 14 просмотров на рейтинг.
     # Ещё 2 поста в день (13:07 и 22:07) это разборы компаний из workflow publish-report.
-    - cron: "37 5,16 * * *"
+    # 20.12: по 8 постов в день на аккаунт. @osnova_finance (инвесторы и экономика): рейтинги стран и миллиардеров 4 в день
+    # (09:37, 13:37, 17:37, 20:37), плюс 3 портфеля фондов (workflow gurus) и дайджест рынка.
+    - cron: "37 5,9,13,16 * * *"
+    # @osnova_report (компании): рейтинги компаний 2 в день (09:07 и 18:07), плюс 6 разборов (workflow publish-report).
+    - cron: "7 5,14 * * *"
     # Instagram-посты по расписанию выключены 30.11: карусели набирали 0-1 лайк, слот отдан третьему Reels (workflow reels).
     # Ручной запуск с platform=instagram работает.
+  push:
+    branches: [main]
+    paths: ["bank/publish_now.txt"]   # ручной запуск из сессии Claude: в файле threads или threads_report
   workflow_dispatch:
     inputs:
       platform:
@@ -43,8 +50,10 @@ jobs:
         id: p
         run: |
           S="${{ github.event.schedule }}"
-          if [ -n "${{ inputs.platform }}" ]; then P="${{ inputs.platform }}";
+          if [ "${{ github.event_name }}" = "push" ]; then P="$(cat bank/publish_now.txt | tr -d ' \n')";
+          elif [ -n "${{ inputs.platform }}" ]; then P="${{ inputs.platform }}";
           elif [ "$S" = "13 14 * * *" ]; then P=instagram;
+          elif [ "$S" = "7 5,14 * * *" ]; then P=threads_report;
           else P=threads; fi
           echo "platform=$P" >> "$GITHUB_OUTPUT"
           if [ "${{ inputs.dry_run }}" = "yes" ]; then echo "flag=--dry-run" >> "$GITHUB_OUTPUT"; fi
@@ -52,6 +61,7 @@ jobs:
       - name: Publish
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_TOKEN_REPORT: ${{ secrets.THREADS_TOKEN_REPORT }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
