@@ -606,10 +606,12 @@ def pick(rankings, st):
         elif g in ("overtake", "growth", "race"):
             c = [r for r in pool if tier(r) is not None and prog_of(r["id"], r["fmt"], r["block"], r.get("hook_text") or "") == g]
             if c and g == "race":
-                # 20.12: гонки по очереди: страны (Всемирный банк), затем экспортёры и импортёры (FAO); внутри сначала темы,
-                # где есть страна бывшего СССР
+                # 20.12: гонки по кругу из трёх: страны (Всемирный банк), экспортёры и импортёры мира (FAO), сельское
+                # хозяйство стран бывшего СССР (FAO); внутри сначала темы, где есть страна бывшего СССР
                 n_race = sum(1 for p in st["posted"] if (p.get("prog") == "race" or p.get("fmt") == "race") and p.get("post") != "failed")
-                return min(c, key=lambda r: (0 if (r["block"] == "agro") == (n_race % 2 == 1) else 1, 0 if cis_hit(r) else 1, order[r["id"]]))
+                want_cls = ("wb", "fao", "cisagro")[n_race % 3]
+                cls = lambda r: "fao" if r["block"] == "agro" else "cisagro" if "cis_agro" in r["id"] else "wb"  # noqa: E731
+                return min(c, key=lambda r: (0 if cls(r) == want_cls else 1, 0 if cis_hit(r) else 1, order[r["id"]]))
             if c:
                 return min(c, key=lambda r: (tier(r) % 2 if slot != "cis" else 1 - tier(r) % 2, 1 if r["block"] in last_block else 0, order[r["id"]]))
         elif g in ("invest_stock", "invest_asset"):

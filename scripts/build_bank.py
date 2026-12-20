@@ -391,7 +391,7 @@ def build_fao():
                 tr = make_trend(f"line_agro_{kind}_{item}", "agro",
                                 f"{word.capitalize()} {gen}: крупнейшие {who}",
                                 f"{{G}}: {word} {gen} вырос [v] с {{S}} года", "usd",
-                                fao_by_year(t, item, el, 1000), "FAOSTAT", "FAOSTAT, ФАО ООН", 2000, max_ratio=100)
+                                fao_by_year(t, item, el, 1000), "FAOSTAT", "FAOSTAT, ФАО ООН", 2000, max_ratio=100, prefer=CIS_HOOK)
                 if tr:
                     out.append(tr)
                     log(f"  line_agro_{kind}_{item}: {tr['start']}-{tr['year']}, {tr['hook_text']}")
@@ -400,7 +400,7 @@ def build_fao():
         for item, (gen, isos) in FAO_CIS_EXP.items():
             tr = make_trend(f"line_cis_agro_exp_{item}", "cis", f"Экспорт {gen}: страны бывшего СССР",
                             f"{{G}}: экспорт {gen} вырос [v] с {{S}} года", "usd",
-                            fao_by_year(t, item, 5922, 1000), "FAOSTAT", "FAOSTAT, ФАО ООН", 2000, isos=isos, max_ratio=100)
+                            fao_by_year(t, item, 5922, 1000), "FAOSTAT", "FAOSTAT, ФАО ООН", 2000, isos=isos, max_ratio=100, prefer=CIS_HOOK)
             if tr:
                 out.append(tr)
                 log(f"  line_cis_agro_exp_{item}: {tr['start']}-{tr['year']}, {tr['hook_text']}")
@@ -423,7 +423,7 @@ def growth_text(ratio):
 
 
 def make_trend(rid, block, title, hook_tpl, unit, by_year, source, source_full,
-               start, isos=None, n=5, note="", pad=True, max_ratio=None):
+               start, isos=None, n=5, note="", pad=True, max_ratio=None, prefer=None):
     """Линейный график: n стран за период start..последний полный год."""
     y_end = pick_year(by_year) if isos is None else max(
         (yy for yy in by_year if sum(1 for k in isos if k in by_year[yy]) >= max(3, len(isos) - 2)),
@@ -460,6 +460,10 @@ def make_trend(rid, block, title, hook_tpl, unit, by_year, source, source_full,
         r["rank"] = i
     # max_ratio: рост с почти нулевой базы («в 3 000 раз») в крючок не берём, выделяем следующую страну
     g = max([x for x in series if not max_ratio or x["ratio"] <= max_ratio] or series, key=lambda x: x["ratio"])
+    # prefer: если в десятке есть страна аудитории (бывший СССР) с ростом от 1,5 раза, крючок про неё (самую крупную из них)
+    pref = [x for x in series if x["iso2"] in (prefer or ()) and 1.5 <= x["ratio"] <= 1000]
+    if pref:
+        g = max(pref, key=lambda x: x["value"])
     if g["ratio"] <= 1:
         return None
     g["hl"] = True
