@@ -10,6 +10,9 @@ on:
     - cron: "27 18 * * *"   # 22:27
     # 20.12 (решение Александра): аккаунты разделены. @osnova_report = компании, @osnova_finance = инвесторы и экономика.
     # Повторы разборов в @osnova_finance (13:07 и 22:07) убраны; ручной запуск с account=finance работает.
+  push:
+    branches: [main]
+    paths: ["companies/report_now.txt"]   # ручной запуск из сессии Claude: изменить файл
   workflow_dispatch:
     inputs:
       dry_run: { description: "yes = только нарисовать", default: "no" }
