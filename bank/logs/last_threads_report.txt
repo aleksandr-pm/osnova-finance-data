@@ -1,0 +1,21 @@
+threads_report: mkt_world_cap (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8bcb60c23ed9/bank/cards_markets/mkt_world_cap.jpg
+---
+Самые дорогие компании мира по капитализации, декабрь 2026:
+1. 🇺🇸 Apple · $4,8 трлн
+2. 🇺🇸 Alphabet (Google) · $3,3 трлн
+3. 🇺🇸 Microsoft · $3,2 трлн
+4. 🇺🇸 NVIDIA · $3 трлн
+5. 🇺🇸 Amazon · $2,7 трлн
+6. 🇺🇸 SpaceX · $2 трлн
+7. 🇸🇦 Saudi Aramco · $1,7 трлн
+8. 🇹🇼 TSMC · $1,7 трлн
+9. 🇺🇸 Meta · $1,7 трлн
+10. 🇺🇸 Broadcom · $1,7 трлн
+Сбербанк (Россия) на 320-м, Kaspi.kz (Казахстан) на 1286-м месте.
+Главное на рынках утром и вечером: Telegram @osnovafin
+---
+Threads: с картинкой
+Ответ со ссылкой: 18149247865587538
+Опубликовано: 18030088175944846. Осталось новых рейтингов: 57
+exit=0 2026-12-20T09:11:25Z
