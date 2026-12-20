@@ -85,6 +85,42 @@ def send(uid, comment_id, text):
     return False, first
 
 
+def table_for(media_id):
+    """Таблица ролика для личного сообщения: заголовок и первые места. Лимит Instagram: 1 000 байт на сообщение,
+    поэтому строк столько, сколько помещается; полная таблица лежит в канале (пост #рейтинг к каждому ролику)."""
+    try:
+        posted = json.load(open(os.path.join(ROOT, "bank", "state_reels.json"), encoding="utf-8"))["posted"]
+        rid = next((p["id"] for p in posted if str(p.get("post")) == str(media_id)), None)
+        if not rid:
+            return ""
+        for pre in ("cmp_", "race_", "rad_", "tbl_", "col_", "one_", "dyr_", "slp_"):
+            rid = rid.removeprefix(pre)
+        rec = None
+        for fn in ("rankings.json", "rankings_markets.json", "rankings_stocks.json"):
+            fp = os.path.join(ROOT, "bank", fn)
+            if os.path.exists(fp):
+                rec = rec or next((r for r in json.load(open(fp, encoding="utf-8")) if r["id"] == rid), None)
+        if not rec or not rec.get("top"):
+            return ""
+        head = f"{rec['title']}, {rec['year']}"
+        lines = [f"{i}. {x['name']}: {x['text']}" for i, x in enumerate(rec["top"][:10], 1)]
+        return head + "\n" + "\n".join(lines)
+    except Exception as e:  # noqa: BLE001
+        log(f"таблица для {media_id} не собрана: {e!r}")
+        return ""
+
+
+def message(media_id):
+    tail = f"Полная таблица, источник и главное на рынках утром и вечером в Telegram OSNOVA Finance: {LINK}"
+    tb = table_for(media_id)
+    if not tb:
+        return TEXT.format(link=LINK)
+    rows = tb.split("\n")
+    while len(rows) > 1 and len(("\n".join(rows) + "\n\n" + tail).encode("utf-8")) > 980:
+        rows.pop()
+    return "\n".join(rows) + "\n\n" + tail
+
+
 def main():
     if not T:
         log("IG_TOKEN не задан")
@@ -121,7 +157,7 @@ def main():
                 if DRY:
                     log(f"{name}: отправил бы @{cm.get('username')}: «{(cm.get('text') or '')[:60]}»")
                     continue
-                ok, why = send(uid, cid, TEXT.format(link=LINK))
+                ok, why = send(uid, cid, message(media["id"]))
                 if ok:
                     st["replied"][cid] = now.isoformat()
                     st["by_media"][media["id"]] = st["by_media"].get(media["id"], 0) + 1
