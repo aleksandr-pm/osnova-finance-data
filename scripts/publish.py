@@ -167,7 +167,8 @@ def ten(r):
     if kind == "line":
         for x in r.get("series_all", r["series"]):
             v = x["text"].split(", рост")[0]
-            rows.append((x["rank"], x["flag"], x["name"], v + (f", {change(x)}" if change(x) else "")))
+            ch = change(x) if x.get("ratio", 0) <= 1000 else ""  # рост с почти нулевой базы («в 4 559 раз») не показываем
+            rows.append((x["rank"], x["flag"], x["name"], v + (f", {ch}" if ch else "")))
     elif kind == "donut":
         for x in r.get("top10", r["top"]):
             rows.append((x["rank"], x["flag"], x["name"], x["text"]))
@@ -375,11 +376,21 @@ def main():
     if platform.startswith("threads"):
         with_img = n % 2 == 0  # 20.12: картинка в каждом втором посте (было в каждом третьем)
         log("Threads: " + ("с картинкой" if with_img else "текстом"))
+        # 20.12 (решение Александра): призыв в Telegram не в каждом посте. Последняя строка текста про Telegram убрана,
+        # ссылка первым ответом под каждым вторым постом, независимо от картинки (n: 0 картинка и ссылка, 1 ничего... по кругу из 4)
+        with_link = (n // 2) % 2 == 0
+        text = "\n".join(l for l in text.split("\n") if "Telegram" not in l).strip()
         pid = post_threads(token, text, images(r) if with_img else [])
+        if not with_link:
+            log("Threads: без ссылки на Telegram")
         try:  # 11.11: первым ответом ссылка-приглашение в Telegram (код th), один клик до канала
+            if not with_link:
+                raise StopIteration
             link = "https://t.me/+pfrKty7hzGM0OTli" if report else "https://t.me/+sUoaHcDSC5NjNTQ6"  # коды rp и th
             rid = post_threads(token, f"Полная таблица и главное на рынках утром и вечером в Telegram: {link}", [], reply_to=pid)
             log(f"Ответ со ссылкой: {rid}")
+        except StopIteration:
+            pass
         except Exception as e:  # noqa: BLE001
             log(f"Ответ со ссылкой не вышел: {e}")
     else:
@@ -394,7 +405,8 @@ def main():
             save_state(platform, st)
             raise
     st["posted"].append({"id": r["id"], "block": r["block"], "type": r.get("type", "bars"),
-                         "at": now().isoformat(), "post": pid})
+                         "at": now().isoformat(), "post": pid,
+                         "link": bool(platform.startswith("threads") and (n // 2) % 2 == 0), "img": bool(platform.startswith("threads") and n % 2 == 0)})
     save_state(platform, st)
     left = len([x for x in rankings if x["id"] not in {p["id"] for p in st["posted"]}])
     log(f"Опубликовано: {pid}. Осталось новых рейтингов: {left}")

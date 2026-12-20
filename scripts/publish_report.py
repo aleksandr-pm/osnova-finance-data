@@ -121,10 +121,14 @@ def run_report(posts, st):
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"]).decode().strip()
     time.sleep(10)
     tok = os.environ["THREADS_TOKEN_REPORT"]
-    pid = threads_post(tok, p["text"], image_url=f"https://raw.githubusercontent.com/{REPO}/{sha}/{path}")
-    reply_link(tok, pid, "report")
+    # 20.12 (решение Александра): призыв в Telegram не в каждом посте. Из текста строка про Telegram убрана,
+    # ссылка первым ответом стоит под каждым вторым постом; в журнале поле link, чтобы сравнить охват и вступления.
+    with_link = len(st["done"]) % 2 == 0
+    pid = threads_post(tok, p["text"].replace(CTA, "").strip(), image_url=f"https://raw.githubusercontent.com/{REPO}/{sha}/{path}")
+    if with_link:
+        reply_link(tok, pid, "report")
     st["done"].append(p["id"])
-    st.setdefault("log", []).append({"id": p["id"], "post": pid, "t": time.strftime("%Y-%m-%d %H:%M"), "ts": int(time.time())})
+    st.setdefault("log", []).append({"id": p["id"], "post": pid, "t": time.strftime("%Y-%m-%d %H:%M"), "ts": int(time.time()), "link": with_link})
     json.dump(st, open(STATE, "w"), ensure_ascii=False, indent=1)
     to_telegram(p, path)
     git_push([STATE, OUTBOX], f"report: опубликован {p['id']} [skip ci]")

@@ -56,10 +56,13 @@ def main():
     if DRY:
         return 0
     pid = post(tok, p["text"])
+    with_link = len(done) % 2 == 0  # 20.12: ссылка на Telegram под каждым вторым постом
     done.append(p["id"])
+    st.setdefault("log", []).append({"acc": acc, "id": p["id"], "post": pid, "t": time.strftime("%Y-%m-%d %H:%M"), "link": with_link})
     json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     try:
-        post(tok, REPLY.format(LINK[acc]), reply_to=pid)
+        if with_link:
+            post(tok, REPLY.format(LINK[acc]), reply_to=pid)
     except Exception as e:  # noqa: BLE001  ссылка в ответе не должна ломать пост
         print("ответ со ссылкой не вышел:", e)
     print("опубликовано:", pid)
