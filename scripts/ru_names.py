@@ -6,6 +6,16 @@
 """
 
 PEOPLE = {
+    # 20.12: рейтинги по регионам (bil_region_*)
+    "Abdulsamad Rabiu": "Абдулсамад Рабиу", "Alejandro Baillères Gual": "Алехандро Байерес",
+    "Anders Holch Povlsen": "Андерс Хольк Поульсен", "Charoen Sirivadhanabhakdi": "Чарен Сириваданабхакди",
+    "David Velez": "Давид Велес", "Dhanin Chearavanont": "Дханин Чеараванонт", "Hamdi Ulukaya": "Хамди Улукая",
+    "Issad Rebrab": "Иссад Ребраб", "Jaan Tallinn": "Яан Таллинн", "Jaime Gilinski Bacal": "Хайме Гилински",
+    "Johann Rupert": "Иоганн Руперт", "Low Tuck Kwong": "Лоу Так Квонг", "Luis Carlos Sarmiento": "Луис Карлос Сармьенто",
+    "Maria Asuncion Aramburuzabala": "Мария Асунсьон Арамбурусабала", "Michiel Le Roux": "Михил Ле Ру",
+    "Mike Adenuga": "Майк Аденуга", "Mohamed Mansour": "Мохамед Мансур", "Nassef Sawiris": "Насеф Савирис",
+    "Nicky Oppenheimer": "Ники Оппенгеймер", "R. Budi Hartono": "Буди Хартоно", "Robert Kuok": "Роберт Куок",
+    "Torstein Hagen": "Торстейн Хаген",
     "Abdulla Al Futtaim": "Абдулла Аль-Футтаим", "Abdulla bin Ahmad Al Ghurair": "Абдулла аль-Гурейр",
     "Abdullah Al Othaim": "Абдулла аль-Отайм", "Abdullah Amer Al Nahdi": "Абдулла аль-Нахди",
     "Abdullah bin Sulaiman Al Rajhi": "Абдулла аль-Раджхи", "Abigail Johnson": "Эбигейл Джонсон",

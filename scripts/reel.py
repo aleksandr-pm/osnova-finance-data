@@ -453,7 +453,7 @@ def topic(r):
 CATEGORY = {"world": "countries", "markets": "countries", "cis": "countries", "stocks": "companies", "insiders": "finance"}
 PROGRAMS = {"countries": ["country", "overtake", "growth", "race"],
             "companies": ["stocks1000", "invest_stock", "company_top"],
-            "finance": ["invest_asset", "billionaires"]}
+            "finance": ["invest_asset", "bil_region", "billionaires"]}  # 20.12: самые богатые люди регионов отдельной программой
 LEARN = os.path.join(BANK, "learn.json")
 LEARN_FLOOR = 0.2
 INV_ASSET = {"index", "metal", "crypto", "bonds"}
@@ -473,7 +473,7 @@ def prog_of(pid, fmt, block, hook=""):
     if block == "companies":
         return "company_top"
     if block == "billionaires":
-        return "billionaires"
+        return "bil_region" if pid.startswith("bil_region_") else "billionaires"
     if fmt == "race":
         return "race"
     if "обогнал" in hook:
@@ -555,12 +555,9 @@ def pick(rankings, st):
     # 13.12 (решение Александра): каждый день один ролик с диктором на одном из двух аккаунтов. @osnovatrade: 13, 15, 17.12 и далее
     # через день (bank/trade_plan.json), @osnova_finance: 14, 16, 18.12 и далее. Чётность по номеру дня, а не по дню года,
     # чтобы в январе дни не совпали.
-    today_dxb = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date()
-    voice_day = (today_dxb.toordinal() - dt.date(2026, 12, 14).toordinal()) % 2 == 0
-    if slot == "cis" and voice_day:
-        cr = country_pick(st)
-        if cr:
-            return cr
+    # 20.12 (решение Александра): ролики с диктором из @osnova_finance убраны, они выходят только в @osnovatrade.
+    # Замер за 28 дней: «Экономика страны за минуту» с диктором 14-23 просмотра (Германия, Япония, Великобритания),
+    # без диктора 653-1 245 (США, Россия, Китай). Формат остаётся здесь без голоса, обычной программой очереди.
     want_block = None  # 13.12: рубрику stocks ведут программы (stocks1000, invest_stock, company_top); было: по дням по кругу  # 10.12: insiders больше не берёт рейтинги-полосы
     if want_block == "invest":
         iv = invest_pick(st)
@@ -581,7 +578,9 @@ def pick(rankings, st):
         h = r.get("hook_text") or ""
         if r["fmt"] not in ("line", "columns", "race", "bignum") or r["block"] in ("stocks", "companies", "billionaires"):
             return None
-        if r["block"] == "agro" and not is_cis(r):
+        # 20.12: гонки экспортёров и импортёров из FAO идут и без страны бывшего СССР в крючке (просьба Александра);
+        # линии и столбцы по сырью без СНГ по-прежнему не берём (какао, рис: 0-1 лайк)
+        if r["block"] == "agro" and not is_cis(r) and not (r["fmt"] == "race" and ("_exp_" in r["id"] or "_imp_" in r["id"])):
             return None
         if "обогнал" in h:
             return 0 if cis_hit(r) else 2
@@ -599,13 +598,18 @@ def pick(rankings, st):
         if g == "country":
             day = lambda a: (dt.datetime.fromisoformat(a) + dt.timedelta(hours=4)).date()  # noqa: E731
             today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date()
-            if True:  # страна с диктором выходит только в свой день в 21:47 (см. voice_day выше), в очереди программ не участвует
-                continue
+            if any(p.get("fmt") == "country" and p.get("post") != "failed" and day(p["at"]) >= today - dt.timedelta(days=1) for p in st["posted"]):
+                continue  # не чаще раза в два дня
             cr = country_pick(st)
             if cr:
                 return cr
         elif g in ("overtake", "growth", "race"):
             c = [r for r in pool if tier(r) is not None and prog_of(r["id"], r["fmt"], r["block"], r.get("hook_text") or "") == g]
+            if c and g == "race":
+                # 20.12: гонки по очереди: страны (Всемирный банк), затем экспортёры и импортёры (FAO); внутри сначала темы,
+                # где есть страна бывшего СССР
+                n_race = sum(1 for p in st["posted"] if (p.get("prog") == "race" or p.get("fmt") == "race") and p.get("post") != "failed")
+                return min(c, key=lambda r: (0 if (r["block"] == "agro") == (n_race % 2 == 1) else 1, 0 if cis_hit(r) else 1, order[r["id"]]))
             if c:
                 return min(c, key=lambda r: (tier(r) % 2 if slot != "cis" else 1 - tier(r) % 2, 1 if r["block"] in last_block else 0, order[r["id"]]))
         elif g in ("invest_stock", "invest_asset"):
@@ -618,8 +622,9 @@ def pick(rankings, st):
                 return dict(min(c, key=lambda x: (-x["years"], rank.get(x["symbol"], 99))), fmt="invest")
         elif g == "stocks1000":
             c = [r for r in pool if r["block"] == "stocks"]
-        elif g in ("company_top", "billionaires"):
-            c = [r for r in tops if r["block"] == ("companies" if g == "company_top" else "billionaires")]
+        elif g in ("company_top", "billionaires", "bil_region"):
+            c = [r for r in tops if r["block"] == ("companies" if g == "company_top" else "billionaires")
+                 and (g == "company_top" or r["id"].startswith("bil_region_") == (g == "bil_region"))]
             if c:
                 home = ("_world", "_us", "_ru", "_kz")
                 return min(c, key=lambda r: (0 if r["id"].endswith(home) or "_world_" in r["id"] else 1, order[r["id"]]))
@@ -2748,7 +2753,8 @@ def render(r, out, n, theme=None):
     set_theme(theme or ("dark" if n % 3 == 2 else "light"))
     voice_parts = []
     # Голос включён, когда есть файл assets/voice/on.txt (ставится после того, как Александр утвердит голос), либо VOICE_ON=1 (пробная сборка).
-    if r.get("fmt") in ("country", "company") and (os.environ.get("VOICE_ON") or os.path.exists(os.path.join(ASSETS, "voice", "on.txt"))):
+    # 20.12: в @osnova_finance голоса нет. Диктор включается только через VOICE_ON=1 (сборка роликов для @osnovatrade).
+    if r.get("fmt") in ("country", "company") and os.environ.get("VOICE_ON"):
         # 13.12: «Экономика страны за минуту» с диктором (ElevenLabs). Без ключа или при ошибке ролик выходит с музыкой, как раньше.
         try:
             import voice

@@ -176,6 +176,19 @@ FORBES_IND = {"Technology": "технологий", "Finance & Investments": "ф
               "Manufacturing": "промышленности", "Diversified": "диверсифицированного бизнеса"}
 
 
+BIL_REGIONS = [
+    ("exussr", "Самые богатые люди стран бывшего СССР", {"RU", "KZ", "UZ", "BY", "AZ", "AM", "GE", "KG", "TJ", "TM", "MD", "UA", "LT", "LV", "EE"}),
+    ("europe", "Самые богатые люди Европы", {"DE", "FR", "GB", "IT", "ES", "CH", "SE", "NL", "AT", "BE", "DK", "NO", "FI", "IE", "PT", "PL",
+                                             "CZ", "GR", "MC", "LU", "HU", "RO", "CY", "IS", "LI", "SK", "BG", "EE", "LV", "LT"}),
+    ("asia", "Самые богатые люди Азии", {"CN", "IN", "JP", "HK", "TW", "KR", "SG", "ID", "TH", "MY", "PH", "VN", "KZ", "PK", "BD", "NP", "MO"}),
+    ("mideast", "Самые богатые люди Ближнего Востока", {"AE", "SA", "IL", "QA", "KW", "EG", "LB", "TR", "OM", "BH", "JO"}),
+    ("latam", "Самые богатые люди Латинской Америки", {"BR", "MX", "CL", "AR", "CO", "PE", "VE", "UY"}),
+    ("africa", "Самые богатые люди Африки", {"ZA", "NG", "EG", "DZ", "MA", "TZ", "ZW"}),
+    ("seasia", "Самые богатые люди Юго-Восточной Азии", {"ID", "TH", "SG", "MY", "PH", "VN"}),
+    ("nordic", "Самые богатые люди Северной Европы", {"SE", "DK", "NO", "FI", "IS"}),
+]
+
+
 def billionaires():
     p = os.path.join(RAW, "forbes_rtb.json")
     if not os.path.exists(p):
@@ -200,6 +213,11 @@ def billionaires():
         if len(rows) >= (5 if c in ("KZ", "AE", "SA") else 10):  # 14.11: карточка из 3 строк выглядела пустой
             recs.append(record(f"bil_country_{c.lower()}", "billionaires", f"Самые богатые люди {RU.get(c, c)}", rows, "usd",
                                src, full, "№1: {L}, [v]"))
+    # 20.12: самые богатые люди регионов (просьба Александра). Регион по гражданству из списка Forbes.
+    for key, title, isos in BIL_REGIONS:
+        rows = [r[:3] for r in rows_all if r[1] in isos]
+        if len(rows) >= 10:
+            recs.append(record(f"bil_region_{key}", "billionaires", title, rows, "usd", src, full, "№1: {L}, [v]"))
     for ind, ru in FORBES_IND.items():
         rows = [r[:3] for r in rows_all if ind in r[3]]
         if len(rows) >= 10:

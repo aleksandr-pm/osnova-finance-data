@@ -34,7 +34,7 @@ SETS = ["views,reach,saved,shares,total_interactions,follows,ig_reels_avg_watch_
         "views,reach,saved,shares,total_interactions", "reach,saved,shares,total_interactions"]
 NAMES = {"country": "Экономика страны за минуту", "overtake": "Кто кого обогнал", "growth": "Во сколько раз выросло",
          "race": "Гонка по годам", "stocks1000": "$1 000 в акции за 10-20 лет", "invest_stock": "$10 000 в акцию",
-         "invest_asset": "$10 000 в индекс, золото, биткоин", "company_top": "Рейтинг компаний", "billionaires": "Миллиардеры",
+         "invest_asset": "$10 000 в индекс, золото, биткоин", "company_top": "Рейтинг компаний", "billionaires": "Миллиардеры", "bil_region": "Миллиардеры регионов",
          "markets": "Рынки за день", "insiders": "Инсайдеры за сутки", "carousel": "Карусель", "other": "Прочее",
          "clip": "Клип спикера", "co_reel": "Компания: $10 000 за 10 лет", "co_carousel": "Компания: карусель за 5 лет",
          "co_voice": "Как зарабатывает компания, с диктором", "post": "Пост"}

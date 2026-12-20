@@ -358,11 +358,20 @@ def build_fao():
             if t:
                 out.append(t)
                 log(f"  line_agro_prod_{item}: {t['start']}-{t['year']}")
+        # 20.12: производство по странам бывшего СССР (просьба Александра: больше гонок из FAO, СНГ и мир)
+        for item, (gen, isos) in FAO_CIS_PROD.items():
+            t = make_trend(f"line_cis_agro_prod_{item}", "cis",
+                           f"Производство {gen}: страны бывшего СССР",
+                           f"{{G}}: производство {gen} выросло [v] с {{S}} года", "t",
+                           fao_by_year(q, item, 5510, 1), "FAOSTAT", "FAOSTAT, ФАО ООН", 2000, isos=isos)
+            if t:
+                out.append(t)
+                log(f"  line_cis_agro_prod_{item}: {t['start']}-{t['year']}, {t['hook_text']}")
         del q
     except Exception as e:  # noqa: BLE001
         log(f"FAO QCL ошибка: {e}")
     try:
-        t = fao_load("TCL", list(FAO_TRADE), [5922, 5622])
+        t = fao_load("TCL", list(FAO_TRADE), [5922, 5622], min_year=2000)  # 20.12: с 2000 года, для гонок экспортёров и импортёров
         out += fao_rankings(t, 5922, FAO_TRADE, "exp", "usd", 1000)
         out += fao_rankings(t, 5622, FAO_TRADE, "imp", "usd", 1000)
         for item, gen in FAO_SHARES.items():
@@ -376,6 +385,25 @@ def build_fao():
             if sh:
                 out.append(sh)
                 log(f"  share_exp_{item}: {y}, топ-5 {sh['top_sum']:.1f}%")
+        # 20.12: экспортёры и импортёры по годам (из них reel.py делает «гонку по годам»)
+        for item, gen in FAO_TRADE_TRENDS.items():
+            for kind, el, word, who in (("exp", 5922, "экспорт", "экспортёры"), ("imp", 5622, "импорт", "импортёры")):
+                tr = make_trend(f"line_agro_{kind}_{item}", "agro",
+                                f"{word.capitalize()} {gen}: крупнейшие {who}",
+                                f"{{G}}: {word} {gen} вырос [v] с {{S}} года", "usd",
+                                fao_by_year(t, item, el, 1000), "FAOSTAT", "FAOSTAT, ФАО ООН", 2000, max_ratio=100)
+                if tr:
+                    out.append(tr)
+                    log(f"  line_agro_{kind}_{item}: {tr['start']}-{tr['year']}, {tr['hook_text']}")
+                else:
+                    log(f"  line_agro_{kind}_{item}: мало данных")
+        for item, (gen, isos) in FAO_CIS_EXP.items():
+            tr = make_trend(f"line_cis_agro_exp_{item}", "cis", f"Экспорт {gen}: страны бывшего СССР",
+                            f"{{G}}: экспорт {gen} вырос [v] с {{S}} года", "usd",
+                            fao_by_year(t, item, 5922, 1000), "FAOSTAT", "FAOSTAT, ФАО ООН", 2000, isos=isos, max_ratio=100)
+            if tr:
+                out.append(tr)
+                log(f"  line_cis_agro_exp_{item}: {tr['start']}-{tr['year']}, {tr['hook_text']}")
     except Exception as e:  # noqa: BLE001
         log(f"FAO TCL ошибка: {e}")
     return out
@@ -395,7 +423,7 @@ def growth_text(ratio):
 
 
 def make_trend(rid, block, title, hook_tpl, unit, by_year, source, source_full,
-               start, isos=None, n=5, note=""):
+               start, isos=None, n=5, note="", pad=True, max_ratio=None):
     """Линейный график: n стран за период start..последний полный год."""
     y_end = pick_year(by_year) if isos is None else max(
         (yy for yy in by_year if sum(1 for k in isos if k in by_year[yy]) >= max(3, len(isos) - 2)),
@@ -408,7 +436,7 @@ def make_trend(rid, block, title, hook_tpl, unit, by_year, source, source_full,
     if isos:
         pool = [k for k in EX_USSR if k not in isos and not ("без России" in title and k == "RU")]
         pool.sort(key=lambda k: by_year[y_end].get(k, 0), reverse=True)
-        cand = list(isos) + pool
+        cand = list(isos) + (pool if pad else [])  # pad=False: только названные страны (группы: «Большая семёрка», БРИКС)
     else:
         cand = sorted(by_year[y_end], key=lambda k: by_year[y_end][k], reverse=True)[:14]
     series = []
@@ -430,7 +458,8 @@ def make_trend(rid, block, title, hook_tpl, unit, by_year, source, source_full,
     series.sort(key=lambda x: x["value"], reverse=True)
     for i, r in enumerate(series, 1):
         r["rank"] = i
-    g = max(series, key=lambda x: x["ratio"])
+    # max_ratio: рост с почти нулевой базы («в 3 000 раз») в крючок не берём, выделяем следующую страну
+    g = max([x for x in series if not max_ratio or x["ratio"] <= max_ratio] or series, key=lambda x: x["ratio"])
     if g["ratio"] <= 1:
         return None
     g["hl"] = True
@@ -562,6 +591,22 @@ FAO_TRENDS = {
     661: "какао-бобов", 257: "пальмового масла", 267: "подсолнечника", 1058: "курятины",
     572: "авокадо",
 }
+# 20.12: гонки экспортёров и импортёров по годам (стоимость, доллары)
+FAO_TRADE_TRENDS = {
+    15: "пшеницы", 56: "кукурузы", 31: "риса", 236: "соевых бобов", 656: "кофе", 661: "какао-бобов",
+    667: "чая", 162: "сахара-сырца", 268: "подсолнечного масла", 257: "пальмового масла", 564: "вина",
+    486: "бананов", 767: "хлопка", 44: "ячменя",
+}
+# товар: (родительный падеж, три страны-лидера); остальные места займут другие страны бывшего СССР
+FAO_CIS_PROD = {
+    116: ("картофеля", ["RU", "KZ", "BY"]), 882: ("коровьего молока", ["RU", "BY", "KZ"]),
+    767: ("хлопка", ["UZ", "TM", "TJ"]), 515: ("яблок", ["RU", "UZ", "MD"]),
+    560: ("винограда", ["UZ", "MD", "GE"]), 1062: ("куриных яиц", ["RU", "KZ", "BY"]),
+    867: ("говядины", ["RU", "UZ", "KZ"]), 388: ("томатов", ["RU", "UZ", "AZ"]),
+}
+FAO_CIS_EXP = {
+    15: ("пшеницы", ["RU", "KZ", "LT"]), 268: ("подсолнечного масла", ["RU", "KZ", "MD"]), 44: ("ячменя", ["RU", "KZ", "LT"]),
+}
 FAO_SHARES = {
     15: "пшеницы", 56: "кукурузы", 31: "риса", 236: "соевых бобов", 656: "кофе",
     661: "какао-бобов", 162: "сахара-сырца", 268: "подсолнечного масла",
@@ -650,8 +695,51 @@ def build_duels(cache, real=None):
     return out
 
 
+# 20.12: сравнения групп стран (просьба Александра: национальные сравнения, крупнейшие экономики, регионы).
+# ключ, блок, название группы, страны. В ролике только названные страны (pad=False).
+WDI_GROUPS = [
+    ("top10", "economy", "десять крупнейших экономик мира", ["US", "CN", "DE", "JP", "IN", "GB", "FR", "IT", "BR", "RU"]),
+    ("g7", "economy", "страны Большой семёрки", ["US", "JP", "DE", "GB", "FR", "IT", "CA"]),
+    ("brics", "economy", "страны БРИКС", ["CN", "IN", "RU", "BR", "ZA", "EG", "ET", "IR", "AE", "ID"]),
+    ("europe", "economy", "крупнейшие экономики Европы", ["DE", "GB", "FR", "IT", "ES", "NL", "CH", "PL", "SE", "BE"]),
+    ("gulf", "economy", "страны Персидского залива", ["SA", "AE", "QA", "KW", "OM", "BH"]),
+    ("asia", "economy", "Юго-Восточная Азия", ["ID", "TH", "SG", "VN", "MY", "PH"]),
+    ("turkic", "cis", "тюркские страны", ["TR", "KZ", "UZ", "AZ", "TM", "KG"]),
+    ("east", "cis", "Восточная Европа и Россия", ["RU", "PL", "RO", "CZ", "HU", "BG", "RS", "BY"]),
+]
+WDI_GROUP_METRICS = [
+    ("NY.GDP.MKTP.CD", "Размер экономики", "{G}: экономика выросла [v] с {S} года", "usd"),
+    ("NY.GDP.PCAP.CD", "ВВП на человека", "{G}: ВВП на человека вырос [v] с {S} года", "usd_pc"),
+    ("NE.EXP.GNFS.CD", "Экспорт товаров и услуг", "{G}: экспорт вырос [v] с {S} года", "usd"),
+]
+
+
+def build_groups_wdi(cache):
+    out = []
+    for key, block, name, isos in WDI_GROUPS:
+        for code, what, hook, unit in WDI_GROUP_METRICS:
+            if code not in cache:
+                try:
+                    cache[code] = wdi_series(code, wdi_countries())
+                except Exception as e:  # noqa: BLE001
+                    log(f"  {code}: не загрузился ({e})")
+            by_year = cache.get(code)
+            if not by_year:
+                continue
+            rid = f"line_{block}_{code}_{key}".replace(".", "_").lower()
+            t = make_trend(rid, block, f"{what}: {name}", hook, unit, by_year, "World Bank",
+                           "World Bank, World Development Indicators", 2000, isos=isos, pad=False)
+            if t:
+                out.append(t)
+                log(f"  {rid}: {t['start']}-{t['year']}, стран {len(t['series_all'])}, {t['hook_text']}")
+            else:
+                log(f"  {rid}: мало данных")
+    return out
+
+
 def build_trends_wdi(cache):
     out = []
+    seen = {}
     for code, block, title, hook, unit, isos in WDI_TRENDS:
         if code not in cache:
             try:
@@ -662,6 +750,11 @@ def build_trends_wdi(cache):
         if not by_year:
             continue
         rid = f"line_{block}_{code}".replace(".", "_").lower()
+        # 20.12: три записи блока cis с ВВП (без России, Центральная Азия, Кавказ) получали один id, две последние
+        # не могли выйти роликом. Первая сохраняет id, следующие получают номер.
+        seen[rid] = seen.get(rid, 0) + 1
+        if seen[rid] > 1:
+            rid = f"{rid}_{seen[rid]}"
         t = make_trend(rid, block, title, hook, unit, by_year, "World Bank",
                        "World Bank, World Development Indicators", 2005, isos=isos)
         if t:
@@ -754,6 +847,7 @@ def main():
     rankings += build_wdi()
     rankings += build_fao()
     rankings += build_trends_wdi(WDI_CACHE)
+    rankings += build_groups_wdi(WDI_CACHE)
     rankings += build_duels(WDI_CACHE)
     log(f"Итого рейтингов: {len(rankings)}")
     for i, r in enumerate(rankings):
