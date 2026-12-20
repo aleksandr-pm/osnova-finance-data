@@ -98,7 +98,9 @@ def pct(a, b):
     if not a or not b or b <= 0 or a <= 0:
         return ""
     v = round((a / b - 1) * 100)
-    return ("+" if v > 0 else "−" if v < 0 else "") + f"{abs(v)}%"
+    if v == 0:
+        return "без изменений"
+    return ("+" if v > 0 else "−") + f"{abs(v)}%"
 
 
 def cents(c):
