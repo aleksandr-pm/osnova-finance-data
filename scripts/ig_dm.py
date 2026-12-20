@@ -30,8 +30,8 @@ ACCOUNTS = [("finance", os.environ.get("IG_USER_ID") or "17841410889815757"),
             ("trade", os.environ.get("IG_USER_ID_TRADE") or "17841472627156756")]
 WORDS = re.compile(r"таблиц|канал|ссылк|телеграм|telegram|\bтг\b", re.I)
 LINK = "https://osnova-finance-feed.maximenko-aleksander-p.workers.dev/go/rl"  # счётчик кликов, код rl
-TEXT = ("Здравствуйте. Подпишитесь на OSNOVA Finance в Telegram: там полные таблицы к роликам и каждый день главное "
-        "на мировых рынках, акции, макроэкономика.\n{link}")
+TEXT = ("Здравствуйте. Подпишитесь на OSNOVA Finance в Telegram: там полные таблицы к роликам и каждый день мировая "
+        "макроэкономика, облигации и разборы компаний.\n{link}")
 PUBLIC = "Отправили ссылку в личные сообщения. Если не видно, проверьте папку «Запросы»."
 MEDIA_N = 20      # сколько последних публикаций проверять
 MAX_SEND = 40     # не больше сообщений за запуск
@@ -113,8 +113,8 @@ def table_for(media_id):
 
 def message(media_id):
     # 20.12 (просьба Александра): в сообщении прямой призыв подписаться, ссылка в конце отдельной строкой
-    tail = ("Подпишитесь на OSNOVA Finance в Telegram: там полная таблица с источником и каждый день главное "
-            f"на мировых рынках, акции, макроэкономика.\n{LINK}")
+    tail = ("Подпишитесь на OSNOVA Finance в Telegram: там полная таблица с источником и каждый день мировая "
+            f"макроэкономика, облигации и разборы компаний.\n{LINK}")
     tb = table_for(media_id)
     if not tb:
         return TEXT.format(link=LINK)
