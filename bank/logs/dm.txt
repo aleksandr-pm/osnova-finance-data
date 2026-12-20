@@ -1,3 +1,4 @@
-2026-12-20 07:51 UTC
-finance: новых запросов 0
+2026-12-20 07:55 UTC
+finance: сообщение не ушло (нужно право instagram_manage_messages): 1/None: (#1) An unknown error occurred
+finance: новых запросов 1
 trade: новых запросов 0
