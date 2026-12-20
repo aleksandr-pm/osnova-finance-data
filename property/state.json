@@ -895,6 +895,14 @@
    "type": "reel",
    "dubai_time": "12:35",
    "timeset": "manual"
+  },
+  {
+   "id": "sn_sales",
+   "at": "2026-12-20T12:17:30.717382+00:00",
+   "post": "18103176092232987",
+   "type": "reel",
+   "dubai_time": "16:17",
+   "timeset": "manual"
   }
  ]
 }
