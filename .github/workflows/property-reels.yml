@@ -3,7 +3,7 @@ name: property-reels
 # Публикация только при наличии property/LIVE. Пауза: дата в property/pause_until.txt.
 on:
   schedule:
-    # По Дубаю: пост 09:11, короткий Reels 13:41, пост 17:11, ролик с голосом 20:41 (4 материала в день)
+    # По Дубаю (с 20.12.2026): короткий Reels 09:11 и 13:41, пост 17:11, ролик с голосом 20:41 (3 Reels + 1 пост в день)
     - cron: "11 5 * * *"
     - cron: "41 9 * * *"
     - cron: "11 13 * * *"
@@ -44,8 +44,8 @@ jobs:
           if [ "${{ inputs.dry_run }}" = "yes" ]; then ARGS="--dry-run"; fi
           SLOT="${{ inputs.slot }}"
           case "${{ github.event.schedule }}" in
-            "11 5 * * *"|"11 13 * * *") SLOT=post ;;
-            "41 9 * * *") SLOT=reel ;;
+            "11 13 * * *") SLOT=post ;;
+            "11 5 * * *"|"41 9 * * *") SLOT=reel ;;
             "41 16 * * *") SLOT=vreel ;;
           esac
           if [ "${{ github.event_name }}" = "push" ]; then ARGS="--force"; SLOT=$(awk '{print $1; exit}' property/publish_request.txt); fi
