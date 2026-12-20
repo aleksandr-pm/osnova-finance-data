@@ -1466,6 +1466,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "race_line_cis_agro_prod_116",
+   "block": "cis",
+   "fmt": "race",
+   "at": "2026-12-20T17:50:47.593143+00:00",
+   "post": "18158748199499273",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "cis",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
