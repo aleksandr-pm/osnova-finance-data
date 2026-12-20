@@ -143,7 +143,7 @@ def main():
     if not DRY:
         if sent or not os.path.exists(STATE):
             json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        if sent or any("не " in x for x in out):  # лог обновляется только при событии, чтобы не плодить коммиты
+        if sent or any("не " in x for x in out) or not os.path.exists(LOG):  # лог обновляется только при событии, чтобы не плодить коммиты
             os.makedirs(os.path.dirname(LOG), exist_ok=True)
             body = "\n".join(out) + "\n"
             try:
