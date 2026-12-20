@@ -1,0 +1,29 @@
+name: build-gurus
+# Портфели крупных инвесторов из отчётов SEC 13F → bank/gurus.json (scripts/build_gurus.py). С 20.12.2026.
+# По понедельникам 07:41 по Дубаю, при изменении скрипта и вручную. Свежие отчёты выходят в середине февраля, мая, августа, ноября.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/build_gurus.py"]
+  schedule:
+    - cron: "41 3 * * 1"
+permissions:
+  contents: write
+concurrency: { group: build-gurus, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests babel
+      - env:
+          SEC_UA: "OSNOVA Finance ${{ github.repository_owner }}@users.noreply.github.com"
+        run: mkdir -p bank/logs && python scripts/build_gurus.py 2>&1 | tee bank/logs/gurus.txt
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add bank/gurus.json bank/logs/gurus.txt; git commit -m "gurus: портфели фондов [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

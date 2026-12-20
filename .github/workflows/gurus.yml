@@ -1,0 +1,43 @@
+name: gurus
+# Портфели инвесторов в Threads (scripts/publish_gurus.py). С 20.12.2026.
+# @osnova_finance: 11:47 и 17:47 по Дубаю (добавлено к рейтингам и разборам, ничего не заменяет).
+# Новый аккаунт об экономике и компаниях (секрет THREADS_TOKEN_ECON): 09:17, 14:17, 20:17. Без секрета запуск пропускается.
+on:
+  workflow_dispatch:
+    inputs:
+      account: { description: "finance или econ", default: "finance" }
+      dry_run: { description: "yes = только показать", default: "yes" }
+  push:
+    branches: [main]
+    paths: ["bank/gurus_now.txt"]   # ручной запуск из сессии Claude: изменить файл (в нём имя аккаунта)
+  schedule:
+    - cron: "47 7 * * *"
+    - cron: "47 13 * * *"
+    - cron: "17 5 * * *"
+    - cron: "17 10 * * *"
+    - cron: "17 16 * * *"
+permissions:
+  contents: write
+concurrency: { group: gurus, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_TOKEN_ECON: ${{ secrets.THREADS_TOKEN_ECON }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'no' }}
+        run: |
+          A="${{ github.event.inputs.account }}"
+          case "${{ github.event.schedule }}" in "47 7 * * *"|"47 13 * * *") A=finance;; "17 5 * * *"|"17 10 * * *"|"17 16 * * *") A=econ;; esac
+          if [ "${{ github.event_name }}" = "push" ]; then A="$(cat bank/gurus_now.txt | tr -d ' \n')"; fi
+          python scripts/publish_gurus.py ${A:-finance}
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          [ -f bank/state_gurus.json ] && git add bank/state_gurus.json
+          git diff --cached --quiet && exit 0
+          git commit -m "gurus: пост в Threads [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
