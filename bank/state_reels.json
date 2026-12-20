@@ -1455,6 +1455,17 @@
    "slot": "stocks",
    "prog": "company_top",
    "voice": false
+  },
+  {
+   "id": "inv_ethusd_5y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-20T14:52:54.461215+00:00",
+   "post": "17919554328559122",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "insiders",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
