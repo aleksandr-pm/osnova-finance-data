@@ -1,18 +1,16 @@
-Слот post: в очереди 100 из 263; LIVE=да
-Следующий: v7p_fx_wait_JLT (media/v7p_fx_wait_JLT.jpg)
+Слот vreel: в очереди 37 из 263; LIVE=да
+Следующий: st10_n1 (media/st10_n1.mp4)
 ---
-Waited one year to buy an office in JLT? 1,000 sq ft now costs about AED 302K more.
+26 global firms. $6 trillion. And almost no free offices.
 
-Median price paid per sq ft, ready offices:
-2025: AED 1,425
-2026: AED 1,727
+Since January 2026, 26 major financial institutions managing over $6 trillion have set up in ADGM, Abu Dhabi. Office occupancy in Abu Dhabi is about 96%, and average office rents rose almost 16% in a year.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Office prices and rents across the UAE, by what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+Source: WAM / ADGM, Dec 2026; CBRE UAE Real Estate Market Review Q2 and Q3 2026. Market statistics, not an offer or investment advice.
 
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17932663161242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/c5fcaeaf83f3d5cb60eec2a4b2a9c0956217438f/property/media/v7p_fx_wait_JLT.jpg
-Опубликовано: v7p_fx_wait_JLT → 18123152740788513
-exit=0 2026-12-20T17:45:17.305795+00:00
+Контейнер 17932697193242274, загрузка 3.8 МБ, попытка 1
+Опубликовано: st10_n1 → 18132442472314381
+exit=0 2026-12-20T20:18:37.154892+00:00
