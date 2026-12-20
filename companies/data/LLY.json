@@ -1,0 +1,67 @@
+{
+ "ticker": "LLY",
+ "name": "Eli Lilly and Company",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "summary": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and internationally. The company offers cardiometabolic health products, including Basaglar, Humalog, Humalog Mix 75/25, Humalog U-100, Humalog U-200, Humalog Mix 50/50, insulin lispro, insulin lispro protamine, insulin lispro mix 75/25, Humulin, Humulin 70/30, Humulin N, Humulin R, Humulin U-500 for diabetes; Jardiance, Mounjaro, and Trulicity for type 2 diabetes; and Zepbound for obesity. It also provides oncology products, such as Cyramza for the second-line treatment of gastric cancer or gastro-esophageal junction adenocarcinoma; Erbitux for colorectal cancers and head and neck cancers; Inluriyo for breast cancer; Jaypirca for chronic lymphocytic leukemia or small lymphocytic lymphoma; Retevmo for the treatment of metastatic NSCLC; TYVYT for classic hodgkin's lymphoma; and Verzenio for breast cancer. In addition, the company offers immunology products, which include Ebglyss; Olumiant; Omvoh; and Taltz. Further, it provides Emgality for migraine prevention and episodic cluster headache; and Kisubla for symptomatic Alzheimer's disease. The company has collaborations with Boehringer Ingelheim Pharmaceuticals, Inc. for the Jardiance product family; and F. Hoffmann-La Roche Ltd and Genentech, Inc. for lebrikizumab, as well as license agreements with Almirall, S.A. for Ebglyss; and Chugai Pharmaceutical Co., Ltd for orforglipron; strateg",
+ "market_cap": 1171329646592,
+ "price": 1315.0,
+ "dividend_yield": 0.6,
+ "employees": 50000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 65179000000.0,
+  "2024": 45043000000.0,
+  "2023": 34124000000.0,
+  "2022": 28541400000.0
+ },
+ "gross_profit": {
+  "2025": 54127000000.0,
+  "2024": 36625000000.0,
+  "2023": 27042000000.0,
+  "2022": 21911600000.0
+ },
+ "pretax_income": {
+  "2025": 25731000000.0,
+  "2024": 12680000000.0,
+  "2023": 6554000000.0,
+  "2022": 6806400000.0
+ },
+ "net_income": {
+  "2025": 20640000000.0,
+  "2024": 10590000000.0,
+  "2023": 5240000000.0,
+  "2022": 6244800000.0
+ },
+ "operating_income": {
+  "2025": 29696000000.0,
+  "2024": 17040000000.0,
+  "2023": 10325000000.0,
+  "2022": 8280400000.0
+ },
+ "ebitda": {
+  "2025": 35087000000.0,
+  "2024": 22948000000.0,
+  "2023": 15720000000.0,
+  "2022": 10224300000.0
+ },
+ "total_debt": {
+  "2025": 42503000000.0,
+  "2024": 33644000000.0,
+  "2023": 25225300000.0,
+  "2022": 16238600000.0
+ },
+ "cash": {
+  "2025": 7268000000.0,
+  "2024": 3268000000.0,
+  "2023": 2818600000.0,
+  "2022": 2067000000.0
+ },
+ "equity": {
+  "2025": 26535000000.0,
+  "2024": 14272000000.0,
+  "2023": 10771900000.0,
+  "2022": 10649800000.0
+ }
+}

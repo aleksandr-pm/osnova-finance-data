@@ -1,0 +1,67 @@
+{
+ "ticker": "MMM",
+ "name": "3M Company",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Conglomerates",
+ "summary": "3M Company provides diversified technology services in the America, the Asia Pacific, Europe, the Middle East, Africa, and internationally. It operates through three segments: Safety and Industrial, Transportation and Electronics, and Consumer. The Safety and Industrial segment provides industrial abrasives and finishing for metalworking applications; autobody repair solutions; industrial specialty products, such as personal hygiene products, masking, and packaging materials; electrical products and materials for construction and maintenance, power distribution, and electrical original equipment manufacturers; structural adhesives and tapes; respiratory, hearing, eye, and fall protection solutions; and natural and color-coated mineral granules for shingles. The Transportation and Electronics segment provides ceramic solutions; attachment and bonding, films, sound, and temperature management for transportation vehicles; format graphic films for advertising and fleet signage; reflective signage for highway and vehicle safety; light management films and electronics assembly solutions; chip packaging and interconnection solutions; semiconductor production materials; and data center solutions. The Consumer segment offers cleaning products for the home; consumer air quality products; picture hanging accessories; retail abrasives, paint accessories, and safety products; stationery and office products; automotive appearance products; and consumer bandages, tapes, braces, and supports",
+ "market_cap": 95817162752,
+ "price": 185.43,
+ "dividend_yield": 1.72,
+ "employees": 60500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 24948000000.0,
+  "2024": 24575000000.0,
+  "2023": 24610000000.0,
+  "2022": 26161000000.0
+ },
+ "gross_profit": {
+  "2025": 9957000000.0,
+  "2024": 10128000000.0,
+  "2023": 9627000000.0,
+  "2022": 10308000000.0
+ },
+ "pretax_income": {
+  "2025": 4213000000.0,
+  "2024": 4819000000.0,
+  "2023": -11271000000.0,
+  "2022": 4204000000.0
+ },
+ "net_income": {
+  "2025": 3250000000.0,
+  "2024": 4173000000.0,
+  "2023": -6995000000.0,
+  "2022": 5777000000.0
+ },
+ "operating_income": {
+  "2025": 4791000000.0,
+  "2024": 4822000000.0,
+  "2023": -10725000000.0,
+  "2022": 1916000000.0
+ },
+ "ebitda": {
+  "2025": 6227000000.0,
+  "2024": 5809000000.0,
+  "2023": -8379000000.0,
+  "2022": 4044000000.0
+ },
+ "total_debt": {
+  "2025": 12602000000.0,
+  "2024": 13044000000.0,
+  "2023": 16751000000.0,
+  "2022": 16855000000.0
+ },
+ "cash": {
+  "2025": 5235000000.0,
+  "2024": 5600000000.0,
+  "2023": 5735000000.0,
+  "2022": 3655000000.0
+ },
+ "equity": {
+  "2025": 4702000000.0,
+  "2024": 3842000000.0,
+  "2023": 4807000000.0,
+  "2022": 14722000000.0
+ }
+}

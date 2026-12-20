@@ -1,0 +1,67 @@
+{
+ "ticker": "VZ",
+ "name": "Verizon Communications Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Telecom Services",
+ "summary": "Verizon Communications Inc., through its subsidiaries, engages in the provision of communications, technology, information, and streaming products and services to consumers, businesses, and governmental entities worldwide. It operates in two segments, Verizon Consumer Group (Consumer) and Verizon Business Group (Business). The Consumer segment provides wireless services across the wireless networks in the United States under the Verizon and TracFone brands and through wholesale and other arrangements; and fixed wireless access (FWA) broadband through its wireless networks, as well as related equipment and devices, such as smartphones, tablets, smartwatches, and other wireless-enabled connected devices. The segment also offers wireline services in the Mid-Atlantic and Northeastern United States, as well as Washington D.C. through its fiber-optic network, Verizon Fios product portfolio, and a copper-based network. The Business segment provides wireless and wireline communications services and products, including FWA and wireline broadband, advanced communication services, corporate networking, security and managed network, local and long-distance voice, and network access services to deliver various IoT services and products to businesses, government customers, and wireless and wireline carriers in the United States and internationally. The company distributes its products and services through direct channels, company-operated stores, digital and omnichannel platforms, indirect",
+ "market_cap": 207685828608,
+ "price": 50.11,
+ "dividend_yield": 5.84,
+ "employees": 93300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 138191000000.0,
+  "2024": 134788000000.0,
+  "2023": 133974000000.0,
+  "2022": 136835000000.0
+ },
+ "gross_profit": {
+  "2025": 81426000000.0,
+  "2024": 80691000000.0,
+  "2023": 79087000000.0,
+  "2022": 77702000000.0
+ },
+ "pretax_income": {
+  "2025": 22672000000.0,
+  "2024": 22979000000.0,
+  "2023": 16987000000.0,
+  "2022": 28271000000.0
+ },
+ "net_income": {
+  "2025": 17174000000.0,
+  "2024": 17506000000.0,
+  "2023": 11614000000.0,
+  "2022": 21256000000.0
+ },
+ "operating_income": {
+  "2025": 29259000000.0,
+  "2024": 28686000000.0,
+  "2023": 28718000000.0,
+  "2022": 30467000000.0
+ },
+ "ebitda": {
+  "2025": 47347000000.0,
+  "2024": 47135000000.0,
+  "2023": 45668000000.0,
+  "2022": 50060000000.0
+ },
+ "total_debt": {
+  "2025": 181643000000.0,
+  "2024": 168357000000.0,
+  "2023": 174942000000.0,
+  "2022": 176331000000.0
+ },
+ "cash": {
+  "2025": 19048000000.0,
+  "2024": 4194000000.0,
+  "2023": 2065000000.0,
+  "2022": 2605000000.0
+ },
+ "equity": {
+  "2025": 104460000000.0,
+  "2024": 99237000000.0,
+  "2023": 92430000000.0,
+  "2022": 91144000000.0
+ }
+}

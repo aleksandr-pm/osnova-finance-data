@@ -1,0 +1,67 @@
+{
+ "ticker": "INTC",
+ "name": "Intel Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates through three segments: CCG, DCAI, and Intel Foundry. The company offers client computing group products, including client and commercial CPUs, discrete client GPUs, edge computing, and connectivity products; data center and AI products, such as server CPUs, discrete GPUs, and networking products; and semiconductors comprising wafer fabrication, substrates, and other related products and services. It also provides driving assistance and self-driving solutions; and develops and manufactures multi-beam mask writing tools. The company sells its products through sales organizations, distributors, resellers, retailers, and OEM partners. It serves original equipment manufacturers, original design manufacturers, cloud service providers, and other manufacturers and service providers. Intel Corporation has a strategic collaboration with Infosys Limited to develop a multi-layer AI fabric that unifies infrastructure, models, data, applications, and workflows into a composable and agent-ready ecosystem; has a a collaboration with Altera to develop real-time sensor bridge reference solution for Edge and Physical AI industries including healthcare, aerospace and defense, and robotics application. The company was incorporated in 1968 and is headquartered in Santa Clara, California.",
+ "market_cap": 312521981952,
+ "price": 58.8,
+ "dividend_yield": 0.0,
+ "employees": 81100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 52853000000.0,
+  "2024": 53101000000.0,
+  "2023": 54228000000.0,
+  "2022": 63054000000.0
+ },
+ "gross_profit": {
+  "2025": 18375000000.0,
+  "2024": 17345000000.0,
+  "2023": 21711000000.0,
+  "2022": 26866000000.0
+ },
+ "pretax_income": {
+  "2025": 1557000000.0,
+  "2024": -11210000000.0,
+  "2023": 762000000.0,
+  "2022": 7768000000.0
+ },
+ "net_income": {
+  "2025": -267000000.0,
+  "2024": -18756000000.0,
+  "2023": 1689000000.0,
+  "2022": 8014000000.0
+ },
+ "operating_income": {
+  "2025": -23000000.0,
+  "2024": -4708000000.0,
+  "2023": 31000000.0,
+  "2022": 2336000000.0
+ },
+ "ebitda": {
+  "2025": 12503000000.0,
+  "2024": 8686000000.0,
+  "2023": 11140000000.0,
+  "2022": 16033000000.0
+ },
+ "total_debt": {
+  "2025": 46585000000.0,
+  "2024": 50011000000.0,
+  "2023": 49266000000.0,
+  "2022": 42007000000.0
+ },
+ "cash": {
+  "2025": 14265000000.0,
+  "2024": 8249000000.0,
+  "2023": 7079000000.0,
+  "2022": 11144000000.0
+ },
+ "equity": {
+  "2025": 114281000000.0,
+  "2024": 99270000000.0,
+  "2023": 105590000000.0,
+  "2022": 101423000000.0
+ }
+}

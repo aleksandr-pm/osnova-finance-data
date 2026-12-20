@@ -1,0 +1,67 @@
+{
+ "ticker": "TGT",
+ "name": "Target Corporation",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Discount Stores",
+ "summary": "Target Corporation operates as a general merchandise retailer in the United States. It offers apparel for women, men, young adults, kids, toddlers, and babies, as well as jewelry, accessories, and shoes; and beauty products, such as skin and bath care, cosmetics, hair care, oral care, deodorant, and shaving products. The company also provides food and beverage products comprising dry and perishable grocery, including snacks, candy, beverages, deli, bakery, meat, produce, and food service; electronics which includes video games and consoles, toys, sporting goods, entertainment, and luggage; bed and bath, home décor, school/office supplies, storage, small appliances, kitchenware, greeting cards, party supplies, furniture, lighting, home improvement, and seasonal merchandise; and household essentials, such as household cleaning, paper products, over-the-counter healthcare, vitamins and supplements, baby gear, and pet supplies. In addition, it sells merchandise through periodic design and creative partnerships, and shop-in-shop experience; and in-store amenities. The company sells its products through its stores; and digital channels, including Target.com. Target Corporation was incorporated in 1902 and is headquartered in Minneapolis, Minnesota.",
+ "market_cap": 75530969088,
+ "price": 166.83,
+ "dividend_yield": 2.84,
+ "employees": 400000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 104780000000.0,
+  "2025": 106566000000.0,
+  "2024": 107412000000.0,
+  "2023": 109120000000.0
+ },
+ "gross_profit": {
+  "2026": 29269000000.0,
+  "2025": 30064000000.0,
+  "2024": 29584000000.0,
+  "2023": 26814000000.0
+ },
+ "pretax_income": {
+  "2026": 4767000000.0,
+  "2025": 5261000000.0,
+  "2024": 5297000000.0,
+  "2023": 3418000000.0
+ },
+ "net_income": {
+  "2026": 3705000000.0,
+  "2025": 4091000000.0,
+  "2024": 4138000000.0,
+  "2023": 2780000000.0
+ },
+ "operating_income": {
+  "2026": 5117000000.0,
+  "2025": 5566000000.0,
+  "2024": 5707000000.0,
+  "2023": 3848000000.0
+ },
+ "ebitda": {
+  "2026": 8346000000.0,
+  "2025": 8653000000.0,
+  "2024": 8600000000.0,
+  "2023": 6596000000.0
+ },
+ "total_debt": {
+  "2026": 20290000000.0,
+  "2025": 19875000000.0,
+  "2024": 19646000000.0,
+  "2023": 19073000000.0
+ },
+ "cash": {
+  "2026": 5488000000.0,
+  "2025": 4762000000.0,
+  "2024": 3805000000.0,
+  "2023": 2229000000.0
+ },
+ "equity": {
+  "2026": 16165000000.0,
+  "2025": 14666000000.0,
+  "2024": 13432000000.0,
+  "2023": 11232000000.0
+ }
+}

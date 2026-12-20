@@ -1,0 +1,67 @@
+{
+ "ticker": "UNH",
+ "name": "UnitedHealth Group Incorporated",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Healthcare Plans",
+ "summary": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engagement, and health financial services with patients, consumers, care delivery systems, providers, employers, payers, and public-sector entities. The Optum Insight segment offers software and information products, advisory consulting arrangements, and managed services outsourcing contracts to hospital systems, physicians, health plans, public entities, life sciences companies and other organizations. The Optum Rx segment provides pharmacy care services and programs, including retail network contracting, home delivery, specialty and community health pharmacy services, infusion, and purchasing and clinical capabilities, as well as develops programs in the areas of step therapy, formulary management, drug adherence, and disease and drug therapy management. The UnitedHealthcare segment offers consumer-oriented health benefit plans and services for national employers, public sector employers, mid-sized employers, small businesses, and individuals; Medicaid plans, including Temporary Assistance to Needy Families; Children's Health Insurance Programs; Dual SNPs; Long-Term Services and Supports; Aged, Blind and Disabled; and other federal, state, and community health care programs. and health c",
+ "market_cap": 311170727936,
+ "price": 347.28,
+ "dividend_yield": 2.66,
+ "employees": 390000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 447567000000.0,
+  "2024": 400278000000.0,
+  "2023": 371622000000.0,
+  "2022": 324162000000.0
+ },
+ "gross_profit": {
+  "2025": 82917000000.0,
+  "2024": 89399000000.0,
+  "2023": 90958000000.0,
+  "2022": 79617000000.0
+ },
+ "pretax_income": {
+  "2025": 14697000000.0,
+  "2024": 20071000000.0,
+  "2023": 29112000000.0,
+  "2022": 26343000000.0
+ },
+ "net_income": {
+  "2025": 12056000000.0,
+  "2024": 14405000000.0,
+  "2023": 22381000000.0,
+  "2022": 20120000000.0
+ },
+ "operating_income": {
+  "2025": 18964000000.0,
+  "2024": 32287000000.0,
+  "2023": 32358000000.0,
+  "2022": 28435000000.0
+ },
+ "ebitda": {
+  "2025": 23325000000.0,
+  "2024": 36386000000.0,
+  "2023": 36330000000.0,
+  "2022": 31835000000.0
+ },
+ "total_debt": {
+  "2025": 78389000000.0,
+  "2024": 76904000000.0,
+  "2023": 62537000000.0,
+  "2022": 57623000000.0
+ },
+ "cash": {
+  "2025": 24365000000.0,
+  "2024": 25312000000.0,
+  "2023": 25427000000.0,
+  "2022": 23365000000.0
+ },
+ "equity": {
+  "2025": 94110000000.0,
+  "2024": 92658000000.0,
+  "2023": 88756000000.0,
+  "2022": 77772000000.0
+ }
+}

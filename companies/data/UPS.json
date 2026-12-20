@@ -1,0 +1,67 @@
+{
+ "ticker": "UPS",
+ "name": "United Parcel Service, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Integrated Freight & Logistics",
+ "summary": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services. It operates through two segments, U.S. Domestic Package and International Package. The U.S. Domestic Package segment offers time-definite delivery services for express letters, documents, packages and palletized freight through air and ground services. The International Package segment provides small package operations in Europe, the Middle East and Africa, Canada and Latin America, and Asia. The company offers a range of guaranteed day- and time-definite international transportation services; day-definite services; cross-border ground package delivery; contract-only, e-commerce solutions for non-urgent, and cross-border shipments; and international service for urgent and palletized shipments. It also provides international air and ocean freight forwarding, contract logistics, customs brokerage and insurance, mail services, healthcare logistics, distribution, and post-sales services. United Parcel Service, Inc. was founded in 1907 and is headquartered in Atlanta, Georgia.",
+ "market_cap": 93576486912,
+ "price": 109.9,
+ "dividend_yield": 6.01,
+ "employees": 460000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 88661000000.0,
+  "2024": 91070000000.0,
+  "2023": 90958000000.0,
+  "2022": 100338000000.0
+ },
+ "gross_profit": {
+  "2025": 16030000000.0,
+  "2024": 16356000000.0,
+  "2023": 17238000000.0,
+  "2022": 21014000000.0
+ },
+ "pretax_income": {
+  "2025": 7164000000.0,
+  "2024": 7442000000.0,
+  "2023": 8573000000.0,
+  "2022": 14825000000.0
+ },
+ "net_income": {
+  "2025": 5572000000.0,
+  "2024": 5782000000.0,
+  "2023": 6708000000.0,
+  "2022": 11548000000.0
+ },
+ "operating_income": {
+  "2025": 7867000000.0,
+  "2024": 8468000000.0,
+  "2023": 9141000000.0,
+  "2022": 13094000000.0
+ },
+ "ebitda": {
+  "2025": 11613000000.0,
+  "2024": 12077000000.0,
+  "2023": 12507000000.0,
+  "2022": 16282000000.0
+ },
+ "total_debt": {
+  "2025": 28590000000.0,
+  "2024": 25652000000.0,
+  "2023": 26729000000.0,
+  "2022": 23521000000.0
+ },
+ "cash": {
+  "2025": 5887000000.0,
+  "2024": 6112000000.0,
+  "2023": 3169000000.0,
+  "2022": 5602000000.0
+ },
+ "equity": {
+  "2025": 16227000000.0,
+  "2024": 16718000000.0,
+  "2023": 17306000000.0,
+  "2022": 19786000000.0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "ticker": "MS",
+ "name": "Morgan Stanley",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Capital Markets",
+ "summary": "Morgan Stanley, a financial holding company, provides various financial products and services to corporations, governments, financial institutions, and individuals in the Americas, Asia, Europe, the Middle East, and Africa. It operates through Institutional Securities, Wealth Management, and Investment Management segments. The company offers capital raising and financial advisory services, including services related to the underwriting of debt, equity securities, and other products, as well as advice on mergers and acquisitions, restructurings, and project finance. It also provides equity and fixed income products comprising sales, financing, prime brokerage, and market-making services; Asia wealth management; business-related investments services; originating corporate and commercial real estate loans, secured lending facilities, and extending securities-based and other financing; and research activities. In addition, the company offers financial advisor-led brokerage, investment advisory, custody, cash management, and administrative services; self-directed brokerage services; financial and wealth planning services; stock plan administration; securities-based lending, residential real estate loans, and other lending products; banking; and retirement plan services. Further, it provides equity, fixed income, alternatives and solutions, and liquidity and overlay services to benefit/defined contribution plans, foundations, endowments, government entities, sovereign wealth funds,",
+ "market_cap": 262919618560,
+ "price": 168.21,
+ "dividend_yield": 2.74,
+ "employees": 84000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 70645000000.0,
+  "2024": 61761000000.0,
+  "2023": 54143000000.0,
+  "2022": 53668000000.0
+ },
+ "gross_profit": {},
+ "pretax_income": {
+  "2025": 21954000000.0,
+  "2024": 17596000000.0,
+  "2023": 11813000000.0,
+  "2022": 14089000000.0
+ },
+ "net_income": {
+  "2025": 16249000000.0,
+  "2024": 12800000000.0,
+  "2023": 8530000000.0,
+  "2022": 10540000000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 370538000000.0,
+  "2024": 310421000000.0,
+  "2023": 276387000000.0,
+  "2022": 246216000000.0
+ },
+ "cash": {
+  "2025": 81310000000.0,
+  "2024": 75743000000.0,
+  "2023": 58661000000.0,
+  "2022": 92747000000.0
+ },
+ "equity": {
+  "2025": 111632000000.0,
+  "2024": 104511000000.0,
+  "2023": 99038000000.0,
+  "2022": 100141000000.0
+ }
+}

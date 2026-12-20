@@ -1,0 +1,67 @@
+{
+ "ticker": "LMT",
+ "name": "Lockheed Martin Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Middle East, and internationally. The company operates through four segments: Aeronautics; Missiles and Fire Control (MFC); Rotary and Mission Systems (RMS); and Space. The Aeronautics segment offers combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment provides air and missile defense systems; tactical missiles and precision strike weapon systems; logistics; fire control systems; mission operations support, readiness, engineering support, and integration services; and ground vehicles. The RMS segment offers military and commercial helicopters, surface ships, sea- and land-based missile defense systems, radar and laser systems, sea- and air-based mission and combat systems, command and control mission solutions, cyber solutions, simulation and training solutions, and services and support for surface ships. The Space segment provides satellites; space transportation systems; strategic, advanced strike, and defensive systems; and classified systems and services in support of national security systems. This segment also provides network-enabled situational awareness; and integrates space and ground global systems to help its customers gather, analyze, and securely distribute critical intelligence data.",
+ "market_cap": 138870751232,
+ "price": 601.16,
+ "dividend_yield": 2.47,
+ "employees": 123000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 75048000000.0,
+  "2024": 71043000000.0,
+  "2023": 67571000000.0,
+  "2022": 65984000000.0
+ },
+ "gross_profit": {
+  "2025": 7619000000.0,
+  "2024": 6930000000.0,
+  "2023": 8479000000.0,
+  "2022": 8287000000.0
+ },
+ "pretax_income": {
+  "2025": 5922000000.0,
+  "2024": 6220000000.0,
+  "2023": 8098000000.0,
+  "2022": 6680000000.0
+ },
+ "net_income": {
+  "2025": 5017000000.0,
+  "2024": 5336000000.0,
+  "2023": 6920000000.0,
+  "2022": 5732000000.0
+ },
+ "operating_income": {
+  "2025": 7731000000.0,
+  "2024": 7013000000.0,
+  "2023": 8507000000.0,
+  "2022": 8348000000.0
+ },
+ "ebitda": {
+  "2025": 8727000000.0,
+  "2024": 8815000000.0,
+  "2023": 10444000000.0,
+  "2022": 8707000000.0
+ },
+ "total_debt": {
+  "2025": 21700000000.0,
+  "2024": 20270000000.0,
+  "2023": 17459000000.0,
+  "2022": 15547000000.0
+ },
+ "cash": {
+  "2025": 4121000000.0,
+  "2024": 2483000000.0,
+  "2023": 1442000000.0,
+  "2022": 2547000000.0
+ },
+ "equity": {
+  "2025": 6721000000.0,
+  "2024": 6333000000.0,
+  "2023": 6835000000.0,
+  "2022": 9266000000.0
+ }
+}

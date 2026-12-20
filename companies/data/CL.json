@@ -1,0 +1,67 @@
+{
+ "ticker": "CL",
+ "name": "Colgate-Palmolive Company",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "Colgate-Palmolive Company, together with its subsidiaries, manufactures and sells consumer products in the United States and internationally. It operates through two segments: Oral, Personal and Home Care; and Pet Nutrition. The Oral, Personal and Home Care segment offers toothpaste, toothbrushes, mouthwash, bar and liquid hand soaps, shower gels, shampoos, conditioners, deodorants and antiperspirants, skin health products, dishwashing detergents, fabric conditioners, household cleaners, and other related items. This segment markets and sells its products under the Colgate, Palmolive, Darlie, elmex, hello, meridol, Sorriso, Tom's of Maine, EltaMD, Filorga, Irish Spring, Lady Speed Stick, PCA SKIN, Protex, Sanex, Softsoap, Speed Stick, Ajax, Axion, Fabuloso, Murphy, Soupline, and Suavitel brands to a range of traditional and eCommerce retailers, wholesalers, and distributors, as well as dentists and skin health professionals. It also offers pharmaceutical products for dentists and other oral health professionals. The Pet Nutrition segment offers pet nutrition products for everyday nutritional needs under the Hill's Science Diet brand; and a range of therapeutic pet products to help nutritionally support dogs and cats in different stages of health under the Hill's Prescription Diet brand; and a fresh pet food sold to pet specialty and other retailers in Australia under Prime100 brand. This segment markets and sells its products through pet supply retailers, veterinarians, and e",
+ "market_cap": 75676426240,
+ "price": 95.2,
+ "dividend_yield": 2.25,
+ "employees": 33600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 20382000000.0,
+  "2024": 20101000000.0,
+  "2023": 19457000000.0,
+  "2022": 17967000000.0
+ },
+ "gross_profit": {
+  "2025": 12251000000.0,
+  "2024": 12161000000.0,
+  "2023": 11326000000.0,
+  "2022": 10248000000.0
+ },
+ "pretax_income": {
+  "2025": 3059000000.0,
+  "2024": 3956000000.0,
+  "2023": 3392000000.0,
+  "2022": 2660000000.0
+ },
+ "net_income": {
+  "2025": 2132000000.0,
+  "2024": 2889000000.0,
+  "2023": 2300000000.0,
+  "2022": 1785000000.0
+ },
+ "operating_income": {
+  "2025": 4233000000.0,
+  "2024": 4330000000.0,
+  "2023": 4085000000.0,
+  "2022": 3617000000.0
+ },
+ "ebitda": {
+  "2025": 4885000000.0,
+  "2024": 4859000000.0,
+  "2023": 4282000000.0,
+  "2022": 4043000000.0
+ },
+ "total_debt": {
+  "2025": 8554000000.0,
+  "2024": 8512000000.0,
+  "2023": 9064000000.0,
+  "2022": 9271000000.0
+ },
+ "cash": {
+  "2025": 1288000000.0,
+  "2024": 1096000000.0,
+  "2023": 966000000.0,
+  "2022": 775000000.0
+ },
+ "equity": {
+  "2025": 54000000.0,
+  "2024": 212000000.0,
+  "2023": 609000000.0,
+  "2022": 401000000.0
+ }
+}

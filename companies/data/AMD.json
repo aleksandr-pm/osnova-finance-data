@@ -1,0 +1,67 @@
+{
+ "ticker": "AMD",
+ "name": "Advanced Micro Devices, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC development services and technology, data processing units, field programmable gate arrays (FPGA), system on modules, AI network interface cards, and adaptive SoC products. It provides processors under the AMD Ryzen, AMD Ryzen AI, AMD Ryzen PRO, AMD Ryzen Threadripper, AMD Ryzen Threadripper PRO, AMD Athlon, and AMD PRO A-Series brands; graphics under the AMD Radeon graphics and AMD Embedded Radeon graphics; professional graphics under the AMD Radeon Pro graphics brand; and AI and general-purpose compute infrastructure for hyperscale providers. The company offers data center graphics under the AMD Instinct accelerators and Radeon PRO V-series brands; server microprocessors under the AMD EPYC brand; low power solutions under the AMD Athlon, AMD Geode, AMD Ryzen, AMD EPYC, and AMD R-Series and G-Series brands; FPGA products under the Virtex-6, Virtex-7, Virtex UltraScale+, Kintex-7, Kintex UltraScale, Kintex UltraScale+, Artix-7, Artix UltraScale+, Spartan-6, and Spartan-7 brands; adaptive SOC",
+ "market_cap": 848783867904,
+ "price": 512.84,
+ "dividend_yield": 0.0,
+ "employees": 31000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 34639000000.0,
+  "2024": 25785000000.0,
+  "2023": 22680000000.0,
+  "2022": 23601000000.0
+ },
+ "gross_profit": {
+  "2025": 17152000000.0,
+  "2024": 12725000000.0,
+  "2023": 10460000000.0,
+  "2022": 10603000000.0
+ },
+ "pretax_income": {
+  "2025": 4140000000.0,
+  "2024": 1989000000.0,
+  "2023": 492000000.0,
+  "2022": 1184000000.0
+ },
+ "net_income": {
+  "2025": 4335000000.0,
+  "2024": 1641000000.0,
+  "2023": 854000000.0,
+  "2022": 1320000000.0
+ },
+ "operating_income": {
+  "2025": 3694000000.0,
+  "2024": 2086000000.0,
+  "2023": 401000000.0,
+  "2022": 1264000000.0
+ },
+ "ebitda": {
+  "2025": 6909000000.0,
+  "2024": 5333000000.0,
+  "2023": 4050000000.0,
+  "2022": 5534000000.0
+ },
+ "total_debt": {
+  "2025": 3847000000.0,
+  "2024": 2212000000.0,
+  "2023": 3003000000.0,
+  "2022": 2863000000.0
+ },
+ "cash": {
+  "2025": 5539000000.0,
+  "2024": 3787000000.0,
+  "2023": 3933000000.0,
+  "2022": 4835000000.0
+ },
+ "equity": {
+  "2025": 62999000000.0,
+  "2024": 57568000000.0,
+  "2023": 55892000000.0,
+  "2022": 54750000000.0
+ }
+}

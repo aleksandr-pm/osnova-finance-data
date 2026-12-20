@@ -1,0 +1,67 @@
+{
+ "ticker": "ABT",
+ "name": "Abbott Laboratories",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Devices",
+ "summary": "Abbott Laboratories, together with its subsidiaries, discovers, develops, manufactures, and sells health care products worldwide. It operates in four segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices. The company offers generic pharmaceuticals for the treatment of pancreatic exocrine insufficiency, irritable bowel syndrome or biliary spasm, intrahepatic cholestasis or depressive symptoms, gynecological disorder, hormone replacement therapy, dyslipidemia, hypertension, hypothyroidism, hypertriglyceridemia, Ménière's disease and vestibular vertigo, pain, fever, inflammation, and migraine, as well as provides anti-infective clarithromycin, influenza vaccine, and products to regulate physiological rhythm of the colon. It also provides laboratory and transfusion medicine systems in the areas of immunoassay, clinical chemistry, hematology, and transfusion serology testing; molecular diagnostics polymerase chain reaction instrument systems that automate the extraction, purification, and preparation of DNA and RNA from patient samples, and detect and measure infectious agents; point of care systems; cartridges for testing blood gas, chemistry, electrolytes, coagulation, and immunoassay; rapid diagnostics lateral flow testing products; molecular point-of-care testing for HIV, SARS-CoV-2, influenza A and B, RSV, and strep A; cardiometabolic test systems; and drug and alcohol test. In addition, the company offers pediatric and ",
+ "market_cap": 181732638720,
+ "price": 104.93,
+ "dividend_yield": 2.58,
+ "employees": 122000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 44328000000.0,
+  "2024": 41950000000.0,
+  "2023": 40109000000.0,
+  "2022": 43653000000.0
+ },
+ "gross_profit": {
+  "2025": 25009000000.0,
+  "2024": 23244000000.0,
+  "2023": 22134000000.0,
+  "2022": 24511000000.0
+ },
+ "pretax_income": {
+  "2025": 8466000000.0,
+  "2024": 7013000000.0,
+  "2023": 6664000000.0,
+  "2022": 8306000000.0
+ },
+ "net_income": {
+  "2025": 6524000000.0,
+  "2024": 13402000000.0,
+  "2023": 5723000000.0,
+  "2022": 6933000000.0
+ },
+ "operating_income": {
+  "2025": 8053000000.0,
+  "2024": 6825000000.0,
+  "2023": 6478000000.0,
+  "2022": 8362000000.0
+ },
+ "ebitda": {
+  "2025": 12025000000.0,
+  "2024": 10763000000.0,
+  "2023": 10585000000.0,
+  "2022": 12133000000.0
+ },
+ "total_debt": {
+  "2025": 13860000000.0,
+  "2024": 15021000000.0,
+  "2023": 15628000000.0,
+  "2022": 17716000000.0
+ },
+ "cash": {
+  "2025": 8522000000.0,
+  "2024": 7616000000.0,
+  "2023": 6896000000.0,
+  "2022": 9882000000.0
+ },
+ "equity": {
+  "2025": 52130000000.0,
+  "2024": 47664000000.0,
+  "2023": 38603000000.0,
+  "2022": 36686000000.0
+ }
+}

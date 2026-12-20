@@ -1,0 +1,67 @@
+{
+ "ticker": "BLK",
+ "name": "BlackRock, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Asset Management",
+ "summary": "BlackRock, Inc. is a publicly owned investment manager. The firm primarily provides its services to institutional, intermediary, and individual investors including corporate, public, union, and industry pension plans, insurance companies, third-party mutual funds, endowments, public institutions, governments, foundations, charities, sovereign wealth funds, corporations, official institutions, and banks. It also provides global risk management and advisory services. The firm manages separate client-focused equity, fixed income, and balanced portfolios. It also launches and manages open-end and closed-end mutual funds, offshore funds, unit trusts, and alternative investment vehicles including structured funds. The firm launches equity, fixed income, balanced, and real estate mutual funds. It also launches equity, fixed income, balanced, currency, commodity, and multi-asset exchange traded funds. The firm also launches and manages hedge funds. It invests in the public equity, fixed income, real estate, currency, commodity, and alternative markets across the globe. The firm primarily invests in growth and value stocks of small-cap, mid-cap, SMID-cap, large-cap, and multi-cap companies. It also invests in dividend-paying equity securities. The firm invests in investment grade municipal securities, government securities including securities issued or guaranteed by a government or a government agency or instrumentality, corporate bonds, and asset-backed and mortgage-backed securitie",
+ "market_cap": 170840195072,
+ "price": 1106.31,
+ "dividend_yield": 2.1,
+ "employees": 26000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 24216000000.0,
+  "2024": 20407000000.0,
+  "2023": 17859000000.0,
+  "2022": 17873000000.0
+ },
+ "gross_profit": {
+  "2025": 11310000000.0,
+  "2024": 10086000000.0,
+  "2023": 8582000000.0,
+  "2022": 8684000000.0
+ },
+ "pretax_income": {
+  "2025": 7619000000.0,
+  "2024": 8295000000.0,
+  "2023": 7155000000.0,
+  "2022": 6290000000.0
+ },
+ "net_income": {
+  "2025": 5553000000.0,
+  "2024": 6369000000.0,
+  "2023": 5502000000.0,
+  "2022": 5178000000.0
+ },
+ "operating_income": {
+  "2025": 7909000000.0,
+  "2024": 7538000000.0,
+  "2023": 6339000000.0,
+  "2022": 6476000000.0
+ },
+ "ebitda": {
+  "2025": 9480000000.0,
+  "2024": 8834000000.0,
+  "2023": 7239000000.0,
+  "2022": 7046000000.0
+ },
+ "total_debt": {
+  "2025": 14996000000.0,
+  "2024": 14222000000.0,
+  "2023": 9702000000.0,
+  "2022": 8489000000.0
+ },
+ "cash": {
+  "2025": 11468000000.0,
+  "2024": 12762000000.0,
+  "2023": 8736000000.0,
+  "2022": 7416000000.0
+ },
+ "equity": {
+  "2025": 55888000000.0,
+  "2024": 47495000000.0,
+  "2023": 39347000000.0,
+  "2022": 37744000000.0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "ticker": "EA",
+ "name": "Electronic Arts Inc",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Electronic Gaming & Multimedia",
+ "summary": "Electronic Arts Inc. develops, markets, publishes, and delivers games, content, and services for game consoles, PCs, and mobile phones worldwide. It develops and publishes games and experiences across diverse genres, such as sports, racing, first-person shooter, action, role-playing, and simulation; and live services offerings, including extra content and subscription offerings through its global football and American football franchises, such as EA SPORTS College Football and EA SPORTS Madden NFL, as well as based on its IP comprising The Sims, Apex Legends, and Battlefield. The company markets and sells its games and services through digital distribution and retail channels; and directly to mass market retailers, specialty stores, and distribution arrangements. Electronic Arts Inc. was incorporated in 1982 and is headquartered in Redwood City, California.",
+ "market_cap": 52925640704,
+ "price": 209.7,
+ "dividend_yield": 0.0036000002,
+ "employees": 14600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 7531000000.0,
+  "2025": 7463000000.0,
+  "2024": 7562000000.0,
+  "2023": 7426000000.0
+ },
+ "gross_profit": {
+  "2026": 5947000000.0,
+  "2025": 5920000000.0,
+  "2024": 5852000000.0,
+  "2023": 5634000000.0
+ },
+ "pretax_income": {
+  "2026": 1180000000.0,
+  "2025": 1605000000.0,
+  "2024": 1589000000.0,
+  "2023": 1326000000.0
+ },
+ "net_income": {
+  "2026": 887000000.0,
+  "2025": 1121000000.0,
+  "2024": 1273000000.0,
+  "2023": 802000000.0
+ },
+ "operating_income": {
+  "2026": 1162000000.0,
+  "2025": 1577000000.0,
+  "2024": 1580000000.0,
+  "2023": 1443000000.0
+ },
+ "ebitda": {
+  "2026": 1553000000.0,
+  "2025": 2060000000.0,
+  "2024": 2111000000.0,
+  "2023": 2029000000.0
+ },
+ "total_debt": {
+  "2026": 1548000000.0,
+  "2025": 1951000000.0,
+  "2024": 1948000000.0,
+  "2023": 1946000000.0
+ },
+ "cash": {
+  "2026": 2864000000.0,
+  "2025": 2136000000.0,
+  "2024": 2900000000.0,
+  "2023": 2424000000.0
+ },
+ "equity": {
+  "2026": 6764000000.0,
+  "2025": 6386000000.0,
+  "2024": 7513000000.0,
+  "2023": 7293000000.0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "ticker": "AMGN",
+ "name": "Amgen Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "summary": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. The company's principal products include Enbrel for the treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis; Otezla for the treatment of adult patients with plaque psoriasis, psoriatic arthritis, and oral ulcers associated with Behçet's disease; Prolia to treat postmenopausal women with osteoporosis; XGEVA for skeletal-related events prevention; Repatha, which reduces the risks of myocardial infarction, stroke, and coronary revascularization; Nplate for the treatment of patients with immune thrombocytopenia; KYPROLIS to treat patients with relapsed or refractory multiple myeloma; Aranesp to treat a lower-than-normal number of red blood cells and anemia; EVENITY for the treatment of osteoporosis in postmenopausal for women; Vectibix to treat patients with wild-type RAS metastatic colorectal cancer; BLINCYTO for the treatment of patients with acute lymphoblastic leukemia; TEPEZZA to treat thyroid eye disease; and KRYSTEXXA for the treatment of chronic refractory gout. It also markets other products, including PROLIA, REPATHA, OTEZLA, ENBREL, EVENITY, XGEVA, TEPEZZA, BLINCYTO, NPLATE, TEZSPIRE, KYPROLIS, ARANESP, KRYSTEXXA AND VECTIBIX, MVASI, PAVBLU, UPLIZNA, IMDELLTRA/IMDYLLTRA, AMJEVITA/AMGEVITA, TAVNEOS, NEULASTA, LUMAKRAS/LUMYKRAS, RAVICTI, PARSABIV, AIMOVIG, WEZLANA/WEZENLA, AND PROCYSBI. The company serves healthcare providers, including physicians or their cl",
+ "market_cap": 257225048064,
+ "price": 475.54,
+ "dividend_yield": 2.24,
+ "employees": 31500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 36751000000.0,
+  "2024": 33424000000.0,
+  "2023": 28190000000.0,
+  "2022": 26323000000.0
+ },
+ "gross_profit": {
+  "2025": 24714000000.0,
+  "2024": 20566000000.0,
+  "2023": 19739000000.0,
+  "2022": 19917000000.0
+ },
+ "pretax_income": {
+  "2025": 8976000000.0,
+  "2024": 4609000000.0,
+  "2023": 7855000000.0,
+  "2022": 7346000000.0
+ },
+ "net_income": {
+  "2025": 7711000000.0,
+  "2024": 4090000000.0,
+  "2023": 6717000000.0,
+  "2022": 6552000000.0
+ },
+ "operating_income": {
+  "2025": 9080000000.0,
+  "2024": 7258000000.0,
+  "2023": 7897000000.0,
+  "2022": 9566000000.0
+ },
+ "ebitda": {
+  "2025": 16898000000.0,
+  "2024": 13356000000.0,
+  "2023": 14801000000.0,
+  "2022": 12169000000.0
+ },
+ "total_debt": {
+  "2025": 54604000000.0,
+  "2024": 60099000000.0,
+  "2023": 64613000000.0,
+  "2022": 38945000000.0
+ },
+ "cash": {
+  "2025": 9129000000.0,
+  "2024": 11973000000.0,
+  "2023": 10944000000.0,
+  "2022": 7629000000.0
+ },
+ "equity": {
+  "2025": 8658000000.0,
+  "2024": 5877000000.0,
+  "2023": 6232000000.0,
+  "2022": 3661000000.0
+ }
+}

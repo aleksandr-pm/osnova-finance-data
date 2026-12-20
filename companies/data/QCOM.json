@@ -1,0 +1,67 @@
+{
+ "ticker": "QCOM",
+ "name": "QUALCOMM Incorporated",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and system software with connectivity and computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit, and ADAS/AD; and IoT, including personal AI and compute devices and industrial, networking, and robotics products. The QTL segment grants licenses or provides rights to use portions of its intellectual property portfolio, which include various patent rights useful in the manufacture and sale of wireless products comprising products implementing LTE, and/or OFDMA-based 5G products and derivatives; and grants licenses to use cellular standard-essential patents, including 3G, 4G and 5G for cellular devices. The QSI segment invests in early-stage companies in various industries, including AI, automotive, consumer, enterprise, IoT, and data center, as well as non-marketable and marketable equity securities, and convertible debt instruments. It is also involved in Qualcomm government technologies and data center businesses; and modular businesses that provides software platforms, tools, and cloud-based services that enable developers and enterprises ",
+ "market_cap": 180669513728,
+ "price": 168.85,
+ "dividend_yield": 2.19,
+ "employees": 57000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 43120000000.0,
+  "2025": 44284000000.0,
+  "2024": 38962000000.0,
+  "2023": 35820000000.0
+ },
+ "gross_profit": {
+  "2026": 22898000000.0,
+  "2025": 24546000000.0,
+  "2024": 21902000000.0,
+  "2023": 19951000000.0
+ },
+ "pretax_income": {
+  "2026": 9414000000.0,
+  "2025": 12663000000.0,
+  "2024": 10336000000.0,
+  "2023": 7443000000.0
+ },
+ "net_income": {
+  "2026": 13628000000.0,
+  "2025": 5541000000.0,
+  "2024": 10142000000.0,
+  "2023": 7232000000.0
+ },
+ "operating_income": {
+  "2026": 8658000000.0,
+  "2025": 12355000000.0,
+  "2024": 10071000000.0,
+  "2023": 8650000000.0
+ },
+ "ebitda": {
+  "2026": 11146000000.0,
+  "2025": 14735000000.0,
+  "2024": 12640000000.0,
+  "2023": 10858000000.0
+ },
+ "total_debt": {
+  "2026": 15112000000.0,
+  "2025": 14811000000.0,
+  "2024": 14634000000.0,
+  "2023": 15398000000.0
+ },
+ "cash": {
+  "2026": 4636000000.0,
+  "2025": 5520000000.0,
+  "2024": 7849000000.0,
+  "2023": 8450000000.0
+ },
+ "equity": {
+  "2026": 30401000000.0,
+  "2025": 21206000000.0,
+  "2024": 26274000000.0,
+  "2023": 21581000000.0
+ }
+}

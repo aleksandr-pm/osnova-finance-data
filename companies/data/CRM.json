@@ -1,0 +1,67 @@
+{
+ "ticker": "CRM",
+ "name": "Salesforce, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agentforce, which enables customers to build, deploy, and manage enterprise-grade, autonomous AI agents at scale, enabling humans and agents to work together; Agentforce Sales, an integrated platform that brings together the power of humans with AI agents to help sales teams for selling, managing, and automating entire sales processes; Agentforce Service, which enables companies in every industry to bring all of their customer, employee, IT, and field service needs onto one integrated AI-powered platform; Data 360, a data engine that gives AI agents their context and serves as the foundation for how customers unify service offerings, making their data actionable for both humans and agents; Informatica, an AI-powered data management platform that enables customers to discover, integrate, govern, and deliver trusted data at scale across hybrid and multi-cloud environments; and Slack, a conversational interface for the agentic enterprise where people and agents work together, connecting knowledge, actions, and data in real time. It also provides marketing platforms; commerce services, which empower shopping experiences across various customer touchpoints; integration and analytics solutions; Salesforce Starter, a suite for small and medium-sized businesses that brings sales, service, ma",
+ "market_cap": 125497360384,
+ "price": 157.66,
+ "dividend_yield": 1.11,
+ "employees": 83334,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 41525000000.0,
+  "2025": 37895000000.0,
+  "2024": 34857000000.0,
+  "2023": 31352000000.0
+ },
+ "gross_profit": {
+  "2026": 32255000000.0,
+  "2025": 29252000000.0,
+  "2024": 26316000000.0,
+  "2023": 22992000000.0
+ },
+ "pretax_income": {
+  "2026": 9520000000.0,
+  "2025": 7438000000.0,
+  "2024": 4950000000.0,
+  "2023": 660000000.0
+ },
+ "net_income": {
+  "2026": 7457000000.0,
+  "2025": 6197000000.0,
+  "2024": 4136000000.0,
+  "2023": 208000000.0
+ },
+ "operating_income": {
+  "2026": 8917000000.0,
+  "2025": 7666000000.0,
+  "2024": 5999000000.0,
+  "2023": 1858000000.0
+ },
+ "ebitda": {
+  "2026": 12117000000.0,
+  "2025": 11725000000.0,
+  "2024": 11223000000.0,
+  "2023": 6711000000.0
+ },
+ "total_debt": {
+  "2026": 17176000000.0,
+  "2025": 11392000000.0,
+  "2024": 12588000000.0,
+  "2023": 14088000000.0
+ },
+ "cash": {
+  "2026": 7327000000.0,
+  "2025": 8848000000.0,
+  "2024": 8472000000.0,
+  "2023": 7016000000.0
+ },
+ "equity": {
+  "2026": 59142000000.0,
+  "2025": 61173000000.0,
+  "2024": 59646000000.0,
+  "2023": 58359000000.0
+ }
+}

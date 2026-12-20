@@ -1,0 +1,67 @@
+{
+ "ticker": "JNJ",
+ "name": "Johnson & Johnson",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "summary": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and cardiovascular and metabolism distributed through retailers, wholesalers, distributors, hospitals, and healthcare professionals for prescription use. The MedTech segment provides a portfolio of products used in the surgery, orthopedic, cardiovascular, and vision fields distributed through wholesalers, hospitals and retailers, and used in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics. This segment also offers products and enabling technologies that support joint reconstruction, trauma, spine, sports related injuries, and others, as well as open, laparoscopic, and robotic surgical procedures; instrumentation, energy devices, stapling systems, wound closure, biosurgery products, and digital and robotic technologies; breast aesthetics and reconstruction; contact lenses under the ACUVUE brand; intraocular lenses for cataract surgery, and other products used in cataract and refractive procedures under the TECNIS brand. The company was founded in 1886 and is based in New Brunswick, New Jersey.",
+ "market_cap": 611721609216,
+ "price": 254.11,
+ "dividend_yield": 2.12,
+ "employees": 138200,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 94193000000.0,
+  "2024": 88821000000.0,
+  "2023": 85159000000.0,
+  "2022": 79990000000.0
+ },
+ "gross_profit": {
+  "2025": 63937000000.0,
+  "2024": 61350000000.0,
+  "2023": 58606000000.0,
+  "2022": 55394000000.0
+ },
+ "pretax_income": {
+  "2025": 32581000000.0,
+  "2024": 16687000000.0,
+  "2023": 15062000000.0,
+  "2022": 19359000000.0
+ },
+ "net_income": {
+  "2025": 26804000000.0,
+  "2024": 14066000000.0,
+  "2023": 35153000000.0,
+  "2022": 17941000000.0
+ },
+ "operating_income": {
+  "2025": 25596000000.0,
+  "2024": 21249000000.0,
+  "2023": 22009000000.0,
+  "2022": 21013000000.0
+ },
+ "ebitda": {
+  "2025": 35164000000.0,
+  "2024": 31826000000.0,
+  "2023": 24122000000.0,
+  "2022": 27663000000.0
+ },
+ "total_debt": {
+  "2025": 47933000000.0,
+  "2024": 36634000000.0,
+  "2023": 29332000000.0,
+  "2022": 39642000000.0
+ },
+ "cash": {
+  "2025": 19709000000.0,
+  "2024": 24105000000.0,
+  "2023": 21859000000.0,
+  "2022": 12889000000.0
+ },
+ "equity": {
+  "2025": 81544000000.0,
+  "2024": 71490000000.0,
+  "2023": 68774000000.0,
+  "2022": 76804000000.0
+ }
+}

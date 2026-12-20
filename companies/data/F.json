@@ -1,0 +1,67 @@
+{
+ "ticker": "F",
+ "name": "Ford Motor Company",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Auto Manufacturers",
+ "summary": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico, and internationally. It operates through Ford Blue, Ford Model e, Ford Pro, and Ford Credit segments. The company sells Ford and Lincoln internal combustion engine and hybrid vehicles, electric vehicles, service parts, accessories, and digital services for retail customers; develops EV and digital vehicle technologies, and software; and provides telematics and EV charging solutions. It also sells Ford and Lincoln vehicles, service parts, and accessories through distributors and dealers, as well as through dealerships to commercial fleet customers, daily rental car companies, and governments. In addition, it engages in vehicle-related financing and leasing activities to and through automotive dealers. Further, the company provides retail installment sale contracts for new and used vehicles; and direct financing leases for new vehicles to retail and commercial customers, such as leasing companies, government entities, daily rental companies, and fleet customers. Additionally, it offers wholesale loans to dealers to finance the purchase of vehicle inventory; and loans to dealers to finance working capital and enhance dealership facilities, purchase dealership real estate, and other dealer vehicle programs. Ford Motor Company was incorporated in 1903 and is based in Dearborn, Michig",
+ "market_cap": 47359557632,
+ "price": 11.86,
+ "dividend_yield": 5.17,
+ "employees": 169000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 187267000000.0,
+  "2024": 184992000000.0,
+  "2023": 176191000000.0,
+  "2022": 158057000000.0
+ },
+ "gross_profit": {
+  "2025": 1680000000.0,
+  "2024": 15506000000.0,
+  "2023": 16160000000.0,
+  "2022": 17164000000.0
+ },
+ "pretax_income": {
+  "2025": -11830000000.0,
+  "2024": 7233000000.0,
+  "2023": 3967000000.0,
+  "2022": -3016000000.0
+ },
+ "net_income": {
+  "2025": -8182000000.0,
+  "2024": 5879000000.0,
+  "2023": 4347000000.0,
+  "2022": -1981000000.0
+ },
+ "operating_income": {
+  "2025": -9169000000.0,
+  "2024": 5219000000.0,
+  "2023": 5458000000.0,
+  "2022": 6276000000.0
+ },
+ "ebitda": {
+  "2025": 3292000000.0,
+  "2024": 14278000000.0,
+  "2023": 12013000000.0,
+  "2022": 12277000000.0
+ },
+ "total_debt": {
+  "2025": 165738000000.0,
+  "2024": 160862000000.0,
+  "2023": 151107000000.0,
+  "2022": 140474000000.0
+ },
+ "cash": {
+  "2025": 23356000000.0,
+  "2024": 22935000000.0,
+  "2023": 24862000000.0,
+  "2022": 25134000000.0
+ },
+ "equity": {
+  "2025": 35952000000.0,
+  "2024": 44835000000.0,
+  "2023": 42773000000.0,
+  "2022": 43242000000.0
+ }
+}

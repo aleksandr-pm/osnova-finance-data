@@ -1,0 +1,67 @@
+{
+ "ticker": "ABBV",
+ "name": "AbbVie Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "summary": "AbbVie Inc., a research-based biopharmaceutical company, engages in the research and development, manufacturing, commercializing, and sale of medicines and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases; Rinvoq to treat inflammatory diseases; Imbruvica for the treatment of adult patients with blood cancers; Venclexta to treat blood cancers; Elahere to treat various cancer; and Epkinly to treat lymphoma; and Emrelis for the treatment of lung cancer. It also provides facial injectables, plastics and regenerative medicine, body contouring, and skincare products; botox Cosmetic for the treatment of glabellar lines, crow's feet, forehead lines, and platysma bands; Juvederm Collection to treat volume loss in the temples, undereye, cheeks, chin, lips and lower face; Vraylar to treat schizophrenia, bipolar disorder, and depressive disorder; Duodopa to treat Parkinson's disease; Ubrelvy to treat migraine; Qulipta for episodic and chronic migraine; and Vyalev for the treatment of motor fluctuations, as well as Botox Therapeutic to treat chronic migraine, overactive bladder, spasticity, cervical dystonia, and other conditions. In addition, the company offers Ozurdex for visual impairment; Lumigan/Ganfort and Alphagan/Combigan for the reduction of elevated intraocular pressure in patients with open angle glaucoma or ocular hypertension; and other eye care products, including Refresh/Optive, Xen, Durysta, and Restasis. Further, it provides Mavyret to treat ch",
+ "market_cap": 504071159808,
+ "price": 285.17,
+ "dividend_yield": 2.43,
+ "employees": 57000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 61160000000.0,
+  "2024": 56334000000.0,
+  "2023": 54318000000.0,
+  "2022": 58054000000.0
+ },
+ "gross_profit": {
+  "2025": 42956000000.0,
+  "2024": 39430000000.0,
+  "2023": 33903000000.0,
+  "2022": 40640000000.0
+ },
+ "pretax_income": {
+  "2025": 6597000000.0,
+  "2024": 3716000000.0,
+  "2023": 6250000000.0,
+  "2022": 13477000000.0
+ },
+ "net_income": {
+  "2025": 4186000000.0,
+  "2024": 4238000000.0,
+  "2023": 4820000000.0,
+  "2022": 11782000000.0
+ },
+ "operating_income": {
+  "2025": 20091000000.0,
+  "2024": 11894000000.0,
+  "2023": 13535000000.0,
+  "2022": 18814000000.0
+ },
+ "ebitda": {
+  "2025": 22703000000.0,
+  "2024": 17688000000.0,
+  "2023": 18096000000.0,
+  "2022": 25019000000.0
+ },
+ "total_debt": {
+  "2025": 67496000000.0,
+  "2024": 67144000000.0,
+  "2023": 59385000000.0,
+  "2022": 63271000000.0
+ },
+ "cash": {
+  "2025": 5229000000.0,
+  "2024": 5524000000.0,
+  "2023": 12814000000.0,
+  "2022": 9201000000.0
+ },
+ "equity": {
+  "2025": -3270000000.0,
+  "2024": 3325000000.0,
+  "2023": 10360000000.0,
+  "2022": 17254000000.0
+ }
+}

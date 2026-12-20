@@ -1,0 +1,67 @@
+{
+ "ticker": "TXN",
+ "name": "Texas Instruments Incorporated",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers, processors, wireless connectivity, and radar products; and applications processors for specific computing activity. It also provides DLP products primarily for use in projecting high-definition images; calculators; and application-specific integrated circuits. Its products are used in various markets, such as industrial, automotive, personal electronics, communications equipment, enterprise systems, calculators, and others. The company markets and sells its semiconductor products through direct sales and",
+ "market_cap": 274039701504,
+ "price": 299.9,
+ "dividend_yield": 2.09,
+ "employees": 33000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 17682000000.0,
+  "2024": 15641000000.0,
+  "2023": 17519000000.0,
+  "2022": 20028000000.0
+ },
+ "gross_profit": {
+  "2025": 10083000000.0,
+  "2024": 9094000000.0,
+  "2023": 11019000000.0,
+  "2022": 13771000000.0
+ },
+ "pretax_income": {
+  "2025": 5710000000.0,
+  "2024": 5453000000.0,
+  "2023": 7418000000.0,
+  "2022": 10032000000.0
+ },
+ "net_income": {
+  "2025": 4973000000.0,
+  "2024": 4775000000.0,
+  "2023": 6476000000.0,
+  "2022": 8709000000.0
+ },
+ "operating_income": {
+  "2025": 6140000000.0,
+  "2024": 5341000000.0,
+  "2023": 7331000000.0,
+  "2022": 10397000000.0
+ },
+ "ebitda": {
+  "2025": 8369000000.0,
+  "2024": 7417000000.0,
+  "2023": 9009000000.0,
+  "2022": 11482000000.0
+ },
+ "total_debt": {
+  "2025": 14048000000.0,
+  "2024": 13596000000.0,
+  "2023": 11223000000.0,
+  "2022": 8735000000.0
+ },
+ "cash": {
+  "2025": 3225000000.0,
+  "2024": 3200000000.0,
+  "2023": 2964000000.0,
+  "2022": 3050000000.0
+ },
+ "equity": {
+  "2025": 16273000000.0,
+  "2024": 16903000000.0,
+  "2023": 16897000000.0,
+  "2022": 14577000000.0
+ }
+}

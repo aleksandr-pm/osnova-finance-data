@@ -1,0 +1,67 @@
+{
+ "ticker": "CVX",
+ "name": "Chevron Corporation",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Integrated",
+ "summary": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe, Africa, Asia, and Australia. The company was formerly known as ChevronTexaco Corporation and changed its name to Chevron Corporation in May 2005. Chevron Corporation was founded in 1879 and is headquartered in Houston, Texas.",
+ "market_cap": 391362969600,
+ "price": 200.57,
+ "dividend_yield": 3.62,
+ "employees": 43039,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 184432000000.0,
+  "2024": 193414000000.0,
+  "2023": 196913000000.0,
+  "2022": 235717000000.0
+ },
+ "gross_profit": {
+  "2025": 56086000000.0,
+  "2024": 56926000000.0,
+  "2023": 60391000000.0,
+  "2022": 73982000000.0
+ },
+ "pretax_income": {
+  "2025": 19743000000.0,
+  "2024": 27506000000.0,
+  "2023": 29584000000.0,
+  "2022": 49674000000.0
+ },
+ "net_income": {
+  "2025": 12299000000.0,
+  "2024": 17661000000.0,
+  "2023": 21369000000.0,
+  "2022": 35465000000.0
+ },
+ "operating_income": {
+  "2025": 16674000000.0,
+  "2024": 18917000000.0,
+  "2023": 26229000000.0,
+  "2022": 39950000000.0
+ },
+ "ebitda": {
+  "2025": 41417000000.0,
+  "2024": 45811000000.0,
+  "2023": 47815000000.0,
+  "2022": 65485000000.0
+ },
+ "total_debt": {
+  "2025": 40758000000.0,
+  "2024": 24541000000.0,
+  "2023": 20836000000.0,
+  "2022": 23339000000.0
+ },
+ "cash": {
+  "2025": 6293000000.0,
+  "2024": 6781000000.0,
+  "2023": 8178000000.0,
+  "2022": 17678000000.0
+ },
+ "equity": {
+  "2025": 186450000000.0,
+  "2024": 152318000000.0,
+  "2023": 160957000000.0,
+  "2022": 159282000000.0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "ticker": "MO",
+ "name": "Altria Group, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Tobacco",
+ "summary": "Altria Group, Inc., through its subsidiaries, manufactures and sells smokeable and oral tobacco products in the United States. It offers cigarettes primarily under the Marlboro brand; large cigars and pipe tobacco under the Black & Mild brand; moist smokeless tobacco and oral tobacco products under the Copenhagen, Skoal, Red Seal, and Husky brands; oral nicotine pouches under the on! brand; and e-vapor products under the NJOY ACE brand. The company sells its products to distributors, as well as large retail organizations, such as chain stores. Altria Group, Inc. was founded in 1822 and is headquartered in Richmond, Virginia.",
+ "market_cap": 127069945856,
+ "price": 76.39,
+ "dividend_yield": 5.86,
+ "employees": 5900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 23279000000.0,
+  "2024": 24018000000.0,
+  "2023": 24483000000.0,
+  "2022": 25096000000.0
+ },
+ "gross_profit": {
+  "2025": 14542000000.0,
+  "2024": 14367000000.0,
+  "2023": 14284000000.0,
+  "2022": 14246000000.0
+ },
+ "pretax_income": {
+  "2025": 9389000000.0,
+  "2024": 13658000000.0,
+  "2023": 10928000000.0,
+  "2022": 7389000000.0
+ },
+ "net_income": {
+  "2025": 6927000000.0,
+  "2024": 11236000000.0,
+  "2023": 8113000000.0,
+  "2022": 5751000000.0
+ },
+ "operating_income": {
+  "2025": 12035000000.0,
+  "2024": 11630000000.0,
+  "2023": 11547000000.0,
+  "2022": 11919000000.0
+ },
+ "ebitda": {
+  "2025": 12968000000.0,
+  "2024": 12757000000.0,
+  "2023": 12349000000.0,
+  "2022": 8743000000.0
+ },
+ "total_debt": {
+  "2025": 25709000000.0,
+  "2024": 24926000000.0,
+  "2023": 26233000000.0,
+  "2022": 26680000000.0
+ },
+ "cash": {
+  "2025": 4474000000.0,
+  "2024": 3127000000.0,
+  "2023": 3686000000.0,
+  "2022": 4030000000.0
+ },
+ "equity": {
+  "2025": -3502000000.0,
+  "2024": -2238000000.0,
+  "2023": -3540000000.0,
+  "2022": -3973000000.0
+ }
+}

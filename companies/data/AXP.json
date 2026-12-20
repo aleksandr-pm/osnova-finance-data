@@ -1,0 +1,52 @@
+{
+ "ticker": "AXP",
+ "name": "American Express Company",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Credit Services",
+ "summary": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand, Latin America, Canada, the Caribbean, and internationally. It operates through four segments: U.S. Consumer Services, Commercial Services, International Card Services, and Global Merchant and Network Services. The company offers credit and charge cards and complementary products and services, including travel, dining, and lifestyle and expense management products and services; and banking and other payment and financing products and services, including deposits and non-card lending. It also provides merchant acquisition and processing, servicing and settlement, fraud prevention, and point-of-sale marketing and information products and services, as well as network services. The company offers its products and services to consumers, small businesses, mid-sized companies, and large corporations through mobile and online applications, affiliate marketing, customer referral programs, third-party service providers and business partners, in-house sales teams, direct mail, telephone, and direct response advertising. American Express Company was founded in 1850 and is headquartered in New York, New York.",
+ "market_cap": 202654220288,
+ "price": 302.22,
+ "dividend_yield": 1.27,
+ "employees": 76800,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 72230000000.0,
+  "2024": 65949000000.0,
+  "2023": 60515000000.0,
+  "2022": 52862000000.0
+ },
+ "gross_profit": {},
+ "pretax_income": {
+  "2025": 13795000000.0,
+  "2024": 12895000000.0,
+  "2023": 10513000000.0,
+  "2022": 9585000000.0
+ },
+ "net_income": {
+  "2025": 10701000000.0,
+  "2024": 9995000000.0,
+  "2023": 8252000000.0,
+  "2022": 7400000000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 57759000000.0,
+  "2024": 51089000000.0,
+  "2023": 49159000000.0,
+  "2022": 43921000000.0
+ },
+ "cash": {
+  "2025": 47708000000.0,
+  "2024": 40552000000.0,
+  "2023": 46530000000.0,
+  "2022": 33537000000.0
+ },
+ "equity": {
+  "2025": 33474000000.0,
+  "2024": 30264000000.0,
+  "2023": 28057000000.0,
+  "2022": 24711000000.0
+ }
+}

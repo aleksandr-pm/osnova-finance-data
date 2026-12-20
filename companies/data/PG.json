@@ -1,0 +1,67 @@
+{
+ "ticker": "PG",
+ "name": "The Procter & Gamble Company",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners, shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences, Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing products under the Native, Old Spice, Safeguard, and Secret brands; and facial moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also provides blades, razors, shave products, appliances, and other grooming products under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes, toothpastes, and other oral care products under the Crest and Oral-B brands; and gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements, and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol, and Vicks brands. Further, it provides fabric enhancers, and laundry additives and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze, Mr. Clean, and Swiffer brands. Additionally, the company offers baby wipes, taped diapers, and pants under the Luvs and Pampers brands; adult incontinence and menstrual care products under the Always, Always Discreet, and Tampax brands; and paper towels, tissues, and t",
+ "market_cap": 403943227392,
+ "price": 174.28,
+ "dividend_yield": 2.53,
+ "employees": 104000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 87032000000.0,
+  "2025": 84284000000.0,
+  "2024": 84039000000.0,
+  "2023": 82006000000.0
+ },
+ "gross_profit": {
+  "2026": 43670000000.0,
+  "2025": 43120000000.0,
+  "2024": 43191000000.0,
+  "2023": 39246000000.0
+ },
+ "pretax_income": {
+  "2026": 20377000000.0,
+  "2025": 20167000000.0,
+  "2024": 18761000000.0,
+  "2023": 18353000000.0
+ },
+ "net_income": {
+  "2026": 15754000000.0,
+  "2025": 15682000000.0,
+  "2024": 14595000000.0,
+  "2023": 14371000000.0
+ },
+ "operating_income": {
+  "2026": 19748000000.0,
+  "2025": 20451000000.0,
+  "2024": 19886000000.0,
+  "2023": 18134000000.0
+ },
+ "ebitda": {
+  "2026": 24414000000.0,
+  "2025": 23921000000.0,
+  "2024": 23923000000.0,
+  "2023": 21823000000.0
+ },
+ "total_debt": {
+  "2026": 35026000000.0,
+  "2025": 35463000000.0,
+  "2024": 33369000000.0,
+  "2023": 35424000000.0
+ },
+ "cash": {
+  "2026": 9942000000.0,
+  "2025": 9556000000.0,
+  "2024": 9482000000.0,
+  "2023": 8246000000.0
+ },
+ "equity": {
+  "2026": 54081000000.0,
+  "2025": 52012000000.0,
+  "2024": 50286000000.0,
+  "2023": 46777000000.0
+ }
+}

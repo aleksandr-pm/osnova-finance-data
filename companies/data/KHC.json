@@ -1,0 +1,67 @@
+{
+ "ticker": "KHC",
+ "name": "The Kraft Heinz Company",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "The Kraft Heinz Company, together with its subsidiaries, manufactures and markets food and beverage products in North America and internationally. Its products include condiments, sauces, dressings, and spreads; cheese, frozen potato products, and other frozen meals; meal kits, frozen snacks, and pickles; dry packaged desserts, refrigerated ready to eat desserts, and other dessert toppings; ready to drink and powdered beverages, and liquid concentrates; American sliced and recipe cheeses; mainstream coffee, coffee pods, and premium coffee; and cold cuts, bacon, and hot dogs. It offers its products under the Kraft, Oscar Mayer, Heinz, Philadelphia, Lunchables, Velveeta, Ore-Ida, Capri Sun, Maxwell House, Kool-Aid, Jell-O, ABC, Master, Quero, Golden Circle, Wattie's, Pudliszki, and Plasmon brands, as well as Bagel Bites, Claussen, A1, and Cool Whip. It sells its products through its own sales organizations, as well as through independent brokers, agents, and distributors to chain, wholesale, cooperative, and independent grocery accounts; convenience, value, and club stores; pharmacies and drug stores; mass merchants; foodservice distributors; institutions, including hotels, restaurants, bakeries, hospitals, health care facilities, and government agencies; and various e-commerce platforms and retailers. The company has a strategic partnership with the National Football League. The company was formerly known as H.J. Heinz Holding Corporation and changed its name to The Kraft Hein",
+ "market_cap": 27808143360,
+ "price": 23.49,
+ "dividend_yield": 6.81,
+ "employees": 35000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 24942000000.0,
+  "2024": 25846000000.0,
+  "2023": 26640000000.0,
+  "2022": 26485000000.0
+ },
+ "gross_profit": {
+  "2025": 8309000000.0,
+  "2024": 8968000000.0,
+  "2023": 8926000000.0,
+  "2022": 8122000000.0
+ },
+ "pretax_income": {
+  "2025": -5445000000.0,
+  "2024": 856000000.0,
+  "2023": 3633000000.0,
+  "2022": 2966000000.0
+ },
+ "net_income": {
+  "2025": -5846000000.0,
+  "2024": 2744000000.0,
+  "2023": 2855000000.0,
+  "2022": 2363000000.0
+ },
+ "operating_income": {
+  "2025": 4637000000.0,
+  "2024": 5352000000.0,
+  "2023": 5234000000.0,
+  "2022": 4547000000.0
+ },
+ "ebitda": {
+  "2025": 5840000000.0,
+  "2024": 6490000000.0,
+  "2023": 6178000000.0,
+  "2022": 5652000000.0
+ },
+ "total_debt": {
+  "2025": 21219000000.0,
+  "2024": 19869000000.0,
+  "2023": 20032000000.0,
+  "2022": 20070000000.0
+ },
+ "cash": {
+  "2025": 2615000000.0,
+  "2024": 1334000000.0,
+  "2023": 1400000000.0,
+  "2022": 1040000000.0
+ },
+ "equity": {
+  "2025": 41664000000.0,
+  "2024": 49185000000.0,
+  "2023": 49526000000.0,
+  "2022": 48678000000.0
+ }
+}

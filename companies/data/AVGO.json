@@ -1,0 +1,67 @@
+{
+ "ticker": "AVGO",
+ "name": "Broadcom Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. It operates through Semiconductor Solutions and Infrastructure Software segments. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touch controllers, and inductive charging ASICS; servers and storage system solutions, such as PCIE switches, RAID and HBA products, fibre channel products, and HDD & SSD solutions; broadband solutions, includes set-top box, and broadband access; and industrial. It also offers a private cloud software portfolio, including the VMware Cloud Foundation, Edge, vSphere foundation, telco cloud platform, live recovery, application networking and security, agent and application platform services; mainframe software, such as AIOPS & automation, database & data management, DEVX & DEVOPS, cybersecurity & compliance management, beyond code programs, foundational & open mainframe solutions; cybersecurity, such as endpoint, network, information, application security, and identity & access management; enterprise software; and fibre channel networking. Its products are used in various applications in enterprise and data center networking, including artificial intelligence networking and connectivity, home",
+ "market_cap": 1870773878784,
+ "price": 391.05,
+ "dividend_yield": 0.74,
+ "employees": 31000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 106531000000.0,
+  "2025": 63887000000.0,
+  "2024": 51574000000.0,
+  "2023": 35819000000.0
+ },
+ "gross_profit": {
+  "2025": 43294000000.0,
+  "2024": 32509000000.0,
+  "2023": 24690000000.0,
+  "2022": 22095000000.0
+ },
+ "pretax_income": {
+  "2025": 22729000000.0,
+  "2024": 9916000000.0,
+  "2023": 15097000000.0,
+  "2022": 12434000000.0
+ },
+ "net_income": {
+  "2025": 23126000000.0,
+  "2024": 5895000000.0,
+  "2023": 14082000000.0,
+  "2022": 11223000000.0
+ },
+ "operating_income": {
+  "2025": 26075000000.0,
+  "2024": 14996000000.0,
+  "2023": 16451000000.0,
+  "2022": 14282000000.0
+ },
+ "ebitda": {
+  "2025": 35322000000.0,
+  "2024": 25424000000.0,
+  "2023": 20787000000.0,
+  "2022": 19381000000.0
+ },
+ "total_debt": {
+  "2025": 65136000000.0,
+  "2024": 67566000000.0,
+  "2023": 39229000000.0,
+  "2022": 39515000000.0
+ },
+ "cash": {
+  "2025": 16178000000.0,
+  "2024": 9348000000.0,
+  "2023": 14189000000.0,
+  "2022": 12416000000.0
+ },
+ "equity": {
+  "2025": 81292000000.0,
+  "2024": 67678000000.0,
+  "2023": 23988000000.0,
+  "2022": 22709000000.0
+ }
+}

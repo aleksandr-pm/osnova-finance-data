@@ -1,0 +1,67 @@
+{
+ "ticker": "LOW",
+ "name": "Lowe's Companies, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Home Improvement Retail",
+ "summary": "Lowe's Companies, Inc., together with its subsidiaries, operates as a home improvement retailer in the United States and Canada. It provides a line of products for construction, maintenance, repair, remodeling, and decorating. The company also offers home improvement products, such as appliances, seasonal and outdoor living, lumber, lawn and garden, kitchens and bath, hardware, building materials, millwork, paint, rough plumbing, tools, electrical, flooring, and décor. In addition, it provides installation services through independent contractors in various product categories; and extended protection plans and repair services. Further, the company provides design, distribution, and installation services for interior surface finishes to home builders and property managers. It sells its national brand-name merchandise and private brand products to professional customers, individual homeowners, and renters. The company serves its products through Lowes.com website, mobile applications, retail home improvement stores and outlet stores, and its branches. Lowe's Companies, Inc. was founded in 1921 and is based in Mooresville, North Carolina.",
+ "market_cap": 122420658176,
+ "price": 218.2,
+ "dividend_yield": 2.32,
+ "employees": 300000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 86286000000.0,
+  "2025": 83674000000.0,
+  "2024": 86377000000.0,
+  "2023": 97059000000.0
+ },
+ "gross_profit": {
+  "2026": 28885000000.0,
+  "2025": 27877000000.0,
+  "2024": 28844000000.0,
+  "2023": 32257000000.0
+ },
+ "pretax_income": {
+  "2026": 8747000000.0,
+  "2025": 9153000000.0,
+  "2024": 10175000000.0,
+  "2023": 9036000000.0
+ },
+ "net_income": {
+  "2026": 6636000000.0,
+  "2025": 6940000000.0,
+  "2024": 7706000000.0,
+  "2023": 6416000000.0
+ },
+ "operating_income": {
+  "2026": 10153000000.0,
+  "2025": 10466000000.0,
+  "2024": 11557000000.0,
+  "2023": 10159000000.0
+ },
+ "ebitda": {
+  "2026": 12468000000.0,
+  "2025": 12597000000.0,
+  "2024": 13581000000.0,
+  "2023": 12177000000.0
+ },
+ "total_debt": {
+  "2026": 44677000000.0,
+  "2025": 39678000000.0,
+  "2024": 40145000000.0,
+  "2023": 37994000000.0
+ },
+ "cash": {
+  "2026": 982000000.0,
+  "2025": 1761000000.0,
+  "2024": 921000000.0,
+  "2023": 1348000000.0
+ },
+ "equity": {
+  "2026": -9917000000.0,
+  "2025": -14231000000.0,
+  "2024": -15050000000.0,
+  "2023": -14254000000.0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "ticker": "DE",
+ "name": "Deere & Company",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Farm & Heavy Construction Machinery",
+ "summary": "Deere & Company manufactures and distributes various equipment worldwide. It operates through Production and Precision Agriculture, Small Agriculture and Turf, Construction and Forestry, and Financial Services segments. The Production and Precision Agriculture segment provides 4WD/track and row crop tractors, mid-size tractors, harvesters, cotton pickers and strippers, sugarcane harvesters and loaders, soil preparation, tillage, seeding, and crop care equipment; and application equipment, such as sprayer and nutrient management, soil preparation machinery, and related attachments and service parts. The Small Agriculture and Turf segment offers specialty, utility, and compact tractors; self-propelled forage harvesters and attachments; rotary mowers, hay and forage equipment, and utility vehicles; turf and utility equipment, including riding lawn, commercial mowing, and golf course equipment, and utility vehicles, as well as implements for mowing, tilling, snow and debris handling, aerating, residential, commercial, golf, and sports turf care applications. The Construction and Forestry segment provides backhoe loaders, crawler dozers and loaders, loaders, excavators, motor graders, articulated dump trucks, skid-steer loaders, milling machines, recyclers, slipform and asphalt pavers, surface miners, compactors, tandem, static rollers, mobile crushers and screens, mobile and stationary asphalt plants, and log harvesters; and road building and rehabilitation equipment. The Financi",
+ "market_cap": 167897595904,
+ "price": 622.73,
+ "dividend_yield": 1.11,
+ "employees": 35500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 47704000000.0,
+  "2025": 45684000000.0,
+  "2024": 51716000000.0,
+  "2023": 61251000000.0
+ },
+ "gross_profit": {
+  "2025": 16295000000.0,
+  "2024": 19495000000.0,
+  "2023": 22306000000.0,
+  "2022": 15730000000.0
+ },
+ "pretax_income": {
+  "2025": 6257000000.0,
+  "2024": 9206000000.0,
+  "2023": 13019000000.0,
+  "2022": 9127000000.0
+ },
+ "net_income": {
+  "2025": 5027000000.0,
+  "2024": 7100000000.0,
+  "2023": 10166000000.0,
+  "2022": 7131000000.0
+ },
+ "operating_income": {
+  "2025": 8416000000.0,
+  "2024": 11427000000.0,
+  "2023": 14591000000.0,
+  "2022": 9026000000.0
+ },
+ "ebitda": {
+  "2025": 11599000000.0,
+  "2024": 14597000000.0,
+  "2023": 17536000000.0,
+  "2022": 11804000000.0
+ },
+ "total_debt": {
+  "2025": 64250000000.0,
+  "2024": 65463000000.0,
+  "2023": 63692000000.0,
+  "2022": 52201000000.0
+ },
+ "cash": {
+  "2025": 8276000000.0,
+  "2024": 7324000000.0,
+  "2023": 7458000000.0,
+  "2022": 4774000000.0
+ },
+ "equity": {
+  "2025": 25950000000.0,
+  "2024": 22836000000.0,
+  "2023": 21785000000.0,
+  "2022": 20262000000.0
+ }
+}

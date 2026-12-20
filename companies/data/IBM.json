@@ -1,0 +1,67 @@
+{
+ "ticker": "IBM",
+ "name": "International Business Machines Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Information Technology Services",
+ "summary": "International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate. The Consulting segment delivers strategy and technology services and intelligent operations, providing business transformation, technology implementation, managed services, application modernization, and AI-powered solutions. The Infrastructure segment provides on-premises and cloud-based server, and storage solutions, as well as life-cycle services for hybrid cloud infrastructure deployment. The Financing segment offers client and commercial financing, and facilitates IBM clients' acquisition of hardware, software, and services. It operates a data streaming platform. The company has partnerships with various companies, including hyperscalers, service providers, global system integrators, and software and hardware vendors that include Adobe, Amazon Web Services, Microsoft, Oracle, Salesforce, Samsung Electronics and SAP, and others. It also has a collaboration with Arm Holdings plc to develop new dual-architecture hardware for AI and data intensive workloads; partnership with three.ws to advance ai-powered 3d agent",
+ "market_cap": 261401509888,
+ "price": 276.58,
+ "dividend_yield": 2.5,
+ "employees": 264300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 67535000000.0,
+  "2024": 62753000000.0,
+  "2023": 61860000000.0,
+  "2022": 60530000000.0
+ },
+ "gross_profit": {
+  "2025": 39297000000.0,
+  "2024": 35551000000.0,
+  "2023": 34300000000.0,
+  "2022": 32687000000.0
+ },
+ "pretax_income": {
+  "2025": 10328000000.0,
+  "2024": 5797000000.0,
+  "2023": 8690000000.0,
+  "2022": 1156000000.0
+ },
+ "net_income": {
+  "2025": 10593000000.0,
+  "2024": 6023000000.0,
+  "2023": 7502000000.0,
+  "2022": 1639000000.0
+ },
+ "operating_income": {
+  "2025": 12492000000.0,
+  "2024": 10074000000.0,
+  "2023": 9382000000.0,
+  "2022": 8174000000.0
+ },
+ "ebitda": {
+  "2025": 18313000000.0,
+  "2024": 12317000000.0,
+  "2023": 14753000000.0,
+  "2022": 7034000000.0
+ },
+ "total_debt": {
+  "2025": 64607000000.0,
+  "2024": 58396000000.0,
+  "2023": 59935000000.0,
+  "2022": 54013000000.0
+ },
+ "cash": {
+  "2025": 13587000000.0,
+  "2024": 13947000000.0,
+  "2023": 13068000000.0,
+  "2022": 7886000000.0
+ },
+ "equity": {
+  "2025": 32648000000.0,
+  "2024": 27307000000.0,
+  "2023": 22533000000.0,
+  "2022": 21944000000.0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "ticker": "T",
+ "name": "AT&T Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Telecom Services",
+ "summary": "AT&T Inc. provides telecommunications and technology services worldwide. It operates through two segments, Communications and Latin America. The Communications segment offers wireless voice and data communications services; and sells handsets, wireless data cards, wireless computing devices, carrying cases/protective covers, and wireless chargers through its own company-owned stores, agents, and third-party retail stores. It also provides AT&T Dedicated Internet, fiber ethernet and broadband, fixed wireless, and hosted and managed professional services; and copper-based voice and data, Virtual Private Networks (VPN), wholesale, outsourcing, and IP, as well as customer premises equipment for multinational corporations, small and mid-sized businesses, governmental, and wholesale customers. In addition, this segment offers broadband services, including fiber connections, legacy telephony voice communication services, and other VoIP services and equipment to residential customers. This segment markets its communications services and products under the AT&T, AT&T Business, Cricket, AT&T PREPAID, AT&T Fiber, and AT&T Internet Air brand names. Its Latin America segment provides postpaid and prepaid wireless services in Mexico under the AT&T and Unefon brand names, as well as sells smartphones through its stores, agents and third-party retail stores. The company was formerly known as SBC Communications Inc. and changed its name to AT&T Inc. in 2005. AT&T Inc. was incorporated in 1983",
+ "market_cap": 159115509760,
+ "price": 23.62,
+ "dividend_yield": 4.88,
+ "employees": 133030,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 125648000000.0,
+  "2024": 122336000000.0,
+  "2023": 122428000000.0,
+  "2022": 120741000000.0
+ },
+ "gross_profit": {
+  "2025": 74828000000.0,
+  "2024": 73115000000.0,
+  "2023": 72305000000.0,
+  "2022": 69893000000.0
+ },
+ "pretax_income": {
+  "2025": 27007000000.0,
+  "2024": 16698000000.0,
+  "2023": 19848000000.0,
+  "2022": -3094000000.0
+ },
+ "net_income": {
+  "2025": 21889000000.0,
+  "2024": 10746000000.0,
+  "2023": 14192000000.0,
+  "2022": -8064000000.0
+ },
+ "operating_income": {
+  "2025": 25000000000.0,
+  "2024": 24124000000.0,
+  "2023": 24654000000.0,
+  "2022": 22911000000.0
+ },
+ "ebitda": {
+  "2025": 55535000000.0,
+  "2024": 49112000000.0,
+  "2023": 46522000000.0,
+  "2022": 48533000000.0
+ },
+ "total_debt": {
+  "2025": 155043000000.0,
+  "2024": 140923000000.0,
+  "2023": 154899000000.0,
+  "2022": 154679000000.0
+ },
+ "cash": {
+  "2025": 18234000000.0,
+  "2024": 3298000000.0,
+  "2023": 6722000000.0,
+  "2022": 3701000000.0
+ },
+ "equity": {
+  "2025": 110533000000.0,
+  "2024": 104372000000.0,
+  "2023": 103297000000.0,
+  "2022": 97500000000.0
+ }
+}

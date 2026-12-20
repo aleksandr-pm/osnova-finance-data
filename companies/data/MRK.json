@@ -1,0 +1,67 @@
+{
+ "ticker": "MRK",
+ "name": "Merck & Co., Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "summary": "Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum, Sentinel Flavor Tabs, Numelvi, Optimmune, Nobivac NXT, GilvetMab, Otomax, Mometamax, Mometamax Ultra, Posatex, Caninsulin/Vetsulin, Panacur, Safeguard, Regumate, Prestige, Scalibor/Exspot, Sure Petcare, and Home Again brands. It has development and commercialization agreement for three of Daiichi Sankyo's deruxtecan ADC candidates; AstraZeneca PLC to co-development and co-commercialize AstraZeneca's Lynparza products for multiple cancer types; licensed to develop, manufacture and commercialize LM-29",
+ "market_cap": 335322742784,
+ "price": 136.02,
+ "dividend_yield": 2.55,
+ "employees": 73000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 65011000000.0,
+  "2024": 64168000000.0,
+  "2023": 60115000000.0,
+  "2022": 59283000000.0
+ },
+ "gross_profit": {
+  "2025": 48629000000.0,
+  "2024": 48975000000.0,
+  "2023": 43989000000.0,
+  "2022": 41872000000.0
+ },
+ "pretax_income": {
+  "2025": 21067000000.0,
+  "2024": 19936000000.0,
+  "2023": 1889000000.0,
+  "2022": 16444000000.0
+ },
+ "net_income": {
+  "2025": 18254000000.0,
+  "2024": 17117000000.0,
+  "2023": 365000000.0,
+  "2022": 14519000000.0
+ },
+ "operating_income": {
+  "2025": 22107000000.0,
+  "2024": 20221000000.0,
+  "2023": 2954000000.0,
+  "2022": 18282000000.0
+ },
+ "ebitda": {
+  "2025": 29106000000.0,
+  "2024": 26228000000.0,
+  "2023": 7536000000.0,
+  "2022": 23308000000.0
+ },
+ "total_debt": {
+  "2025": 49339000000.0,
+  "2024": 37111000000.0,
+  "2023": 35055000000.0,
+  "2022": 30691000000.0
+ },
+ "cash": {
+  "2025": 14565000000.0,
+  "2024": 13242000000.0,
+  "2023": 6841000000.0,
+  "2022": 12694000000.0
+ },
+ "equity": {
+  "2025": 52606000000.0,
+  "2024": 46313000000.0,
+  "2023": 37581000000.0,
+  "2022": 45991000000.0
+ }
+}

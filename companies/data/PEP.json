@@ -1,0 +1,67 @@
+{
+ "ticker": "PEP",
+ "name": "PepsiCo, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Beverages - Non-Alcoholic",
+ "summary": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide. The company operates through six segments: PepsiCo Foods North America; PepsiCo Beverages North America; International Beverages Franchise; Europe, Middle East and Africa; Latin America Foods; and Asia Pacific Foods. It offers cereals, chips, dips, granola bars, oatmeal, pasta, rice, and syrups and mixes; refrigerated dips and spreads; beverage concentrates, fountain syrups, and finished goods; and ready-to-drink tea and coffee products. The company also provides SodaStream sparkling water makers and related products, as well as various dairy products under the Agusha, Chudo, and Domik v Derevne brands. It serves wholesale and other distributors, foodservice customers, grocery stores, drug stores, convenience stores, discount/dollar stores, mass merchandisers, membership stores, hard discounters, e-commerce retailers and authorized independent bottlers, and others through a network of direct-store-delivery, customer warehouse, and distributor networks, as well as directly to consumers through e-commerce platforms and retailers. PepsiCo, Inc. was founded in 1898 and is based in Purchase, New York.",
+ "market_cap": 189925228544,
+ "price": 139.37,
+ "dividend_yield": 4.34,
+ "employees": 306000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 93925000000.0,
+  "2024": 91854000000.0,
+  "2023": 91471000000.0,
+  "2022": 86392000000.0
+ },
+ "gross_profit": {
+  "2025": 50859000000.0,
+  "2024": 50110000000.0,
+  "2023": 49590000000.0,
+  "2022": 45816000000.0
+ },
+ "pretax_income": {
+  "2025": 10244000000.0,
+  "2024": 11946000000.0,
+  "2023": 11417000000.0,
+  "2022": 10705000000.0
+ },
+ "net_income": {
+  "2025": 8240000000.0,
+  "2024": 9578000000.0,
+  "2023": 9074000000.0,
+  "2022": 8910000000.0
+ },
+ "operating_income": {
+  "2025": 13491000000.0,
+  "2024": 12920000000.0,
+  "2023": 12913000000.0,
+  "2022": 11357000000.0
+ },
+ "ebitda": {
+  "2025": 17536000000.0,
+  "2024": 16713000000.0,
+  "2023": 16681000000.0,
+  "2022": 14769000000.0
+ },
+ "total_debt": {
+  "2025": 49901000000.0,
+  "2024": 44948000000.0,
+  "2023": 44661000000.0,
+  "2022": 39554000000.0
+ },
+ "cash": {
+  "2025": 9159000000.0,
+  "2024": 8505000000.0,
+  "2023": 9711000000.0,
+  "2022": 4954000000.0
+ },
+ "equity": {
+  "2025": 20406000000.0,
+  "2024": 18041000000.0,
+  "2023": 18503000000.0,
+  "2022": 17149000000.0
+ }
+}

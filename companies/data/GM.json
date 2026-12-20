@@ -1,0 +1,67 @@
+{
+ "ticker": "GM",
+ "name": "General Motors Company",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Auto Manufacturers",
+ "summary": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide. It operates through GM North America, GM International, and GM Financial segments. The company markets its vehicles primarily under the Buick, Cadillac, Chevrolet, GMC, Baojun, and Wuling brand names. In addition, it sells trucks, crossovers, cars, and automobile parts through retail dealers, distributors and dealers, as well as to fleet customers, including daily rental car companies, commercial fleet customers, leasing companies, and governments. Further, the company offers various range of after-sale services through dealer network, such as maintenance, light repairs, collision repairs, vehicle accessories, and extended service warranties. Additionally, it provides automotive financing; and software-enabled services and subscriptions. General Motors Company was founded in 1908 and is based in Detroit, Michigan.",
+ "market_cap": 71786053632,
+ "price": 85.1,
+ "dividend_yield": 0.86,
+ "employees": 156000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 185019000000.0,
+  "2024": 187442000000.0,
+  "2023": 171842000000.0,
+  "2022": 156735000000.0
+ },
+ "gross_profit": {
+  "2025": 11596000000.0,
+  "2024": 23405000000.0,
+  "2023": 19138000000.0,
+  "2022": 20981000000.0
+ },
+ "pretax_income": {
+  "2025": 3117000000.0,
+  "2024": 8519000000.0,
+  "2023": 10403000000.0,
+  "2022": 11597000000.0
+ },
+ "net_income": {
+  "2025": 3180000000.0,
+  "2024": 7189000000.0,
+  "2023": 10022000000.0,
+  "2022": 8915000000.0
+ },
+ "operating_income": {
+  "2025": 2909000000.0,
+  "2024": 12784000000.0,
+  "2023": 9298000000.0,
+  "2022": 10314000000.0
+ },
+ "ebitda": {
+  "2025": 18158000000.0,
+  "2024": 21979000000.0,
+  "2023": 23279000000.0,
+  "2022": 24110000000.0
+ },
+ "total_debt": {
+  "2025": 131312000000.0,
+  "2024": 130693000000.0,
+  "2023": 122648000000.0,
+  "2022": 115666000000.0
+ },
+ "cash": {
+  "2025": 20945000000.0,
+  "2024": 19872000000.0,
+  "2023": 18853000000.0,
+  "2022": 19153000000.0
+ },
+ "equity": {
+  "2025": 61119000000.0,
+  "2024": 63072000000.0,
+  "2023": 64286000000.0,
+  "2022": 67792000000.0
+ }
+}

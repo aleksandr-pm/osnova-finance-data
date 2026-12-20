@@ -1,0 +1,67 @@
+{
+ "ticker": "CAT",
+ "name": "Caterpillar Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Farm & Heavy Construction Machinery",
+ "summary": "Caterpillar Inc. provides construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives in the United States and internationally. The Construction Industries segment offers asphalt pavers, cold planers, compactors, forestry machines, material handlers, motor graders, pipelayers, road reclaimers, telehandlers, track-type tractors, and track and wheel excavators; backhoe, compact track, skid steer, track-type, and wheel loaders; and related parts and work tools. Its Resource Industries segment provides electric rope and hydraulic shovels, draglines, rotary drills, hard rock vehicles, mining trucks, wheel loaders, off-highway and articulated trucks, wide-body trucks, wheel tractor scrapers and dozers, and landfill and soil compactors; machinery components, and wear and maintenance components; and technology products and services for fleet management, equipment management analytics, autonomous machine capabilities, safety services, and mining performance solutions. The Energy & Transportation segment offers reciprocating engine powered generator sets; reciprocating engines, drivetrain, and integrated systems and solutions; centrifugal gas compressors and related services; and diesel-electric locomotive components, and other rail-related products. Its Financial Products segment provides operating and finance leases, revolving charge accounts, installment sale contracts, repair/rebuild financing, working capi",
+ "market_cap": 261336596480,
+ "price": 571.11,
+ "dividend_yield": 1.14,
+ "employees": 118000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 67589000000.0,
+  "2024": 64809000000.0,
+  "2023": 67060000000.0,
+  "2022": 59427000000.0
+ },
+ "gross_profit": {
+  "2025": 21478000000.0,
+  "2024": 23324000000.0,
+  "2023": 23263000000.0,
+  "2022": 17512000000.0
+ },
+ "pretax_income": {
+  "2025": 11541000000.0,
+  "2024": 13373000000.0,
+  "2023": 13050000000.0,
+  "2022": 8752000000.0
+ },
+ "net_income": {
+  "2025": 8884000000.0,
+  "2024": 10792000000.0,
+  "2023": 10335000000.0,
+  "2022": 6705000000.0
+ },
+ "operating_income": {
+  "2025": 11151000000.0,
+  "2024": 13072000000.0,
+  "2023": 12966000000.0,
+  "2022": 8829000000.0
+ },
+ "ebitda": {
+  "2025": 14027000000.0,
+  "2024": 15446000000.0,
+  "2023": 15296000000.0,
+  "2022": 12124000000.0
+ },
+ "total_debt": {
+  "2025": 43330000000.0,
+  "2024": 38409000000.0,
+  "2023": 37878000000.0,
+  "2022": 36993000000.0
+ },
+ "cash": {
+  "2025": 9980000000.0,
+  "2024": 6889000000.0,
+  "2023": 6978000000.0,
+  "2022": 7004000000.0
+ },
+ "equity": {
+  "2025": 21318000000.0,
+  "2024": 19491000000.0,
+  "2023": 19494000000.0,
+  "2022": 15869000000.0
+ }
+}

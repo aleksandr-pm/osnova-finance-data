@@ -1,0 +1,67 @@
+{
+ "ticker": "GIS",
+ "name": "General Mills, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "General Mills, Inc. manufactures and markets branded consumer food in the United States and internationally. The company operates through four segments: North America Retail; International; North America Pet; and North America Foodservice. It offers snacks, including grain, fruit and savory snacks, nutrition bars, and frozen hot snacks; ready-to-eat cereal; convenient meals comprising meal kits, ethnic meals, pizza, soup, side dish mixes, frozen breakfast, and frozen entrees; wholesome natural pet food; refrigerated and frozen dough; baking mixes and ingredients; and ice cream products. The company also offers dog and cat food, such as dry food, wet food, fresh food, and treats. In addition, it operates 232 and franchises 376 ice cream parlors. The company markets its products under the Annie's, Betty Crocker, Bisquick, Blue Buffalo, Bugles, Cascadian Farm, Cheerios, Chex, Cinnamon Toast Crunch, Cocoa Puffs, Cookie Crisp, Dunkaroos, Edgard & Cooper, Fiber One, Fruit by the Foot, Fruit Gushers, Fruit Roll-Ups, Gardetto's, Gold Medal, Golden Grahams, Häagen-Dazs, Kitano, Kix, Lärabar, Latina, Lucky Charms, Nature Valley, Nudges, Oatmeal Crisp, Old El Paso, Pillsbury, Progresso, Tastefuls, Tiki Pets, Total, Totino's, Trix, True Solutions, Wanchai Ferry, Wheaties, Wilderness, and Yoki brands. It sells its products to grocery stores, mass merchandisers, membership stores, natural food chains, drug, dollar and discount chains, e-commerce retailers, commercial and noncommercial food",
+ "market_cap": 16009261056,
+ "price": 29.93,
+ "dividend_yield": 7.92,
+ "employees": 30000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 18424600000.0,
+  "2025": 19486600000.0,
+  "2024": 19857200000.0,
+  "2023": 20094200000.0
+ },
+ "gross_profit": {
+  "2026": 6195700000.0,
+  "2025": 6733000000.0,
+  "2024": 6932100000.0,
+  "2023": 6545800000.0
+ },
+ "pretax_income": {
+  "2026": 405500000.0,
+  "2025": 2835000000.0,
+  "2024": 3028300000.0,
+  "2023": 3140500000.0
+ },
+ "net_income": {
+  "2026": -87600000.0,
+  "2025": 2284700000.0,
+  "2024": 2496600000.0,
+  "2023": 2593900000.0
+ },
+ "operating_income": {
+  "2026": 2807200000.0,
+  "2025": 3287200000.0,
+  "2024": 3673100000.0,
+  "2023": 3045400000.0
+ },
+ "ebitda": {
+  "2026": 3451700000.0,
+  "2025": 3905200000.0,
+  "2024": 4320400000.0,
+  "2023": 3694800000.0
+ },
+ "total_debt": {
+  "2026": 13940400000.0,
+  "2025": 15296700000.0,
+  "2024": 13315100000.0,
+  "2023": 12064800000.0
+ },
+ "cash": {
+  "2026": 453800000.0,
+  "2025": 363900000.0,
+  "2024": 418000000.0,
+  "2023": 585500000.0
+ },
+ "equity": {
+  "2026": 7368400000.0,
+  "2025": 9199200000.0,
+  "2024": 9396700000.0,
+  "2023": 10449600000.0
+ }
+}

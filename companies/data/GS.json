@@ -1,0 +1,52 @@
+{
+ "ticker": "GS",
+ "name": "The Goldman Sachs Group, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Capital Markets",
+ "summary": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also offers client execution activities for cash and derivative instruments; credit and interest rate products; and provision of mortgages, currencies, commodities, and equities related products. Its Asset & Wealth Management segment manages assets across various classes, including equity, fixed income, hedge funds, credit funds, private equity, real estate, currencies, commodities, and asset allocation strategies; and provides customized investment advisory solutions, wealth advisory services, perso",
+ "market_cap": 237358596096,
+ "price": 822.92,
+ "dividend_yield": 2.46,
+ "employees": 47500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 58283000000.0,
+  "2024": 53512000000.0,
+  "2023": 46254000000.0,
+  "2022": 47365000000.0
+ },
+ "gross_profit": {},
+ "pretax_income": {
+  "2025": 21852000000.0,
+  "2024": 18397000000.0,
+  "2023": 10739000000.0,
+  "2022": 13486000000.0
+ },
+ "net_income": {
+  "2025": 16300000000.0,
+  "2024": 13525000000.0,
+  "2023": 7907000000.0,
+  "2022": 10764000000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 386150000000.0,
+  "2024": 342555000000.0,
+  "2023": 333248000000.0,
+  "2022": 324199000000.0
+ },
+ "cash": {
+  "2025": 164259000000.0,
+  "2024": 182092000000.0,
+  "2023": 241577000000.0,
+  "2022": 241825000000.0
+ },
+ "equity": {
+  "2025": 124972000000.0,
+  "2024": 121996000000.0,
+  "2023": 116905000000.0,
+  "2022": 117189000000.0
+ }
+}

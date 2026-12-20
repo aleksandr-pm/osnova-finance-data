@@ -1,0 +1,67 @@
+{
+ "ticker": "HD",
+ "name": "The Home Depot, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Home Improvement Retail",
+ "summary": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and décor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers. It sells its products through websites and its mobile applications, including homedepot.com; homedepot.ca and homedepot.com.mx; blinds.com, justblinds.com, and americanblinds.com for custom window coverings; constructionresourcesusa.com or design-oriented surfaces, appliances, and architectural specialty products; thecompanystore.com, an online site for textiles and décor products; hdsupply.com for maintenance, repair, and operations products and related services; and srsdistribution.com, heritagelandscapesupplygroup.co",
+ "market_cap": 331486527488,
+ "price": 332.2,
+ "dividend_yield": 2.82,
+ "employees": 470000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 164683000000.0,
+  "2025": 159514000000.0,
+  "2024": 152669000000.0,
+  "2023": 157403000000.0
+ },
+ "gross_profit": {
+  "2026": 54865000000.0,
+  "2025": 53308000000.0,
+  "2024": 50960000000.0,
+  "2023": 52778000000.0
+ },
+ "pretax_income": {
+  "2026": 18602000000.0,
+  "2025": 19406000000.0,
+  "2024": 19924000000.0,
+  "2023": 22477000000.0
+ },
+ "net_income": {
+  "2026": 14156000000.0,
+  "2025": 14806000000.0,
+  "2024": 15143000000.0,
+  "2023": 17105000000.0
+ },
+ "operating_income": {
+  "2026": 20890000000.0,
+  "2025": 21526000000.0,
+  "2024": 21689000000.0,
+  "2023": 24039000000.0
+ },
+ "ebitda": {
+  "2026": 25135000000.0,
+  "2025": 25488000000.0,
+  "2024": 25114000000.0,
+  "2023": 27069000000.0
+ },
+ "total_debt": {
+  "2026": 65350000000.0,
+  "2025": 62290000000.0,
+  "2024": 52243000000.0,
+  "2023": 50364000000.0
+ },
+ "cash": {
+  "2026": 1389000000.0,
+  "2025": 1659000000.0,
+  "2024": 3760000000.0,
+  "2023": 2757000000.0
+ },
+ "equity": {
+  "2026": 12813000000.0,
+  "2025": 6640000000.0,
+  "2024": 1044000000.0,
+  "2023": 1562000000.0
+ }
+}

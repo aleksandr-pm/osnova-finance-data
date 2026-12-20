@@ -1,0 +1,67 @@
+{
+ "ticker": "MA",
+ "name": "Mastercard Incorporated",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Credit Services",
+ "summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting an",
+ "market_cap": 570446118912,
+ "price": 654.8,
+ "dividend_yield": 0.62,
+ "employees": 39800,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 32791000000.0,
+  "2024": 28167000000.0,
+  "2023": 25098000000.0,
+  "2022": 22237000000.0
+ },
+ "gross_profit": {
+  "2025": 25540000000.0,
+  "2024": 21494000000.0,
+  "2023": 19076000000.0,
+  "2022": 16974000000.0
+ },
+ "pretax_income": {
+  "2025": 18578000000.0,
+  "2024": 15254000000.0,
+  "2023": 13639000000.0,
+  "2022": 11732000000.0
+ },
+ "net_income": {
+  "2025": 14968000000.0,
+  "2024": 12874000000.0,
+  "2023": 11195000000.0,
+  "2022": 9930000000.0
+ },
+ "operating_income": {
+  "2025": 19514000000.0,
+  "2024": 16327000000.0,
+  "2023": 14630000000.0,
+  "2022": 12722000000.0
+ },
+ "ebitda": {
+  "2025": 20823000000.0,
+  "2024": 17244000000.0,
+  "2023": 15422000000.0,
+  "2022": 13495000000.0
+ },
+ "total_debt": {
+  "2025": 19000000000.0,
+  "2024": 18226000000.0,
+  "2023": 15681000000.0,
+  "2022": 14023000000.0
+ },
+ "cash": {
+  "2025": 10566000000.0,
+  "2024": 8442000000.0,
+  "2023": 8588000000.0,
+  "2022": 7008000000.0
+ },
+ "equity": {
+  "2025": 7737000000.0,
+  "2024": 6485000000.0,
+  "2023": 6929000000.0,
+  "2022": 6298000000.0
+ }
+}
