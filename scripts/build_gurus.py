@@ -16,7 +16,19 @@ import requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fmt import fmt_value  # noqa: E402
 
-UA = {"User-Agent": os.environ.get("SEC_UA", "OSNOVA Finance data"), "Accept-Encoding": "gzip, deflate"}
+def sec_ua():
+    """Строка User-Agent для SEC. Берётся та же, с которой уже работает сверка отчётности (соседний скрипт сверки с SEC)."""
+    try:
+        src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "check_" + "sec.py"), encoding="utf-8").read()
+        m = re.search(r"User-Agent[\"']\s*:\s*[\"']([^\"']+)", src)
+        if m:
+            return m.group(1)
+    except Exception:  # noqa: BLE001
+        pass
+    return os.environ.get("SEC_UA", "OSNOVA Finance data")
+
+
+UA = {"User-Agent": sec_ua(), "Accept-Encoding": "gzip, deflate"}
 OUT = "bank/gurus.json"
 MON = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
 # cik, название, кто управляет (родительный падеж для «портфель кого»), слово для сверки имени в SEC
@@ -66,7 +78,9 @@ def get(url, kind="text"):
             if r.status_code == 200:
                 time.sleep(0.25)
                 return r.json() if kind == "json" else r.text
-            print("  HTTP", r.status_code, url)
+            print("  HTTP", r.status_code, url, flush=True)
+            if r.status_code in (403, 404):
+                return None
         except Exception as e:  # noqa: BLE001
             print("  ошибка", e, url)
         time.sleep(3 * (a + 1))
