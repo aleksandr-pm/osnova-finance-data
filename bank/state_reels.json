@@ -1422,6 +1422,17 @@
    "slot": "cis",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "line_cis_fi_res_totl_cd",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-20T04:50:57.560763+00:00",
+   "post": "18060603665587199",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "world",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
