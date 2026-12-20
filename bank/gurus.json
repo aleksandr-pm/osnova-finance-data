@@ -14,7 +14,7 @@
     "02079K": "Alphabet (Google)",
     "025816": "American Express",
     "037833": "Apple",
-    "060505": "Bank OF Amer",
+    "060505": "Bank of America",
     "166764": "Chevron",
     "191216": "Coca-Cola",
     "23918K": "DaVita",
@@ -47,7 +47,7 @@
      "v": 34432000000.0
     },
     {
-     "name": "Bank OF Amer",
+     "name": "Bank of America",
      "w": 8.156735067147453,
      "v": 24812509222.0
     },
@@ -86,7 +86,7 @@
      "pct": 98.26784146409305
     },
     {
-     "name": "Bending Spoons SPA",
+     "name": "Bending Spoons",
      "dv": 689379305.0,
      "new": true,
      "closed": false,
@@ -109,7 +109,7 @@
    ],
    "sells": [
     {
-     "name": "Bank OF Amer",
+     "name": "Bank of America",
      "dv": -1498627013.983425,
      "new": false,
      "closed": false,
@@ -140,124 +140,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.htm"
   },
   {
-   "cik": 1336528,
-   "name": "Pershing Square",
-   "gen": "Билла Экмана",
-   "who": "Билл Экман",
-   "period": "2026-03-31",
-   "filed": "2026-05-15",
-   "total": 13714299861.0,
-   "count": 10,
-   "cusips": {
-    "023135": "Amazon",
-    "11271J": "Brookfield",
-    "44267T": "Howard Hughes",
-    "30303M": "Meta",
-    "594918": "Microsoft",
-    "76131D": "Restaurant Brands (Burger King)",
-    "90353T": "Uber"
-   },
-   "top": [
-    {
-     "name": "Brookfield",
-     "w": 17.616254803282665,
-     "v": 2415946008.0
-    },
-    {
-     "name": "Amazon",
-     "w": 17.391365998804158,
-     "v": 2385104083.0
-    },
-    {
-     "name": "Uber",
-     "w": 15.713047110250871,
-     "v": 2154934398.0
-    },
-    {
-     "name": "Microsoft",
-     "w": 15.261224227361964,
-     "v": 2092970053.0
-    },
-    {
-     "name": "Restaurant Brands (Burger King)",
-     "w": 12.20260028555314,
-     "v": 1673501194.0
-    },
-    {
-     "name": "Meta",
-     "w": 11.100518578634862,
-     "v": 1522358404.0
-    },
-    {
-     "name": "Howard Hughes",
-     "w": 8.695898303867486,
-     "v": 1192581569.0
-    },
-    {
-     "name": "Seaport Entmt",
-     "w": 0.7868487279242815,
-     "v": 107910794.0
-    },
-    {
-     "name": "Alphabet (Google)",
-     "w": 0.7199183625900449,
-     "v": 98731763.0
-    },
-    {
-     "name": "Hertz",
-     "w": 0.512323601730528,
-     "v": 70261595.0
-    }
-   ],
-   "buys": [
-    {
-     "name": "Microsoft",
-     "dv": 2092970053.0,
-     "new": true,
-     "closed": false,
-     "pct": 0
-    },
-    {
-     "name": "Amazon",
-     "dv": 384082578.4109344,
-     "new": false,
-     "closed": false,
-     "pct": 19.19432537481952
-    }
-   ],
-   "sells": [
-    {
-     "name": "Alphabet (Google)",
-     "dv": -1864463189.0263877,
-     "new": false,
-     "closed": false,
-     "pct": -94.97086303639432
-    },
-    {
-     "name": "Hilton",
-     "dv": -869983734.0,
-     "new": false,
-     "closed": true,
-     "pct": -100.0
-    },
-    {
-     "name": "Brookfield",
-     "dv": -69037004.07685813,
-     "new": false,
-     "closed": false,
-     "pct": -2.778168049493406
-    },
-    {
-     "name": "Uber",
-     "dv": -17907908.589750696,
-     "new": false,
-     "closed": false,
-     "pct": -0.8241697308378046
-    }
-   ],
-   "link": "https://www.sec.gov/Archives/edgar/data/1336528/000117266126002336/0001172661-26-002336-index.htm"
-  },
-  {
    "cik": 1656456,
    "name": "Appaloosa",
    "gen": "Дэвида Теппера",
@@ -271,12 +153,12 @@
     "02079K": "Alphabet (Google)",
     "023135": "Amazon",
     "038222": "Applied Matls",
-    "N07059": "Asml NV",
+    "N07059": "ASML",
     "056752": "Baidu",
     "097023": "Boeing",
     "21873S": "Coreweave",
     "464286": "фонд iShares",
-    "512807": "LAM Research",
+    "512807": "Lam Research",
     "30303M": "Meta",
     "595112": "Micron Technology",
     "629377": "NRG Energy",
@@ -414,7 +296,7 @@
     "02079K": "Alphabet (Google)",
     "00187Y": "API",
     "03990B": "Ares Management",
-    "060505": "Bank OF Amer",
+    "060505": "Bank of America",
     "852234": "Block",
     "14040H": "Capital One",
     "147528": "Caseys GEN Stores",
@@ -423,7 +305,7 @@
     "44812J": "HUT 8",
     "49338L": "Keysight Technologies",
     "531229": "Liberty Media",
-    "538034": "Live Nation Entertainment IN",
+    "538034": "Live Nation",
     "576323": "Mastec",
     "30303M": "Meta",
     "594918": "Microsoft",
@@ -431,7 +313,7 @@
     "88023U": "Somnigroup International",
     "84615Q": "Space Exploration Techn",
     "874039": "TSMC",
-    "879433": "Telephone &amp; Data SYS",
+    "879433": "Telephone & Data SYS",
     "91529Y": "Unum"
    },
    "top": [
@@ -481,7 +363,7 @@
      "v": 207502800.0
     },
     {
-     "name": "Live Nation Entertainment IN",
+     "name": "Live Nation",
      "w": 4.453698887617722,
      "v": 202313500.0
     }
@@ -633,9 +515,9 @@
    "cusips": {
     "155923": "Centuri",
     "12662P": "CVR Energy",
-    "126633": "CVR Partners, LP",
+    "126633": "CVR Partners",
     "451100": "Icahn Enterprises",
-    "459506": "International Flavors AND Fragrances"
+    "459506": "International Flavors & Fragrances"
    },
    "top": [
     {
@@ -649,7 +531,7 @@
      "v": 3630583606.0
     },
     {
-     "name": "CVR Partners, LP",
+     "name": "CVR Partners",
      "w": 5.4672184707111295,
      "v": 515453836.0
     },
@@ -659,7 +541,7 @@
      "v": 287294322.0
     },
     {
-     "name": "International Flavors AND Fragrances",
+     "name": "International Flavors & Fragrances",
      "w": 2.650766244928035,
      "v": 249916413.0
     },
@@ -707,7 +589,7 @@
      "pct": -100.0
     },
     {
-     "name": "International Flavors AND Fragrances",
+     "name": "International Flavors & Fragrances",
      "dv": -106960586.3716864,
      "new": false,
      "closed": false,
@@ -743,13 +625,13 @@
     "02079K": "Alphabet (Google)",
     "023135": "Amazon",
     "45826J": "Intel",
-    "50077B": "Kratos Defense &amp; Security Solu",
+    "50077B": "Kratos Defense & Security Solu",
     "82509L": "Shopify",
     "852234": "Block",
     "880770": "Teradyne",
     "88160R": "Tesla",
     "90184D": "Twist Bioscience",
-    "H17182": "Crispr Therapeutics AG",
+    "H17182": "CRISPR Therapeutics",
     "88025U": "10x Genomics",
     "07373V": "Beam Therapeutics",
     "18915M": "Cloudflare",
@@ -810,7 +692,7 @@
      "v": 563479299.0
     },
     {
-     "name": "Crispr Therapeutics AG",
+     "name": "CRISPR Therapeutics",
      "w": 3.2022388513857325,
      "v": 556344632.0
     },
@@ -903,15 +785,15 @@
     "11135F": "Broadcom",
     "464286": "фонд iShares",
     "464287": "фонд iShares",
-    "512807": "LAM Research",
+    "512807": "Lam Research",
     "595112": "Micron Technology",
     "651639": "Newmont",
     "67066G": "NVIDIA",
-    "78462F": "State STR Spdr S&amp;p 500 ETF T"
+    "78462F": "фонд SPDR S&P 500"
    },
    "top": [
     {
-     "name": "State STR Spdr S&amp;p 500 ETF T",
+     "name": "фонд SPDR S&P 500",
      "w": 11.291634353291299,
      "v": 2595471644.0
     },
@@ -931,7 +813,7 @@
      "v": 461725648.0
     },
     {
-     "name": "LAM Research",
+     "name": "Lam Research",
      "w": 1.5147740534627374,
      "v": 348182821.0
     },
@@ -993,7 +875,7 @@
    ],
    "sells": [
     {
-     "name": "State STR Spdr S&amp;p 500 ETF T",
+     "name": "фонд SPDR S&P 500",
      "dv": -1461954846.4933488,
      "new": false,
      "closed": false,
@@ -1052,10 +934,10 @@
     "63001N": "NCR Atleos",
     "65339F": "Nextera Energy",
     "67066G": "NVIDIA",
-    "69331C": "Pg&amp;e",
+    "69331C": "Pg&e",
     "76954A": "Rivian Automotive",
     "83304A": "Snap",
-    "78462F": "State STR Spdr S&amp;p 500 ETF T",
+    "78462F": "фонд SPDR S&P 500",
     "866966": "Sunbelt Rentals",
     "874039": "TSMC",
     "87256C": "TKO",
@@ -1079,7 +961,7 @@
      "v": 250409534.0
     },
     {
-     "name": "Pg&amp;e",
+     "name": "Pg&e",
      "w": 3.374834977718197,
      "v": 218712746.0
     },
@@ -1199,7 +1081,7 @@
     "N3167Y": "Ferrari",
     "36828A": "GE Vernova",
     "458140": "Intel",
-    "512807": "LAM Research",
+    "512807": "Lam Research",
     "58733R": "Mercadolibre",
     "30303M": "Meta",
     "594918": "Microsoft",
@@ -1252,7 +1134,7 @@
      "v": 789893545.0
     },
     {
-     "name": "LAM Research",
+     "name": "Lam Research",
      "w": 3.571755224583549,
      "v": 720533795.0
     },
@@ -1346,7 +1228,7 @@
     "44812J": "HUT 8",
     "458140": "Intel",
     "45866F": "Intercontinental Exchange IN",
-    "512807": "LAM Research",
+    "512807": "Lam Research",
     "57636Q": "Mastercard",
     "30303M": "Meta",
     "595112": "Micron Technology",
@@ -1383,7 +1265,7 @@
      "v": 3273811333.0
     },
     {
-     "name": "LAM Research",
+     "name": "Lam Research",
      "w": 5.983641239271751,
      "v": 3260800115.0
     },
@@ -1466,7 +1348,7 @@
      "pct": -24.576067015335877
     },
     {
-     "name": "Asml NV",
+     "name": "ASML",
      "dv": -281781716.5342356,
      "new": false,
      "closed": false,
@@ -1481,29 +1363,15 @@
    "id": "guru_top_1067983_2026-09-30",
    "kind": "top",
    "fund": "Berkshire Hathaway",
-   "text": "Портфель Уоррена Баффета (Berkshire Hathaway): $304 млрд, бумаг в портфеле: 27. Пять крупнейших занимают 71,5%\n\n1. Apple: 25,0%\n2. American Express: 15,2%\n3. Alphabet (Google): 12,0%\n4. Coca-Cola: 11,3%\n5. Bank OF Amer: 8,2%\n6. Chevron: 5,7%\n7. Occidental Petroleum: 4,8%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Портфель Уоррена Баффета (Berkshire Hathaway): $304 млрд, бумаг в портфеле: 27. Пять крупнейших занимают 71,5%\n\n1. Apple: 25,0%\n2. American Express: 15,2%\n3. Alphabet (Google): 12,0%\n4. Coca-Cola: 11,3%\n5. Bank of America: 8,2%\n6. Chevron: 5,7%\n7. Occidental Petroleum: 4,8%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.htm"
   },
   {
    "id": "guru_chg_1067983_2026-09-30",
    "kind": "chg",
    "fund": "Berkshire Hathaway",
-   "text": "Что купил и продал за квартал Уоррен Баффет (Berkshire Hathaway)\n\nПокупки:\n• Lennar: +$1,1 млрд (+98% акций)\n• Bending Spoons SPA: +$689 млн (новая позиция)\n• Delta Air Lines: +$595 млн (+12% акций)\nПродажи:\n• Bank OF Amer: −$1,5 млрд (−6% акций)\n• VeriSign: −$865 млн (−34% акций)\n• Capital One: −$357 млн (−62% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Что купил и продал за квартал Уоррен Баффет (Berkshire Hathaway)\n\nПокупки:\n• Lennar: +$1,1 млрд (+98% акций)\n• Bending Spoons: +$689 млн (новая позиция)\n• Delta Air Lines: +$595 млн (+12% акций)\nПродажи:\n• Bank of America: −$1,5 млрд (−6% акций)\n• VeriSign: −$865 млн (−34% акций)\n• Capital One: −$357 млн (−62% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.htm"
-  },
-  {
-   "id": "guru_top_1336528_2026-03-31",
-   "kind": "top",
-   "fund": "Pershing Square",
-   "text": "Портфель Билла Экмана (Pershing Square): $13,7 млрд, бумаг в портфеле: 10. Пять крупнейших занимают 78,2%\n\n1. Brookfield: 17,6%\n2. Amazon: 17,4%\n3. Uber: 15,7%\n4. Microsoft: 15,3%\n5. Restaurant Brands (Burger King): 12,2%\n6. Meta: 11,1%\n7. Howard Hughes: 8,7%\n\nОтчёт 13F на 31 марта 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1336528/000117266126002336/0001172661-26-002336-index.htm"
-  },
-  {
-   "id": "guru_chg_1336528_2026-03-31",
-   "kind": "chg",
-   "fund": "Pershing Square",
-   "text": "Что купил и продал за квартал Билл Экман (Pershing Square)\n\nПокупки:\n• Microsoft: +$2,1 млрд (новая позиция)\n• Amazon: +$384 млн (+19% акций)\nПродажи:\n• Alphabet (Google): −$1,9 млрд (−95% акций)\n• Hilton: −$870 млн (вышел полностью)\n• Brookfield: −$69 млн (−3% акций)\n\nОтчёт 13F на 31 марта 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1336528/000117266126002336/0001172661-26-002336-index.htm"
   },
   {
    "id": "guru_top_1656456_2026-09-30",
@@ -1520,13 +1388,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.htm"
   },
   {
-   "id": "guru_common_2026-09-30",
-   "kind": "common",
-   "fund": "",
-   "text": "Какие акции держат сразу несколько крупных фондов из 11. Считаем позиции от 1% портфеля\n\n• Alphabet (Google): 8 (Berkshire Hathaway, Appaloosa, Third Point, Himalaya Capital)\n• Amazon: 7 (Pershing Square, Appaloosa, ARK Investment, Bridgewater)\n• Meta: 7 (Pershing Square, Appaloosa, Third Point, ARK Investment)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
-   "link": ""
-  },
-  {
    "id": "guru_top_1040273_2026-09-30",
    "kind": "top",
    "fund": "Third Point",
@@ -1539,6 +1400,13 @@
    "fund": "Third Point",
    "text": "Что купил и продал за квартал Дэн Лоэб (Third Point)\n\nПокупки:\n• Meta: +$475 млн (новая позиция)\n• Unum: +$439 млн (новая позиция)\n• NVIDIA: +$343 млн (новая позиция)\nПродажи:\n• Warner Bros Discovery: −$533 млн (вышел полностью)\n• Amazon: −$417 млн (вышел полностью)\n• Norfolk Southn: −$189 млн (вышел полностью)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000004/0001040273-26-000004-index.htm"
+  },
+  {
+   "id": "guru_common_2026-09-30",
+   "kind": "common",
+   "fund": "",
+   "text": "Какие акции держат сразу несколько крупных фондов из 10. Считаем позиции от 1% портфеля\n\n• Alphabet (Google): 8 (Berkshire Hathaway, Appaloosa, Third Point, Himalaya Capital)\n• NVIDIA: 7 (Appaloosa, Third Point, ARK Investment, Bridgewater)\n• Amazon: 6 (Appaloosa, ARK Investment, Bridgewater, Soros Fund Management)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": ""
   },
   {
    "id": "guru_top_1709323_2026-09-30",
@@ -1558,14 +1426,14 @@
    "id": "guru_top_921669_2026-09-30",
    "kind": "top",
    "fund": "Icahn",
-   "text": "Портфель Карла Айкана (Icahn): $9,4 млрд, бумаг в портфеле: 10. Пять крупнейших занимают 96,8%\n\n1. Icahn Enterprises: 47,2%\n2. CVR Energy: 38,5%\n3. CVR Partners, LP: 5,5%\n4. Centuri: 3,0%\n5. International Flavors AND Fragrances: 2,7%\n6. Caesars Entertainment: 0,8%\n7. Monro: 0,8%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Портфель Карла Айкана (Icahn): $9,4 млрд, бумаг в портфеле: 10. Пять крупнейших занимают 96,8%\n\n1. Icahn Enterprises: 47,2%\n2. CVR Energy: 38,5%\n3. CVR Partners: 5,5%\n4. Centuri: 3,0%\n5. International Flavors & Fragrances: 2,7%\n6. Caesars Entertainment: 0,8%\n7. Monro: 0,8%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/0001539497-26-002964-index.htm"
   },
   {
    "id": "guru_chg_921669_2026-09-30",
    "kind": "chg",
    "fund": "Icahn",
-   "text": "Что купил и продал за квартал Карл Айкан (Icahn)\n\nПокупки:\n• Icahn Enterprises: +$274 млн (+7% акций)\nПродажи:\n• Jetblue Airways: −$118 млн (вышел полностью)\n• International Flavors AND Fragrances: −$107 млн (−30% акций)\n• Echostar: −$80,9 млн (−64% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Что купил и продал за квартал Карл Айкан (Icahn)\n\nПокупки:\n• Icahn Enterprises: +$274 млн (+7% акций)\nПродажи:\n• Jetblue Airways: −$118 млн (вышел полностью)\n• International Flavors & Fragrances: −$107 млн (−30% акций)\n• Echostar: −$80,9 млн (−64% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/0001539497-26-002964-index.htm"
   },
   {
@@ -1586,21 +1454,21 @@
    "id": "guru_top_1350694_2026-09-30",
    "kind": "top",
    "fund": "Bridgewater",
-   "text": "Портфель фонда Bridgewater: $23 млрд, бумаг в портфеле: 967. Пять крупнейших занимают 23,0%\n\n1. State STR Spdr S&amp;p 500 ETF T: 11,3%\n2. фонд iShares: 5,5%\n3. NVIDIA: 2,7%\n4. Broadcom: 2,0%\n5. LAM Research: 1,5%\n6. AMD: 1,3%\n7. Applied Matls: 1,3%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Портфель фонда Bridgewater: $23 млрд, бумаг в портфеле: 967. Пять крупнейших занимают 23,0%\n\n1. фонд SPDR S&P 500: 11,3%\n2. фонд iShares: 5,5%\n3. NVIDIA: 2,7%\n4. Broadcom: 2,0%\n5. Lam Research: 1,5%\n6. AMD: 1,3%\n7. Applied Matls: 1,3%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/0001350694-26-000004-index.htm"
   },
   {
    "id": "guru_chg_1350694_2026-09-30",
    "kind": "chg",
    "fund": "Bridgewater",
-   "text": "Что купил и продал за квартал Bridgewater\n\nПокупки:\n• Applovin: +$156 млн (+366% акций)\n• Applied Matls: +$139 млн (+93% акций)\n• Qualcomm: +$132 млн (+440% акций)\nПродажи:\n• State STR Spdr S&amp;p 500 ETF T: −$1,5 млрд (−36% акций)\n• фонд iShares: −$705 млн (−36% акций)\n• Alphabet (Google): −$314 млн (−65% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Что купил и продал за квартал Bridgewater\n\nПокупки:\n• Applovin: +$156 млн (+366% акций)\n• Applied Matls: +$139 млн (+93% акций)\n• Qualcomm: +$132 млн (+440% акций)\nПродажи:\n• фонд SPDR S&P 500: −$1,5 млрд (−36% акций)\n• фонд iShares: −$705 млн (−36% акций)\n• Alphabet (Google): −$314 млн (−65% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/0001350694-26-000004-index.htm"
   },
   {
    "id": "guru_top_1029160_2026-09-30",
    "kind": "top",
    "fund": "Soros Fund Management",
-   "text": "Портфель фонда Soros Fund Management: $6,5 млрд, бумаг в портфеле: 241. Пять крупнейших занимают 19,7%\n\n1. Intel: 5,3%\n2. Amazon: 4,1%\n3. TSMC: 3,9%\n4. Pg&amp;e: 3,4%\n5. Alphabet (Google): 3,2%\n6. NVIDIA: 3,0%\n7. Zscaler: 2,7%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Портфель фонда Soros Fund Management: $6,5 млрд, бумаг в портфеле: 241. Пять крупнейших занимают 19,7%\n\n1. Intel: 5,3%\n2. Amazon: 4,1%\n3. TSMC: 3,9%\n4. Pg&e: 3,4%\n5. Alphabet (Google): 3,2%\n6. NVIDIA: 3,0%\n7. Zscaler: 2,7%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/0000902664-26-004530-index.htm"
   },
   {
@@ -1628,7 +1496,7 @@
    "id": "guru_top_1135730_2026-09-30",
    "kind": "top",
    "fund": "Coatue",
-   "text": "Портфель фонда Coatue: $54,5 млрд, бумаг в портфеле: 70. Пять крупнейших занимают 32,4%\n\n1. TSMC: 7,9%\n2. Micron Technology: 6,4%\n3. Microsoft: 6,1%\n4. Meta: 6,0%\n5. LAM Research: 6,0%\n6. Space Exploration Techn: 5,4%\n7. Amazon: 5,3%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Портфель фонда Coatue: $54,5 млрд, бумаг в портфеле: 70. Пять крупнейших занимают 32,4%\n\n1. TSMC: 7,9%\n2. Micron Technology: 6,4%\n3. Microsoft: 6,1%\n4. Meta: 6,0%\n5. Lam Research: 6,0%\n6. Space Exploration Techn: 5,4%\n7. Amazon: 5,3%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1135730/000091957426007862/0000919574-26-007862-index.htm"
   },
   {
