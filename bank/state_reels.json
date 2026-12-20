@@ -1433,6 +1433,17 @@
    "slot": "world",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "race_line_agro_exp_236",
+   "block": "agro",
+   "fmt": "race",
+   "at": "2026-12-20T08:53:50.076620+00:00",
+   "post": "18653815372057904",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "markets",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
