@@ -911,6 +911,14 @@
    "type": "reel",
    "dubai_time": "19:29",
    "timeset": "manual"
+  },
+  {
+   "id": "v7p_fx_wait_JLT",
+   "at": "2026-12-20T17:45:17.304613+00:00",
+   "post": "18123152740788513",
+   "type": "post",
+   "dubai_time": "21:45",
+   "timeset": "manual"
   }
  ]
 }

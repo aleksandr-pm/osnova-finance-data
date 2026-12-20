@@ -1,16 +1,18 @@
-Слот reel: в очереди 8 из 263; LIVE=да
-Следующий: sq_occ (media/sq_occ.mp4)
+Слот post: в очереди 100 из 263; LIVE=да
+Следующий: v7p_fx_wait_JLT (media/v7p_fx_wait_JLT.jpg)
 ---
-Quiz: how full are Dubai offices?
+Waited one year to buy an office in JLT? 1,000 sq ft now costs about AED 302K more.
 
-Answer: about 95% in Q3 2026. Abu Dhabi: 96%.
+Median price paid per sq ft, ready offices:
+2025: AED 1,425
+2026: AED 1,727
 
-More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-Source: CBRE UAE Real Estate Market Review Q3 2026. Market statistics, not an offer or investment advice.
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
 
-#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17932624299242274, загрузка 1.1 МБ, попытка 1
-Опубликовано: sq_occ → 18134314096844326
-exit=0 2026-12-20T15:29:04.390449+00:00
+Контейнер 17932663161242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/c5fcaeaf83f3d5cb60eec2a4b2a9c0956217438f/property/media/v7p_fx_wait_JLT.jpg
+Опубликовано: v7p_fx_wait_JLT → 18123152740788513
+exit=0 2026-12-20T17:45:17.305795+00:00
