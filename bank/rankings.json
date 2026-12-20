@@ -2269,10 +2269,10 @@
   "card": "cards/wdi_bn_cab_xoka_gd_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6175173,
+   "pixabay_id": 3021474,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/river-bridges-buildings-structures-6175173/",
-   "author": "TobiasBrunner"
+   "page": "https://pixabay.com/photos/city-buildings-illuminated-panorama-3021474/",
+   "author": "Felix-Mittermeier"
   },
   "cover": "covers/wdi_bn_cab_xoka_gd_zs_desc.jpg"
  },
@@ -2629,10 +2629,10 @@
   "card": "cards/cis_fp_cpi_totl_zg.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3021474,
+   "pixabay_id": 6175173,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/city-buildings-illuminated-panorama-3021474/",
-   "author": "Felix-Mittermeier"
+   "page": "https://pixabay.com/photos/river-bridges-buildings-structures-6175173/",
+   "author": "TobiasBrunner"
   },
   "cover": "covers/cis_fp_cpi_totl_zg.jpg"
  },
@@ -3361,10 +3361,10 @@
   "card": "cards/fao_prod_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2326787,
+   "pixabay_id": 3241114,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/countryside-harvest-agriculture-2326787/",
-   "author": "TheDigitalArtist"
+   "page": "https://pixabay.com/photos/wheat-field-cereals-wheat-field-3241114/",
+   "author": "Candiix"
   },
   "cover": "covers/fao_prod_15.jpg"
  },
@@ -10322,10 +10322,10 @@
   "card": "cards/line_agro_prod_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3241114,
+   "pixabay_id": 2326787,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/wheat-field-cereals-wheat-field-3241114/",
-   "author": "Candiix"
+   "page": "https://pixabay.com/photos/countryside-harvest-agriculture-2326787/",
+   "author": "TheDigitalArtist"
   },
   "cover": "covers/line_agro_prod_15.jpg"
  },
@@ -34001,10 +34001,10 @@
   "card": "cards/line_agro_prod_1058.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1867521,
+   "pixabay_id": 2448541,
    "query": "poultry farm",
-   "page": "https://pixabay.com/photos/chicken-hen-eggs-poultry-animal-1867521/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/happy-easter-hatching-chicks-2448541/",
+   "author": "Myriams-Fotos"
   },
   "cover": "covers/line_agro_prod_1058.jpg"
  },
@@ -60584,10 +60584,10 @@
   "card": "cards/fao_exp_667.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5419527,
+   "pixabay_id": 1850217,
    "query": "tea plantation",
-   "page": "https://pixabay.com/photos/hill-green-nature-mountain-5419527/",
-   "author": "Oliver_Nguyen"
+   "page": "https://pixabay.com/photos/tea-plantation-plantation-field-1850217/",
+   "author": "Pexels"
   },
   "cover": "covers/fao_exp_667.jpg"
  },
@@ -62889,10 +62889,10 @@
   "card": "cards/fao_imp_667.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1850217,
+   "pixabay_id": 5419527,
    "query": "tea plantation",
-   "page": "https://pixabay.com/photos/tea-plantation-plantation-field-1850217/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/hill-green-nature-mountain-5419527/",
+   "author": "Oliver_Nguyen"
   },
   "cover": "covers/fao_imp_667.jpg"
  },
@@ -64369,10 +64369,10 @@
   "card": "cards/share_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9363974,
+   "pixabay_id": 194840,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/grasshopper-insect-wheat-field-9363974/",
-   "author": "jonathansautter"
+   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
+   "author": "Alois_Wonaschuetz"
   },
   "cover": "covers/share_exp_15.jpg"
  },
@@ -65089,10 +65089,10 @@
   "card": "cards/share_exp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5447420,
+   "pixabay_id": 6632524,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/coffee-coffee-beans-roasted-aroma-5447420/",
-   "author": "NickyPe"
+   "page": "https://pixabay.com/photos/coffee-beans-seed-caffeine-cafe-6632524/",
+   "author": "Ri_Ya"
   },
   "cover": "covers/share_exp_656.jpg"
  },
@@ -69403,10 +69403,10 @@
   "card": "cards/line_agro_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 194840,
+   "pixabay_id": 2549245,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
-   "author": "Alois_Wonaschuetz"
+   "page": "https://pixabay.com/photos/wheat-field-wheat-field-barley-2549245/",
+   "author": "KaiPilger"
   },
   "cover": "covers/line_agro_exp_15.jpg"
  },
@@ -72277,10 +72277,10 @@
   "card": "cards/line_agro_imp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2549245,
+   "pixabay_id": 1846341,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/wheat-field-wheat-field-barley-2549245/",
-   "author": "KaiPilger"
+   "page": "https://pixabay.com/photos/agriculture-wheat-field-clouds-1846341/",
+   "author": "Pexels"
   },
   "cover": "covers/line_agro_imp_15.jpg"
  },
@@ -95923,10 +95923,10 @@
   "card": "cards/line_agro_imp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9743627,
+   "pixabay_id": 5447420,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/drink-caffeine-espresso-beverage-9743627/",
-   "author": "indraprojects"
+   "page": "https://pixabay.com/photos/coffee-coffee-beans-roasted-aroma-5447420/",
+   "author": "NickyPe"
   },
   "cover": "covers/line_agro_imp_656.jpg"
  },
@@ -119331,10 +119331,10 @@
   "card": "cards/line_agro_imp_268.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1867318,
+   "pixabay_id": 4400519,
    "query": "sunflower field",
-   "page": "https://pixabay.com/photos/wedding-couple-sunflower-field-1867318/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/sunflowers-sunflower-field-4400519/",
+   "author": "photographybyrobd"
   },
   "cover": "covers/line_agro_imp_268.jpg"
  },
@@ -186633,10 +186633,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd_3.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 196522,
+   "pixabay_id": 1634109,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/tashkent-independence-square-196522/",
-   "author": "LoggaWiggler"
+   "page": "https://pixabay.com/photos/tashkent-uzbekistan-middle-asia-1634109/",
+   "author": "xusenru"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd_3.jpg"
  },
@@ -213436,10 +213436,10 @@
   "card": "cards/line_economy_ny_gdp_mktp_cd_europe.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 7459162,
+   "pixabay_id": 2800896,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/city-buildings-night-view-seoul-7459162/",
-   "author": "cskkkk"
+   "page": "https://pixabay.com/photos/america-architecture-buildings-city-2800896/",
+   "author": "KaiPilger"
   },
   "cover": "covers/line_economy_ny_gdp_mktp_cd_europe.jpg"
  },
@@ -216527,10 +216527,10 @@
   "card": "cards/line_economy_ny_gdp_pcap_cd_europe.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2800896,
+   "pixabay_id": 7459162,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/america-architecture-buildings-city-2800896/",
-   "author": "KaiPilger"
+   "page": "https://pixabay.com/photos/city-buildings-night-view-seoul-7459162/",
+   "author": "cskkkk"
   },
   "cover": "covers/line_economy_ny_gdp_pcap_cd_europe.jpg"
  },
@@ -242900,10 +242900,10 @@
   "card": "cards/line_cis_ny_gdp_pcap_cd_east.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1837028,
+   "pixabay_id": 936589,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-city-illuminated-skyline-1837028/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/buildings-city-illuminated-936589/",
+   "author": "Jorge2015"
   },
   "cover": "covers/line_cis_ny_gdp_pcap_cd_east.jpg"
  },
@@ -245523,10 +245523,10 @@
   "card": "cards/line_cis_ne_exp_gnfs_cd_east.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 936589,
+   "pixabay_id": 1837028,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-city-illuminated-936589/",
-   "author": "Jorge2015"
+   "page": "https://pixabay.com/photos/buildings-city-illuminated-skyline-1837028/",
+   "author": "Pexels"
   },
   "cover": "covers/line_cis_ne_exp_gnfs_cd_east.jpg"
  },
@@ -265744,10 +265744,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_by_uz.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1634109,
+   "pixabay_id": 4580837,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/tashkent-uzbekistan-middle-asia-1634109/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580837/",
+   "author": "falco"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_by_uz.jpg"
  },
@@ -272291,10 +272291,10 @@
   "card": "cards/duel_sp_pop_totl_uz_kz_az.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4580837,
+   "pixabay_id": 196522,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580837/",
-   "author": "falco"
+   "page": "https://pixabay.com/photos/tashkent-independence-square-196522/",
+   "author": "LoggaWiggler"
   },
   "cover": "covers/duel_sp_pop_totl_uz_kz_az.jpg"
  },
