@@ -5,7 +5,7 @@
 (reel.prog_of) и считает вес программы. По весам scripts/reel.py решает, какая программа выходит чаще.
 
 Вес программы = её оценка / лучшая оценка в категории, не ниже LEARN_FLOOR (слабое выходит редко, но проверяется).
-Оценка = медиана просмотров + 300 × подписок на ролик + 40 × репостов на ролик.
+Оценка = медиана просмотров + 300 × подписок на ролик + 300 × запросов ссылки на Telegram на ролик + 40 × репостов на ролик.
 Подписка стоит дорого, потому что цель проекта подписчики, а не просмотры.
 Программа с числом роликов меньше 3 получает вес 0,6: данных мало, её надо показывать, чтобы измерить.
 
@@ -28,6 +28,10 @@ import reel  # noqa: E402
 IG = "https://graph.facebook.com/v25.0"
 T = os.environ["IG_TOKEN"]
 DAYS = 28
+try:
+    DM = json.load(open(os.path.join(reel.BANK, "state_dm.json"), encoding="utf-8")).get("by_media", {})
+except Exception:  # noqa: BLE001
+    DM = {}
 MIN_AGE_H = 48  # ролик моложе двух суток ещё набирает просмотры, в веса не идёт
 SETS = ["views,reach,saved,shares,total_interactions,follows,ig_reels_avg_watch_time",
         "views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time",
@@ -115,7 +119,9 @@ def stats(rows):
                   "shares_avg": round(sum(r["shares"] for r in rs) / len(rs), 2), "saved_avg": round(sum(r["saved"] for r in rs) / len(rs), 2),
                   "follows_avg": round(sum(fol) / len(fol), 2) if fol else None,
                   "watch_s": round(statistics.median(r["watch_s"] for r in rs), 1)}
-        out[g]["score"] = round(med + 300 * (out[g]["follows_avg"] or 0) + 40 * out[g]["shares_avg"])
+        # 20.12: запросы ссылки на Telegram словом в комментарии (scripts/ig_dm.py) весят как подписка: цель проекта Telegram
+        out[g]["dm_avg"] = round(sum(DM.get(str(r.get("post")), 0) for r in rs) / len(rs), 2)
+        out[g]["score"] = round(med + 300 * (out[g]["follows_avg"] or 0) + 300 * out[g]["dm_avg"] + 40 * out[g]["shares_avg"])
     return out
 
 
@@ -137,6 +143,7 @@ def report(title, st, rows, cats=None):
             out.append(f"  {NAMES.get(g, g)}: ещё не выходило, вес {s.get('weight', '')}")
             continue
         fol = "" if s.get("follows_avg") is None else f", подписок на ролик {s['follows_avg']}"
+        fol += f", запросов ссылки на Telegram {s['dm_avg']}" if s.get("dm_avg") else ""
         w = f", вес {s['weight']}" if "weight" in s else ""
         out.append(f"  {NAMES.get(g, g)}: {s['n']} шт., медиана {s['median_views']} просм., максимум {s['max_views']}, "
                    f"репостов {s['shares_avg']}{fol}, смотрят {s['watch_s']} с{w}")

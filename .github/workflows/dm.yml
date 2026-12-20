@@ -1,0 +1,37 @@
+name: dm
+# Ссылка на Telegram в личные сообщения по слову в комментарии (scripts/ig_dm.py). С 20.12.2026.
+# Каждые 10 минут и вручную. Без прав токена на комментарии и сообщения скрипт пишет причину в bank/logs/dm.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "yes = только показать, кому ушла бы ссылка"
+        required: true
+        default: "yes"
+  push:
+    branches: [main]
+    paths: ["scripts/ig_dm.py"]
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
+permissions:
+  contents: write
+concurrency: { group: dm, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID_TRADE: ${{ secrets.IG_USER_ID_TRADE }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'no' }}
+        run: python scripts/ig_dm.py
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add bank/state_dm.json bank/dm_on.txt bank/logs/dm.txt 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "dm: ссылки в личные сообщения [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
