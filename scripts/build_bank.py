@@ -470,7 +470,8 @@ def make_trend(rid, block, title, hook_tpl, unit, by_year, source, source_full,
     # на графике 5 крупнейших + самая быстрорастущая, в тексте все (до 10)
     chart = series[:n] + ([g] if g not in series[:n] else [])
     before, after = hook_tpl.replace("{G}", g["name"]).replace("{S}", str(g["start"])).split("[v]")
-    top = [dict(x, text=f"{x['text']}" + (f", рост {x['growth']}" if x["growth"] else "")) for x in series]
+    # рост больше чем в 1 000 раз (экспорт с почти нулевой базы) в таблице не показываем: число верное, но выглядит ошибкой
+    top = [dict(x, text=f"{x['text']}" + (f", рост {x['growth']}" if x["growth"] and x["ratio"] <= 1000 else "")) for x in series]
     return {
         "id": rid, "block": block, "type": "line", "title": title, "unit": unit,
         "year": int(y_end), "start": int(s0), "source": source, "source_full": source_full,
