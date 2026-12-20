@@ -82,7 +82,9 @@ def send(uid, comment_id, text):
         if not err(j):
             return True, ""
         return False, f"{first} | страница: {err(j)}"
-    return False, first
+    perms = [x["permission"] for x in get("me/permissions").get("data", []) if x.get("status") == "granted"]
+    pages = get("me/accounts", fields="id,name,instagram_business_account")
+    return False, f"{first} | права токена: {', '.join(perms) or 'не прочитаны'} | страниц у токена: {len(pages.get('data', []))} {err(pages)}"
 
 
 def table_for(media_id):
