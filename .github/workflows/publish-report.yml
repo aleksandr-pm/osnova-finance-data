@@ -1,8 +1,13 @@
 name: publish-report
 on:
   schedule:
-    - cron: "27 6 * * *"    # 10:27 по Дубаю, @osnova_report
-    - cron: "27 15 * * *"   # 19:27 по Дубаю, @osnova_report
+    # 20.12: @osnova_report 6 раз в день (было 2): Threads даёт 4,2 вступления в Telegram на 10 тыс. просмотров, Instagram 0,1
+    - cron: "27 3 * * *"    # 07:27 по Дубаю
+    - cron: "27 6 * * *"    # 10:27
+    - cron: "27 9 * * *"    # 13:27
+    - cron: "27 12 * * *"   # 16:27
+    - cron: "27 15 * * *"   # 19:27
+    - cron: "27 18 * * *"   # 22:27
     - cron: "7 9 * * *"     # 13:07 по Дубаю, @osnova_finance (разбор, вышедший в @osnova_report накануне)
     - cron: "7 18 * * *"    # 22:07 по Дубаю, @osnova_finance
   workflow_dispatch:

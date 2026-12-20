@@ -1,5 +1,8 @@
 name: companies-fetch
 on:
+  push:
+    branches: [main]
+    paths: ["companies/queue.txt"]   # 20.12: очередь тикеров для разборов @osnova_report, после загрузки посты собирает build_posts.py
   workflow_dispatch:
     inputs:
       tickers:
@@ -15,11 +18,19 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install yfinance
-      - run: mkdir -p companies && python scripts/fetch_companies.py ${{ github.event.inputs.tickers }} 2>&1 | tee companies/fetch_log.txt
+      - name: Тикеры
+        run: |
+          T="${{ github.event.inputs.tickers }}"
+          if [ "${{ github.event_name }}" = "push" ]; then T="$(cat companies/queue.txt)"; fi
+          echo "TICKERS=$T" >> $GITHUB_ENV
+      - run: mkdir -p companies && python scripts/fetch_companies.py $TICKERS 2>&1 | tee companies/fetch_log.txt
       - name: Сверка с SEC (компании США)
         run: |
-          US=$(for t in ${{ github.event.inputs.tickers }}; do case $t in *.*) ;; *) echo -n "$t ";; esac; done)
+          US=$(for t in $TICKERS; do case $t in *.*) ;; *) echo -n "$t ";; esac; done)
           [ -n "$US" ] && pip install requests >/dev/null && python scripts/check_sec.py $US 2>&1 | tee companies/sec_check.txt || true
+      - name: Посты из проверенных данных
+        if: github.event_name == 'push'
+        run: pip install -q babel && python scripts/build_posts.py | tee companies/build_posts_log.txt
       - run: |
           git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
           git add companies; git commit -m "companies: data [skip ci]" || true
