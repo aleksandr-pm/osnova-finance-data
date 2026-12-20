@@ -52,7 +52,8 @@
   "vail",
   "acushnet",
   "texasroadhouse",
-  "apple"
+  "apple",
+  "microsoft"
  ],
  "log": [
   {
@@ -361,6 +362,13 @@
    "post": "18105775415421646",
    "t": "2026-12-20 08:58",
    "ts": 1797757090
+  },
+  {
+   "id": "microsoft",
+   "post": "18096009710297867",
+   "t": "2026-12-20 12:46",
+   "ts": 1797770776,
+   "link": false
   }
  ],
  "finance_done": [
