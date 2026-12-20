@@ -966,6 +966,15 @@
    "post": "18662438623031344",
    "link": true,
    "img": false
+  },
+  {
+   "id": "bil_country_in",
+   "block": "billionaires",
+   "type": "bars",
+   "at": "2026-12-20T20:18:12.609015+00:00",
+   "post": "18173578282484631",
+   "link": false,
+   "img": true
   }
  ]
 }
