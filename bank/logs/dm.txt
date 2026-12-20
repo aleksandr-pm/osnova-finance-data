@@ -1,4 +1,4 @@
-2026-12-20 07:55 UTC
-finance: сообщение не ушло (нужно право instagram_manage_messages): 1/None: (#1) An unknown error occurred
+2026-12-20 07:57 UTC
+finance: сообщение не ушло (нужно право instagram_manage_messages): 1/None: (#1) An unknown error occurred | права токена: pages_show_list, instagram_basic, instagram_manage_comments, instagram_manage_insights, instagram_content_publish, pages_read_engagement, public_profile | страниц у токена: 0 
 finance: новых запросов 1
 trade: новых запросов 0
