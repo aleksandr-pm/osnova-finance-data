@@ -5,6 +5,7 @@
 13F показывает только длинные позиции в бумагах, обращающихся в США, на конец квартала, с задержкой до 45 дней.
 Переменная SEC_UA: строка User-Agent для SEC (название и контакт), задаётся в workflow.
 """
+import html
 import json
 import os
 import re
@@ -47,7 +48,10 @@ FUNDS = [
     (1167483, "Tiger Global", "", "", "TIGER"),
     (1135730, "Coatue", "", "", "COATUE"),
 ]
-NAMES = {"APPLE": "Apple", "AMERICAN EXPRESS": "American Express", "BANK AMER": "Bank of America", "BANK OF AMERICA": "Bank of America",
+NAMES = {"BANK OF AMER": "Bank of America", "ASML": "ASML", "LAM RESEARCH": "Lam Research", "LIVE NATION": "Live Nation",
+         "STATE STR SPDR S&P 500": "фонд SPDR S&P 500", "BENDING SPOONS": "Bending Spoons", "CVR PARTNERS": "CVR Partners",
+         "INTERNATIONAL FLAVORS": "International Flavors & Fragrances", "CRISPR": "CRISPR Therapeutics", "NU HLDGS": "Nubank",
+         "AON": "Aon", "D R HORTON": "D.R. Horton", "APPLE": "Apple", "AMERICAN EXPRESS": "American Express", "BANK AMER": "Bank of America", "BANK OF AMERICA": "Bank of America",
          "COCA COLA": "Coca-Cola", "CHEVRON": "Chevron", "OCCIDENTAL": "Occidental Petroleum", "KRAFT HEINZ": "Kraft Heinz",
          "MOODYS": "Moody's", "CHUBB": "Chubb", "ALPHABET": "Alphabet (Google)", "AMAZON": "Amazon", "MICROSOFT": "Microsoft",
          "NVIDIA": "NVIDIA", "META PLATFORMS": "Meta", "TESLA": "Tesla", "NETFLIX": "Netflix", "UBER": "Uber", "VISA": "Visa",
@@ -63,12 +67,14 @@ DROP = re.compile(r"\b(INC|CORP|CORPORATION|CO|COMPANY|LTD|LIMITED|PLC|HLDGS|HOL
 
 
 def nice(raw):
-    u = raw.upper().strip()
+    u = html.unescape(raw).upper().strip()
     for k, v in NAMES.items():
         if u.startswith(k):
             return v
     s = re.sub(r"\s+", " ", DROP.sub(" ", u)).strip(" ,.&/")
-    return " ".join(w if len(w) <= 3 and w.isalpha() and w not in ("AIR", "OIL", "GAS", "ONE", "NEW", "SEA") else w.capitalize() for w in s.split()) or raw.title()
+    low = {"OF", "AND", "THE", "FOR", "DE", "LA"}
+    keep = lambda w: len(w) <= 3 and w.isalpha() and w not in ("AIR", "OIL", "GAS", "ONE", "NEW", "SEA", "SPA", "INC", "SUN", "RED", "BIG", "SKY", "ALL")  # noqa: E731
+    return " ".join(w.lower() if w in low and i else w if keep(w) else w.capitalize() for i, w in enumerate(s.split())) or raw.title()
 
 
 def get(url, kind="text"):
@@ -126,6 +132,10 @@ def fund(cik, name, gen, who, key):
     cur, prev = holdings(cik, r["accessionNumber"][a]), holdings(cik, r["accessionNumber"][b])
     if not cur or not prev:
         print(f"{name}: отчёт не прочитан")
+        return None
+    age = (time.time() - time.mktime(time.strptime(r["reportDate"][a], "%Y-%m-%d"))) / 86400
+    if age > 200:  # последний отчёт старше двух кварталов: портфель устарел, не показываем
+        print(f"{name}: последний отчёт 13F на {r['reportDate'][a]}, старше 200 дней, пропуск")
         return None
     total = sum(p["v"] for p in cur.values())
     if total < 1e8:  # до 2023 года суммы были в тысячах долларов; такие отчёты не берём
