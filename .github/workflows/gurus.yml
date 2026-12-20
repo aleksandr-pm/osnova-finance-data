@@ -1,7 +1,7 @@
 name: gurus
 # Портфели инвесторов в Threads (scripts/publish_gurus.py). С 20.12.2026.
-# @osnova_finance: 11:47 и 17:47 по Дубаю (добавлено к рейтингам и разборам, ничего не заменяет).
-# Новый аккаунт об экономике и компаниях (секрет THREADS_TOKEN_ECON): 09:17, 14:17, 20:17. Без секрета запуск пропускается.
+# @osnova_finance = инвесторы и экономика: портфели фондов 3 раза в день (09:17, 14:17, 20:17 по Дубаю),
+# плюс прежние рейтинги стран (publish.yml) и дайджест рынка. @osnova_report = только компании.
 on:
   workflow_dispatch:
     inputs:
@@ -11,8 +11,6 @@ on:
     branches: [main]
     paths: ["bank/gurus_now.txt"]   # ручной запуск из сессии Claude: изменить файл (в нём имя аккаунта)
   schedule:
-    - cron: "47 7 * * *"
-    - cron: "47 13 * * *"
     - cron: "17 5 * * *"
     - cron: "17 10 * * *"
     - cron: "17 16 * * *"
@@ -32,7 +30,6 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run || 'no' }}
         run: |
           A="${{ github.event.inputs.account }}"
-          case "${{ github.event.schedule }}" in "47 7 * * *"|"47 13 * * *") A=finance;; "17 5 * * *"|"17 10 * * *"|"17 16 * * *") A=econ;; esac
           if [ "${{ github.event_name }}" = "push" ]; then A="$(cat bank/gurus_now.txt | tr -d ' \n')"; fi
           python scripts/publish_gurus.py ${A:-finance}
       - run: |

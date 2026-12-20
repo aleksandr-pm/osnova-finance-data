@@ -8,8 +8,8 @@ on:
     - cron: "27 12 * * *"   # 16:27
     - cron: "27 15 * * *"   # 19:27
     - cron: "27 18 * * *"   # 22:27
-    - cron: "7 9 * * *"     # 13:07 по Дубаю, @osnova_finance (разбор, вышедший в @osnova_report накануне)
-    - cron: "7 18 * * *"    # 22:07 по Дубаю, @osnova_finance
+    # 20.12 (решение Александра): аккаунты разделены. @osnova_report = компании, @osnova_finance = инвесторы и экономика.
+    # Повторы разборов в @osnova_finance (13:07 и 22:07) убраны; ручной запуск с account=finance работает.
   workflow_dispatch:
     inputs:
       dry_run: { description: "yes = только нарисовать", default: "no" }
