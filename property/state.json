@@ -887,6 +887,14 @@
    "type": "vreel",
    "dubai_time": "23:10",
    "timeset": "manual"
+  },
+  {
+   "id": "sq_oil",
+   "at": "2026-12-20T08:35:53.177931+00:00",
+   "post": "18124609133097506",
+   "type": "reel",
+   "dubai_time": "12:35",
+   "timeset": "manual"
   }
  ]
 }

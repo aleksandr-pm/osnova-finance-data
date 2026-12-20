@@ -1,3 +1,16 @@
-Слот vreel: в очереди 27 из 346; LIVE=да
-Пропуск: прошлый ролик 0 ч назад
-exit=0 2026-12-19T19:56:55.818797+00:00
+Слот reel: в очереди 10 из 263; LIVE=да
+Следующий: sq_oil (media/sq_oil.mp4)
+---
+Quiz: how much of the UAE economy is oil?
+
+Answer: 20.8% in H1 2026. The other 79.2% is non-oil.
+
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+
+Source: UAE FCSC, GDP H1 2026. Market statistics, not an offer or investment advice.
+
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+---
+Контейнер 17932512396242274, загрузка 1.3 МБ, попытка 1
+Опубликовано: sq_oil → 18124609133097506
+exit=0 2026-12-20T08:35:53.179356+00:00
