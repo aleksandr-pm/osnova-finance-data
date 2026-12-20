@@ -1444,6 +1444,17 @@
    "slot": "markets",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "mkt_country_cap_cn",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-20T11:55:31.086588+00:00",
+   "post": "18120046991109653",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "stocks",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
