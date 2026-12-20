@@ -56,7 +56,8 @@
   "microsoft",
   "alphabet",
   "amazon",
-  "nvidia"
+  "nvidia",
+  "tesla"
  ],
  "log": [
   {
@@ -393,6 +394,13 @@
    "t": "2026-12-20 19:28",
    "ts": 1797794922,
    "link": true
+  },
+  {
+   "id": "tesla",
+   "post": "18132873181857101",
+   "t": "2026-12-20 21:52",
+   "ts": 1797803566,
+   "link": false
   }
  ],
  "finance_done": [
