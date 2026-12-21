@@ -984,6 +984,15 @@
    "post": "18122611145041959",
    "link": false,
    "img": false
+  },
+  {
+   "id": "bil_region_africa",
+   "block": "billionaires",
+   "type": "bars",
+   "at": "2026-12-21T21:52:48.747173+00:00",
+   "post": "18142498891646211",
+   "link": true,
+   "img": true
   }
  ]
 }
