@@ -59,7 +59,8 @@
   "nvidia",
   "tesla",
   "meta",
-  "netflix"
+  "netflix",
+  "cocacola"
  ],
  "log": [
   {
@@ -417,6 +418,13 @@
    "t": "2026-12-21 15:58",
    "ts": 1797868709,
    "link": false
+  },
+  {
+   "id": "cocacola",
+   "post": "18105512813545297",
+   "t": "2026-12-21 19:21",
+   "ts": 1797880900,
+   "link": true
   }
  ],
  "finance_done": [
