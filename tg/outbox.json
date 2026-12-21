@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-16-QCOM-u",
-  "caption": "⚡️🔺 <b>Qualcomm</b> (QCOM) +7,04% за день, $156,26\n\n#алерт",
-  "t": 1797449552
- },
- {
   "id": "evening-2026-12-16",
   "caption": "📈 <b>Итоги дня 16 декабря</b>\n\nS&P 500 +1,17%, Nasdaq +1,48%, Dow Jones +0,43%\nНефть Brent +2,20%, Золото −1,71%\n\n#итогидня",
   "t": 1797456118,
@@ -158,5 +153,11 @@
   "caption": "📊 Акции <b>Applied Materials</b> упали на 5,15% за день\nЗа полгода: −51,35%, цена $311,42\n\n#графикдня",
   "t": 1797871675,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-21-AMAT.png"
+ },
+ {
+  "id": "evening-2026-12-21",
+  "caption": "📈 <b>Итоги дня 21 декабря</b>\n\nS&P 500 +0,66%, Nasdaq +0,52%, Dow Jones +0,45%\nНефть Brent −1,50%, Золото −1,15%\n\n#итогидня",
+  "t": 1797888093,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-21.png"
  }
 ]

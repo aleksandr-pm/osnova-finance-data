@@ -1,114 +1,114 @@
 {
- "day": "2026-12-18",
- "label": "18 декабря",
- "wd": "пятница",
- "t": 1797640795,
+ "day": "2026-12-21",
+ "label": "21 декабря",
+ "wd": "понедельник",
+ "t": 1797888093,
  "rows": [
   {
    "t": "^GSPC",
    "name": "S&P 500",
    "flag": "🇺🇸",
-   "value": "7 301",
-   "chg": 1.46,
+   "value": "7 349",
+   "chg": 0.66,
    "grp": "idx"
   },
   {
    "t": "^IXIC",
    "name": "Nasdaq",
    "flag": "🇺🇸",
-   "value": "24 888",
-   "chg": 1.92,
+   "value": "25 017",
+   "chg": 0.52,
    "grp": "idx"
   },
   {
    "t": "^DJI",
    "name": "Dow Jones",
    "flag": "🇺🇸",
-   "value": "49 575",
-   "chg": 1.23,
+   "value": "49 800",
+   "chg": 0.45,
    "grp": "idx"
   },
   {
    "t": "^GDAXI",
    "name": "DAX",
    "flag": "🇩🇪",
-   "value": "25 176",
-   "chg": 1.42,
+   "value": "25 787",
+   "chg": 1.26,
    "grp": "idx"
   },
   {
    "t": "^FTSE",
    "name": "FTSE 100",
    "flag": "🇬🇧",
-   "value": "10 596",
-   "chg": 0.95,
+   "value": "10 753",
+   "chg": 0.64,
    "grp": "idx"
   },
   {
    "t": "^N225",
    "name": "Nikkei 225",
    "flag": "🇯🇵",
-   "value": "59 766",
-   "chg": 2.99,
+   "value": "60 482",
+   "chg": 1.2,
    "grp": "idx"
   },
   {
    "t": "^HSI",
    "name": "Hang Seng",
    "flag": "🇭🇰",
-   "value": "21 873",
-   "chg": -0.38,
+   "value": "22 007",
+   "chg": 0.61,
    "grp": "idx"
   },
   {
    "t": "000001.SS",
    "name": "Шанхай",
    "flag": "🇨🇳",
-   "value": "3 616",
-   "chg": -0.17,
+   "value": "3 620",
+   "chg": 0.1,
    "grp": "idx"
   },
   {
    "t": "BZ=F",
    "name": "Нефть Brent",
-   "value": "$88,23",
-   "chg": -1.59,
+   "value": "$88,67",
+   "chg": -1.5,
    "grp": "com"
   },
   {
    "t": "GC=F",
    "name": "Золото",
-   "value": "$3 675",
-   "chg": -1.59,
+   "value": "$3 636",
+   "chg": -1.15,
    "grp": "com"
   },
   {
    "t": "SI=F",
    "name": "Серебро",
-   "value": "$43,1",
-   "chg": -0.5,
+   "value": "$42,24",
+   "chg": -1.17,
    "grp": "com"
   },
   {
    "t": "HG=F",
    "name": "Медь",
-   "value": "$5,47",
-   "chg": 1.02,
+   "value": "$5,49",
+   "chg": 2.02,
    "grp": "com"
   },
   {
    "t": "BTC-USD",
    "name": "Биткоин",
-   "value": "$46 148",
-   "chg": 3.07,
+   "value": "$44 877",
+   "chg": -3.29,
    "grp": "oth"
   },
   {
    "t": "^TNX",
    "name": "UST 10 лет",
-   "value": "4,98%",
-   "chg": 0.008,
-   "bp": 1,
+   "value": "5,01%",
+   "chg": 0.031,
+   "bp": 3,
    "grp": "oth"
   }
  ]
