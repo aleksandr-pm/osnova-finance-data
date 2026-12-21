@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-16-SMCI-u",
-  "caption": "⚡️🔺 <b>Super Micro</b> (SMCI) +8,28% за день, $22,84\n\n#алерт",
-  "t": 1797447123
- },
- {
   "id": "alert-2026-12-16-DELL-u",
   "caption": "⚡️🔺 <b>Dell</b> (DELL) +7,77% за день, $321,47\n\n#алерт",
   "t": 1797447123
@@ -157,5 +152,10 @@
   "caption": "📊 Акции <b>CrowdStrike</b> выросли на 5,82% за 18 декабря\nЗа полгода: +51,10%, цена $255,14\n\n#графикдня",
   "t": 1797855538,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-21-CRWD.png"
+ },
+ {
+  "id": "alert-2026-12-21-AMAT-d",
+  "caption": "⚡️🔻 <b>Applied Materials</b> (AMAT) −5,02% за день, $311,8\n\n#алерт",
+  "t": 1797870711
  }
 ]
