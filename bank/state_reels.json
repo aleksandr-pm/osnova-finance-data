@@ -1528,6 +1528,17 @@
    "slot": "insiders",
    "prog": "bil_region",
    "voice": false
+  },
+  {
+   "id": "race_line_agro_exp_15",
+   "block": "agro",
+   "fmt": "race",
+   "at": "2026-12-21T17:53:18.331042+00:00",
+   "post": "18085507673446506",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "cis",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
