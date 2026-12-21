@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_de (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4261fe7f26a9/bank/cards_markets/mkt_country_cap_de.jpg
+threads_report: mkt_country_cap_tr (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/417ce33456de/bank/cards_markets/mkt_country_cap_tr.jpg
 ---
-Самые дорогие компании Германии, декабрь 2026:
-1. 🇩🇪 SAP · $227 млрд
-2. 🇩🇪 Siemens · $214 млрд
-3. 🇩🇪 Allianz · $182 млрд
-4. 🇩🇪 Deutsche Telekom · $140 млрд
-5. 🇩🇪 Siemens Energy · $112 млрд
-6. 🇩🇪 Munich Re · $77,5 млрд
-7. 🇩🇪 Merck KGaA · $70,8 млрд
-8. 🇩🇪 DHL Group · $68,2 млрд
-9. 🇩🇪 Infineon · $62,8 млрд
-10. 🇩🇪 Deutsche Börse · $59,7 млрд
-№1: SAP, $227 млрд.
+Самые дорогие компании Турции, декабрь 2026:
+1. 🇹🇷 Aselsan · $31,8 млрд
+2. 🇹🇷 QNB Finansbank · $14,1 млрд
+3. 🇹🇷 Türkiye Petrol Rafinerileri · $13,2 млрд
+4. 🇹🇷 GarantiBank · $11,7 млрд
+5. 🇹🇷 BİM Birleşik Mağazalar · $9,1 млрд
+6. 🇹🇷 Turkish Airlines · $9,1 млрд
+7. 🇹🇷 ENKA · $9,1 млрд
+8. 🇹🇷 Koç Holding · $9,1 млрд
+9. 🇹🇷 Akbank · $6 млрд
+10. 🇹🇷 Türkiye Is Bankasi · $5,6 млрд
+№1: Aselsan, $31,8 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 17923172619510006
-Опубликовано: 18378841555210647. Осталось новых рейтингов: 56
-exit=0 2026-12-20T18:17:47Z
+Threads: с картинкой
+Threads: без ссылки на Telegram
+Опубликовано: 18685868782026287. Осталось новых рейтингов: 55
+exit=0 2026-12-21T12:54:31Z

@@ -15,6 +15,15 @@
    "post": "18378841555210647",
    "link": true,
    "img": false
+  },
+  {
+   "id": "mkt_country_cap_tr",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-21T12:54:31.107283+00:00",
+   "post": "18685868782026287",
+   "link": false,
+   "img": true
   }
  ]
 }
