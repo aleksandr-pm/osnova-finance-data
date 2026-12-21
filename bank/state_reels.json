@@ -1499,6 +1499,17 @@
    "slot": "markets",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "stk_duel_ko_pep",
+   "block": "stocks",
+   "fmt": "line",
+   "at": "2026-12-21T11:50:53.711888+00:00",
+   "post": "18164381266448540",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "stocks",
+   "prog": "stocks1000",
+   "voice": false
   }
  ]
 }
