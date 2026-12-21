@@ -24,6 +24,15 @@
    "post": "18685868782026287",
    "link": false,
    "img": true
+  },
+  {
+   "id": "mkt_country_cap_jp",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-21T22:01:55.516395+00:00",
+   "post": "17925540228470011",
+   "link": false,
+   "img": false
   }
  ]
 }

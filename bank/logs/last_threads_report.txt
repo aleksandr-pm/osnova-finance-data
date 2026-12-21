@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_tr (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/417ce33456de/bank/cards_markets/mkt_country_cap_tr.jpg
+threads_report: mkt_country_cap_jp (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d256943329c1/bank/cards_markets/mkt_country_cap_jp.jpg
 ---
-Самые дорогие компании Турции, декабрь 2026:
-1. 🇹🇷 Aselsan · $31,8 млрд
-2. 🇹🇷 QNB Finansbank · $14,1 млрд
-3. 🇹🇷 Türkiye Petrol Rafinerileri · $13,2 млрд
-4. 🇹🇷 GarantiBank · $11,7 млрд
-5. 🇹🇷 BİM Birleşik Mağazalar · $9,1 млрд
-6. 🇹🇷 Turkish Airlines · $9,1 млрд
-7. 🇹🇷 ENKA · $9,1 млрд
-8. 🇹🇷 Koç Holding · $9,1 млрд
-9. 🇹🇷 Akbank · $6 млрд
-10. 🇹🇷 Türkiye Is Bankasi · $5,6 млрд
-№1: Aselsan, $31,8 млрд.
+Самые дорогие компании Японии, декабрь 2026:
+1. 🇯🇵 Toyota · $242 млрд
+2. 🇯🇵 Mitsubishi UFJ Financial · $210 млрд
+3. 🇯🇵 Hitachi · $161 млрд
+4. 🇯🇵 SoftBank Group · $159 млрд
+5. 🇯🇵 Sony · $148 млрд
+6. 🇯🇵 Fast Retailing · $147 млрд
+7. 🇯🇵 Recruit · $142 млрд
+8. 🇯🇵 Sumitomo Mitsui Financial Group · $137 млрд
+9. 🇯🇵 Advantest · $133 млрд
+10. 🇯🇵 Tokyo Electron · $119 млрд
+№1: Toyota, $242 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
+Threads: текстом
 Threads: без ссылки на Telegram
-Опубликовано: 18685868782026287. Осталось новых рейтингов: 55
-exit=0 2026-12-21T12:54:31Z
+Опубликовано: 17925540228470011. Осталось новых рейтингов: 54
+exit=0 2026-12-21T22:01:55Z
