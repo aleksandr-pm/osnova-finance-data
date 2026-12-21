@@ -1,28 +1,28 @@
-cmc_all 200 766401 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Apple","AAPL","4
-cmc_revenue 200 759561 CSV "Rank","Name","Symbol","revenue_ttm","price (USD)","country" | "1","Amazon","AMZN"
-cmc_earnings 200 756629 CSV "Rank","Name","Symbol","earnings_ttm","price (USD)","country" | "1","Alphabet (Goo
-cmc_employees 200 698819 CSV "Rank","Name","Symbol","employees_count","price (USD)","country" | "1","Walmart","
-cmc_dividend 200 709574 CSV "Rank","Name","Symbol","dividend_yield_ttm","price (USD)","country" | "1","Deep Va
-cmc_pe 200 737883 CSV "Rank","Name","Symbol","pe_ratio_ttm","price (USD)","country" | "1","Vistance Netw
-cmc_tech 200 70189 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Apple","AAPL","4
-cmc_banks 200 50791 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","JPMorgan Chase",
-cmc_oil 200 28505 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Saudi Aramco","2
-cmc_semis 200 11212 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","NVIDIA","NVDA","
-cmc_pharma 200 49123 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Eli Lilly","LLY"
-cmc_auto 200 3609 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Tesla","TSLA","1
-cmc_airlines 200 4555 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Delta Air Lines"
-cmc_insurance 200 21415 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","UnitedHealth","U
-cmc_food 200 24801 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Nestlé","NESN.SW
-cmc_retail 200 25007 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Amazon","AMZN","
-cmc_telecom 200 13912 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","China Mobile","0
-cmc_mining 200 22188 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","BHP Group","BHP"
-cmc_luxury 404 36021 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
-cmc_crypto 404 36166 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
-cmc_ai 200 5077 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Apple","AAPL","4
-cmc_defense 404 36166 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
-cmc_beverages 200 8096 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Coca-Cola","KO",
-cmc_sports 404 36022 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
-cmc_gaming 200 14367 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Microsoft","MSFT
-cmc_realestate 200 47393 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Welltower","WELL
-bloomberg 403 427  {"appId": "PX8FCGYgk4", "jsClientSrc": "/8FCGYgk4/init.js", "firstPartyEnabled": true, "vid": "", "uuid": "506f6331-f7e
-forbes_rtb 200 950437 {"personList":{"personsLists":[{"uri":"elon-musk","rank":1,"finalWorth":916603.718,"finalWorthBillions":916.603718,"pers
+cmc_all 200 764577 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Apple","AAPL","4
+cmc_revenue 200 759309 CSV "Rank","Name","Symbol","revenue_ttm","price (USD)","country" | "1","Amazon","AMZN"
+cmc_earnings 200 756057 CSV "Rank","Name","Symbol","earnings_ttm","price (USD)","country" | "1","Alphabet (Goo
+cmc_employees 200 698631 CSV "Rank","Name","Symbol","employees_count","price (USD)","country" | "1","Walmart","
+cmc_dividend 200 707624 CSV "Rank","Name","Symbol","dividend_yield_ttm","price (USD)","country" | "1","Deep Va
+cmc_pe 200 737443 CSV "Rank","Name","Symbol","pe_ratio_ttm","price (USD)","country" | "1","Vistance Netw
+cmc_tech 200 69904 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Apple","AAPL","4
+cmc_banks 200 50667 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","JPMorgan Chase",
+cmc_oil 200 28396 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Saudi Aramco","2
+cmc_semis 200 11185 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","NVIDIA","NVDA","
+cmc_pharma 200 48820 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Eli Lilly","LLY"
+cmc_auto 200 3599 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Tesla","TSLA","1
+cmc_airlines 200 4542 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Delta Air Lines"
+cmc_insurance 200 21401 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","UnitedHealth","U
+cmc_food 200 24760 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Nestlé","NESN.SW
+cmc_retail 200 24945 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Amazon","AMZN","
+cmc_telecom 200 13888 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","China Mobile","0
+cmc_mining 200 22143 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","BHP Group","BHP"
+cmc_luxury 404 35084 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
+cmc_crypto 404 34995 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
+cmc_ai 200 5040 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Apple","AAPL","4
+cmc_defense 404 34996 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
+cmc_beverages 200 8089 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Coca-Cola","KO",
+cmc_sports 404 35083 NOT CSV <!DOCTYPE html> | <html lang="en-US"> | <head> | <title>Error 404: Page not found</tit
+cmc_gaming 200 14352 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Microsoft","MSFT
+cmc_realestate 200 47289 CSV "Rank","Name","Symbol","marketcap","price (USD)","country" | "1","Welltower","WELL
+bloomberg 403 427  {"appId": "PX8FCGYgk4", "jsClientSrc": "/8FCGYgk4/init.js", "firstPartyEnabled": true, "vid": "", "uuid": "d2f19286-fd2
+forbes_rtb 200 949951 {"personList":{"personsLists":[{"uri":"elon-musk","rank":1,"finalWorth":964572.499,"finalWorthBillions":964.572499,"pers
