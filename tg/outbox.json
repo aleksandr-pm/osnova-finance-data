@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-16-DELL-u",
-  "caption": "⚡️🔺 <b>Dell</b> (DELL) +7,77% за день, $321,47\n\n#алерт",
-  "t": 1797447123
- },
- {
   "id": "alert-2026-12-16-QCOM-u",
   "caption": "⚡️🔺 <b>Qualcomm</b> (QCOM) +7,04% за день, $156,26\n\n#алерт",
   "t": 1797449552
@@ -157,5 +152,11 @@
   "id": "alert-2026-12-21-AMAT-d",
   "caption": "⚡️🔻 <b>Applied Materials</b> (AMAT) −5,02% за день, $311,8\n\n#алерт",
   "t": 1797870711
+ },
+ {
+  "id": "chart-2026-12-21-AMAT",
+  "caption": "📊 Акции <b>Applied Materials</b> упали на 5,15% за день\nЗа полгода: −51,35%, цена $311,42\n\n#графикдня",
+  "t": 1797871675,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-21-AMAT.png"
  }
 ]
