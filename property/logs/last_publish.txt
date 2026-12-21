@@ -1,24 +1,16 @@
-Слот post: в очереди 99 из 263; LIVE=да
-Следующий: v5p_ln_2 (media/v5p_ln_2.jpg)
+Слот vreel: в очереди 36 из 263; LIVE=да
+Следующий: st10_n2 (media/st10_n2.mp4)
 ---
-JLT: a 1,000 sq ft office cost AED 550K in 2020. At the median price paid today, the same space is about AED 1.65M.
+DIFC just passed 10,000 companies. Where do the next 2,000 go?
 
-2020: 550 AED per sq ft (287 deals)
-2021: 616 AED per sq ft (756 deals)
-2022: 731 AED per sq ft (744 deals)
-2023: 915 AED per sq ft (857 deals)
-2024: 1,133 AED per sq ft (920 deals)
-2025: 1,425 AED per sq ft (1068 deals)
-2026: 1,650 AED per sq ft (382 deals)
+2,318 new companies in 12 months, up 30%. Offices across Dubai are about 95% occupied, so demand spills into Business Bay, Downtown and Sheikh Zayed Road.
 
-Growth: +200% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+What offices in each district actually sold for, next to asking prices: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
+Source: DIFC H1 2026 results; CBRE UAE Real Estate Market Review Q3 2026. Market statistics, not an offer or investment advice.
 
-Source: DLD ready office sales, median price per sq ft, 2020-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933022804242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/2417d9ad4450c972cfbd677b002d9ccc9d583a45/property/media/v5p_ln_2.jpg
-Опубликовано: v5p_ln_2 → 17975179110211525
-exit=0 2026-12-21T21:39:50.491194+00:00
+Контейнер 17933038518242274, загрузка 4.1 МБ, попытка 1
+Опубликовано: st10_n2 → 17960024763038336
+exit=0 2026-12-21T23:15:38.776866+00:00
