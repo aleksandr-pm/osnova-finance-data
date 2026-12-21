@@ -1,9 +1,5 @@
 {
- "earn_seen": {
-  "ACN-2027Q1": 1797523877,
-  "CTAS-2027Q2": 1797523879,
-  "MU-2027Q1": 1797552795
- },
+ "earn_seen": {},
  "caps": {
   "ACRE": {
    "cap": 188.63578552706554,
@@ -7272,6 +7268,11 @@
    "cap": 870.68,
    "name": "Winnebago Industries, Inc.",
    "ind": "Automobiles"
+  },
+  "EBF": {
+   "cap": 467.6194937572602,
+   "name": "Ennis Inc",
+   "ind": "Commercial Services & Supplies"
   }
  },
  "earn_done": [
