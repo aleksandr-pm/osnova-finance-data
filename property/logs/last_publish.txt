@@ -1,16 +1,16 @@
-Слот vreel: в очереди 37 из 263; LIVE=да
-Следующий: st10_n1 (media/st10_n1.mp4)
+Слот reel: в очереди 7 из 263; LIVE=да
+Следующий: sn_adgm (media/sn_adgm.mp4)
 ---
-26 global firms. $6 trillion. And almost no free offices.
+26 global firms moved into Abu Dhabi this year.
 
-Since January 2026, 26 major financial institutions managing over $6 trillion have set up in ADGM, Abu Dhabi. Office occupancy in Abu Dhabi is about 96%, and average office rents rose almost 16% in a year.
+Together they manage over $6 trillion. Offices there are about 96% full.
 
-Office prices and rents across the UAE, by what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Source: WAM / ADGM, Dec 2026; CBRE UAE Real Estate Market Review Q2 and Q3 2026. Market statistics, not an offer or investment advice.
+Source: WAM / ADGM, Dec 2026; CBRE UAE Real Estate Market Review Q3 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17932697193242274, загрузка 3.8 МБ, попытка 1
-Опубликовано: st10_n1 → 18132442472314381
-exit=0 2026-12-20T20:18:37.154892+00:00
+Контейнер 17932894878242274, загрузка 2.0 МБ, попытка 1
+Опубликовано: sn_adgm → 18142681867638086
+exit=0 2026-12-21T12:56:11.527993+00:00
