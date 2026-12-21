@@ -1,12 +1,12 @@
-video|business handshake deal|3
-video|signing contract|3
-video|factory production line|3
-video|office skyscrapers|3
-video|business meeting boardroom|3
-video|bank building|2
-video|investors meeting presentation|3
-video|financial charts screen|3
-video|warehouse workers|2
-video|calculator documents finance|3
-video|for sale sign|2
-video|new york skyline|2
+video|data center servers|3
+video|server room|3
+video|microchip processor|3
+video|data center construction|2
+video|artificial intelligence robot|3
+video|programmers office computers|3
+video|stock market screen|3
+video|stacks of cash money|3
+video|us treasury building|2
+video|credit rating documents|2
+video|investor laptop trading|3
+video|bank building columns|2
