@@ -1,41 +1,60 @@
-Рендер stk_duel_ko_pep: 37.9 с, тема dark, музыка nastelbom-cinematic-cinematic-music-623748.mp3
-Файл: 3.8 МБ, 0.8 Мбит/с в среднем
-reels: stk_duel_ko_pep (stocks, line)
+Рендер bil_region_exussr: 42.0 с, тема light, музыка sub_clair-trap-instrumental-629686.mp3
+Файл: 2.8 МБ, 0.5 Мбит/с в среднем
+reels: bil_region_exussr (billionaires, bars)
 ---
-$1 000 за 20 лет: Coca-Cola $7 088 против $4 049 у PepsiCo.
+Самые богатые люди стран бывшего СССР: №1 Алексей Мордашов с семьёй, $36,9 млрд. В 2,2 раза больше, чем у №10.
 
-Экономика в графиках, выпуск №159. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №160. Подписывайтесь: новые выпуски каждый день.
 
-Coca-Cola против PepsiCo: $1 000 за 20 лет, 2026 год и рост с 2006:
-1. 🇺🇸 Coca-Cola: $7 088, рост в 7,1 раза
-2. 🇺🇸 PepsiCo: $4 049, рост в 4 раза
+1. 🇷🇺 Алексей Мордашов с семьёй: $36,9 млрд
+2. 🇪🇪 Яан Таллинн: $30,6 млрд
+3. 🇷🇺 Владимир Потанин: $29,7 млрд
+4. 🇷🇺 Вагит Алекперов: $29,5 млрд
+5. 🇷🇺 Леонид Михельсон с семьёй: $28,3 млрд
+6. 🇷🇺 Сулейман Керимов с семьёй: $25,7 млрд
+7. 🇷🇺 Владимир Лисин: $25,5 млрд
+8. 🇷🇺 Геннадий Тимченко: $24,2 млрд
+9. 🇷🇺 Андрей Мельниченко с семьёй: $20,4 млрд
+10. 🇷🇺 Михаил Фридман: $16,7 млрд
 
-Какая компания удивила в этом списке?
+Кто из списка удивил?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: Yahoo Finance, цены акций с учётом дивидендов, 2006-2026. Не индивидуальная инвестиционная рекомендация.
+Источник: Forbes Real-Time Billionaires, на 21 декабря 2026. Не индивидуальная инвестиционная рекомендация.
 
-#акции #инвестиции #фондовыйрынок #компании #финансы #cocacola #статистика #рейтинг #топ10 #рилс
+#миллиардеры #forbes #богатство #бизнес #успех #алексеймордашовссемьёй #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>$1 000 за 20 лет: Coca-Cola $7 088 против $4 049 у PepsiCo</b>
+📈 <b>Самые богатые люди стран бывшего СССР: №1 Алексей Мордашов с семьёй, $36,9 млрд</b>
 
-<b>Coca-Cola против PepsiCo: $1 000 за 20 лет, 2026 год и рост с 2006</b>
-1. 🇺🇸 Coca-Cola: $7 088, рост в 7,1 раза
-2. 🇺🇸 PepsiCo: $4 049, рост в 4 раза
+<b>Топ-10</b>
+1. 🇷🇺 Алексей Мордашов с семьёй: $36,9 млрд
+2. 🇪🇪 Яан Таллинн: $30,6 млрд
+3. 🇷🇺 Владимир Потанин: $29,7 млрд
+4. 🇷🇺 Вагит Алекперов: $29,5 млрд
+5. 🇷🇺 Леонид Михельсон с семьёй: $28,3 млрд
+6. 🇷🇺 Сулейман Керимов с семьёй: $25,7 млрд
+7. 🇷🇺 Владимир Лисин: $25,5 млрд
+8. 🇷🇺 Геннадий Тимченко: $24,2 млрд
+9. 🇷🇺 Андрей Мельниченко с семьёй: $20,4 млрд
+10. 🇷🇺 Михаил Фридман: $16,7 млрд
 
-Источник: Yahoo Finance, цены акций с учётом дивидендов, 2006-2026.
+Источник: Forbes Real-Time Billionaires, на 21 декабря 2026.
 #рейтинг
 ---
-Загрузка: 3.8 МБ
-Опубликовано: 18164381266448540
-В Telegram: reel-stk_duel_ko_pep без карточки
-[vost#0:0/rawvideo @ 0x55a20b2c0380] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55a20b2c0280] Error muxing a packet
-[out#0/rawvideo @ 0x55a20b2c0280] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55a20b2c0280] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x55a20b2c0280] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55a20b2c0280] Error closing file: Broken pipe
-exit=0 2026-12-21T11:50:53Z
+Загрузка: 2.8 МБ
+Ошибка публикации bil_region_exussr (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.8 МБ
+Ошибка публикации bil_region_exussr (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.8 МБ
+Ошибка публикации bil_region_exussr (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Рендер bil_region_europe: 42.0 с, тема light, музыка sub_clair-trap-instrumental-629686.mp3
+Файл: 2.8 МБ, 0.5 Мбит/с в среднем
+reels (замена): bil_region_europe (billionaires, bars)
+Загрузка: 2.8 МБ
+Ошибка публикации bil_region_europe (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.8 МБ
+Опубликовано: 18008300289039735
+В Telegram: reel-bil_region_europe с карточкой
+exit=0 2026-12-21T14:59:40Z

@@ -1510,6 +1510,24 @@
    "slot": "stocks",
    "prog": "stocks1000",
    "voice": false
+  },
+  {
+   "id": "bil_region_exussr",
+   "block": "billionaires",
+   "fmt": "bars",
+   "post": "failed",
+   "at": "2026-12-21T14:56:25.081107+00:00"
+  },
+  {
+   "id": "bil_region_europe",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-21T14:59:40.491734+00:00",
+   "post": "18008300289039735",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "insiders",
+   "prog": "bil_region",
+   "voice": false
   }
  ]
 }
