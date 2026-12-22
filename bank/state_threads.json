@@ -1002,6 +1002,15 @@
    "post": "17908349145608614",
    "link": true,
    "img": false
+  },
+  {
+   "id": "bil_region_latam",
+   "block": "billionaires",
+   "type": "bars",
+   "at": "2026-12-22T20:01:58.843850+00:00",
+   "post": "17914518960418739",
+   "link": false,
+   "img": true
   }
  ]
 }
