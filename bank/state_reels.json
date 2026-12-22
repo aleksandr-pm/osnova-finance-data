@@ -1539,6 +1539,17 @@
    "slot": "cis",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "race_line_cis_agro_prod_882",
+   "block": "cis",
+   "fmt": "race",
+   "at": "2026-12-22T04:51:15.014890+00:00",
+   "post": "18116579405180754",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "world",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
