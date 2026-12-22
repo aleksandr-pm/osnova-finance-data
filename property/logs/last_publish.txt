@@ -1,16 +1,20 @@
-Слот reel: в очереди 7 из 266; LIVE=да
-Следующий: sv_bb_jlt (media/sv_bb_jlt.mp4)
+Слот post: в очереди 98 из 266; LIVE=да
+Следующий: v7p_fx_t11 (media/v7p_fx_t11.jpg)
 ---
-Business Bay or JLT: where do offices cost more?
+Waited since 2020? Offices in Regal Tower, Business Bay, now sell for 3.8x the 2020 price.
 
-Median price paid in 2026: AED 1,953 per sq ft in Business Bay (690 sales) against AED 1,748 in JLT (652 sales). Against 2025 that is +7% in Business Bay and +23% in JLT.
+Median price paid per sq ft, ready offices:
+2020: AED 527
+2026: AED 2,000
 
-More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
+A 1,000 sq ft office: AED 527K then, AED 2.00M now.
 
-Source: Dubai Land Department registered sales and Ejari leases, 2026 to 19 Dec, medians, ready units. Market statistics, not an offer or investment advice.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-#dubairealestate #businessbay #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17933268525242274, загрузка 1.1 МБ, попытка 1
-Опубликовано: sv_bb_jlt → 18040354154851684
-exit=0 2026-12-22T17:16:18.110569+00:00
+Контейнер 17933298906242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/a37855da9aa1182566320034ced32c732eff43ee/property/media/v7p_fx_t11.jpg
+Опубликовано: v7p_fx_t11 → 17984000220176707
+exit=0 2026-12-22T19:55:00.083931+00:00
