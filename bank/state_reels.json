@@ -1583,6 +1583,17 @@
    "slot": "insiders",
    "prog": "bil_region",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_prod_767",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-22T17:51:14.657401+00:00",
+   "post": "18122632481003917",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "cis",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
