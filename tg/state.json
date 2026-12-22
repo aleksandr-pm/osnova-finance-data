@@ -22,7 +22,11 @@
   "SHOP"
  ],
  "alerts": {
-  "AMAT:down": "2026-12-21"
+  "AMD:down": "2026-12-22",
+  "AMAT:down": "2026-12-22",
+  "INTC:down": "2026-12-22",
+  "ARM:down": "2026-12-22",
+  "ASML:down": "2026-12-22"
  },
  "chart_slots": [
   "2026-12-15-b",
