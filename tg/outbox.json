@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-17-DELL-u",
-  "caption": "⚡️🔺 <b>Dell</b> (DELL) +7,48% за день, $346,85\n\n#алерт",
-  "t": 1797520296
- },
- {
   "id": "alert-2026-12-17-INTC-u",
   "caption": "⚡️🔺 <b>Intel</b> (INTC) +7,05% за день, $57,43\n\n#алерт",
   "t": 1797523912
@@ -158,5 +153,11 @@
   "caption": "📊 Акции <b>AMD</b> упали на 6,75% за день\nЗа полгода: −14,65%, цена $470,82\n\n#графикдня",
   "t": 1797958072,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-22-AMD.png"
+ },
+ {
+  "id": "evening-2026-12-22",
+  "caption": "📈 <b>Итоги дня 22 декабря</b>\n\nS&P 500 −0,42%, Nasdaq −1,08%, Dow Jones −0,04%\nНефть Brent +0,95%, Золото −0,56%\n\n#итогидня",
+  "t": 1797974500,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-22.png"
  }
 ]
