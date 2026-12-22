@@ -1561,6 +1561,17 @@
    "slot": "markets",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "inv_intc_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-22T11:50:48.953234+00:00",
+   "post": "18667193893056771",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "stocks",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
