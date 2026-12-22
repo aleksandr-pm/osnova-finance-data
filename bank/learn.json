@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "days": 28,
  "programs": {
   "billionaires": {
@@ -12,30 +12,30 @@
    "watch_s": 7.4,
    "dm_avg": 0.0,
    "score": 154,
-   "weight": 0.29
+   "weight": 0.27
   },
   "carousel": {
-   "n": 15,
-   "median_views": 62,
-   "max_views": 83,
-   "shares_avg": 0.0,
+   "n": 16,
+   "median_views": 63,
+   "max_views": 84,
+   "shares_avg": 0.06,
    "saved_avg": 0.0,
    "follows_avg": null,
    "watch_s": 0.0,
    "dm_avg": 0.0,
-   "score": 62
+   "score": 65
   },
   "company_top": {
-   "n": 7,
-   "median_views": 157,
+   "n": 8,
+   "median_views": 158,
    "max_views": 1365,
    "shares_avg": 1.0,
-   "saved_avg": 0.57,
+   "saved_avg": 1.38,
    "follows_avg": null,
-   "watch_s": 6.7,
+   "watch_s": 7.1,
    "dm_avg": 0.0,
-   "score": 197,
-   "weight": 0.96
+   "score": 198,
+   "weight": 0.95
   },
   "country": {
    "n": 8,
@@ -47,19 +47,19 @@
    "watch_s": 11.2,
    "dm_avg": 0.0,
    "score": 467,
-   "weight": 0.32
+   "weight": 0.33
   },
   "growth": {
-   "n": 25,
-   "median_views": 210,
-   "max_views": 1926,
-   "shares_avg": 0.8,
-   "saved_avg": 0.76,
+   "n": 24,
+   "median_views": 718,
+   "max_views": 1944,
+   "shares_avg": 0.83,
+   "saved_avg": 0.79,
    "follows_avg": null,
-   "watch_s": 10.8,
+   "watch_s": 11.7,
    "dm_avg": 0.0,
-   "score": 242,
-   "weight": 0.2
+   "score": 752,
+   "weight": 0.53
   },
   "insiders": {
    "n": 4,
@@ -73,27 +73,27 @@
    "score": 142
   },
   "invest_asset": {
-   "n": 8,
-   "median_views": 509,
-   "max_views": 1219,
-   "shares_avg": 0.5,
-   "saved_avg": 0.38,
+   "n": 9,
+   "median_views": 549,
+   "max_views": 1220,
+   "shares_avg": 0.67,
+   "saved_avg": 0.56,
    "follows_avg": null,
-   "watch_s": 8.3,
+   "watch_s": 8.2,
    "dm_avg": 0.0,
-   "score": 529,
+   "score": 576,
    "weight": 1.0
   },
   "invest_stock": {
    "n": 5,
-   "median_views": 206,
+   "median_views": 208,
    "max_views": 1244,
    "shares_avg": 0.0,
    "saved_avg": 0.4,
    "follows_avg": null,
    "watch_s": 9.3,
    "dm_avg": 0.0,
-   "score": 206,
+   "score": 208,
    "weight": 1.0
   },
   "markets": {
@@ -108,38 +108,38 @@
    "score": 132
   },
   "other": {
-   "n": 11,
-   "median_views": 79,
+   "n": 10,
+   "median_views": 97,
    "max_views": 1451,
-   "shares_avg": 0.09,
-   "saved_avg": 0.45,
+   "shares_avg": 0.1,
+   "saved_avg": 0.5,
    "follows_avg": null,
    "watch_s": 0.0,
    "dm_avg": 0.0,
-   "score": 83
+   "score": 101
   },
   "overtake": {
-   "n": 18,
-   "median_views": 1215,
-   "max_views": 3046,
-   "shares_avg": 0.67,
-   "saved_avg": 1.44,
+   "n": 19,
+   "median_views": 1207,
+   "max_views": 3054,
+   "shares_avg": 0.63,
+   "saved_avg": 1.37,
    "follows_avg": null,
-   "watch_s": 13.2,
+   "watch_s": 13.0,
    "dm_avg": 0.0,
-   "score": 1242,
-   "weight": 0.85
+   "score": 1232,
+   "weight": 0.87
   },
   "race": {
-   "n": 9,
-   "median_views": 1405,
-   "max_views": 3066,
-   "shares_avg": 1.33,
-   "saved_avg": 1.67,
+   "n": 10,
+   "median_views": 1370,
+   "max_views": 3068,
+   "shares_avg": 1.2,
+   "saved_avg": 1.8,
    "follows_avg": null,
-   "watch_s": 15.2,
+   "watch_s": 14.8,
    "dm_avg": 0.0,
-   "score": 1458,
+   "score": 1418,
    "weight": 1.0
   },
   "stocks1000": {
@@ -152,7 +152,7 @@
    "watch_s": 6.2,
    "dm_avg": 0.0,
    "score": 160,
-   "weight": 0.78
+   "weight": 0.77
   },
   "bil_region": {
    "n": 0,
@@ -162,15 +162,15 @@
  },
  "trade": {
   "clip": {
-   "n": 30,
-   "median_views": 1,
+   "n": 32,
+   "median_views": 0,
    "max_views": 158,
    "shares_avg": 0.0,
-   "saved_avg": 0.1,
+   "saved_avg": 0.09,
    "follows_avg": null,
-   "watch_s": 2.1,
+   "watch_s": 1.9,
    "dm_avg": 0.0,
-   "score": 1
+   "score": 0
   },
   "co_carousel": {
    "n": 5,
@@ -195,7 +195,7 @@
    "score": 130
   },
   "co_voice": {
-   "n": 3,
+   "n": 4,
    "median_views": 0,
    "max_views": 1,
    "shares_avg": 0.0,
@@ -206,7 +206,7 @@
    "score": 0
   },
   "other": {
-   "n": 1,
+   "n": 2,
    "median_views": 0,
    "max_views": 0,
    "shares_avg": 0.0,
