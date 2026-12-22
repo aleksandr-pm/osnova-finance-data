@@ -1,16 +1,16 @@
-Слот reel: в очереди 8 из 266; LIVE=да
-Следующий: sn_retail (media/sn_retail.mp4)
+Слот reel: в очереди 7 из 266; LIVE=да
+Следующий: sv_bb_jlt (media/sv_bb_jlt.mp4)
 ---
-Retail property sales in Dubai: +177%.
+Business Bay or JLT: where do offices cost more?
 
-AED 3.8 billion in H1 2026. About 98% of retail space is occupied.
+Median price paid in 2026: AED 1,953 per sq ft in Business Bay (690 sales) against AED 1,748 in JLT (652 sales). Against 2025 that is +7% in Business Bay and +23% in JLT.
 
-More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Source: Khaleej Times, H1 2026; CBRE UAE Real Estate Market Review Q2 2026. Market statistics, not an offer or investment advice.
+Source: Dubai Land Department registered sales and Ejari leases, 2026 to 19 Dec, medians, ready units. Market statistics, not an offer or investment advice.
 
-#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+#dubairealestate #businessbay #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933190303242274, загрузка 1.4 МБ, попытка 1
-Опубликовано: sn_retail → 17879993442649958
-exit=0 2026-12-22T12:38:20.434461+00:00
+Контейнер 17933268525242274, загрузка 1.1 МБ, попытка 1
+Опубликовано: sv_bb_jlt → 18040354154851684
+exit=0 2026-12-22T17:16:18.110569+00:00
