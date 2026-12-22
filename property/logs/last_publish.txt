@@ -1,16 +1,16 @@
-Слот vreel: в очереди 36 из 263; LIVE=да
-Следующий: st10_n2 (media/st10_n2.mp4)
+Слот reel: в очереди 8 из 266; LIVE=да
+Следующий: sn_retail (media/sn_retail.mp4)
 ---
-DIFC just passed 10,000 companies. Where do the next 2,000 go?
+Retail property sales in Dubai: +177%.
 
-2,318 new companies in 12 months, up 30%. Offices across Dubai are about 95% occupied, so demand spills into Business Bay, Downtown and Sheikh Zayed Road.
+AED 3.8 billion in H1 2026. About 98% of retail space is occupied.
 
-What offices in each district actually sold for, next to asking prices: osnova.property/offices (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Source: DIFC H1 2026 results; CBRE UAE Real Estate Market Review Q3 2026. Market statistics, not an offer or investment advice.
+Source: Khaleej Times, H1 2026; CBRE UAE Real Estate Market Review Q2 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933038518242274, загрузка 4.1 МБ, попытка 1
-Опубликовано: st10_n2 → 17960024763038336
-exit=0 2026-12-21T23:15:38.776866+00:00
+Контейнер 17933190303242274, загрузка 1.4 МБ, попытка 1
+Опубликовано: sn_retail → 17879993442649958
+exit=0 2026-12-22T12:38:20.434461+00:00

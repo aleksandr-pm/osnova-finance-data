@@ -959,6 +959,14 @@
    "type": "vreel",
    "dubai_time": "03:15",
    "timeset": "manual"
+  },
+  {
+   "id": "sn_retail",
+   "at": "2026-12-22T12:38:20.432851+00:00",
+   "post": "17879993442649958",
+   "type": "reel",
+   "dubai_time": "16:38",
+   "timeset": "manual"
   }
  ]
 }
