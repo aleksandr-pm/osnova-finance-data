@@ -42,6 +42,15 @@
    "post": "17913985128599623",
    "link": true,
    "img": true
+  },
+  {
+   "id": "mkt_country_cap_ru",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-22T20:24:21.049325+00:00",
+   "post": "17988193146134046",
+   "link": true,
+   "img": false
   }
  ]
 }

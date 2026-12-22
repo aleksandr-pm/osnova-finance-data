@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_dk (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/33bfc8c86a60/bank/cards_markets/mkt_country_cap_dk.jpg
+threads_report: mkt_country_cap_ru (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/cb15130791d1/bank/cards_markets/mkt_country_cap_ru.jpg
 ---
-Самые дорогие компании Дании, декабрь 2026:
-1. 🇩🇰 Novo Nordisk · $169 млрд
-2. 🇩🇰 DSV · $47,6 млрд
-3. 🇩🇰 Maersk · $44,1 млрд
-4. 🇩🇰 Danske Bank · $40,6 млрд
-5. 🇩🇰 Genmab · $31,9 млрд
-6. 🇩🇰 Novonesis · $31 млрд
-7. 🇩🇰 Ørsted · $29 млрд
-8. 🇩🇰 Vestas Wind Systems · $22,9 млрд
-9. 🇩🇰 Carlsberg · $19,2 млрд
-10. 🇩🇰 Ascendis Pharma · $17,8 млрд
-№1: Novo Nordisk, $169 млрд.
+Самые дорогие компании России, декабрь 2026:
+1. 🇷🇺 Сбербанк · $69,4 млрд
+2. 🇷🇺 Лукойл · $44,3 млрд
+3. 🇷🇺 Роснефть · $38,9 млрд
+4. 🇷🇺 Новатэк · $32,3 млрд
+5. 🇷🇺 Газпром · $25,2 млрд
+6. 🇷🇺 Норникель · $18,4 млрд
+7. 🇷🇺 Татнефть · $14,3 млрд
+8. 🇷🇺 Полюс · $12,8 млрд
+9. 🇷🇺 ФосАгро · $7,2 млрд
+10. 🇷🇺 Сургутнефтегаз · $6,2 млрд
+№1: Сбербанк, $69,4 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 18005771976045987
-Опубликовано: 17913985128599623. Осталось новых рейтингов: 53
-exit=0 2026-12-22T12:37:23Z
+Threads: текстом
+Ответ со ссылкой: 18139233724706660
+Опубликовано: 17988193146134046. Осталось новых рейтингов: 52
+exit=0 2026-12-22T20:24:21Z
