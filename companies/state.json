@@ -67,7 +67,8 @@
   "pg",
   "pepsico",
   "walmart",
-  "homedepot"
+  "homedepot",
+  "disney"
  ],
  "log": [
   {
@@ -481,6 +482,13 @@
    "t": "2026-12-22 19:31",
    "ts": 1797967863,
    "link": false
+  },
+  {
+   "id": "disney",
+   "post": "18131505025788321",
+   "t": "2026-12-22 20:57",
+   "ts": 1797973057,
+   "link": true
   }
  ],
  "finance_done": [
