@@ -1572,6 +1572,17 @@
    "slot": "stocks",
    "prog": "invest_stock",
    "voice": false
+  },
+  {
+   "id": "bil_region_asia",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-22T14:50:45.512514+00:00",
+   "post": "18122671439088302",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "insiders",
+   "prog": "bil_region",
+   "voice": false
   }
  ]
 }
