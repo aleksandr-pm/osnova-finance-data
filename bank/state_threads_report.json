@@ -33,6 +33,15 @@
    "post": "17925540228470011",
    "link": false,
    "img": false
+  },
+  {
+   "id": "mkt_country_cap_dk",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-22T12:37:22.993890+00:00",
+   "post": "17913985128599623",
+   "link": true,
+   "img": true
   }
  ]
 }

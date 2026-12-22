@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_jp (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d256943329c1/bank/cards_markets/mkt_country_cap_jp.jpg
+threads_report: mkt_country_cap_dk (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/33bfc8c86a60/bank/cards_markets/mkt_country_cap_dk.jpg
 ---
-Самые дорогие компании Японии, декабрь 2026:
-1. 🇯🇵 Toyota · $242 млрд
-2. 🇯🇵 Mitsubishi UFJ Financial · $210 млрд
-3. 🇯🇵 Hitachi · $161 млрд
-4. 🇯🇵 SoftBank Group · $159 млрд
-5. 🇯🇵 Sony · $148 млрд
-6. 🇯🇵 Fast Retailing · $147 млрд
-7. 🇯🇵 Recruit · $142 млрд
-8. 🇯🇵 Sumitomo Mitsui Financial Group · $137 млрд
-9. 🇯🇵 Advantest · $133 млрд
-10. 🇯🇵 Tokyo Electron · $119 млрд
-№1: Toyota, $242 млрд.
+Самые дорогие компании Дании, декабрь 2026:
+1. 🇩🇰 Novo Nordisk · $169 млрд
+2. 🇩🇰 DSV · $47,6 млрд
+3. 🇩🇰 Maersk · $44,1 млрд
+4. 🇩🇰 Danske Bank · $40,6 млрд
+5. 🇩🇰 Genmab · $31,9 млрд
+6. 🇩🇰 Novonesis · $31 млрд
+7. 🇩🇰 Ørsted · $29 млрд
+8. 🇩🇰 Vestas Wind Systems · $22,9 млрд
+9. 🇩🇰 Carlsberg · $19,2 млрд
+10. 🇩🇰 Ascendis Pharma · $17,8 млрд
+№1: Novo Nordisk, $169 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Threads: без ссылки на Telegram
-Опубликовано: 17925540228470011. Осталось новых рейтингов: 54
-exit=0 2026-12-21T22:01:55Z
+Threads: с картинкой
+Ответ со ссылкой: 18005771976045987
+Опубликовано: 17913985128599623. Осталось новых рейтингов: 53
+exit=0 2026-12-22T12:37:23Z
