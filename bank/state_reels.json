@@ -1550,6 +1550,17 @@
    "slot": "world",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "race_line_cis_ny_gdp_mktp_cd_3",
+   "block": "cis",
+   "fmt": "race",
+   "at": "2026-12-22T08:50:40.629662+00:00",
+   "post": "18120442973332319",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "markets",
+   "prog": "race",
+   "voice": false
   }
  ]
 }
