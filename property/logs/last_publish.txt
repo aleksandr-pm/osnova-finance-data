@@ -1,20 +1,16 @@
-Слот post: в очереди 98 из 266; LIVE=да
-Следующий: v7p_fx_t11 (media/v7p_fx_t11.jpg)
+Слот vreel: в очереди 35 из 266; LIVE=да
+Следующий: st10_n3 (media/st10_n3.mp4)
 ---
-Waited since 2020? Offices in Regal Tower, Business Bay, now sell for 3.8x the 2020 price.
+An office listed at AED 2,000,000 costs about AED 2,222,000.
 
-Median price paid per sq ft, ready offices:
-2020: AED 527
-2026: AED 2,000
+DLD registration 4%: 80,000. VAT on commercial property 5%: 100,000. Agent, typically 2% plus VAT: 42,000. That is 11% on top. The VAT can be reclaimed if you are VAT registered.
 
-A 1,000 sq ft office: AED 527K then, AED 2.00M now.
+Check any office against registered sale prices before you sign: osnova.property (link in bio). Questions? Send us a DM.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Source: Dubai Land Department fees; UAE VAT law. Agent fee is a typical market rate. Market statistics, not an offer or investment advice.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933298906242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/a37855da9aa1182566320034ced32c732eff43ee/property/media/v7p_fx_t11.jpg
-Опубликовано: v7p_fx_t11 → 17984000220176707
-exit=0 2026-12-22T19:55:00.083931+00:00
+Контейнер 17933312493242274, загрузка 3.1 МБ, попытка 1
+Опубликовано: st10_n3 → 18122504468325102
+exit=0 2026-12-22T21:40:44.929162+00:00
