@@ -1,0 +1,240 @@
+[
+ {
+  "date": "2026-12-22",
+  "measured_at": "2026-12-22T07:35Z",
+  "followers": 4,
+  "account7d": {
+   "views": 495,
+   "viewers": 400,
+   "interactions": 13,
+   "profile_visits": 2
+  },
+  "reels": [
+   {
+    "id": "st10_n1",
+    "format": "st10_n",
+    "posted_at": "2026-12-20T20:18:37Z",
+    "age_h": 35,
+    "views": 86,
+    "viewers": 76,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 1,
+    "follows": 1
+   },
+   {
+    "id": "sq_occ",
+    "format": "sq",
+    "posted_at": "2026-12-20T15:29:04Z",
+    "age_h": 40,
+    "views": 54,
+    "viewers": 50,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "profile_actions": 1,
+    "follows": 1
+   },
+   {
+    "id": "sn_sales",
+    "format": "sn",
+    "posted_at": "2026-12-20T12:17:30Z",
+    "age_h": 43,
+    "views": 7,
+    "viewers": 7,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "sq_oil",
+    "format": "sq",
+    "posted_at": "2026-12-20T08:35:53Z",
+    "age_h": 47,
+    "views": 17,
+    "viewers": 16,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "st10_a1",
+    "format": "st10",
+    "posted_at": "2026-12-19T19:10:14Z",
+    "age_h": 60,
+    "views": 19,
+    "viewers": 18,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "v7_fx_wait_JLT",
+    "format": "v7",
+    "posted_at": "2026-12-19T15:12:26Z",
+    "age_h": 64,
+    "views": 37,
+    "viewers": 33,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "v5_ln_6",
+    "format": "v5",
+    "posted_at": "2026-12-18T15:58:24Z",
+    "age_h": 88,
+    "views": 2,
+    "viewers": 2,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "st10_e2",
+    "format": "st10",
+    "posted_at": "2026-12-17T20:45:34Z",
+    "age_h": 107,
+    "views": 1,
+    "viewers": 1,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "v7_fx_t11",
+    "format": "v7",
+    "posted_at": "2026-12-17T16:04:39Z",
+    "age_h": 112,
+    "views": 16,
+    "viewers": 16,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "st10_d2",
+    "format": "st10",
+    "posted_at": "2026-12-16T23:15:34Z",
+    "age_h": 128,
+    "views": 1,
+    "viewers": 1,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "v5_rk_10y",
+    "format": "v5",
+    "posted_at": "2026-12-16T19:40:49Z",
+    "age_h": 132,
+    "views": 135,
+    "viewers": 111,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   },
+   {
+    "id": "v7_fx_t10",
+    "format": "v7",
+    "posted_at": "2026-12-16T04:34:08Z",
+    "age_h": 147,
+    "views": 24,
+    "viewers": 22,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "profile_actions": 0,
+    "follows": 0
+   }
+  ],
+  "under_24h_views_only": {
+   "st10_n2": 6,
+   "sq_cost": 21,
+   "sn_adgm": 16
+  },
+  "overall_median_views": 18.0,
+  "formats": {
+   "st10_n": {
+    "n": 1,
+    "median_views": 86,
+    "follows": 1,
+    "profile_actions": 1,
+    "inter_per_100_viewers": 0.0
+   },
+   "sq": {
+    "n": 2,
+    "median_views": 35.5,
+    "follows": 1,
+    "profile_actions": 1,
+    "inter_per_100_viewers": 3.0
+   },
+   "sn": {
+    "n": 1,
+    "median_views": 7,
+    "follows": 0,
+    "profile_actions": 0,
+    "inter_per_100_viewers": 0.0
+   },
+   "st10": {
+    "n": 3,
+    "median_views": 1,
+    "follows": 0,
+    "profile_actions": 0,
+    "inter_per_100_viewers": 0.0
+   },
+   "v7": {
+    "n": 3,
+    "median_views": 24,
+    "follows": 0,
+    "profile_actions": 0,
+    "inter_per_100_viewers": 4.2
+   },
+   "v5": {
+    "n": 2,
+    "median_views": 68.5,
+    "follows": 0,
+    "profile_actions": 0,
+    "inter_per_100_viewers": 0.9
+   }
+  },
+  "decisions": {
+   "stopped": [],
+   "reason": "Первый замер. По 3+ роликов есть только у st10 (старая серия a-e: 19, 1, 1) и v7 (37, 16, 24). У sq два ролика, у sn и st10_n по одному: выводов нет. Старая st10: медиана 1 при общей 18, подписок 0, но роликов 3, а не 4: остановка по правилу (а) на следующем замере, если четвёртый тоже ниже 70%.",
+   "best_format": "не определён: у новых форматов меньше 3 замеров. Предварительно сильнее квиз sq (54 и 17, 1 подписка, 1 сохранение) и st10_n1 (86, 1 подписка)",
+   "experiment": "sv_*: район против района на данных DLD (3 ролика: sv_bb_jlt, sv_bh_dso, sv_bb_shop)",
+   "note": "Возраст замеров 35-170 ч, окно 48-96 ч соблюдено не для всех: сравнение грубое. Часть стоковых фонов в broll не Дубай (bbay_2, bbay_3, jlt_3, shop_0-2, szr_0, officein_1 с лицом): не использовать."
+  }
+ }
+]

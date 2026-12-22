@@ -5,9 +5,9 @@ import json, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
 REPO = '/home/claude/osnova-finance-data'
-BROLL = '/home/claude/work/broll'
-OUT = '/home/claude/work/out'
-TMP = '/home/claude/work/tmp'
+BROLL = os.environ.get('OSN_BROLL', '/home/claude/work/broll')
+OUT = os.environ.get('OSN_OUT', '/home/claude/work/out')
+TMP = os.environ.get('OSN_TMP', '/home/claude/work/tmp')
 W, H = 1080, 1920
 NAVY, MID, INK = (27, 47, 74), (14, 24, 38), (22, 38, 61)
 SAND, SLATE, BRICK, WHITE = (201, 178, 138), (148, 160, 178), (214, 110, 84), (255, 255, 255)
@@ -144,6 +144,12 @@ def build(rid):
     run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-stream_loop', '-1', '-i', '%s/assets/music/%s' % (REPO, sp['music']), '-filter_complex',
          '[1:a]volume=%s,afade=t=in:d=1,afade=t=out:st=%.2f:d=1.5[m];[0:a]volume=1.0[v];[v][m]amix=inputs=2:duration=first:normalize=0,volume=6dB,alimiter=limit=0.95[a]' % ('0.5' if sp.get('silent') else '0.16', total - 1.6),
          '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-t', '%.3f' % total, '-movflags', '+faststart', out])
+    # выравнивание громкости к средней -19 дБ
+    import re
+    mv = float(re.search(r'mean_volume: (-?[\d.]+)', subprocess.run(['ffmpeg', '-i', out, '-af', 'volumedetect', '-vn', '-f', 'null', '-'], capture_output=True, text=True).stderr).group(1))
+    if abs(-19 - mv) > 1:
+        lv = out[:-4] + '_lv.mp4'
+        run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-af', 'volume=%.1fdB,alimiter=limit=0.95' % (-19 - mv), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', lv]); os.replace(lv, out)
     print(rid, '%.1fs' % total, '%.1f MB' % (os.path.getsize(out) / 1e6))
 
 
@@ -244,6 +250,25 @@ SPECS.update({
  'sn_retail': one('Dubai retail property', 'Sales almost tripled', 'downtown_3', 'H1 2026', '+177%', 'retail property sales, to AED 3.8bn', 'sand', 'Occupancy', '98% of retail space is let.', 'night_0', 'Khaleej Times, H1 2026; CBRE UAE Market Review Q2 2026', M[0]),
  'sn_vac': one('Dubai offices', 'Vacancy: 3.9%', 'szr_1', 'Prime rents since January', '+13.7%', 'Dubai prime office rents in 2026', 'sand', 'Watch', 'New towers arrive 2027 to 2030.', 'cranes_0', 'Bright Rich | CORFAC International, Q3 2026', M[1]),
  'sn_adgm': one('Abu Dhabi, 2026', '26 global firms moved in', 'glass_0', 'What they manage', '$6 trillion+', 'in global assets, firms that set up in ADGM since January', 'sand', 'Offices there', '96% full.', 'window_1', 'WAM / ADGM, Dec 2026; ' + CBRE3, M[0]),
+})
+
+# sv_*: district vs district, silent, 12.5 s (experiment from 22.12.2026). Data: osnova-dld-proxy, 2026 YTD to 19 Dec, medians, ready units
+DLDSRC = 'DLD registered sales and Ejari leases, 2026 to 19 Dec. Medians, ready units'
+def versus(q, clip, eye2, a, b, eye3, c, e, music):
+    return {'silent': 1, 'music': music, 'src': DLDSRC, 'scenes': [
+        dict(H_('Paid, not asked', q, clip), t=3.2),
+        {'k': 'card', 'eye': eye2, 'tiles': [a, b], 't': 4.4},
+        {'k': 'card', 'bg': 'mid', 'eye': eye3, 'tiles': [c, e], 't': 4.9}]}
+SPECS.update({
+ 'sv_bb_jlt': versus('Business Bay or JLT: where do offices cost more?', 'bbay_0', 'Price paid per sq ft, 2026',
+   ('AED 1,953', 'Business Bay. 690 office sales', 'sand'), ('AED 1,748', 'JLT. 652 office sales', 'white'), 'Against 2025',
+   ('+7%', 'Business Bay', 'white'), ('+23%', 'JLT. The cheaper district is catching up', 'sand'), M[4]),
+ 'sv_bh_dso': versus('How much office does AED 1 million buy?', 'jlt_2', 'At the median price paid, 2026',
+   ('500 sq ft', 'Barsha Heights, at AED 2,000 per sq ft', 'white'), ('953 sq ft', 'Silicon Oasis, at AED 1,049 per sq ft', 'sand'), 'Rent paid per sq ft a year',
+   ('AED 134', 'Barsha Heights. 560 new leases', 'white'), ('AED 95', 'Silicon Oasis. 439 new leases', 'sand'), M[2]),
+ 'sv_bb_shop': versus('Office or shop in Business Bay: which sells for more?', 'jlt_1', 'Price paid per sq ft, 2026',
+   ('AED 2,944', 'Shops. 70 sales', 'sand'), ('AED 1,953', 'Offices. 690 sales', 'white'), 'Rent paid per sq ft a year',
+   ('AED 212', 'Shops. 363 new leases', 'sand'), ('AED 155', 'Offices. 3,582 new leases', 'white'), M[0]),
 })
 
 if __name__ == '__main__':
