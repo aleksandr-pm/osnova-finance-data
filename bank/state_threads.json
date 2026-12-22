@@ -993,6 +993,15 @@
    "post": "18142498891646211",
    "link": true,
    "img": true
+  },
+  {
+   "id": "line_agro_exp_31",
+   "block": "agro",
+   "type": "line",
+   "at": "2026-12-22T12:58:55.536216+00:00",
+   "post": "17908349145608614",
+   "link": true,
+   "img": false
   }
  ]
 }
