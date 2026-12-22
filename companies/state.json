@@ -65,7 +65,8 @@
   "nike",
   "uber",
   "pg",
-  "pepsico"
+  "pepsico",
+  "walmart"
  ],
  "log": [
   {
@@ -465,6 +466,13 @@
    "t": "2026-12-22 14:30",
    "ts": 1797949816,
    "link": false
+  },
+  {
+   "id": "walmart",
+   "post": "18125450878953690",
+   "t": "2026-12-22 17:06",
+   "ts": 1797959179,
+   "link": true
   }
  ],
  "finance_done": [
