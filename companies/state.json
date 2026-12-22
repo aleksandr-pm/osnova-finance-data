@@ -68,7 +68,8 @@
   "pepsico",
   "walmart",
   "homedepot",
-  "disney"
+  "disney",
+  "mastercard"
  ],
  "log": [
   {
@@ -489,6 +490,13 @@
    "t": "2026-12-22 20:57",
    "ts": 1797973057,
    "link": true
+  },
+  {
+   "id": "mastercard",
+   "post": "17969729103235237",
+   "t": "2026-12-22 23:29",
+   "ts": 1797982141,
+   "link": false
   }
  ],
  "finance_done": [
