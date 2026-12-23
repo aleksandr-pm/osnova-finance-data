@@ -1,55 +1,55 @@
 {
- "day": "2026-12-22",
- "label": "22 декабря",
- "wd": "вторник",
- "t": 1797989330,
+ "day": "2026-12-23",
+ "label": "23 декабря",
+ "wd": "среда",
+ "t": 1798060902,
  "rows": [
   {
    "t": "^GSPC",
    "name": "S&P 500",
    "flag": "🇺🇸",
-   "value": "7 318",
-   "chg": -0.42,
+   "value": "7 378",
+   "chg": 0.4,
    "grp": "idx"
   },
   {
    "t": "^IXIC",
    "name": "Nasdaq",
    "flag": "🇺🇸",
-   "value": "24 746",
-   "chg": -1.08,
+   "value": "25 029",
+   "chg": 0.05,
    "grp": "idx"
   },
   {
    "t": "^DJI",
    "name": "Dow Jones",
    "flag": "🇺🇸",
-   "value": "49 781",
-   "chg": -0.04,
+   "value": "50 106",
+   "chg": 0.62,
    "grp": "idx"
   },
   {
    "t": "^GDAXI",
    "name": "DAX",
    "flag": "🇩🇪",
-   "value": "25 787",
-   "chg": 1.26,
+   "value": "26 306",
+   "chg": 2.01,
    "grp": "idx"
   },
   {
    "t": "^FTSE",
    "name": "FTSE 100",
    "flag": "🇬🇧",
-   "value": "10 754",
-   "chg": 0.64,
+   "value": "10 907",
+   "chg": 1.43,
    "grp": "idx"
   },
   {
    "t": "^N225",
    "name": "Nikkei 225",
    "flag": "🇯🇵",
-   "value": "60 725",
-   "chg": -1.16,
+   "value": "61 439",
+   "chg": 1.58,
    "grp": "idx"
   },
   {
@@ -71,44 +71,44 @@
   {
    "t": "BZ=F",
    "name": "Нефть Brent",
-   "value": "$91,06",
-   "chg": 0.5,
+   "value": "$88,39",
+   "chg": -5.87,
    "grp": "com"
   },
   {
    "t": "GC=F",
    "name": "Золото",
-   "value": "$3 613",
-   "chg": -0.64,
+   "value": "$3 638",
+   "chg": 0.84,
    "grp": "com"
   },
   {
    "t": "SI=F",
    "name": "Серебро",
-   "value": "$41,56",
-   "chg": -0.86,
+   "value": "$42,19",
+   "chg": 2.95,
    "grp": "com"
   },
   {
    "t": "HG=F",
    "name": "Медь",
-   "value": "$5,47",
-   "chg": 1.08,
+   "value": "$5,49",
+   "chg": 1.93,
    "grp": "com"
   },
   {
    "t": "BTC-USD",
    "name": "Биткоин",
-   "value": "$47 267",
-   "chg": 5.07,
+   "value": "$46 904",
+   "chg": -2.25,
    "grp": "oth"
   },
   {
    "t": "^TNX",
    "name": "UST 10 лет",
-   "value": "5,01%",
-   "chg": 0.001,
-   "bp": 0,
+   "value": "5,03%",
+   "chg": 0.018,
+   "bp": 2,
    "grp": "oth"
   }
  ]
