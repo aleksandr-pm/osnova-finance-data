@@ -1,20 +1,5 @@
 [
  {
-  "id": "alert-2026-12-17-ORCL-u",
-  "caption": "⚡️🔺 <b>Oracle</b> (ORCL) +7,15% за день, $120,46\n\n#алерт",
-  "t": 1797531439
- },
- {
-  "id": "alert-2026-12-17-COIN-u",
-  "caption": "⚡️🔺 <b>Coinbase</b> (COIN) +7,01% за день, $92,64\n\n#алерт",
-  "t": 1797531439
- },
- {
-  "id": "alert-2026-12-17-AVGO-u",
-  "caption": "⚡️🔺 <b>Broadcom</b> (AVGO) +7,34% за день, $387,16\n\n#алерт",
-  "t": 1797538283
- },
- {
   "id": "alert-2026-12-17-AMAT-u",
   "caption": "⚡️🔺 <b>Applied Materials</b> (AMAT) +7,11% за день, $326,57\n\n#алерт",
   "t": 1797541921
@@ -160,5 +145,20 @@
   "caption": "📊 <b>Нефть Brent</b> −5,56% за день\nЗа полгода: +15,05%, цена $88,68\n\n#графикдня",
   "t": 1798028277,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-23-BZF.png"
+ },
+ {
+  "id": "alert-2026-12-23-AMD-d",
+  "caption": "⚡️🔻 <b>AMD</b> (AMD) −5,76% за день, $475,88\n\n#алерт",
+  "t": 1798037544
+ },
+ {
+  "id": "alert-2026-12-23-AMAT-d",
+  "caption": "⚡️🔻 <b>Applied Materials</b> (AMAT) −7,40% за день, $294,24\n\n#алерт",
+  "t": 1798037544
+ },
+ {
+  "id": "alert-2026-12-23-ARM-d",
+  "caption": "⚡️🔻 <b>Arm</b> (ARM) −5,04% за день, $187,25\n\n#алерт",
+  "t": 1798037544
  }
 ]
