@@ -1627,6 +1627,24 @@
    "slot": "stocks",
    "prog": "company_top",
    "voice": false
+  },
+  {
+   "id": "bil_region_mideast",
+   "block": "billionaires",
+   "fmt": "bars",
+   "post": "failed",
+   "at": "2026-12-23T14:55:03.322839+00:00"
+  },
+  {
+   "id": "bil_region_latam",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-23T14:56:09.570892+00:00",
+   "post": "17880937638636976",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "insiders",
+   "prog": "bil_region",
+   "voice": false
   }
  ]
 }
