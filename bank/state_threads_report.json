@@ -60,6 +60,15 @@
    "post": "18006787247812433",
    "link": false,
    "img": true
+  },
+  {
+   "id": "mkt_country_cap_kw",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-23T19:55:25.280099+00:00",
+   "post": "17922816963494960",
+   "link": false,
+   "img": false
   }
  ]
 }

@@ -1,21 +1,19 @@
-threads_report: mkt_country_cap_fr (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/82ef0e51336a/bank/cards_markets/mkt_country_cap_fr.jpg
+threads_report: mkt_country_cap_kw (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d92388025e3c/bank/cards_markets/mkt_country_cap_kw.jpg
 ---
-Самые дорогие компании Франции, декабрь 2026:
-1. 🇫🇷 L'Oréal · $255 млрд
-2. 🇫🇷 LVMH · $195 млрд
-3. 🇫🇷 TotalEnergies · $178 млрд
-4. 🇫🇷 Schneider Electric · $147 млрд
-5. 🇫🇷 Safran · $141 млрд
-6. 🇫🇷 Hermès · $133 млрд
-7. 🇫🇷 Sanofi · $124 млрд
-8. 🇫🇷 Air Liquide · $123 млрд
-9. 🇫🇷 BNP Paribas · $109 млрд
-10. 🇫🇷 AXA · $102 млрд
-№1: L'Oréal, $255 млрд.
+Самые дорогие компании Кувейта, декабрь 2026:
+1. 🇰🇼 Kuwait Finance House · $46,2 млрд
+2. 🇰🇼 National Bank of Kuwait · $26,6 млрд
+3. 🇰🇼 Boubyan Bank · $10 млрд
+4. 🇰🇼 Zain (Mobile Telecommunications Company) · $8 млрд
+5. 🇰🇼 Gulf Bank · $4,4 млрд
+6. 🇰🇼 Warba Bank · $3,7 млрд
+7. 🇰🇼 Commercial Bank of Kuwait · $3,2 млрд
+8. 🇰🇼 National Mobile Telecommunications Company · $3,1 млрд
+№1: Kuwait Finance House, $46,2 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
+Threads: текстом
 Threads: без ссылки на Telegram
-Опубликовано: 18006787247812433. Осталось новых рейтингов: 51
-exit=0 2026-12-23T12:12:46Z
+Опубликовано: 17922816963494960. Осталось новых рейтингов: 50
+exit=0 2026-12-23T19:55:25Z
