@@ -74,7 +74,8 @@
   "abbvie",
   "merck",
   "pfizer",
-  "intel"
+  "intel",
+  "cisco"
  ],
  "log": [
   {
@@ -537,6 +538,13 @@
    "t": "2026-12-23 20:51",
    "ts": 1798059072,
    "link": true
+  },
+  {
+   "id": "cisco",
+   "post": "18084190280753505",
+   "t": "2026-12-23 23:24",
+   "ts": 1798068283,
+   "link": false
   }
  ],
  "finance_done": [
