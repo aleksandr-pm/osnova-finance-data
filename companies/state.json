@@ -73,7 +73,8 @@
   "unitedhealth",
   "abbvie",
   "merck",
-  "pfizer"
+  "pfizer",
+  "intel"
  ],
  "log": [
   {
@@ -529,6 +530,13 @@
    "t": "2026-12-23 19:13",
    "ts": 1798053235,
    "link": false
+  },
+  {
+   "id": "intel",
+   "post": "18114867562900718",
+   "t": "2026-12-23 20:51",
+   "ts": 1798059072,
+   "link": true
   }
  ],
  "finance_done": [
