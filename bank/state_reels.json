@@ -1616,6 +1616,17 @@
    "slot": "markets",
    "prog": "stocks1000",
    "voice": false
+  },
+  {
+   "id": "mkt_country_cap_jp",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-23T11:51:04.418896+00:00",
+   "post": "18080017505751963",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "stocks",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
