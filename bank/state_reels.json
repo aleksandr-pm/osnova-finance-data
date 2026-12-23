@@ -1594,6 +1594,17 @@
    "slot": "cis",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "line_agro_imp_667",
+   "block": "agro",
+   "fmt": "line",
+   "at": "2026-12-23T04:50:57.372359+00:00",
+   "post": "17918938662288847",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "world",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
