@@ -72,7 +72,8 @@
   "mastercard",
   "unitedhealth",
   "abbvie",
-  "merck"
+  "merck",
+  "pfizer"
  ],
  "log": [
   {
@@ -521,6 +522,13 @@
    "t": "2026-12-23 16:50",
    "ts": 1798044645,
    "link": true
+  },
+  {
+   "id": "pfizer",
+   "post": "18001194210051504",
+   "t": "2026-12-23 19:13",
+   "ts": 1798053235,
+   "link": false
   }
  ],
  "finance_done": [
