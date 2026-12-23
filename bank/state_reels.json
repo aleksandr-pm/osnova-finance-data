@@ -1605,6 +1605,17 @@
    "slot": "world",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "stk_duel_mcd_sbux_cmg",
+   "block": "stocks",
+   "fmt": "line",
+   "at": "2026-12-23T08:51:01.918477+00:00",
+   "post": "18232345084337031",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "markets",
+   "prog": "stocks1000",
+   "voice": false
   }
  ]
 }
