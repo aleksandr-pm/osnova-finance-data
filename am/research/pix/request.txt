@@ -1,7 +1,8 @@
-video|ferrari|4
-video|red sports car|4
-video|formula 1 race|3
-video|sports car interior|3
-video|luxury car showroom|3
-video|sports car driving road|3
-video|car factory assembly line|2
+video|ferrari car|10
+video|ferrari f1|6
+video|ferrari engine|4
+video|ferrari interior|4
+video|ferrari 488|5
+video|ferrari sf90|4
+video|ferrari laferrari|4
+video|ferrari logo car|4
