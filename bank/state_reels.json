@@ -1645,6 +1645,17 @@
    "slot": "insiders",
    "prog": "bil_region",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_prod_515",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-23T17:53:42.078061+00:00",
+   "post": "18163282975555363",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "cis",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }

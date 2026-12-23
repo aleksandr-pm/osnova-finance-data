@@ -1,72 +1,53 @@
-Рендер bil_region_mideast: 42.0 с, тема dark, музыка mixkit-driving-ambition-32.mp3
-Файл: 2.8 МБ, 0.5 Мбит/с в среднем
-reels: bil_region_mideast (billionaires, bars)
+Заставка: Pixabay https://pixabay.com/videos/id-135179/
+Рендер line_cis_agro_prod_515: 39.9 с, тема light, музыка nastelbom-cinematic-cinematic-music-623748.mp3
+Файл: 3.0 МБ, 0.6 Мбит/с в среднем
+reels: line_cis_agro_prod_515 (cis, line)
 ---
-Самые богатые люди Ближнего Востока: №1 Идан Офер, $34,8 млрд. В 5,3 раза больше, чем у №10.
+Армения: производство яблок выросло в 4,1 раза с 2000 года.
 
-Экономика в графиках, выпуск №171. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №173. Подписывайтесь: новые выпуски каждый день.
 
-1. 🇮🇱 Идан Офер: $34,8 млрд
-2. 🇮🇱 Эяль Офер: $33,8 млрд
-3. 🇸🇦 Принц аль-Валид бин Талал: $24,5 млрд
-4. 🇹🇷 Хамди Улукая: $11,2 млрд
-5. 🇮🇱 Майкл Федерман с семьёй: $10,7 млрд
-6. 🇸🇦 Сулейман аль-Хабиб: $9,4 млрд
-7. 🇪🇬 Насеф Савирис: $9,1 млрд
-8. 🇮🇱 Юрий Мильнер: $8,7 млрд
-9. 🇮🇱 Тедди Саги: $7,1 млрд
-10. 🇦🇪 Павел Дуров: $6,6 млрд
+Производство яблок: страны бывшего СССР, 2024 год и рост с 2000:
+1. 🇷🇺 Россия: 2 млн т, рост на 10%
+2. 🇺🇿 Узбекистан: 1,5 млн т, рост в 3,3 раза
+3. 🇺🇦 Украина: 1,2 млн т, рост в 1,8 раза
+4. 🇲🇩 Молдова: 405 тыс. т, рост в 2,5 раза
+5. 🇧🇾 Беларусь: 337 тыс. т, рост в 1,6 раза
+6. 🇦🇿 Азербайджан: 300 тыс. т, рост в 2,3 раза
+7. 🇹🇯 Таджикистан: 278 тыс. т, рост в 2 раза
+8. 🇰🇿 Казахстан: 226 тыс. т, рост в 1,6 раза
+9. 🇰🇬 Киргизия: 140 тыс. т, рост на 27%
+10. 🇦🇲 Армения: 95,5 тыс. т, рост в 4,1 раза
 
-Кого вы ожидали увидеть в топе?
+Какая страна вырастет сильнее за следующие 10 лет?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: Forbes Real-Time Billionaires, на 21 декабря 2026. Не индивидуальная инвестиционная рекомендация.
+Источник: FAOSTAT, ФАО ООН, 2000-2024. Не индивидуальная инвестиционная рекомендация.
 
-#миллиардеры #forbes #богатство #бизнес #успех #иданофер #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#снг #экономикаснг #казахстан #узбекистан #армения #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Самые богатые люди Ближнего Востока: №1 Идан Офер, $34,8 млрд</b>
+📈 <b>Армения: производство яблок выросло в 4,1 раза с 2000 года</b>
 
-<b>Топ-10</b>
-1. 🇮🇱 Идан Офер: $34,8 млрд
-2. 🇮🇱 Эяль Офер: $33,8 млрд
-3. 🇸🇦 Принц аль-Валид бин Талал: $24,5 млрд
-4. 🇹🇷 Хамди Улукая: $11,2 млрд
-5. 🇮🇱 Майкл Федерман с семьёй: $10,7 млрд
-6. 🇸🇦 Сулейман аль-Хабиб: $9,4 млрд
-7. 🇪🇬 Насеф Савирис: $9,1 млрд
-8. 🇮🇱 Юрий Мильнер: $8,7 млрд
-9. 🇮🇱 Тедди Саги: $7,1 млрд
-10. 🇦🇪 Павел Дуров: $6,6 млрд
+<b>Производство яблок: страны бывшего СССР, 2024 год и рост с 2000</b>
+1. 🇷🇺 Россия: 2 млн т, рост на 10%
+2. 🇺🇿 Узбекистан: 1,5 млн т, рост в 3,3 раза
+3. 🇺🇦 Украина: 1,2 млн т, рост в 1,8 раза
+4. 🇲🇩 Молдова: 405 тыс. т, рост в 2,5 раза
+5. 🇧🇾 Беларусь: 337 тыс. т, рост в 1,6 раза
+6. 🇦🇿 Азербайджан: 300 тыс. т, рост в 2,3 раза
+7. 🇹🇯 Таджикистан: 278 тыс. т, рост в 2 раза
+8. 🇰🇿 Казахстан: 226 тыс. т, рост в 1,6 раза
+9. 🇰🇬 Киргизия: 140 тыс. т, рост на 27%
+10. 🇦🇲 Армения: 95,5 тыс. т, рост в 4,1 раза
 
-Источник: Forbes Real-Time Billionaires, на 21 декабря 2026.
+Источник: FAOSTAT, ФАО ООН, 2000-2024.
 #рейтинг
 ---
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_mideast (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_mideast (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_mideast (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Рендер bil_region_latam: 42.0 с, тема dark, музыка mixkit-driving-ambition-32.mp3
-Файл: 2.9 МБ, 0.6 Мбит/с в среднем
-reels (замена): bil_region_latam (billionaires, bars)
-Загрузка: 2.9 МБ
-Опубликовано: 17880937638636976
-В Telegram: reel-bil_region_latam с карточкой
-[vost#0:0/rawvideo @ 0x55790499f280] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55790499f180] Error muxing a packet
-[out#0/rawvideo @ 0x55790499f180] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55790499f180] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55c8c9abe280] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55c8c9abe180] Error muxing a packet
-[out#0/rawvideo @ 0x55c8c9abe180] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55c8c9abe180] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x55790499f180] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55790499f180] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x55c8c9abe180] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55c8c9abe180] Error closing file: Broken pipe
-exit=0 2026-12-23T14:56:09Z
+Загрузка: 3.0 МБ
+Ошибка публикации line_cis_agro_prod_515 (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 3.0 МБ
+Опубликовано: 18163282975555363
+В Telegram: reel-line_cis_agro_prod_515 с карточкой
+exit=0 2026-12-23T17:53:42Z
