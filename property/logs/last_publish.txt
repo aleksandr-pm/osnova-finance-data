@@ -1,16 +1,16 @@
-Слот vreel: в очереди 35 из 266; LIVE=да
-Следующий: st10_n3 (media/st10_n3.mp4)
+Слот reel: в очереди 6 из 266; LIVE=да
+Следующий: sq_difc (media/sq_difc.mp4)
 ---
-An office listed at AED 2,000,000 costs about AED 2,222,000.
+Quiz: how many companies are in DIFC?
 
-DLD registration 4%: 80,000. VAT on commercial property 5%: 100,000. Agent, typically 2% plus VAT: 42,000. That is 11% on top. The VAT can be reclaimed if you are VAT registered.
+Answer: 10,018 in mid 2026, up 30% in a year.
 
-Check any office against registered sale prices before you sign: osnova.property (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Source: Dubai Land Department fees; UAE VAT law. Agent fee is a typical market rate. Market statistics, not an offer or investment advice.
+Source: DIFC H1 2026 results. Market statistics, not an offer or investment advice.
 
 #dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933312493242274, загрузка 3.1 МБ, попытка 1
-Опубликовано: st10_n3 → 18122504468325102
-exit=0 2026-12-22T21:40:44.929162+00:00
+Контейнер 17933448192242274, загрузка 1.2 МБ, попытка 1
+Опубликовано: sq_difc → 18097863797289910
+exit=0 2026-12-23T12:14:58.206707+00:00

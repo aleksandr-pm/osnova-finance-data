@@ -991,6 +991,14 @@
    "type": "vreel",
    "dubai_time": "01:40",
    "timeset": "manual"
+  },
+  {
+   "id": "sq_difc",
+   "at": "2026-12-23T12:14:58.205702+00:00",
+   "post": "18097863797289910",
+   "type": "reel",
+   "dubai_time": "16:14",
+   "timeset": "manual"
   }
  ]
 }
