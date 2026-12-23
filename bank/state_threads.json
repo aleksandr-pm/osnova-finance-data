@@ -1020,6 +1020,15 @@
    "post": "17995944552087285",
    "link": false,
    "img": false
+  },
+  {
+   "id": "bil_region_seasia",
+   "block": "billionaires",
+   "type": "bars",
+   "at": "2026-12-23T19:43:51.729057+00:00",
+   "post": "18612885028067447",
+   "link": true,
+   "img": true
   }
  ]
 }
