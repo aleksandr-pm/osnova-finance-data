@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-17-ARM",
-  "caption": "📊 Акции <b>Arm</b> выросли на 11,39% за день\nЗа полгода: −54,59%, цена $190,23\n\n#графикдня",
-  "t": 1797526079,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-17-ARM.png"
- },
- {
   "id": "alert-2026-12-17-ORCL-u",
   "caption": "⚡️🔺 <b>Oracle</b> (ORCL) +7,15% за день, $120,46\n\n#алерт",
   "t": 1797531439
@@ -160,5 +154,11 @@
   "caption": "🗓 <b>Экономический календарь на 23 декабря</b>\n\nГлавное:\n17:30 🇨🇦 ВВП, м/м\n17:30 🇺🇸 Базовый индекс цен PCE, м/м\n17:30 🇺🇸 ВВП, кв/кв\n\nВремя по Дубаю · #календарь",
   "t": 1797998856,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-23.png"
+ },
+ {
+  "id": "chart-2026-12-23-BZF",
+  "caption": "📊 <b>Нефть Brent</b> −5,56% за день\nЗа полгода: +15,05%, цена $88,68\n\n#графикдня",
+  "t": 1798028277,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-23-BZF.png"
  }
 ]
