@@ -1,27 +1,16 @@
-Слот post: в очереди 97 из 266; LIVE=да
-Следующий: v5p_rk_ask (media/v5p_rk_ask.jpg)
+Слот vreel: в очереди 34 из 266; LIVE=да
+Следующий: st10_n4 (media/st10_n4.mp4)
 ---
-Office rent: how far listings ask above what tenants actually sign.
+959 new licences in one quarter. Where do they all sit?
 
-Al Quoz: +143%
-Deira: +111%
-Barsha Heights: +104%
-Sheikh Zayed Rd: +59%
-Bur Dubai: +53%
-Downtown: +37%
-JLT: +32%
-Business Bay: +30%
-Internet City: +28%
-DIP: +17%
+ADGM in Abu Dhabi now has 14,603 active licences and more than 50,000 people working there. Offices in Abu Dhabi are about 96% occupied.
 
-Barsha Heights: asked 274, paid 134 AED per sq ft a year. Negotiating a lease? Start from Ejari, not from the listing.
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Full data by district and building: osnova.property, link in bio. Or comment RENT and we will send you the table.
+Source: ADGM Q3 2026 results; CBRE UAE Real Estate Market Review Q3 2026. Market statistics, not an offer or investment advice.
 
-Source: portal listings Nov 2026, Ejari new leases 2026. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933540565242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/bc8e203bdcd78205cff0847b76d05ca24446fa84/property/media/v5p_rk_ask.jpg
-Опубликовано: v5p_rk_ask → 18138958900806642
-exit=0 2026-12-23T19:35:18.568261+00:00
+Контейнер 17933554752242274, загрузка 2.8 МБ, попытка 1
+Опубликовано: st10_n4 → 18083436173729701
+exit=0 2026-12-23T21:32:05.974065+00:00
