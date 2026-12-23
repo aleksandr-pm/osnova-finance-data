@@ -1,16 +1,27 @@
-Слот reel: в очереди 5 из 266; LIVE=да
-Следующий: sv_bh_dso (media/sv_bh_dso.mp4)
+Слот post: в очереди 97 из 266; LIVE=да
+Следующий: v5p_rk_ask (media/v5p_rk_ask.jpg)
 ---
-How much office does AED 1 million buy in Dubai?
+Office rent: how far listings ask above what tenants actually sign.
 
-At the 2026 median price paid: about 500 sq ft in Barsha Heights (AED 2,000 per sq ft) or about 953 sq ft in Silicon Oasis (AED 1,049 per sq ft). Median rent on new leases: AED 134 and AED 95 per sq ft a year.
+Al Quoz: +143%
+Deira: +111%
+Barsha Heights: +104%
+Sheikh Zayed Rd: +59%
+Bur Dubai: +53%
+Downtown: +37%
+JLT: +32%
+Business Bay: +30%
+Internet City: +28%
+DIP: +17%
 
-More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
+Barsha Heights: asked 274, paid 134 AED per sq ft a year. Negotiating a lease? Start from Ejari, not from the listing.
 
-Source: Dubai Land Department registered sales and Ejari leases, 2026 to 19 Dec, medians, ready units. Market statistics, not an offer or investment advice.
+Full data by district and building: osnova.property, link in bio. Or comment RENT and we will send you the table.
 
-#dubairealestate #businessbay #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+Source: portal listings Nov 2026, Ejari new leases 2026. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17933505117242274, загрузка 1.0 МБ, попытка 1
-Опубликовано: sv_bh_dso → 18442582240198083
-exit=0 2026-12-23T16:53:49.451843+00:00
+Контейнер 17933540565242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/bc8e203bdcd78205cff0847b76d05ca24446fa84/property/media/v5p_rk_ask.jpg
+Опубликовано: v5p_rk_ask → 18138958900806642
+exit=0 2026-12-23T19:35:18.568261+00:00
