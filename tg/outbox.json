@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-17-INTC-u",
-  "caption": "⚡️🔺 <b>Intel</b> (INTC) +7,05% за день, $57,43\n\n#алерт",
-  "t": 1797523912
- },
- {
   "id": "chart-2026-12-17-ARM",
   "caption": "📊 Акции <b>Arm</b> выросли на 11,39% за день\nЗа полгода: −54,59%, цена $190,23\n\n#графикдня",
   "t": 1797526079,
@@ -159,5 +154,11 @@
   "caption": "📈 <b>Итоги дня 22 декабря</b>\n\nS&P 500 −0,42%, Nasdaq −1,08%, Dow Jones −0,04%\nНефть Brent +0,95%, Золото −0,56%\n\n#итогидня",
   "t": 1797974500,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-22.png"
+ },
+ {
+  "id": "calendar-2026-12-23",
+  "caption": "🗓 <b>Экономический календарь на 23 декабря</b>\n\nГлавное:\n17:30 🇨🇦 ВВП, м/м\n17:30 🇺🇸 Базовый индекс цен PCE, м/м\n17:30 🇺🇸 ВВП, кв/кв\n\nВремя по Дубаю · #календарь",
+  "t": 1797998856,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-23.png"
  }
 ]

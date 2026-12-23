@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "2026-12-23-CAD-GDP m/m",
+  "t": 1798032600,
+  "country": "CAD",
+  "flag": "🇨🇦",
+  "title": "GDP m/m",
+  "name_ru": "ВВП, м/м",
+  "forecast": "0.2%",
+  "previous": "-0.3%",
+  "forecast_ru": "0,2%",
+  "previous_ru": "−0,3%"
+ },
+ {
+  "id": "2026-12-23-USD-Core PCE Price Index m/m",
+  "t": 1798032600,
+  "country": "USD",
+  "flag": "🇺🇸",
+  "title": "Core PCE Price Index m/m",
+  "name_ru": "Базовый индекс цен PCE, м/м",
+  "forecast": "0.2%",
+  "previous": "0.3%",
+  "forecast_ru": "0,2%",
+  "previous_ru": "0,3%"
+ },
+ {
+  "id": "2026-12-23-USD-Final GDP q/q",
+  "t": 1798032600,
+  "country": "USD",
+  "flag": "🇺🇸",
+  "title": "Final GDP q/q",
+  "name_ru": "ВВП, кв/кв",
+  "forecast": "4.3%",
+  "previous": "4.3%",
+  "forecast_ru": "4,3%",
+  "previous_ru": "4,3%"
+ }
+]
