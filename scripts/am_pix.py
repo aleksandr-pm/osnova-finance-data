@@ -13,7 +13,12 @@ for ln in lines:
     kind, q, n = (ln.split("|") + ["3"])[:3]; n = int(n)
     slug = re.sub(r"[^a-z0-9]+", "_", q.lower()).strip("_")
     if kind == "video":
-        r = requests.get("https://pixabay.com/api/videos/", params={"key": KEY, "q": q, "per_page": 20, "safesearch": "true"}, timeout=30).json()
+        r = {}
+        for _try in range(4):
+            try:
+                r = requests.get("https://pixabay.com/api/videos/", params={"key": KEY, "q": q, "per_page": 50, "safesearch": "true"}, timeout=30).json(); break
+            except Exception:  # noqa: BLE001
+                import time; time.sleep(8)
         top = r.get("hits", [])[:max(n * 2, 6)]
         hits = sorted(top, key=lambda h: h["videos"]["large"]["height"] > h["videos"]["large"]["width"], reverse=True)[:n]
         for i, h in enumerate(hits):
