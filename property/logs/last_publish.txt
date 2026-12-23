@@ -1,16 +1,16 @@
-Слот reel: в очереди 6 из 266; LIVE=да
-Следующий: sq_difc (media/sq_difc.mp4)
+Слот reel: в очереди 5 из 266; LIVE=да
+Следующий: sv_bh_dso (media/sv_bh_dso.mp4)
 ---
-Quiz: how many companies are in DIFC?
+How much office does AED 1 million buy in Dubai?
 
-Answer: 10,018 in mid 2026, up 30% in a year.
+At the 2026 median price paid: about 500 sq ft in Barsha Heights (AED 2,000 per sq ft) or about 953 sq ft in Silicon Oasis (AED 1,049 per sq ft). Median rent on new leases: AED 134 and AED 95 per sq ft a year.
 
 More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Source: DIFC H1 2026 results. Market statistics, not an offer or investment advice.
+Source: Dubai Land Department registered sales and Ejari leases, 2026 to 19 Dec, medians, ready units. Market statistics, not an offer or investment advice.
 
-#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+#dubairealestate #businessbay #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933448192242274, загрузка 1.2 МБ, попытка 1
-Опубликовано: sq_difc → 18097863797289910
-exit=0 2026-12-23T12:14:58.206707+00:00
+Контейнер 17933505117242274, загрузка 1.0 МБ, попытка 1
+Опубликовано: sv_bh_dso → 18442582240198083
+exit=0 2026-12-23T16:53:49.451843+00:00
