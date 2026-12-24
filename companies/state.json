@@ -75,7 +75,8 @@
   "merck",
   "pfizer",
   "intel",
-  "cisco"
+  "cisco",
+  "oracle"
  ],
  "log": [
   {
@@ -545,6 +546,13 @@
    "t": "2026-12-23 23:24",
    "ts": 1798068283,
    "link": false
+  },
+  {
+   "id": "oracle",
+   "post": "18007566222040974",
+   "t": "2026-12-24 10:48",
+   "ts": 1798109287,
+   "link": true
   }
  ],
  "finance_done": [
