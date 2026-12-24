@@ -1,3 +1,7 @@
-video|ferrari|12
-video|red ferrari|8
-video|ferrari formula 1|4
+video|airplane landing|3
+video|airport runway airplane|3
+video|construction site crane|3
+video|building construction workers|3
+video|apartment building construction|3
+video|bank loan money|2
+video|businessman documents signing|2
