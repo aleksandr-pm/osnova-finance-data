@@ -1,11 +1,5 @@
 [
  {
-  "id": "evening-2026-12-17",
-  "caption": "📈 <b>Итоги дня 17 декабря</b>\n\nS&P 500 +3,19%, Nasdaq +4,14%, Dow Jones +2,21%\nНефть Brent +1,54%, Золото +2,22%\n\n#итогидня",
-  "t": 1797542473,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-17.png"
- },
- {
   "id": "calendar-2026-12-18",
   "caption": "🗓 <b>Экономический календарь на 18 декабря</b>\n\n06:53 🇯🇵 Решение Банка Японии по ставке (прогноз <1,50% · ранее <1,25%)\n19:00 🇺🇸 Настроения потребителей (Мичиган), итог (прогноз 55,8 · ранее 55,7)\n\nСпокойный день: важной статистики нет.\n\nВремя по Дубаю · #календарь",
   "t": 1797566839
@@ -162,5 +156,11 @@
   "caption": "📈 <b>Итоги дня 23 декабря</b>\n\nS&P 500 +0,40%, Nasdaq +0,05%, Dow Jones +0,62%\nНефть Brent −5,87%, Золото +0,84%\n\n#итогидня",
   "t": 1798060902,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-23.png"
+ },
+ {
+  "id": "chart-2026-12-24-SMCI",
+  "caption": "📊 Акции <b>Super Micro</b> выросли на 5,47% за 23 декабря\nЗа полгода: −15,56%, цена $27,4\n\n#графикдня",
+  "t": 1798114671,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-24-SMCI.png"
  }
 ]
