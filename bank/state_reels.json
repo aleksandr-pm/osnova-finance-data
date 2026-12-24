@@ -1667,6 +1667,17 @@
    "slot": "world",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_prod_560",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-24T08:50:47.192844+00:00",
+   "post": "18122809922147815",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "markets",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
