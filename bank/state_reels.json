@@ -1689,6 +1689,13 @@
    "slot": "stocks",
    "prog": "invest_stock",
    "voice": false
+  },
+  {
+   "id": "bil_region_africa",
+   "block": "billionaires",
+   "fmt": "bars",
+   "post": "failed",
+   "at": "2026-12-24T14:54:55.512866+00:00"
   }
  ]
 }
