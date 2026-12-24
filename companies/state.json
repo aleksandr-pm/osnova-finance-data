@@ -79,7 +79,8 @@
   "oracle",
   "ibm",
   "adobe",
-  "salesforce"
+  "salesforce",
+  "amd"
  ],
  "log": [
   {
@@ -577,6 +578,13 @@
    "t": "2026-12-24 19:01",
    "ts": 1798138914,
    "link": false
+  },
+  {
+   "id": "amd",
+   "post": "18126635771468251",
+   "t": "2026-12-24 20:47",
+   "ts": 1798145232,
+   "link": true
   }
  ],
  "finance_done": [
