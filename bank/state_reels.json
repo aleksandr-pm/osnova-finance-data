@@ -1678,6 +1678,17 @@
    "slot": "markets",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "inv_msft_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-24T11:50:41.875041+00:00",
+   "post": "18104507345207790",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "stocks",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
