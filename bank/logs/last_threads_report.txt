@@ -1,21 +1,20 @@
-threads_report: mkt_country_cap_au (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e879fdb422b9/bank/cards_markets/mkt_country_cap_au.jpg
+threads_report: mkt_country_cap_id (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/a0dded41524d/bank/cards_markets/mkt_country_cap_id.jpg
 ---
-Самые дорогие компании Австралии, декабрь 2026:
-1. 🇦🇺 BHP Group · $188 млрд
-2. 🇦🇺 Commonwealth Bank · $173 млрд
-3. 🇦🇺 Westpac Banking · $74 млрд
-4. 🇦🇺 ANZ Bank · $72,6 млрд
-5. 🇦🇺 National Australia Bank · $70,8 млрд
-6. 🇦🇺 CSL · $60,5 млрд
-7. 🇦🇺 Macquarie Group · $56,7 млрд
-8. 🇦🇺 Wesfarmers · $54,3 млрд
-9. 🇦🇺 Woodside Energy · $39 млрд
-10. 🇦🇺 Telstra · $36,9 млрд
-№1: BHP Group, $188 млрд.
+Самые дорогие компании Индонезии, декабрь 2026:
+1. 🇮🇩 Bank Central Asia · $39,9 млрд
+2. 🇮🇩 Bank Rakyat Indonesia · $24,5 млрд
+3. 🇮🇩 Bank Mandiri · $20 млрд
+4. 🇮🇩 Bayan Resources · $15,4 млрд
+5. 🇮🇩 PT DCI Indonesia Tbk · $15 млрд
+6. 🇮🇩 PT Amman Mineral Internasional Tbk · $14,5 млрд
+7. 🇮🇩 Astra International · $12,2 млрд
+8. 🇮🇩 Telkom Indonesia · $11,5 млрд
+9. 🇮🇩 Indoritel · $7,8 млрд
+№1: Bank Central Asia, $39,9 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 17918849295473311
-Опубликовано: 17966287872290603. Осталось новых рейтингов: 49
-exit=0 2026-12-24T12:22:08Z
+Threads: текстом
+Ответ со ссылкой: 17877181647644447
+Опубликовано: 18097438793702068. Осталось новых рейтингов: 48
+exit=0 2026-12-24T19:57:44Z
