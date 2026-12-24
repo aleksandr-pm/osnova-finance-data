@@ -1,19 +1,21 @@
-threads_report: mkt_country_cap_kw (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/d92388025e3c/bank/cards_markets/mkt_country_cap_kw.jpg
+threads_report: mkt_country_cap_au (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e879fdb422b9/bank/cards_markets/mkt_country_cap_au.jpg
 ---
-Самые дорогие компании Кувейта, декабрь 2026:
-1. 🇰🇼 Kuwait Finance House · $46,2 млрд
-2. 🇰🇼 National Bank of Kuwait · $26,6 млрд
-3. 🇰🇼 Boubyan Bank · $10 млрд
-4. 🇰🇼 Zain (Mobile Telecommunications Company) · $8 млрд
-5. 🇰🇼 Gulf Bank · $4,4 млрд
-6. 🇰🇼 Warba Bank · $3,7 млрд
-7. 🇰🇼 Commercial Bank of Kuwait · $3,2 млрд
-8. 🇰🇼 National Mobile Telecommunications Company · $3,1 млрд
-№1: Kuwait Finance House, $46,2 млрд.
+Самые дорогие компании Австралии, декабрь 2026:
+1. 🇦🇺 BHP Group · $188 млрд
+2. 🇦🇺 Commonwealth Bank · $173 млрд
+3. 🇦🇺 Westpac Banking · $74 млрд
+4. 🇦🇺 ANZ Bank · $72,6 млрд
+5. 🇦🇺 National Australia Bank · $70,8 млрд
+6. 🇦🇺 CSL · $60,5 млрд
+7. 🇦🇺 Macquarie Group · $56,7 млрд
+8. 🇦🇺 Wesfarmers · $54,3 млрд
+9. 🇦🇺 Woodside Energy · $39 млрд
+10. 🇦🇺 Telstra · $36,9 млрд
+№1: BHP Group, $188 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Threads: без ссылки на Telegram
-Опубликовано: 17922816963494960. Осталось новых рейтингов: 50
-exit=0 2026-12-23T19:55:25Z
+Threads: с картинкой
+Ответ со ссылкой: 17918849295473311
+Опубликовано: 17966287872290603. Осталось новых рейтингов: 49
+exit=0 2026-12-24T12:22:08Z

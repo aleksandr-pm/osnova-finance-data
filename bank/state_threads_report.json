@@ -69,6 +69,15 @@
    "post": "17922816963494960",
    "link": false,
    "img": false
+  },
+  {
+   "id": "mkt_country_cap_au",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-24T12:22:08.535521+00:00",
+   "post": "17966287872290603",
+   "link": true,
+   "img": true
   }
  ]
 }
