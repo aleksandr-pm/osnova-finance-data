@@ -80,7 +80,8 @@
   "ibm",
   "adobe",
   "salesforce",
-  "amd"
+  "amd",
+  "qualcomm"
  ],
  "log": [
   {
@@ -585,6 +586,13 @@
    "t": "2026-12-24 20:47",
    "ts": 1798145232,
    "link": true
+  },
+  {
+   "id": "qualcomm",
+   "post": "18104630975386056",
+   "t": "2026-12-24 23:12",
+   "ts": 1798153956,
+   "link": false
   }
  ],
  "finance_done": [
