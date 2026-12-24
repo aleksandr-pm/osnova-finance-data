@@ -21,12 +21,7 @@
   "ARM",
   "SMCI"
  ],
- "alerts": {
-  "AMD:down": "2026-12-23",
-  "AMAT:down": "2026-12-23",
-  "ARM:down": "2026-12-23",
-  "INTC:down": "2026-12-23"
- },
+ "alerts": {},
  "chart_slots": [
   "2026-12-17-b",
   "2026-12-18-a",
