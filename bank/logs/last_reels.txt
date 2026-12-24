@@ -1,82 +1,34 @@
-Рендер bil_region_africa: 42.0 с, тема dark, музыка leberch-dark-documentary-628700.mp3
-Файл: 2.8 МБ, 0.5 Мбит/с в среднем
-reels: bil_region_africa (billionaires, bars)
+Рендер col_duel_fi_res_totl_cd_cn_jp: 33.0 с, тема light, музыка mixkit-driving-ambition-32.mp3
+Файл: 1.6 МБ, 0.4 Мбит/с в среднем
+reels: col_duel_fi_res_totl_cd_cn_jp (money, columns)
 ---
-Самые богатые люди Африки: №1 Алико Данготе, $51,1 млрд. Больше, чем №2, №3 и №4 вместе.
+Китай обогнал Японию в 2006 году.
 
-Экономика в графиках, выпуск №177. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №178. Подписывайтесь: новые выпуски каждый день.
 
-1. 🇳🇬 Алико Данготе: $51,1 млрд
-2. 🇿🇦 Иоганн Руперт с семьёй: $14,8 млрд
-3. 🇳🇬 Абдулсамад Рабиу: $10,8 млрд
-4. 🇿🇦 Ники Оппенгеймер с семьёй: $10,5 млрд
-5. 🇪🇬 Насеф Савирис: $9,1 млрд
-6. 🇳🇬 Майк Аденуга: $6,7 млрд
-7. 🇪🇬 Нагиб Савирис: $5,6 млрд
-8. 🇪🇬 Мохамед Мансур: $4 млрд
-9. 🇩🇿 Иссад Ребраб с семьёй: $3,6 млрд
-10. 🇿🇦 Михил Ле Ру: $3,3 млрд
+Резервы: Китай и Япония, 2025 год и рост с 2000:
+1. 🇨🇳 Китай: $3,7 трлн, рост в 21,8 раза
+2. 🇯🇵 Япония: $1,4 трлн, рост в 3,8 раза
 
-Кого вы ожидали увидеть в топе?
+Китай впереди. Кого удастся обогнать следующим?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: Forbes Real-Time Billionaires, на 21 декабря 2026. Не индивидуальная инвестиционная рекомендация.
+Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
 
-#миллиардеры #forbes #богатство #бизнес #успех #аликоданготе #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#деньги #капитал #мироваяэкономика #китай #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Самые богатые люди Африки: №1 Алико Данготе, $51,1 млрд</b>
+📈 <b>Китай обогнал Японию в 2006 году</b>
 
-<b>Топ-10</b>
-1. 🇳🇬 Алико Данготе: $51,1 млрд
-2. 🇿🇦 Иоганн Руперт с семьёй: $14,8 млрд
-3. 🇳🇬 Абдулсамад Рабиу: $10,8 млрд
-4. 🇿🇦 Ники Оппенгеймер с семьёй: $10,5 млрд
-5. 🇪🇬 Насеф Савирис: $9,1 млрд
-6. 🇳🇬 Майк Аденуга: $6,7 млрд
-7. 🇪🇬 Нагиб Савирис: $5,6 млрд
-8. 🇪🇬 Мохамед Мансур: $4 млрд
-9. 🇩🇿 Иссад Ребраб с семьёй: $3,6 млрд
-10. 🇿🇦 Михил Ле Ру: $3,3 млрд
+<b>Резервы: Китай и Япония, 2025 год и рост с 2000</b>
+1. 🇨🇳 Китай: $3,7 трлн, рост в 21,8 раза
+2. 🇯🇵 Япония: $1,4 трлн, рост в 3,8 раза
 
-Источник: Forbes Real-Time Billionaires, на 21 декабря 2026.
+Источник: World Bank, World Development Indicators, 2000-2025.
 #рейтинг
 ---
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_africa (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_africa (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_africa (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Рендер bil_region_seasia: 42.0 с, тема dark, музыка leberch-dark-documentary-628700.mp3
-Файл: 2.8 МБ, 0.5 Мбит/с в среднем
-reels (замена): bil_region_seasia (billionaires, bars)
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_seasia (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_seasia (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.8 МБ
-Ошибка публикации bil_region_seasia (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Traceback (most recent call last):
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3093, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3078, in main
-    raise RuntimeError("Reels: Instagram не принял ролик и замену")
-RuntimeError: Reels: Instagram не принял ролик и замену
-[vost#0:0/rawvideo @ 0x55c086d06280] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55c086d06180] Error muxing a packet
-[out#0/rawvideo @ 0x55c086d06180] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5560acaa7280] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5560acaa7180] Error muxing a packet
-[out#0/rawvideo @ 0x5560acaa7180] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5560acaa7180] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x55c086d06180] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5560acaa7180] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5560acaa7180] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x55c086d06180] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55c086d06180] Error closing file: Broken pipe
-exit=1 2026-12-24T15:00:09Z
+Загрузка: 1.6 МБ
+Опубликовано: 18096178721243089
+В Telegram: reel-col_duel_fi_res_totl_cd_cn_jp с карточкой
+exit=0 2026-12-24T17:50:27Z

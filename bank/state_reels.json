@@ -1696,6 +1696,17 @@
    "fmt": "bars",
    "post": "failed",
    "at": "2026-12-24T14:54:55.512866+00:00"
+  },
+  {
+   "id": "col_duel_fi_res_totl_cd_cn_jp",
+   "block": "money",
+   "fmt": "columns",
+   "at": "2026-12-24T17:50:27.393033+00:00",
+   "post": "18096178721243089",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "cis",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
