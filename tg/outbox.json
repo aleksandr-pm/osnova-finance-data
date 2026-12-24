@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-18-MU-d",
-  "caption": "⚡️🔻 <b>Micron</b> (MU) −8,44% за день, $787,27\n\n#алерт",
-  "t": 1797605492
- },
- {
   "id": "alert-2026-12-18-CRWD-u",
   "caption": "⚡️🔺 <b>CrowdStrike</b> (CRWD) +7,86% за день, $260,06\n\n#алерт",
   "t": 1797607913
@@ -162,5 +157,11 @@
   "caption": "📊 Акции <b>Strategy</b> выросли на 7,47% за день\nЗа полгода: −29,90%, цена $65,98\n\n#графикдня",
   "t": 1798130866,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-24-MSTR.png"
+ },
+ {
+  "id": "evening-2026-12-24",
+  "caption": "📈 <b>Итоги дня 24 декабря</b>\n\nS&P 500 +0,71%, Nasdaq +0,63%, Dow Jones +0,86%\nНефть Brent −2,68%, Золото +0,78%\n\n#итогидня",
+  "t": 1798147305,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-24.png"
  }
 ]
