@@ -1,16 +1,20 @@
-Слот reel: в очереди 3 из 266; LIVE=да
-Следующий: sv_bb_shop (media/sv_bb_shop.mp4)
+Слот post: в очереди 96 из 266; LIVE=да
+Следующий: v7p_fx_t10 (media/v7p_fx_t10.jpg)
 ---
-Office or shop in Business Bay: which sells for more?
+Waited since 2020? Offices in Silver Tower, Business Bay, now sell for 3.8x the 2020 price.
 
-Median price paid in 2026: shops AED 2,944 per sq ft (70 sales), offices AED 1,953 (690 sales). Median rent on new leases: shops AED 212, offices AED 155 per sq ft a year.
+Median price paid per sq ft, ready offices:
+2020: AED 415
+2026: AED 1,594
 
-More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+A 1,000 sq ft office: AED 415K then, AED 1.59M now.
 
-Source: Dubai Land Department registered sales and Ejari leases, 2026 to 19 Dec, medians, ready units. Market statistics, not an offer or investment advice.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-#dubairealestate #businessbay #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17933763297242274, загрузка 1.3 МБ, попытка 1
-Опубликовано: sv_bb_shop → 18123314162085455
-exit=0 2026-12-24T16:52:58.660628+00:00
+Контейнер 17933792841242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/7df4f9c597bb6c8268fcdc0b619a150bec04058f/property/media/v7p_fx_t10.jpg
+Опубликовано: v7p_fx_t10 → 18097059248703439
+exit=0 2026-12-24T19:30:40.404961+00:00
