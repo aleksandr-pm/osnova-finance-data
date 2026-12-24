@@ -1047,6 +1047,14 @@
    "type": "post",
    "dubai_time": "23:30",
    "timeset": "manual"
+  },
+  {
+   "id": "st10_n5",
+   "at": "2026-12-24T21:28:40.315267+00:00",
+   "post": "18063990137803433",
+   "type": "vreel",
+   "dubai_time": "01:28",
+   "timeset": "manual"
   }
  ]
 }

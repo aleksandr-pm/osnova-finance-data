@@ -1,20 +1,16 @@
-Слот post: в очереди 96 из 266; LIVE=да
-Следующий: v7p_fx_t10 (media/v7p_fx_t10.jpg)
+Слот vreel: в очереди 33 из 266; LIVE=да
+Следующий: st10_n5 (media/st10_n5.mp4)
 ---
-Waited since 2020? Offices in Silver Tower, Business Bay, now sell for 3.8x the 2020 price.
+One week in Abu Dhabi: three new arrivals.
 
-Median price paid per sq ft, ready offices:
-2020: AED 415
-2026: AED 1,594
+3iQ opened its first Middle East office in ADGM. Ethereum Institutional registered its first office anywhere, also in ADGM. arbitrateAD opened its ADGM office. Each one is another lease in a market that is almost full.
 
-A 1,000 sq ft office: AED 415K then, AED 1.59M now.
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Source: ADGM and company announcements, 9-10 Dec 2026; WAM. Market statistics, not an offer or investment advice.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933792841242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/7df4f9c597bb6c8268fcdc0b619a150bec04058f/property/media/v7p_fx_t10.jpg
-Опубликовано: v7p_fx_t10 → 18097059248703439
-exit=0 2026-12-24T19:30:40.404961+00:00
+Контейнер 17933809722242274, загрузка 2.0 МБ, попытка 1
+Опубликовано: st10_n5 → 18063990137803433
+exit=0 2026-12-24T21:28:40.316675+00:00
