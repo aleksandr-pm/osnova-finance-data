@@ -1,16 +1,16 @@
-Слот reel: в очереди 4 из 266; LIVE=да
-Следующий: sn_vac (media/sn_vac.mp4)
+Слот reel: в очереди 3 из 266; LIVE=да
+Следующий: sv_bb_shop (media/sv_bb_shop.mp4)
 ---
-Dubai office vacancy: 3.9%.
+Office or shop in Business Bay: which sells for more?
 
-Prime rents are up 13.7% since January. New towers arrive between 2027 and 2030.
+Median price paid in 2026: shops AED 2,944 per sq ft (70 sales), offices AED 1,953 (690 sales). Median rent on new leases: shops AED 212, offices AED 155 per sq ft a year.
 
-More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Source: Bright Rich | CORFAC International, Q3 2026. Market statistics, not an offer or investment advice.
+Source: Dubai Land Department registered sales and Ejari leases, 2026 to 19 Dec, medians, ready units. Market statistics, not an offer or investment advice.
 
-#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+#dubairealestate #businessbay #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933697258242274, загрузка 1.8 МБ, попытка 1
-Опубликовано: sn_vac → 17888902263629232
-exit=0 2026-12-24T12:23:37.790250+00:00
+Контейнер 17933763297242274, загрузка 1.3 МБ, попытка 1
+Опубликовано: sv_bb_shop → 18123314162085455
+exit=0 2026-12-24T16:52:58.660628+00:00

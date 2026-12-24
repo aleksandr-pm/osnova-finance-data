@@ -1031,6 +1031,14 @@
    "type": "reel",
    "dubai_time": "16:23",
    "timeset": "manual"
+  },
+  {
+   "id": "sv_bb_shop",
+   "at": "2026-12-24T16:52:58.659187+00:00",
+   "post": "18123314162085455",
+   "type": "reel",
+   "dubai_time": "20:52",
+   "timeset": "manual"
   }
  ]
 }
