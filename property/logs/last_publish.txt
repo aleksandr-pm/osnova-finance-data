@@ -1,16 +1,16 @@
-Слот vreel: в очереди 34 из 266; LIVE=да
-Следующий: st10_n4 (media/st10_n4.mp4)
+Слот reel: в очереди 4 из 266; LIVE=да
+Следующий: sn_vac (media/sn_vac.mp4)
 ---
-959 new licences in one quarter. Where do they all sit?
+Dubai office vacancy: 3.9%.
 
-ADGM in Abu Dhabi now has 14,603 active licences and more than 50,000 people working there. Offices in Abu Dhabi are about 96% occupied.
+Prime rents are up 13.7% since January. New towers arrive between 2027 and 2030.
 
-More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Source: ADGM Q3 2026 results; CBRE UAE Real Estate Market Review Q3 2026. Market statistics, not an offer or investment advice.
+Source: Bright Rich | CORFAC International, Q3 2026. Market statistics, not an offer or investment advice.
 
 #dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17933554752242274, загрузка 2.8 МБ, попытка 1
-Опубликовано: st10_n4 → 18083436173729701
-exit=0 2026-12-23T21:32:05.974065+00:00
+Контейнер 17933697258242274, загрузка 1.8 МБ, попытка 1
+Опубликовано: sn_vac → 17888902263629232
+exit=0 2026-12-24T12:23:37.790250+00:00

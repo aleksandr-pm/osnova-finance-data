@@ -1023,6 +1023,14 @@
    "type": "vreel",
    "dubai_time": "01:32",
    "timeset": "manual"
+  },
+  {
+   "id": "sn_vac",
+   "at": "2026-12-24T12:23:37.788837+00:00",
+   "post": "17888902263629232",
+   "type": "reel",
+   "dubai_time": "16:23",
+   "timeset": "manual"
   }
  ]
 }
