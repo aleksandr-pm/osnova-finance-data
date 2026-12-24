@@ -1656,6 +1656,17 @@
    "slot": "cis",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "line_agro_exp_162",
+   "block": "agro",
+   "fmt": "line",
+   "at": "2026-12-24T04:51:18.357559+00:00",
+   "post": "18132682892303112",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "world",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
