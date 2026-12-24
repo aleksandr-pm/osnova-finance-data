@@ -1038,6 +1038,15 @@
    "post": "17969352807247441",
    "link": true,
    "img": false
+  },
+  {
+   "id": "bil_region_europe",
+   "block": "billionaires",
+   "type": "bars",
+   "at": "2026-12-24T19:41:12.267328+00:00",
+   "post": "17898895743436836",
+   "link": false,
+   "img": true
   }
  ]
 }
