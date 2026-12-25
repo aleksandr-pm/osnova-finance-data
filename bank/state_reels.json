@@ -1758,6 +1758,17 @@
    "slot": "insiders",
    "prog": "billionaires",
    "voice": false
+  },
+  {
+   "id": "col_duel_cm_mkt_lcap_cd_us_cn_jp",
+   "block": "money",
+   "fmt": "columns",
+   "at": "2026-12-25T17:51:06.094764+00:00",
+   "post": "17917856559481020",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "cis",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
