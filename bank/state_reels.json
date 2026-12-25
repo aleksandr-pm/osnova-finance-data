@@ -1718,6 +1718,17 @@
    "slot": "world",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "bil_region_seasia",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-25T08:51:46.248495+00:00",
+   "post": "18039487325913875",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "markets",
+   "prog": "bil_region",
+   "voice": false
   }
  ]
 }
