@@ -82,7 +82,8 @@
   "salesforce",
   "amd",
   "qualcomm",
-  "texasinstruments"
+  "texasinstruments",
+  "caterpillar"
  ],
  "log": [
   {
@@ -601,6 +602,13 @@
    "t": "2026-12-25 10:57",
    "ts": 1798196232,
    "link": true
+  },
+  {
+   "id": "caterpillar",
+   "post": "18193902418411149",
+   "t": "2026-12-25 14:12",
+   "ts": 1798207949,
+   "link": false
   }
  ],
  "finance_done": [
