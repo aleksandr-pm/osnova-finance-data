@@ -1707,6 +1707,17 @@
    "slot": "cis",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_prod_1062",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-25T04:50:59.247319+00:00",
+   "post": "18260071900308833",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "world",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
