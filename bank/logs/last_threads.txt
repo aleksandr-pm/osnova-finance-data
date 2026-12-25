@@ -1,18 +1,21 @@
-threads: line_economy_ny_gdp_pcap_cd_asia (economy, line)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8ab8126d8ea6/bank/covers/line_economy_ny_gdp_pcap_cd_asia.jpg
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8ab8126d8ea6/bank/cards/line_economy_ny_gdp_pcap_cd_asia.jpg
+threads: bil_region_asia (billionaires, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/11ca0dbc972c/bank/cards_markets/bil_region_asia.jpg
 ---
-ВВП на человека: Юго-Восточная Азия, 2000-2025:
-1. 🇸🇬 Сингапур · $98 814, в 4,1 раза
-2. 🇲🇾 Малайзия · $13 139, в 3,2 раза
-3. 🇹🇭 Таиланд · $8 056, в 4 раза
-4. 🇻🇳 Вьетнам · $5 066, в 12,5 раза
-5. 🇮🇩 Индонезия · $5 060, в 6,6 раза
-6. 🇵🇭 Филиппины · $4 171, в 4 раза
-Вьетнам: ВВП на человека вырос в 12,5 раза с 2000 года.
+Самые богатые люди Азии, декабрь 2026:
+1. 🇮🇳 Мукеш Амбани · $86,7 млрд
+2. 🇨🇳 Чжан Имин · $84 млрд
+3. 🇮🇳 Гаутам Адани · $74,3 млрд
+4. 🇨🇳 Чжун Шаньшань · $66,4 млрд
+5. 🇯🇵 Тадаси Янаи с семьёй · $65,1 млрд
+6. 🇨🇳 Лян Вэньфэн · $59 млрд
+7. 🇯🇵 Масаёси Сон · $54,4 млрд
+8. 🇭🇰 Ли Кашин · $47,3 млрд
+9. 🇮🇳 Савитри Джиндал с семьёй · $40,4 млрд
+10. 🇨🇳 Хэ Сянцзянь с семьёй · $39,3 млрд
+№1: Мукеш Амбани, $86,7 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Threads: без ссылки на Telegram
-Опубликовано: 18137015869856128. Осталось новых рейтингов: 175
-exit=0 2026-12-25T12:36:35Z
+Threads: с картинкой
+Ответ со ссылкой: 17982758985154392
+Опубликовано: 18169881247487642. Осталось новых рейтингов: 174
+exit=0 2026-12-25T19:29:54Z
