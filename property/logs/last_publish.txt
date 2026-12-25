@@ -1,16 +1,16 @@
-Слот vreel: в очереди 33 из 266; LIVE=да
-Следующий: st10_n5 (media/st10_n5.mp4)
+Слот reel: в очереди 11 из 275; LIVE=да
+Следующий: sm_asked (media/sm_asked.mp4)
 ---
-One week in Abu Dhabi: three new arrivals.
+Is the asking price what buyers pay?
 
-3iQ opened its first Middle East office in ADGM. Ethereum Institutional registered its first office anywhere, also in ADGM. arbitrateAD opened its ADGM office. Each one is another lease in a market that is almost full.
+JLT offices are listed at a median of AED 2,250 per sq ft across 331 listings. The median price actually paid in 2026 is AED 1,748 per sq ft across 652 registered sales. Asked is an opinion. Paid is a fact.
 
-More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Source: ADGM and company announcements, 9-10 Dec 2026; WAM. Market statistics, not an offer or investment advice.
+Source: portal listings, Dec 2026; Dubai Land Department registered sales, 2026 to 19 Dec, medians. Market statistics, not an offer or investment advice.
 
-#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+#dubairealestate #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty #jlt
 ---
-Контейнер 17933809722242274, загрузка 2.0 МБ, попытка 1
-Опубликовано: st10_n5 → 18063990137803433
-exit=0 2026-12-24T21:28:40.316675+00:00
+Контейнер 17933965461242274, загрузка 1.7 МБ, попытка 1
+Опубликовано: sm_asked → 18148847545742015
+exit=0 2026-12-25T12:09:20.255223+00:00
