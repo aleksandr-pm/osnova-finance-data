@@ -96,6 +96,15 @@
    "post": "18194814817412275",
    "link": false,
    "img": true
+  },
+  {
+   "id": "mkt_country_cap_sg",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-25T19:46:09.412618+00:00",
+   "post": "18138058849790659",
+   "link": false,
+   "img": false
   }
  ]
 }

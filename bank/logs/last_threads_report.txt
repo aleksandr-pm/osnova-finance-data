@@ -1,21 +1,21 @@
-threads_report: mkt_country_earn_ae (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/3b03bbb34bf5/bank/cards_markets/mkt_country_earn_ae.jpg
+threads_report: mkt_country_cap_sg (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f79e5e56ae24/bank/cards_markets/mkt_country_cap_sg.jpg
 ---
-Самые прибыльные компании ОАЭ, декабрь 2026:
-1. 🇦🇪 ADNOC · $10,7 млрд
-2. 🇦🇪 International Holding Company · $9,4 млрд
-3. 🇦🇪 Etisalat Group · $8,5 млрд
-4. 🇦🇪 Emirates NBD Bank · $8,4 млрд
-5. 🇦🇪 First Abu Dhabi Bank · $7 млрд
-6. 🇦🇪 Alpha Dhabi · $5,4 млрд
-7. 🇦🇪 ADNOC Gas · $5,1 млрд
-8. 🇦🇪 ADCB · $3,7 млрд
-9. 🇦🇪 DEWA · $3,4 млрд
-10. 🇦🇪 Mashreqbank · $2,6 млрд
-ADNOC: прибыль $10,7 млрд за год.
+Самые дорогие компании Сингапура, декабрь 2026:
+1. 🇸🇬 DBS Group · $132 млрд
+2. 🇸🇬 OCBC Bank · $85,1 млрд
+3. 🇸🇬 Singtel · $52,7 млрд
+4. 🇸🇬 Sea · $45,9 млрд
+5. 🇸🇬 UOB · $43 млрд
+6. 🇸🇬 Flex · $32,8 млрд
+7. 🇸🇬 ST Engineering · $22 млрд
+8. 🇸🇬 Singapore Exchange · $16,6 млрд
+9. 🇸🇬 Singapore Airlines · $16,4 млрд
+10. 🇸🇬 Wilmar International · $13,5 млрд
+№1: DBS Group, $132 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
+Threads: текстом
 Threads: без ссылки на Telegram
-Опубликовано: 18194814817412275. Осталось новых рейтингов: 47
-exit=0 2026-12-25T12:06:36Z
+Опубликовано: 18138058849790659. Осталось новых рейтингов: 46
+exit=0 2026-12-25T19:46:09Z
