@@ -86,7 +86,8 @@
   "caterpillar",
   "3m",
   "honeywell",
-  "ups"
+  "ups",
+  "comcast"
  ],
  "log": [
   {
@@ -633,6 +634,13 @@
    "t": "2026-12-25 20:45",
    "ts": 1798231542,
    "link": true
+  },
+  {
+   "id": "comcast",
+   "post": "18200518249397724",
+   "t": "2026-12-25 23:10",
+   "ts": 1798240202,
+   "link": false
   }
  ],
  "finance_done": [
