@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-mkt_country_cap_jp",
-  "t": 1798026664,
-  "caption": "📈 <b>Самые дорогие компании Японии: №1 Toyota, $242 млрд</b>\n\n<b>Топ-10</b>\n1. 🇯🇵 Toyota: $242 млрд\n2. 🇯🇵 Mitsubishi UFJ Financial: $210 млрд\n3. 🇯🇵 Hitachi: $161 млрд\n4. 🇯🇵 SoftBank Group: $159 млрд\n5. 🇯🇵 Sony: $148 млрд\n6. 🇯🇵 Fast Retailing: $147 млрд\n7. 🇯🇵 Recruit: $142 млрд\n8. 🇯🇵 Sumitomo Mitsui Financial Group: $137 млрд\n9. 🇯🇵 Advantest: $133 млрд\n10. 🇯🇵 Tokyo Electron: $119 млрд\n\nИсточник: companiesmarketcap.com, на 21 декабря 2026.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/mkt_country_cap_jp.jpg"
- },
- {
   "id": "report-abbvie",
   "t": 1798035269,
   "caption": "📊 <b>AbbVie: 7 центов прибыли с каждого доллара выручки</b>\n\nAbbVie: фармацевтическая компания, известная препаратом Humira и ботоксом\n\nВыручка: $61,2 млрд, +9% за год, +5% за три года\nЧистая прибыль: $4,2 млрд, −1%\n\nИз каждого доллара выручки в прибыли остаются 7 центов\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: $58,05 млрд · $11,78 млрд\n2023: $54,32 млрд · $4,82 млрд\n2024: $56,33 млрд · $4,24 млрд\n2025: $61,16 млрд · $4,19 млрд\n\n#разбор",
@@ -117,5 +111,11 @@
   "t": 1798188706,
   "caption": "📈 <b>Самые богатые люди Юго-Восточной Азии: №1 Фам Ньят Выонг, $37,5 млрд</b>\n\n<b>Топ-10</b>\n1. 🇻🇳 Фам Ньят Выонг: $37,5 млрд\n2. 🇸🇬 Джейсон Чанг: $18,4 млрд\n3. 🇵🇭 Энрике Разон: $17,5 млрд\n4. 🇹🇭 Дханин Чеараванонт: $16,4 млрд\n5. 🇹🇭 Сарат Ратанавади: $15,9 млрд\n6. 🇮🇩 Буди Хартоно: $14,3 млрд\n7. 🇲🇾 Роберт Куок: $12 млрд\n8. 🇸🇬 Ли Ситин: $11,6 млрд\n9. 🇹🇭 Чарен Сириваданабхакди с семьёй: $11,3 млрд\n10. 🇮🇩 Prajogo Pangestu: $9,8 млрд\n\nИсточник: Forbes Real-Time Billionaires, на 21 декабря 2026.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/bil_region_seasia.jpg"
+ },
+ {
+  "id": "report-texasinstruments",
+  "t": 1798196232,
+  "caption": "📊 <b>Texas Instruments: 28 центов прибыли с каждого доллара выручки</b>\n\nTexas Instruments выпускает простые аналоговые чипы, которые стоят в автомобилях, станках и бытовой технике\n\nВыручка: $17,7 млрд, +13% за год, −12% за три года\nЧистая прибыль: $5 млрд, +4%\n\nИз каждого доллара выручки в прибыли остаются 28 центов, годом раньше было 31\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: $20,03 млрд · $8,71 млрд\n2023: $17,52 млрд · $6,48 млрд\n2024: $15,64 млрд · $4,78 млрд\n2025: $17,68 млрд · $4,97 млрд\n\n#разбор",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/texasinstruments.jpg"
  }
 ]
