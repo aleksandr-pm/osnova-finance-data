@@ -87,6 +87,15 @@
    "post": "18097438793702068",
    "link": true,
    "img": false
+  },
+  {
+   "id": "mkt_country_earn_ae",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-25T12:06:36.427358+00:00",
+   "post": "18194814817412275",
+   "link": false,
+   "img": true
   }
  ]
 }

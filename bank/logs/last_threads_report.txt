@@ -1,20 +1,21 @@
-threads_report: mkt_country_cap_id (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/a0dded41524d/bank/cards_markets/mkt_country_cap_id.jpg
+threads_report: mkt_country_earn_ae (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/3b03bbb34bf5/bank/cards_markets/mkt_country_earn_ae.jpg
 ---
-Самые дорогие компании Индонезии, декабрь 2026:
-1. 🇮🇩 Bank Central Asia · $39,9 млрд
-2. 🇮🇩 Bank Rakyat Indonesia · $24,5 млрд
-3. 🇮🇩 Bank Mandiri · $20 млрд
-4. 🇮🇩 Bayan Resources · $15,4 млрд
-5. 🇮🇩 PT DCI Indonesia Tbk · $15 млрд
-6. 🇮🇩 PT Amman Mineral Internasional Tbk · $14,5 млрд
-7. 🇮🇩 Astra International · $12,2 млрд
-8. 🇮🇩 Telkom Indonesia · $11,5 млрд
-9. 🇮🇩 Indoritel · $7,8 млрд
-№1: Bank Central Asia, $39,9 млрд.
+Самые прибыльные компании ОАЭ, декабрь 2026:
+1. 🇦🇪 ADNOC · $10,7 млрд
+2. 🇦🇪 International Holding Company · $9,4 млрд
+3. 🇦🇪 Etisalat Group · $8,5 млрд
+4. 🇦🇪 Emirates NBD Bank · $8,4 млрд
+5. 🇦🇪 First Abu Dhabi Bank · $7 млрд
+6. 🇦🇪 Alpha Dhabi · $5,4 млрд
+7. 🇦🇪 ADNOC Gas · $5,1 млрд
+8. 🇦🇪 ADCB · $3,7 млрд
+9. 🇦🇪 DEWA · $3,4 млрд
+10. 🇦🇪 Mashreqbank · $2,6 млрд
+ADNOC: прибыль $10,7 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 17877181647644447
-Опубликовано: 18097438793702068. Осталось новых рейтингов: 48
-exit=0 2026-12-24T19:57:44Z
+Threads: с картинкой
+Threads: без ссылки на Telegram
+Опубликовано: 18194814817412275. Осталось новых рейтингов: 47
+exit=0 2026-12-25T12:06:36Z
