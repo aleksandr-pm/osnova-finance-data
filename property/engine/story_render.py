@@ -271,5 +271,30 @@ SPECS.update({
    ('AED 212', 'Shops. 363 new leases', 'sand'), ('AED 155', 'Offices. 3,582 new leases', 'white'), M[0]),
 })
 
+# цикл 25.12.2026: 6 квизов sq_* (лучший формат по медиане; sq_shops и sq_adrent продолжают тему sq_occ) и эксперимент sm_*: вопрос-миф и факт, без голоса, 12.4 с
+ASKSRC = 'Portal listings, Dec 2026; DLD registered sales, 2026 to 19 Dec. Medians'
+def myth(q, clip, eye2, a, b, close, clip3, src, music):
+    return {'silent': 1, 'music': music, 'src': src, 'scenes': [
+        dict(H_('Myth or fact?', q, clip), t=3.2),
+        {'k': 'card', 'eye': eye2, 'tiles': [a, b], 't': 4.8},
+        dict(H_('Fact', close, clip3), t=4.4)]}
+SPECS.update({
+ 'sq_shops': quiz('How full are the shops in Dubai?', ['97%', '87%', '77%'], 0, '97%', 'retail occupancy in Dubai, Q3 2026. Retail rents: +5% in a year', CBRE3, 'downtown_0', M[1]),
+ 'sq_adrent': quiz('Abu Dhabi office rents: up how much in a year?', ['+5%', '+20%', '+10%'], 1, '+20%', 'average office rent in Abu Dhabi, year on year. Occupancy: 96%', CBRE3, 'glass_2', M[0]),
+ 'sq_whrent': quiz('Dubai warehouse rents: up how much in a year?', ['+12%', '+6%', '+2%'], 0, '+12%', 'average industrial rent in Dubai, year on year. Abu Dhabi: +6%', CBRE3, 'port_1', M[3]),
+ 'sq_jlt': quiz('JLT office prices: up how much in 2026?', ['+3%', '+13%', '+23%'], 2, '+23%', 'median price paid: AED 1,748 per sq ft in 2026, AED 1,425 in 2025', DLDSRC, 'jlt_2', M[4]),
+ 'sq_most': quiz('Which Dubai district sold the most offices in 2026?', ['Downtown', 'Business Bay', 'JLT'], 1, '1,430', 'office sales in Business Bay in 2026, AED 12.1bn. JLT: 671', DLDSRC, 'timelapse_1', M[2]),
+ 'sq_ticket': quiz('What does the median Dubai office sell for?', ['AED 0.9M', 'AED 2.4M', 'AED 5.1M'], 1, 'AED 2.4M', 'median office deal in Dubai, 2026. 4,999 registered sales', DLDSRC, 'metro_0', M[1]),
+ 'sm_asked': myth('Is the asking price what buyers pay?', 'laptop_0', 'JLT offices, per sq ft',
+   ('AED 2,250', 'Asked. Median of 331 listings', 'white'), ('AED 1,748', 'Paid. Median of 652 registered sales', 'sand'),
+   'Asked is an opinion. Paid is a fact.', 'night_0', ASKSRC, M[0]),
+ 'sm_tax': myth('Is buying an office in Dubai tax free?', 'money_1', 'On a commercial purchase',
+   ('5%', 'VAT on commercial property', 'brick'), ('4%', 'Dubai Land Department registration fee', 'white'),
+   'Add 9% before you work out the yield.', 'sign_1', 'Dubai Land Department fees; UAE VAT, 5% on commercial property', M[2]),
+ 'sm_apart': myth('Is Dubai property only about apartments?', 'downtown_1', 'Registered sales, 2026',
+   ('4,999', 'offices sold in Dubai. AED 25bn', 'sand'), ('1,502', 'shops sold in Dubai. AED 6bn', 'white'),
+   'Commercial is a market of its own.', 'szr_1', DLDSRC, M[4]),
+})
+
 if __name__ == '__main__':
     for r in sys.argv[1:]: build(r)

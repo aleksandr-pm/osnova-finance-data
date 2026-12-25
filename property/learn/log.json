@@ -236,5 +236,386 @@
    "experiment": "sv_*: район против района на данных DLD (3 ролика: sv_bb_jlt, sv_bh_dso, sv_bb_shop)",
    "note": "Возраст замеров 35-170 ч, окно 48-96 ч соблюдено не для всех: сравнение грубое. Часть стоковых фонов в broll не Дубай (bbay_2, bbay_3, jlt_3, shop_0-2, szr_0, officein_1 с лицом): не использовать."
   }
+ },
+ {
+  "date": "2026-12-25",
+  "measured_at": "2026-12-25T08:05Z",
+  "followers": 4,
+  "account7d": null,
+  "measure_note": "Chrome залогинен в @aleksandr_markets, переключение на @osnova.property просит пароль: статистика аккаунта и роликов не снята. Просмотры взяты из публичной сетки Reels профиля (совпали с прошлым замером по старым роликам); зрители, лайки, сохранения, подписки по роликам: нет данных (null).",
+  "reels": [
+   {
+    "id": "st10_n5",
+    "format": "st10_n",
+    "posted_at": "2026-12-24T21:28:40Z",
+    "age_h": 11,
+    "views": 3,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sv_bb_shop",
+    "format": "sv",
+    "posted_at": "2026-12-24T16:52:58Z",
+    "age_h": 15,
+    "views": 6,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sn_vac",
+    "format": "sn",
+    "posted_at": "2026-12-24T12:23:37Z",
+    "age_h": 20,
+    "views": 7,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "st10_n4",
+    "format": "st10_n",
+    "posted_at": "2026-12-23T21:32:05Z",
+    "age_h": 35,
+    "views": 3,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sv_bh_dso",
+    "format": "sv",
+    "posted_at": "2026-12-23T16:53:49Z",
+    "age_h": 39,
+    "views": 10,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sq_difc",
+    "format": "sq",
+    "posted_at": "2026-12-23T12:14:58Z",
+    "age_h": 44,
+    "views": 3,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "st10_n3",
+    "format": "st10_n",
+    "posted_at": "2026-12-22T21:40:44Z",
+    "age_h": 58,
+    "views": 16,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sv_bb_jlt",
+    "format": "sv",
+    "posted_at": "2026-12-22T17:16:18Z",
+    "age_h": 63,
+    "views": 7,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sn_retail",
+    "format": "sn",
+    "posted_at": "2026-12-22T12:38:20Z",
+    "age_h": 67,
+    "views": 6,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "st10_n2",
+    "format": "st10_n",
+    "posted_at": "2026-12-21T23:15:38Z",
+    "age_h": 81,
+    "views": 13,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sq_cost",
+    "format": "sq",
+    "posted_at": "2026-12-21T19:28:27Z",
+    "age_h": 85,
+    "views": 25,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sn_adgm",
+    "format": "sn",
+    "posted_at": "2026-12-21T12:56:11Z",
+    "age_h": 91,
+    "views": 17,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "st10_n1",
+    "format": "st10_n",
+    "posted_at": "2026-12-20T20:18:37Z",
+    "age_h": 108,
+    "views": 86,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sq_occ",
+    "format": "sq",
+    "posted_at": "2026-12-20T15:29:04Z",
+    "age_h": 113,
+    "views": 55,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sn_sales",
+    "format": "sn",
+    "posted_at": "2026-12-20T12:17:30Z",
+    "age_h": 116,
+    "views": 7,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "sq_oil",
+    "format": "sq",
+    "posted_at": "2026-12-20T08:35:53Z",
+    "age_h": 119,
+    "views": 17,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "st10_a1",
+    "format": "st10",
+    "posted_at": "2026-12-19T19:10:14Z",
+    "age_h": 133,
+    "views": 19,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "v7_fx_wait_JLT",
+    "format": "v7",
+    "posted_at": "2026-12-19T15:12:26Z",
+    "age_h": 137,
+    "views": 37,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "v5_ln_6",
+    "format": "v5",
+    "posted_at": "2026-12-18T15:58:24Z",
+    "age_h": 160,
+    "views": 2,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   },
+   {
+    "id": "st10_e2",
+    "format": "st10",
+    "posted_at": "2026-12-17T20:45:34Z",
+    "age_h": 179,
+    "views": 1,
+    "viewers": null,
+    "likes": null,
+    "comments": null,
+    "saves": null,
+    "shares": null,
+    "profile_actions": null,
+    "follows": null
+   }
+  ],
+  "overall_median_views": 16,
+  "formats": {
+   "st10_n": {
+    "n": 4,
+    "median_views": 14.5,
+    "views": [
+     86,
+     3,
+     16,
+     13
+    ],
+    "follows": 1
+   },
+   "sq": {
+    "n": 4,
+    "median_views": 21.0,
+    "views": [
+     55,
+     17,
+     3,
+     25
+    ],
+    "follows": 1
+   },
+   "sn": {
+    "n": 3,
+    "median_views": 7,
+    "views": [
+     7,
+     6,
+     17
+    ],
+    "follows": 0
+   },
+   "st10": {
+    "n": 3,
+    "median_views": 1,
+    "views": [
+     19,
+     1,
+     1
+    ],
+    "follows": 0
+   },
+   "v7": {
+    "n": 3,
+    "median_views": 24,
+    "views": [
+     37,
+     16,
+     24
+    ],
+    "follows": 0
+   },
+   "v5": {
+    "n": 2,
+    "median_views": 68.5,
+    "views": [
+     2,
+     135
+    ],
+    "follows": 0
+   },
+   "sv": {
+    "n": 2,
+    "median_views": 8.5,
+    "views": [
+     10,
+     7
+    ],
+    "follows": 0
+   }
+  },
+  "decisions": {
+   "stopped": [],
+   "reason": "sn: 3 ролика в окне (7, 17, 6), медиана 7 при общей 16, ниже 70%, подписок 0; четвёртый sn_vac (7 за 19 ч) ещё моложе 34 ч. Остановка по правилу (а) на следующем замере, если не вырастет; новых sn не делаю, sn_lic стоит последним среди коротких. Старая st10 (a-e): по-прежнему 3 замера, новых выходов не было. sv: 2 ролика в окне (7, 10), выводов нет.",
+   "best_format": "sq (квиз): медиана 21 на 4 роликах, 1 подписка и 1 сохранение по прошлому замеру; st10_n: медиана 14.5 на 4 роликах, 1 подписка. Следующие 6 новых роликов: sq с другими темами и первым кадром (цены по DLD, аренда складов, Абу-Даби, магазины).",
+   "x3": "st10_n1 (86) и sq_occ (55) выше 3 медиан. Продолжения st10_n1 (ADGM): уже вышедшие st10_n4 и st10_n5. Продолжения sq_occ (заполняемость): sq_shops и sq_adrent.",
+   "experiment": "sm_*: вопрос-миф и факт (3 ролика: sm_asked, sm_tax, sm_apart)",
+   "made": [
+    "sq_jlt",
+    "sq_shops",
+    "sq_most",
+    "sq_adrent",
+    "sq_whrent",
+    "sq_ticket",
+    "sm_asked",
+    "sm_tax",
+    "sm_apart"
+   ],
+   "note": "Фоны с лицами не использовать: officein_2, window_0, window_2 (в дополнение к officein_1); keys_0 не по теме."
+  }
  }
 ]
