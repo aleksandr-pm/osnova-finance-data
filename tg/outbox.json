@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-18-CRWD-u",
-  "caption": "⚡️🔺 <b>CrowdStrike</b> (CRWD) +7,86% за день, $260,06\n\n#алерт",
-  "t": 1797607913
- },
- {
   "id": "alert-2026-12-18-PANW-u",
   "caption": "⚡️🔺 <b>Palo Alto Networks</b> (PANW) +7,87% за день, $502,68\n\n#алерт",
   "t": 1797609090
@@ -163,5 +158,11 @@
   "caption": "📈 <b>Итоги дня 24 декабря</b>\n\nS&P 500 +0,71%, Nasdaq +0,63%, Dow Jones +0,86%\nНефть Brent −2,68%, Золото +0,78%\n\n#итогидня",
   "t": 1798147305,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-24.png"
+ },
+ {
+  "id": "chart-2026-12-25-COIN",
+  "caption": "📊 Акции <b>Coinbase</b> выросли на 3,55% за 24 декабря\nЗа полгода: −28,63%, цена $101,72\n\n#графикдня",
+  "t": 1798201063,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-25-COIN.png"
  }
 ]
