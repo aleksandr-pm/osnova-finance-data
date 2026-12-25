@@ -1,20 +1,18 @@
-threads: bil_region_europe (billionaires, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8a4443c95582/bank/cards_markets/bil_region_europe.jpg
+threads: line_economy_ny_gdp_pcap_cd_asia (economy, line)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8ab8126d8ea6/bank/covers/line_economy_ny_gdp_pcap_cd_asia.jpg
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/8ab8126d8ea6/bank/cards/line_economy_ny_gdp_pcap_cd_asia.jpg
 ---
-Самые богатые люди Европы, декабрь 2026:
-1. 🇪🇸 Амансио Ортега · $147 млрд
-2. 🇫🇷 Бернар Арно с семьёй · $108 млрд
-3. 🇫🇷 Франсуаза Беттанкур-Майерс с семьёй · $101 млрд
-4. 🇮🇹 Джанкарло Девазини · $89,3 млрд
-5. 🇩🇪 Дитер Шварц · $58 млрд
-6. 🇩🇪 Андреас фон Бехтольсхайм с семьёй · $44,9 млрд
-7. 🇮🇹 Джованни Ферреро · $44,1 млрд
-8. 🇨🇭 Джанлуиджи Апонте · $43,8 млрд
-9. 🇨🇭 Рафаэла Апонте-Диамант · $43,8 млрд
-№1: Амансио Ортега, $147 млрд.
+ВВП на человека: Юго-Восточная Азия, 2000-2025:
+1. 🇸🇬 Сингапур · $98 814, в 4,1 раза
+2. 🇲🇾 Малайзия · $13 139, в 3,2 раза
+3. 🇹🇭 Таиланд · $8 056, в 4 раза
+4. 🇻🇳 Вьетнам · $5 066, в 12,5 раза
+5. 🇮🇩 Индонезия · $5 060, в 6,6 раза
+6. 🇵🇭 Филиппины · $4 171, в 4 раза
+Вьетнам: ВВП на человека вырос в 12,5 раза с 2000 года.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
+Threads: текстом
 Threads: без ссылки на Telegram
-Опубликовано: 17898895743436836. Осталось новых рейтингов: 176
-exit=0 2026-12-24T19:41:12Z
+Опубликовано: 18137015869856128. Осталось новых рейтингов: 175
+exit=0 2026-12-25T12:36:35Z

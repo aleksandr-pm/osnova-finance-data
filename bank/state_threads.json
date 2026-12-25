@@ -1047,6 +1047,15 @@
    "post": "17898895743436836",
    "link": false,
    "img": true
+  },
+  {
+   "id": "line_economy_ny_gdp_pcap_cd_asia",
+   "block": "economy",
+   "type": "line",
+   "at": "2026-12-25T12:36:35.542076+00:00",
+   "post": "18137015869856128",
+   "link": false,
+   "img": false
   }
  ]
 }
