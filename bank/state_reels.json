@@ -1740,6 +1740,24 @@
    "slot": "stocks",
    "prog": "invest_stock",
    "voice": false
+  },
+  {
+   "id": "bil_country_tw",
+   "block": "billionaires",
+   "fmt": "bars",
+   "post": "failed",
+   "at": "2026-12-25T14:54:53.231340+00:00"
+  },
+  {
+   "id": "bil_country_it",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-25T14:58:16.048723+00:00",
+   "post": "18084710339477769",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "insiders",
+   "prog": "billionaires",
+   "voice": false
   }
  ]
 }
