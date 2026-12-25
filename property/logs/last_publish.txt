@@ -1,16 +1,16 @@
-Слот reel: в очереди 11 из 275; LIVE=да
-Следующий: sm_asked (media/sm_asked.mp4)
+Слот reel: в очереди 10 из 275; LIVE=да
+Следующий: sq_jlt (media/sq_jlt.mp4)
 ---
-Is the asking price what buyers pay?
+Quiz: how much did JLT office prices rise in 2026?
 
-JLT offices are listed at a median of AED 2,250 per sq ft across 331 listings. The median price actually paid in 2026 is AED 1,748 per sq ft across 652 registered sales. Asked is an opinion. Paid is a fact.
+Answer: 23%. The median price paid went from AED 1,425 per sq ft in 2025 to AED 1,748 in 2026, across 652 sales of ready offices.
 
 More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Source: portal listings, Dec 2026; Dubai Land Department registered sales, 2026 to 19 Dec, medians. Market statistics, not an offer or investment advice.
+Source: Dubai Land Department registered sales and Ejari leases, 2026 to 19 Dec, medians. Market statistics, not an offer or investment advice.
 
 #dubairealestate #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty #jlt
 ---
-Контейнер 17933965461242274, загрузка 1.7 МБ, попытка 1
-Опубликовано: sm_asked → 18148847545742015
-exit=0 2026-12-25T12:09:20.255223+00:00
+Контейнер 17934025035242274, загрузка 0.9 МБ, попытка 1
+Опубликовано: sq_jlt → 17922988743541196
+exit=0 2026-12-25T16:52:37.867123+00:00
