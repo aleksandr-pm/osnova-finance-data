@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-18-PANW-u",
-  "caption": "⚡️🔺 <b>Palo Alto Networks</b> (PANW) +7,87% за день, $502,68\n\n#алерт",
-  "t": 1797609090
- },
- {
   "id": "chart-2026-12-18-MU",
   "caption": "📊 Акции <b>Micron</b> упали на 8,28% за день\nЗа полгода: −30,46%, цена $788,54\n\n#графикдня",
   "t": 1797612449,
@@ -164,5 +159,11 @@
   "caption": "📊 Акции <b>Coinbase</b> выросли на 3,55% за 24 декабря\nЗа полгода: −28,63%, цена $101,72\n\n#графикдня",
   "t": 1798201063,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-25-COIN.png"
+ },
+ {
+  "id": "chart-2026-12-25-NOW",
+  "caption": "📊 Акции <b>ServiceNow</b> выросли на 2,79% за 24 декабря\nЗа полгода: −10,34%, цена $80,26\n\n#графикдня",
+  "t": 1798217269,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-25-NOW.png"
  }
 ]
