@@ -1,24 +1,16 @@
-Слот post: в очереди 95 из 275; LIVE=да
-Следующий: v5p_ln_1 (media/v5p_ln_1.jpg)
+Слот vreel: в очереди 32 из 275; LIVE=да
+Следующий: st10_n6 (media/st10_n6.mp4)
 ---
-The Binary, Business Bay: a 1,000 sq ft office cost AED 657K in 2020. At the median price paid today, the same space is about AED 3.66M.
+Dubai office rents are up 13.7% this year. Here is the risk nobody mentions.
 
-2020: 657 AED per sq ft (16 deals)
-2021: 936 AED per sq ft (30 deals)
-2022: 1,250 AED per sq ft (48 deals)
-2023: 1,571 AED per sq ft (48 deals)
-2024: 1,707 AED per sq ft (56 deals)
-2025: 3,174 AED per sq ft (47 deals)
-2026: 3,657 AED per sq ft (11 deals)
+Prime rents rose 13.7% since January and vacancy is 3.9%. But a large pipeline is due between 2027 and 2030, and in some districts vacancy may rise. Location and building quality decide.
 
-Growth: +457% on price, before rent, fees and service charge. Median of registered ready office sales each year, not one specific unit.
+More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-Full data by district and building: osnova.property, link in bio. Or comment PRICE and we will send you the table.
+Source: Bright Rich | CORFAC International, Dubai office market Q3 2026. Market statistics, not an offer or investment advice.
 
-Source: DLD ready office sales, median price per sq ft, 2020-2026, 2026 to 14 Aug. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17934055905242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/b9b11dc1cb5b63ffc0f275fa57f5f65b1f8154bf/property/media/v5p_ln_1.jpg
-Опубликовано: v5p_ln_1 → 18138799651781626
-exit=0 2026-12-25T19:18:00.317774+00:00
+Контейнер 17934074745242274, загрузка 3.6 МБ, попытка 1
+Опубликовано: st10_n6 → 18093658769287707
+exit=0 2026-12-25T21:33:58.440137+00:00
