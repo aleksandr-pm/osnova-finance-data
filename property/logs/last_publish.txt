@@ -1,16 +1,20 @@
-Слот reel: в очереди 8 из 275; LIVE=да
-Следующий: sm_tax (media/sm_tax.mp4)
+Слот post: в очереди 94 из 275; LIVE=да
+Следующий: v7p_fx_t9 (media/v7p_fx_t9.jpg)
 ---
-Is buying an office in Dubai tax free?
+Waited since 2020? Offices in The Onyx, The Greens, now sell for 4.0x the 2020 price.
 
-Not quite. Commercial property carries 5% VAT, and the Dubai Land Department charges a 4% registration fee. That is 9% on top of the price before any agent fee. VAT can be reclaimed by VAT registered buyers.
+Median price paid per sq ft, ready offices:
+2020: AED 1,000
+2026: AED 3,996
 
-More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+A 1,000 sq ft office: AED 1,000K then, AED 4.00M now.
 
-Source: Dubai Land Department fees; UAE VAT, 5% on commercial property. Market statistics, not an offer or investment advice.
+Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
 
-#dubairealestate #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty #dubaibusiness
+Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17934256449242274, загрузка 1.7 МБ, попытка 1
-Опубликовано: sm_tax → 18421568671080463
-exit=0 2026-12-26T15:56:01.045334+00:00
+Контейнер 17934281310242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/7da63d4dc0ab626f45e5e9e00d03258cf16b664b/property/media/v7p_fx_t9.jpg
+Опубликовано: v7p_fx_t9 → 18143251768645804
+exit=0 2026-12-26T18:03:31.068279+00:00
