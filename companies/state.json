@@ -91,7 +91,8 @@
   "paypal",
   "lowes",
   "target",
-  "mondelez"
+  "mondelez",
+  "kraftheinz"
  ],
  "log": [
   {
@@ -673,6 +674,13 @@
    "t": "2026-12-26 17:47",
    "ts": 1798307253,
    "link": false
+  },
+  {
+   "id": "kraftheinz",
+   "post": "18175392448477340",
+   "t": "2026-12-26 19:33",
+   "ts": 1798313609,
+   "link": true
   }
  ],
  "finance_done": [
