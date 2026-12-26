@@ -1,20 +1,16 @@
-Слот post: в очереди 94 из 275; LIVE=да
-Следующий: v7p_fx_t9 (media/v7p_fx_t9.jpg)
+Слот vreel: в очереди 31 из 275; LIVE=да
+Следующий: st10_n7 (media/st10_n7.mp4)
 ---
-Waited since 2020? Offices in The Onyx, The Greens, now sell for 4.0x the 2020 price.
+$48.3 billion. A record.
 
-Median price paid per sq ft, ready offices:
-2020: AED 1,000
-2026: AED 3,996
+That is the foreign direct investment that came into the UAE in 2025. Money arrives with companies, and companies need offices, warehouses and shops.
 
-A 1,000 sq ft office: AED 1,000K then, AED 4.00M now.
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Check what offices in your building actually sold for: osnova.property, link in bio. Or comment PRICE with the building name and we will send you the deals.
+Source: UAE Ministry of Economy, Oct 2026 (Khaleej Times). Market statistics, not an offer or investment advice.
 
-Source: DLD ready office sales, median AED per sq ft, 2026 to 4 Dec. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
+#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17934281310242274, картинка https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/7da63d4dc0ab626f45e5e9e00d03258cf16b664b/property/media/v7p_fx_t9.jpg
-Опубликовано: v7p_fx_t9 → 18143251768645804
-exit=0 2026-12-26T18:03:31.068279+00:00
+Контейнер 17934299583242274, загрузка 3.4 МБ, попытка 1
+Опубликовано: st10_n7 → 18090914447328764
+exit=0 2026-12-26T20:23:04.115333+00:00
