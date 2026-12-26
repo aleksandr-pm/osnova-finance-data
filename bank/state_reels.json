@@ -1802,6 +1802,17 @@
    "slot": "stocks",
    "prog": "invest_stock",
    "voice": false
+  },
+  {
+   "id": "bil_country_br",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-26T14:50:54.253053+00:00",
+   "post": "17880373782594260",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "insiders",
+   "prog": "billionaires",
+   "voice": false
   }
  ]
 }
