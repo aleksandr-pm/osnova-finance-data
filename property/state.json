@@ -1087,6 +1087,14 @@
    "type": "vreel",
    "dubai_time": "01:33",
    "timeset": "manual"
+  },
+  {
+   "id": "sq_fdi",
+   "at": "2026-12-26T11:38:51.120356+00:00",
+   "post": "18121102436147227",
+   "type": "reel",
+   "dubai_time": "15:38",
+   "timeset": "manual"
   }
  ]
 }

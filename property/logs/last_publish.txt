@@ -1,16 +1,16 @@
-Слот vreel: в очереди 32 из 275; LIVE=да
-Следующий: st10_n6 (media/st10_n6.mp4)
+Слот reel: в очереди 9 из 275; LIVE=да
+Следующий: sq_fdi (media/sq_fdi.mp4)
 ---
-Dubai office rents are up 13.7% this year. Here is the risk nobody mentions.
+Quiz: how much foreign investment came into the UAE in 2025?
 
-Prime rents rose 13.7% since January and vacancy is 3.9%. But a large pipeline is due between 2027 and 2030, and in some districts vacancy may rise. Location and building quality decide.
+Answer: $48.3 billion, a record.
 
-More data on what was actually paid: osnova.property/offices (link in bio). Questions? Send us a DM.
+More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Source: Bright Rich | CORFAC International, Dubai office market Q3 2026. Market statistics, not an offer or investment advice.
+Source: UAE Ministry of Economy, Oct 2026 (Khaleej Times). Market statistics, not an offer or investment advice.
 
 #dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
 ---
-Контейнер 17934074745242274, загрузка 3.6 МБ, попытка 1
-Опубликовано: st10_n6 → 18093658769287707
-exit=0 2026-12-25T21:33:58.440137+00:00
+Контейнер 17934204885242274, загрузка 1.1 МБ, попытка 1
+Опубликовано: sq_fdi → 18121102436147227
+exit=0 2026-12-26T11:38:51.122009+00:00
