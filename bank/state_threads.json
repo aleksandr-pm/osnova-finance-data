@@ -1074,6 +1074,15 @@
    "post": "18137899891770138",
    "link": true,
    "img": false
+  },
+  {
+   "id": "bil_region_exussr",
+   "block": "billionaires",
+   "type": "bars",
+   "at": "2026-12-26T18:22:28.919372+00:00",
+   "post": "17971526327983669",
+   "link": false,
+   "img": true
   }
  ]
 }
