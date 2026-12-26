@@ -1780,6 +1780,17 @@
    "slot": "world",
    "prog": "country",
    "voice": false
+  },
+  {
+   "id": "col_duel_ny_gdp_mktp_pp_cd_ru_de_jp",
+   "block": "economy",
+   "fmt": "columns",
+   "at": "2026-12-26T08:51:12.069513+00:00",
+   "post": "18109303565532435",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "markets",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
