@@ -92,7 +92,8 @@
   "lowes",
   "target",
   "mondelez",
-  "kraftheinz"
+  "kraftheinz",
+  "colgate"
  ],
  "log": [
   {
@@ -681,6 +682,13 @@
    "t": "2026-12-26 19:33",
    "ts": 1798313609,
    "link": true
+  },
+  {
+   "id": "colgate",
+   "post": "18114699662565790",
+   "t": "2026-12-26 22:16",
+   "ts": 1798323414,
+   "link": false
   }
  ],
  "finance_done": [
