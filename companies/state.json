@@ -90,7 +90,8 @@
   "comcast",
   "paypal",
   "lowes",
-  "target"
+  "target",
+  "mondelez"
  ],
  "log": [
   {
@@ -665,6 +666,13 @@
    "t": "2026-12-26 15:51",
    "ts": 1798300273,
    "link": true
+  },
+  {
+   "id": "mondelez",
+   "post": "18126962993138203",
+   "t": "2026-12-26 17:47",
+   "ts": 1798307253,
+   "link": false
   }
  ],
  "finance_done": [
