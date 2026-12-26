@@ -1769,6 +1769,17 @@
    "slot": "cis",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "cty_in",
+   "block": "country",
+   "fmt": "country",
+   "at": "2026-12-26T04:50:56.024378+00:00",
+   "post": "17958186081346178",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "world",
+   "prog": "country",
+   "voice": false
   }
  ]
 }
