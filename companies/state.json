@@ -88,7 +88,8 @@
   "honeywell",
   "ups",
   "comcast",
-  "paypal"
+  "paypal",
+  "lowes"
  ],
  "log": [
   {
@@ -649,6 +650,13 @@
    "t": "2026-12-26 10:28",
    "ts": 1798280909,
    "link": true
+  },
+  {
+   "id": "lowes",
+   "post": "18176923054470533",
+   "t": "2026-12-26 13:38",
+   "ts": 1798292289,
+   "link": false
   }
  ],
  "finance_done": [
