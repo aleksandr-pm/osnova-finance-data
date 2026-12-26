@@ -1791,6 +1791,17 @@
    "slot": "markets",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "inv_ba_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-26T11:50:52.697072+00:00",
+   "post": "18657547573058982",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "stocks",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
