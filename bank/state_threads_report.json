@@ -105,6 +105,15 @@
    "post": "18138058849790659",
    "link": false,
    "img": false
+  },
+  {
+   "id": "mkt_country_earn_ru",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-26T11:39:19.281060+00:00",
+   "post": "18011693849794419",
+   "link": true,
+   "img": true
   }
  ]
 }

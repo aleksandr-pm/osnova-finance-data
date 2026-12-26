@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_sg (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f79e5e56ae24/bank/cards_markets/mkt_country_cap_sg.jpg
+threads_report: mkt_country_earn_ru (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/b866e48a1853/bank/cards_markets/mkt_country_earn_ru.jpg
 ---
-Самые дорогие компании Сингапура, декабрь 2026:
-1. 🇸🇬 DBS Group · $132 млрд
-2. 🇸🇬 OCBC Bank · $85,1 млрд
-3. 🇸🇬 Singtel · $52,7 млрд
-4. 🇸🇬 Sea · $45,9 млрд
-5. 🇸🇬 UOB · $43 млрд
-6. 🇸🇬 Flex · $32,8 млрд
-7. 🇸🇬 ST Engineering · $22 млрд
-8. 🇸🇬 Singapore Exchange · $16,6 млрд
-9. 🇸🇬 Singapore Airlines · $16,4 млрд
-10. 🇸🇬 Wilmar International · $13,5 млрд
-№1: DBS Group, $132 млрд.
+Самые прибыльные компании России, декабрь 2026:
+1. 🇷🇺 Газпром · $25,3 млрд
+2. 🇷🇺 Роснефть · $8,9 млрд
+3. 🇷🇺 Лукойл · $7,1 млрд
+4. 🇷🇺 Норникель · $4,8 млрд
+5. 🇷🇺 Полюс · $3,7 млрд
+6. 🇷🇺 Новатэк · $3,3 млрд
+7. 🇷🇺 МТС · $1,6 млрд
+8. 🇷🇺 ФосАгро · $807 млн
+9. 🇷🇺 Северсталь · $-60,3 млн
+10. 🇷🇺 United Heavy Machinery · $-82,4 млн
+Газпром: прибыль $25,3 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Threads: без ссылки на Telegram
-Опубликовано: 18138058849790659. Осталось новых рейтингов: 46
-exit=0 2026-12-25T19:46:09Z
+Threads: с картинкой
+Ответ со ссылкой: 18110779115369949
+Опубликовано: 18011693849794419. Осталось новых рейтингов: 45
+exit=0 2026-12-26T11:39:19Z
