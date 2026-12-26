@@ -1,16 +1,16 @@
-Слот reel: в очереди 9 из 275; LIVE=да
-Следующий: sq_fdi (media/sq_fdi.mp4)
+Слот reel: в очереди 8 из 275; LIVE=да
+Следующий: sm_tax (media/sm_tax.mp4)
 ---
-Quiz: how much foreign investment came into the UAE in 2025?
+Is buying an office in Dubai tax free?
 
-Answer: $48.3 billion, a record.
+Not quite. Commercial property carries 5% VAT, and the Dubai Land Department charges a 4% registration fee. That is 9% on top of the price before any agent fee. VAT can be reclaimed by VAT registered buyers.
 
 More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
 
-Source: UAE Ministry of Economy, Oct 2026 (Khaleej Times). Market statistics, not an offer or investment advice.
+Source: Dubai Land Department fees; UAE VAT, 5% on commercial property. Market statistics, not an offer or investment advice.
 
-#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+#dubairealestate #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty #dubaibusiness
 ---
-Контейнер 17934204885242274, загрузка 1.1 МБ, попытка 1
-Опубликовано: sq_fdi → 18121102436147227
-exit=0 2026-12-26T11:38:51.122009+00:00
+Контейнер 17934256449242274, загрузка 1.7 МБ, попытка 1
+Опубликовано: sm_tax → 18421568671080463
+exit=0 2026-12-26T15:56:01.045334+00:00
