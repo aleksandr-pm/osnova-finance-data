@@ -1065,6 +1065,15 @@
    "post": "18169881247487642",
    "link": true,
    "img": true
+  },
+  {
+   "id": "line_agro_imp_31",
+   "block": "agro",
+   "type": "line",
+   "at": "2026-12-26T11:56:50.828792+00:00",
+   "post": "18137899891770138",
+   "link": true,
+   "img": false
   }
  ]
 }
