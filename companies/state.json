@@ -98,7 +98,8 @@
   "altria",
   "abbott",
   "elililly",
-  "amgen"
+  "amgen",
+  "booking"
  ],
  "log": [
   {
@@ -729,6 +730,13 @@
    "t": "2026-12-27 19:57",
    "ts": 1798401442,
    "link": true
+  },
+  {
+   "id": "booking",
+   "post": "18087921719355375",
+   "t": "2026-12-27 22:36",
+   "ts": 1798410962,
+   "link": false
   }
  ],
  "finance_done": [
