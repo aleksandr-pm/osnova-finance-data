@@ -59,7 +59,7 @@ MON = ["января", "февраля", "марта", "апреля", "мая",
 # не берём по правилам проекта
 BAN = ("reit", "realty", "real estate", "propert", "недвижим",
        "lennar", "horton", "pulte", "toll brothers", "nvr", "kb home", "taylor morrison", "meritage", " homes")
-FUND_SHORT = {"Soros Fund Management": "Soros Fund", "Berkshire Hathaway": "Berkshire"}
+FUND_SHORT = {"Soros Fund Management": "Фонд Сороса", "Berkshire Hathaway": "Холдинг Баффета"}
 
 
 def short(name):
@@ -202,6 +202,40 @@ def card(pid, hook, sub, rows, source, hero=None, facts=None, rows_title=None):
 
 
 # ───────── посты ─────────
+# 27.12.2026, правило Александра: аудитория из СНГ, не финансисты. В первой строке бренд, который знают все,
+# а не фамилия управляющего. Управляющий описан словами («американский миллиардер»), имя и факты в строке «Кто это».
+
+# как назвать бумагу в заголовке, чтобы её узнал человек без финансового образования
+BRAND = {"Alphabet": "Google", "SpaceX": "SpaceX Илона Маска", "Tesla": "Tesla Илона Маска", "Meta": "Meta (владелец Instagram)",
+         "Warner Bros Discovery": "Warner Bros", "Spotify Technology": "Spotify"}
+# бренды, знакомые широкой аудитории: посты с ними идут первыми и выбираются главной сделкой фонда
+KNOWN = {"Alphabet", "SpaceX", "Tesla", "Meta", "NVIDIA", "Microsoft", "Apple", "Amazon", "Intel", "Netflix", "Ferrari", "Coca-Cola",
+         "Bank of America", "AMD", "Spotify Technology", "Warner Bros Discovery", "Roblox", "Uber", "Visa",
+         "Boeing", "Nike", "Starbucks", "Electronic Arts", "Alibaba"}
+# кто покупает: описание словами, мужской род (под глаголы «купил», «продал»)
+DESC = {"Appaloosa": "американский миллиардер Дэвид Теппер", "Third Point": "американский миллиардер Дэн Лоэб",
+        "Himalaya Capital": "инвестор Ли Лу, ученик партнёра Баффета", "Icahn": "миллиардер Карл Айкан",
+        "ARK Investment": "технологический фонд ARK", "Bridgewater": "хедж-фонд Bridgewater",
+        "Soros Fund Management": "фонд Джорджа Сороса", "Tiger Global": "американский фонд Tiger Global",
+        "Coatue": "американский фонд Coatue", "Berkshire Hathaway": "холдинг Баффета Berkshire Hathaway"}
+DESC_SHORT = {"Appaloosa": "Миллиардер из США", "Third Point": "Миллиардер из США", "Himalaya Capital": "Ученик партнёра Баффета",
+              "Icahn": "Миллиардер из США", "ARK Investment": "Фонд ARK", "Bridgewater": "Фонд Bridgewater",
+              "Soros Fund Management": "Фонд Сороса", "Tiger Global": "Фонд Tiger Global", "Coatue": "Фонд Coatue",
+              "Berkshire Hathaway": "Холдинг Баффета"}
+
+
+def brand(nm):
+    return BRAND.get(nm, nm)
+
+
+def cap(x):
+    return x[0].upper() + x[1:]
+
+
+def best(lst):
+    """Главная сделка фонда: сначала знакомый бренд, затем сумма."""
+    return sorted(lst, key=lambda c: (short(c["name"]) not in KNOWN, -abs(c["dv"])))[0] if lst else None
+
 
 def build(funds):
     out = {"buys": [], "deal": [], "exit": [], "cross": []}
@@ -213,63 +247,63 @@ def build(funds):
         if buys:  # покупка в десятки раз меньше первой в списке «крупнейших» выглядит ошибкой
             buys = [c for c in buys if c["dv"] >= max(25e6, 0.03 * buys[0]["dv"])]
         key = f"{f['cik']}_{f['period']}"
+        desc, dshort = DESC.get(f["name"], f"фонд {f['name']}"), DESC_SHORT.get(f["name"], f"Фонд {f['name']}")
 
         if len(buys) >= 2:
             tot = sum(c["dv"] for c in buys)
-            n = {2: "Две", 3: "Три", 4: "Четыре"}[len(buys)]
-            head = f"{n} крупнейшие покупки {whose(f)} за квартал, всего {money(tot)}:"
-            lines = [f"{i}. {short(c['name'])}: {money(c['dv'])}" + (" (новая позиция)" if c["new"] else "") for i, c in enumerate(buys, 1)]
-            hero = short(buys[0]["name"])
+            lead = best(buys)
+            hero = short(lead["name"])
+            head = f"{brand(hero)} и ещё {len(buys) - 1} {'компания' if len(buys) == 2 else 'компании'}: куда за квартал вложил {money(tot)} {desc}." if hero in KNOWN else \
+                f"Куда за квартал вложил {money(tot)} {desc}:"
+            lines = [f"{i}. {brand(short(c['name'])).split(' (')[0]}: {money(c['dv'])}" + (" (новая позиция)" if c["new"] else "") for i, c in enumerate(buys, 1)]
             pid = f"deal_buys_{key}"
-            out["buys"].append({"id": pid, "kind": "buys", "fund": f["name"], "text": "\n".join([head] + lines) + "\n\n" + tail,
-                                "card": card(pid, [(f"Крупнейшие покупки {whose(f)}:", False), (f"{money(tot)} за квартал", True)],
+            out["buys"].append({"id": pid, "kind": "buys", "fund": f["name"], "known": hero in KNOWN, "text": "\n".join([head] + lines) + "\n\n" + tail,
+                                "card": card(pid, [(f"{dshort} вложил за квартал", False), (money(tot), True)],
                                              sub_line(f), [(short(c["name"]), c["dv"], "новая позиция" if c["new"] else "") for c in buys], src, hero=hero),
                                 "link": f["link"]})
 
-        # одна покупка: сначала рост позиции от двукратного, иначе крупнейшая новая позиция
-        grown = sorted([c for c in buys if not c["new"] and c["pct"] >= 100], key=lambda c: -c["pct"])
-        fresh = sorted([c for c in buys if c["new"]], key=lambda c: -c["dv"])
-        c = (grown or fresh or [None])[0]
+        # одна покупка: знакомый бренд важнее размера; рост позиции от двукратного или новая позиция
+        c = best([x for x in buys if x["new"] or x["pct"] >= 100])
         if c:
             nm = short(c["name"])
             pid = f"deal_one_{key}"
             if c["new"]:
-                head = f"{subject(f)} открыл новую позицию в {nm}: {money(c['dv'])}."
-                hook = [(f"Новая позиция {whose(f)}:", False), (f"{nm}, {money(c['dv'])}", True)]
+                head = f"{brand(nm)}: {desc} впервые купил акции, сразу на {money(c['dv'])}."
+                hook = [(f"{dshort} впервые купил {brand(nm).split(' (')[0]}:", False), (money(c["dv"]), True)]
                 facts = [(money(c["dv"]), "куплено за квартал"), (f"{c['dv'] / f['total'] * 100:.1f}%".replace(".", ","), "доля в портфеле")]
             else:
-                head = f"Позиция {whose(f)} в {nm} выросла {times(c['pct'])} за квартал. Докуплено на {money(c['dv'])}."
-                hook = [(f"Позиция {whose(f)} в {nm} выросла", False), (times(c["pct"]), True)]
+                head = f"{brand(nm)}: {desc} увеличил ставку {times(c['pct'])} за квартал. Докупил на {money(c['dv'])}."
+                hook = [(f"{dshort} увеличил ставку на {brand(nm).split(' (')[0]}", False), (times(c["pct"]), True)]
                 facts = [(money(c["dv"], sign=True), "докуплено за квартал"), (f"+{c['pct']:,.0f}%".replace(",", " "), "число акций")]
             rest = [x for x in buys if x is not c][:1] + sells[:2]
             extra = ""
-            if sells:
-                s = sells[0]
-                extra = f"\nКрупнейшая продажа: {short(s['name'])}, {money(s['dv'], sign=True)} ({note(s)})."
-            out["deal"].append({"id": pid, "kind": "deal", "fund": f["name"], "text": head + extra + "\n\n" + tail,
+            s0 = best(sells)
+            if s0:
+                extra = f"\nА продавал {brand(short(s0['name'])).split(' (')[0]}: {money(s0['dv'], sign=True)} ({note(s0)})."
+            out["deal"].append({"id": pid, "kind": "deal", "fund": f["name"], "known": nm in KNOWN, "text": head + extra + "\n\n" + tail,
                                 "card": card(pid, hook, sub_line(f), [(short(x["name"]), x["dv"], note(x)) for x in rest], src, hero=nm,
                                              facts=facts, rows_title="Остальные сделки квартала" if rest else None),
                                 "link": f["link"]})
 
-        if sells:
-            s = sells[0]
+        s = best(sells)
+        if s:
             nm = short(s["name"])
             pid = f"deal_exit_{key}"
-            if s["closed"]:
-                head = f"{subject(f)} полностью вышел из {nm}: продано на {money(s['dv'])}."
-                hook = [(f"{subject(f).split(' (')[0]} вышел из {nm}:", False), (money(s["dv"], sign=True), True)]
+            if s["closed"] or s["pct"] <= -99.5:
+                head = f"{brand(nm)}: {desc} продал все акции, на {money(s['dv'])}."
+                hook = [(f"{dshort} продал все акции {brand(nm).split(' (')[0]}:", False), (money(s["dv"], sign=True), True)]
             else:
-                head = f"{subject(f)} сократил позицию в {nm} на {abs(s['pct']):.0f}%: продано на {money(s['dv'])}."
-                hook = [(f"{subject(f).split(' (')[0]} сократил {nm}", False), (f"на {abs(s['pct']):.0f}%", True)]
-            lines = [f"• {short(x['name'])}: {money(x['dv'], sign=True)} ({note(x)})" for x in sells[1:4]]
-            body = ("\nДругие продажи квартала:\n" + "\n".join(lines)) if lines else ""
-            out["exit"].append({"id": pid, "kind": "exit", "fund": f["name"], "text": head + body + "\n\n" + tail,
+                head = f"{brand(nm)}: {desc} продал {abs(s['pct']):.0f}% пакета, на {money(s['dv'])}."
+                hook = [(f"{dshort} продал {brand(nm).split(' (')[0]}:", False), (f"{abs(s['pct']):.0f}% пакета", True)]
+            lines = [f"• {brand(short(x['name'])).split(' (')[0]}: {money(x['dv'], sign=True)} ({note(x)})" for x in sells if x is not s][:3]
+            body = ("\nЧто ещё продал за квартал:\n" + "\n".join(lines)) if lines else ""
+            out["exit"].append({"id": pid, "kind": "exit", "fund": f["name"], "known": nm in KNOWN, "text": head + body + "\n\n" + tail,
                                 "card": card(pid, hook, sub_line(f), [(short(x["name"]), x["dv"], note(x)) for x in sells], src, hero=nm),
                                 "link": f["link"]})
 
     # одну бумагу продавали или покупали сразу несколько фондов
     period = max(f["period"] for f in funds)
-    for side, word, verb in (("sells", "продавали", "Продавали"), ("buys", "покупали", "Покупали")):
+    for side, word in (("sells", "продавали"), ("buys", "покупали")):
         by = {}
         for f in funds:
             for c in f[side]:
@@ -281,14 +315,15 @@ def build(funds):
             lst = sorted(lst, key=lambda fc: fc[1]["dv"] if side == "sells" else -fc[1]["dv"])
             holders = sum(1 for f in funds if any(short(v) == nm for v in f["cusips"].values()))
             # в gurus.json у фонда только 4 крупнейшие покупки и продажи, поэтому счёт это нижняя граница
-            num = {3: "три крупных фонда", 4: "четыре крупных фонда"}.get(len(lst), f"{len(lst)} крупных фондов")
-            head = f"Как минимум {num} из {len(funds)} {word} {nm} в одном квартале."
-            lines = [f"• {f['name']}: {money(c['dv'], sign=True)} ({note(c)})" for f, c in lst[:5]]
-            last = f"\n{nm} остаётся в {holders} портфелях из {len(funds)} с долей от 1%." if holders else ""
+            num = {3: "три", 4: "четыре"}.get(len(lst), str(len(lst)))
+            head = f"{brand(nm)}: акции {word} как минимум {num} из {len(funds)} известных фондов США за один квартал."
+            lines = [f"• {FUND_SHORT.get(f['name'], f['name'])}: {money(c['dv'], sign=True)} ({note(c)})" for f, c in lst[:5]]
+            last = f"\n{brand(nm).split(' (')[0]} всё ещё в {holders} портфелях из {len(funds)}." if holders else ""
             pid = f"deal_cross_{side}_{nm.replace(' ', '_')}_{period}"
-            out["cross"].append({"id": pid, "kind": "cross", "fund": "", "text": head + "\n" + "\n".join(lines) + last + f"\n\nSEC, отчёты 13F на {date_ru(period)}.",
-                                 "card": card(pid, [(f"{verb} {nm}:", False), (f"минимум {len(lst)} из {len(funds)} фондов", True)],
-                                              f"Крупные фонды · {quarter(period)}", [(FUND_SHORT.get(f["name"], f["name"]), c["dv"], note(c)) for f, c in lst[:6]],
+            out["cross"].append({"id": pid, "kind": "cross", "fund": "", "known": nm in KNOWN,
+                                 "text": head + "\n" + "\n".join(lines) + last + f"\n\nSEC, отчёты 13F на {date_ru(period)}.",
+                                 "card": card(pid, [(f"{cap(word)} {brand(nm).split(' (')[0]}:", False), (f"минимум {len(lst)} из {len(funds)} фондов", True)],
+                                              f"Известные фонды США · {quarter(period)}", [(FUND_SHORT.get(f["name"], f["name"]), c["dv"], note(c)) for f, c in lst[:6]],
                                               f"Источник: SEC, отчёты 13F на {date_dot(period)}", hero=nm),
                                  "link": ""})
 
@@ -303,17 +338,18 @@ def build(funds):
             while len("\n".join(lines) + "\n\n" + bio + "\n\n" + tail) > 500 and len(lines) > 2:
                 lines.pop()
             p["text"] = "\n".join(lines) + "\n\n" + bio + "\n\n" + tail
-    # очередь: типы по кругу, чтобы два одинаковых не шли подряд и один фонд не повторялся рядом
+
     # сдвиги по списку фондов, чтобы посты одного фонда не шли подряд
     def rot(lst, k):
         k = k % len(lst) if lst else 0
         return lst[k:] + lst[:k]
-    order, pools = [], [rot(out["buys"], 1), out["cross"], rot(out["deal"], 5), rot(out["exit"], 8)]
+    order, pools = [], [out["cross"], rot(out["deal"], 5), rot(out["exit"], 8), rot(out["buys"], 1)]
     while any(pools):
         for p in pools:
             if p:
                 order.append(p.pop(0))
-    return order
+    # сначала посты со знакомым брендом в первой строке
+    return [p for p in order if p["known"]] + [p for p in order if not p["known"]]
 
 
 def main():
