@@ -93,7 +93,8 @@
   "target",
   "mondelez",
   "kraftheinz",
-  "colgate"
+  "colgate",
+  "philipmorris"
  ],
  "log": [
   {
@@ -689,6 +690,13 @@
    "t": "2026-12-26 22:16",
    "ts": 1798323414,
    "link": false
+  },
+  {
+   "id": "philipmorris",
+   "post": "18003507060103736",
+   "t": "2026-12-27 10:38",
+   "ts": 1798367882,
+   "link": true
   }
  ],
  "finance_done": [
