@@ -121,7 +121,7 @@ for handle, tvar in TH_ACCOUNTS:
     if not tok:
         errors.append(f"threads {handle}: нет секрета {tvar}"); continue
     res = {}
-    for days in (7, 30, 90):
+    for days in (1, 7, 30, 90):  # 27.12.2026: добавлены сутки, Александру нужны просмотры за день, 7, 30 и 90 дней
         r = get(f"{TH}/me/threads_insights", metric="views,followers_count",
                 since=NOW - days * 86400, until=NOW, access_token=tok)
         if "error" in r:
@@ -134,7 +134,7 @@ for handle, tvar in TH_ACCOUNTS:
         res[days] = m
     if not res: continue
     fol = next((res[d].get("followers_count") for d in res if res[d].get("followers_count") is not None), None)
-    notes = "; ".join(f"w{d} v={res[d].get('views')}" for d in (7, 90) if d in res)
+    notes = "; ".join(f"w{d} v={res[d].get('views')}" for d in (1, 7, 90) if d in res)
     # 10.12.2026: API Threads отдаёт подписчиков меньше, чем профиль в приложении (по-видимому, без подписчиков из Fediverse).
     # Берём цифру с публичной страницы профиля; если страница не отдалась, API + последняя известная разница.
     pub = threads_public_followers(handle)
