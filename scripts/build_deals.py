@@ -35,7 +35,8 @@ T = {"hook": INK, "accent": OX}
 SHORT = {"Space Exploration Techn": "SpaceX", "Micron Technology": "Micron", "Applied Matls": "Applied Materials",
          "Alphabet (Google)": "Alphabet", "Meta Platforms": "Meta", "Taiwan Semiconductor": "TSMC",
          "Advanced Micro Devices": "AMD", "Space Exploration Technologies": "SpaceX", "Tencent Music Entertainm": "Tencent Music",
-         "Norfolk Southn": "Norfolk Southern", "Global Pmts": "Global Payments", "Jetblue Airways": "JetBlue"}
+         "Norfolk Southn": "Norfolk Southern", "Global Pmts": "Global Payments", "Jetblue Airways": "JetBlue", "Waste Mgmt": "Waste Management",
+         "Seagate Technology Hldngs PL": "Seagate", "Seagate Technology": "Seagate"}
 LOGO = {"SpaceX": "SPCX", "Micron": "MU", "Intel": "INTC", "Alphabet": "GOOG", "NVIDIA": "NVDA", "Amazon": "AMZN",
         "Meta": "META", "Microsoft": "MSFT", "Apple": "AAPL", "Tesla": "TSLA", "TSMC": "TSM", "Uber": "UBER",
         "Netflix": "NFLX", "Broadcom": "AVGO", "Alibaba": "BABA", "Coca-Cola": "KO", "Visa": "V", "Walmart": "WMT",
