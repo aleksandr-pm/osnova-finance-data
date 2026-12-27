@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_hk (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/61209dc47b4a/bank/cards_markets/mkt_country_cap_hk.jpg
+threads_report: mkt_country_cap_es (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/33e2ad952489/bank/cards_markets/mkt_country_cap_es.jpg
 ---
-Самые дорогие компании Гонконга, декабрь 2026:
-1. 🇭🇰 AIA · $92,1 млрд
-2. 🇭🇰 Bank of China (Hong Kong) · $58,5 млрд
-3. 🇭🇰 Hong Kong Exchanges & Clearing · $57 млрд
-4. 🇭🇰 Swire Pacific · $47,1 млрд
-5. 🇭🇰 Jardine Matheson · $42,1 млрд
-6. 🇭🇰 Zijin Gold International Company · $40 млрд
-7. 🇭🇰 Techtronic Industries · $31,3 млрд
-8. 🇭🇰 Lenovo · $31,2 млрд
-9. 🇭🇰 CK Hutchison Holdings · $30,4 млрд
-10. 🇭🇰 MTR · $24,4 млрд
-№1: AIA, $92,1 млрд.
+Самые дорогие компании Испании, декабрь 2026:
+1. 🇪🇸 Inditex · $198 млрд
+2. 🇪🇸 Iberdrola · $165 млрд
+3. 🇪🇸 Santander · $156 млрд
+4. 🇪🇸 Banco Bilbao Vizcaya Argentaria · $121 млрд
+5. 🇪🇸 CaixaBank · $78,1 млрд
+6. 🇪🇸 Endesa · $46,7 млрд
+7. 🇪🇸 Aena · $45 млрд
+8. 🇪🇸 Ferrovial · $43,5 млрд
+9. 🇪🇸 Repsol · $30,7 млрд
+10. 🇪🇸 Naturgy · $30,7 млрд
+№1: Inditex, $198 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
+Threads: текстом
 Threads: без ссылки на Telegram
-Опубликовано: 17994719199101991. Осталось новых рейтингов: 43
-exit=0 2026-12-27T11:44:59Z
+Опубликовано: 18436293901151572. Осталось новых рейтингов: 42
+exit=0 2026-12-27T18:50:48Z
