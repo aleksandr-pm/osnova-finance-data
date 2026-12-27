@@ -1,16 +1,24 @@
-Слот vreel: в очереди 31 из 275; LIVE=да
-Следующий: st10_n7 (media/st10_n7.mp4)
+Слот reel: в очереди 20 из 165; LIVE=да
+Следующий: v6_b6_bldpsf (media/v6_b6_bldpsf.mp4)
 ---
-$48.3 billion. A record.
+Dubai's most expensive office buildings per sq ft, 2026. Would you pay AED 6,122?
 
-That is the foreign direct investment that came into the UAE in 2025. Money arrives with companies, and companies need offices, warehouses and shops.
+The most expensive office buildings in Dubai per sq ft, 2026. Median price paid, buildings with 30+ sales.
 
-More data on what was actually paid: osnova.property/commercial (link in bio). Questions? Send us a DM.
+Lumena Alta by Omniyat: 6,122
+Lumena by Omniyat: 5,845
+HQ by ROVE: 4,699
+Christian A. Rockefeller Tower: 4,166
+Shahrukhz by Danube: 4,141
+31 Above by Beyond: 3,711
+Burj Capital: 3,516
+Imtiaz Symphony Tower: 3,266
 
-Source: UAE Ministry of Economy, Oct 2026 (Khaleej Times). Market statistics, not an offer or investment advice.
+Prices by building: osnova.property/offices (link in bio). Questions? Send us a DM.
 
-#dubairealestate #abudhabi #dubaioffice #commercialrealestate #dubaiinvestment #uaeproperty
+Source: DLD sales to 4 Dec 2026, Ejari leases to 13 Nov 2026. Market statistics, not an offer or investment advice.
+
+#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
 ---
-Контейнер 17934299583242274, загрузка 3.4 МБ, попытка 1
-Опубликовано: st10_n7 → 18090914447328764
-exit=0 2026-12-26T20:23:04.115333+00:00
+Без публикации: dry-run
+exit=0 2026-12-27T09:44:25.966699+00:00
