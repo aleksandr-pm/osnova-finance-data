@@ -1835,6 +1835,17 @@
    "slot": "world",
    "prog": "race",
    "voice": false
+  },
+  {
+   "id": "inv_meta_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-27T08:51:17.982529+00:00",
+   "post": "18120193505169371",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "markets",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
