@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T09:34:44.569803+00:00",
+ "at": "2026-12-27T23:23:35.527042+00:00",
  "followers": 4,
  "media": [
   {
@@ -2295,12 +2295,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhaQ2jWxvF7/",
-   "reach": 8,
-   "views": 9,
+   "reach": 13,
+   "views": 14,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1552
+   "ig_reels_avg_watch_time": 1640
   },
   {
    "id": "sm_tax",
@@ -2347,15 +2347,33 @@
    "timeset": "manual",
    "dubai_time": "00:23",
    "at": "2026-12-26T20:23:04.114105+00:00",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhbM1gCMuYA/",
-   "reach": 7,
-   "views": 8,
+   "reach": 18,
+   "views": 20,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2194
+  },
+  {
+   "id": "sx_indians",
+   "post": "17887667325627520",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "18:53",
+   "at": "2026-12-27T14:53:15.387865+00:00",
+   "likes": 1,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DhdL4mrikIb/",
+   "reach": 18,
+   "views": 21,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1750
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5155
   }
  ],
  "notes": [],
