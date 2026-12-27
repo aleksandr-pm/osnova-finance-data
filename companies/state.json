@@ -95,7 +95,8 @@
   "kraftheinz",
   "colgate",
   "philipmorris",
-  "altria"
+  "altria",
+  "abbott"
  ],
  "log": [
   {
@@ -705,6 +706,13 @@
    "t": "2026-12-27 13:51",
    "ts": 1798379473,
    "link": false
+  },
+  {
+   "id": "abbott",
+   "post": "18082566140446376",
+   "t": "2026-12-27 16:30",
+   "ts": 1798389014,
+   "link": true
   }
  ],
  "finance_done": [
