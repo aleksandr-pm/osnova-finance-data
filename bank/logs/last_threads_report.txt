@@ -1,21 +1,21 @@
-threads_report: mkt_country_earn_in (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/86cc2b6c7dba/bank/cards_markets/mkt_country_earn_in.jpg
+threads_report: mkt_country_cap_hk (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/61209dc47b4a/bank/cards_markets/mkt_country_cap_hk.jpg
 ---
-Самые прибыльные компании Индии, декабрь 2026:
-1. 🇮🇳 Reliance Industries · $13,5 млрд
-2. 🇮🇳 Государственный банк Индии · $13,1 млрд
-3. 🇮🇳 Power Finance · $12,1 млрд
-4. 🇮🇳 HDFC Bank · $11,8 млрд
-5. 🇮🇳 ICICI Bank · $8,9 млрд
-6. 🇮🇳 Tata Consultancy Services · $7,5 млрд
-7. 🇮🇳 Oil & Natural Gas · $7,2 млрд
-8. 🇮🇳 Indian Oil · $6,8 млрд
-9. 🇮🇳 LIC · $6,5 млрд
-10. 🇮🇳 Bharti Airtel · $5,4 млрд
-Reliance Industries: прибыль $13,5 млрд за год.
+Самые дорогие компании Гонконга, декабрь 2026:
+1. 🇭🇰 AIA · $92,1 млрд
+2. 🇭🇰 Bank of China (Hong Kong) · $58,5 млрд
+3. 🇭🇰 Hong Kong Exchanges & Clearing · $57 млрд
+4. 🇭🇰 Swire Pacific · $47,1 млрд
+5. 🇭🇰 Jardine Matheson · $42,1 млрд
+6. 🇭🇰 Zijin Gold International Company · $40 млрд
+7. 🇭🇰 Techtronic Industries · $31,3 млрд
+8. 🇭🇰 Lenovo · $31,2 млрд
+9. 🇭🇰 CK Hutchison Holdings · $30,4 млрд
+10. 🇭🇰 MTR · $24,4 млрд
+№1: AIA, $92,1 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18123933824090813
-Опубликовано: 18101207756128212. Осталось новых рейтингов: 44
-exit=0 2026-12-26T18:49:31Z
+Threads: с картинкой
+Threads: без ссылки на Telegram
+Опубликовано: 17994719199101991. Осталось новых рейтингов: 43
+exit=0 2026-12-27T11:44:59Z

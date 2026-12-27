@@ -123,6 +123,15 @@
    "post": "18101207756128212",
    "link": true,
    "img": false
+  },
+  {
+   "id": "mkt_country_cap_hk",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-27T11:44:59.240395+00:00",
+   "post": "17994719199101991",
+   "link": false,
+   "img": true
   }
  ]
 }
