@@ -1,13 +1,15 @@
 name: property-reels
-# @osnova.property (EN): 2 Reels + 1 пост в день из очереди property/queue.json. Материалы собираются заранее, здесь только публикация.
+# @osnova.property (EN): 2 Reels в день (рейтинги) из очереди property/queue.json. Материалы собираются заранее, здесь только публикация.
 # Публикация только при наличии property/LIVE. Пауза: дата в property/pause_until.txt.
 on:
-  schedule:
-    # По Дубаю (с 20.12.2026): короткий Reels 09:11 и 13:41, пост 17:11, ролик с голосом 20:41 (3 Reels + 1 пост в день)
-    - cron: "11 5 * * *"
-    - cron: "41 9 * * *"
-    - cron: "11 13 * * *"
-    - cron: "41 16 * * *"
+  # 27.12: cron GitHub опаздывал на 3-6 часов. Запуск идёт сразу после workflow reels, который воркер Cloudflare
+  # запускает по точному времени (12:48 и 18:48 по Дубаю). Окна и защита от повторов: WINDOWS в property/publish.py.
+  workflow_run:
+    workflows: ["reels"]
+    types: [completed]
+  schedule:   # запасной запуск, вне окна ничего не публикует
+    - cron: "20 9 * * *"
+    - cron: "20 15 * * *"
   push:
     branches: [main]
     paths: ["property/publish_request.txt"]   # разовая публикация вне расписания
@@ -43,10 +45,8 @@ jobs:
           ARGS=""
           if [ "${{ inputs.dry_run }}" = "yes" ]; then ARGS="--dry-run"; fi
           SLOT="${{ inputs.slot }}"
-          case "${{ github.event.schedule }}" in
-            "11 13 * * *") SLOT=post ;;
-            "11 5 * * *"|"41 9 * * *") SLOT=reel ;;
-            "41 16 * * *") SLOT=vreel ;;
+          case "${{ github.event_name }}" in
+            schedule|workflow_run) SLOT=reel; export DUE=1 ;;
           esac
           if [ "${{ github.event_name }}" = "push" ]; then ARGS="--force"; SLOT=$(awk '{print $1; exit}' property/publish_request.txt); fi
           export SLOT=${SLOT:-reel}

@@ -16,6 +16,7 @@ import requests
 IG = "https://graph.facebook.com/v25.0"
 USERNAME = "osnova.property"
 SLOT_OF = {"reel": "reel", "post": "post", "carousel": "post", "vreel": "vreel"}
+WINDOWS = [("12:45", "15:00"), ("18:45", "21:00")]
 BUSINESS_ID = "167573054295268"  # бизнес-портфолио «Александр Максименко», как в scripts/publish.py
 HERE = os.path.dirname(os.path.abspath(__file__))
 QUEUE, STATE = os.path.join(HERE, "queue.json"), os.path.join(HERE, "state.json")
@@ -259,6 +260,16 @@ def main():
         gap = now() - dt.datetime.fromisoformat(real[-1]["at"])
         if gap < dt.timedelta(hours=2.5):
             log(f"Пропуск: прошлый ролик {int(gap.total_seconds() // 3600)} ч назад")
+            return 0
+    if os.environ.get("DUE") and not dry and "--force" not in args:
+        # 27.12: два окна по Дубаю, в каждом один ролик. Вне окна не публикуем (раньше cron GitHub опаздывал и ролики выходили ночью)
+        win = next((w for w in WINDOWS if w[0] <= dubai.strftime("%H:%M") < w[1]), None)
+        if not win:
+            log(f"Сейчас {dubai:%H:%M} по Дубаю, вне окон {WINDOWS}: пропуск")
+            return 0
+        start = dubai.replace(hour=int(win[0][:2]), minute=int(win[0][3:]), second=0, microsecond=0) - dt.timedelta(hours=4)
+        if any(p.get("post") != "failed" and dt.datetime.fromisoformat(p["at"]) >= start for p in st["posted"]):
+            log("В этом окне ролик уже вышел: пропуск")
             return 0
     item = todo[0]
     log(f"Следующий: {item['id']} ({item.get('file') or item.get('files')})\n---\n{item['caption']}\n---")
