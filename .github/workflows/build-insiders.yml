@@ -1,0 +1,35 @@
+name: build-insiders
+# Покупки директоров компаний США из SEC Form 4 → bank/insiders.json (scripts/build_insiders.py). С 27.12.2026.
+# Только сбор данных, публикаций здесь нет. Каждый день в 06:11 по Дубаю (отчёты за прошлый день уже в индексе SEC),
+# при изменении скрипта и вручную. Первая сборка читает 21 день и идёт около часа, дальше несколько минут.
+on:
+  workflow_dispatch:
+    inputs:
+      days_back: { description: "сколько календарных дней читать", default: "21" }
+  push:
+    branches: [main]
+    paths: ["scripts/build_insiders.py"]
+  schedule:
+    - cron: "11 2 * * *"
+permissions:
+  contents: write
+concurrency: { group: build-insiders, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - env:
+          SEC_UA: "OSNOVA Finance ${{ github.repository_owner }}@users.noreply.github.com"
+          DAYS_BACK: ${{ github.event.inputs.days_back || '21' }}
+        run: mkdir -p bank/logs && python scripts/build_insiders.py 2>&1 | tee bank/logs/insiders.txt
+      - if: always()
+        run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          for f in bank/insiders.json bank/insiders_raw.json bank/logs/insiders.txt; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "insiders: покупки директоров из Form 4 [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

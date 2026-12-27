@@ -1,0 +1,37 @@
+name: deals
+# Сделки инвесторов в Threads @osnova_finance (scripts/publish_deals.py). С 27.12.2026.
+# Формат по образцу Eaves и stockstoearn: имя, действие, сумма, карточка с логотипом компании.
+# 4 поста в день по Дубаю: 08:23, 12:23, 16:23, 21:23. Очередь bank/deals.json собирает scripts/build_deals.py
+# из bank/gurus.json (workflow build-gurus). Ручной запуск из сессии Claude: изменить bank/deals_now.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "yes = только показать", default: "yes" }
+  push:
+    branches: [main]
+    paths: ["bank/deals_now.txt"]
+  schedule:
+    - cron: "23 4 * * *"
+    - cron: "23 8 * * *"
+    - cron: "23 12 * * *"
+    - cron: "23 17 * * *"
+permissions:
+  contents: write
+concurrency: { group: deals, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'no' }}
+        run: mkdir -p bank/logs && python scripts/publish_deals.py 2>&1 | tee bank/logs/last_deals.txt
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          for f in bank/state_deals.json bank/logs/last_deals.txt; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "deals: пост в Threads [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

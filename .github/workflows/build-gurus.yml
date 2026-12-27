@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/build_gurus.py"]
+    paths: ["scripts/build_gurus.py", "scripts/build_deals.py"]
   schedule:
     - cron: "41 3 * * 1"
 permissions:
@@ -19,12 +19,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q requests babel
+      - run: pip install -q requests babel pillow
       - env:
           SEC_UA: "OSNOVA Finance ${{ github.repository_owner }}@users.noreply.github.com"
         run: mkdir -p bank/logs && python scripts/build_gurus.py 2>&1 | tee bank/logs/gurus.txt
+      # сделки инвесторов для Threads (workflow deals): посты и карточки из того же bank/gurus.json
+      - run: python scripts/build_deals.py > bank/logs/deals_build.txt 2>&1 || (tail -20 bank/logs/deals_build.txt; exit 1)
       - if: always()
         run: |
           git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
-          for f in bank/gurus.json bank/logs/gurus.txt; do [ -f "$f" ] && git add "$f"; done; git commit -m "gurus: портфели фондов [skip ci]" || exit 0
+          for f in bank/gurus.json bank/logs/gurus.txt bank/deals.json bank/logs/deals_build.txt bank/cards_deals; do [ -e "$f" ] && git add "$f"; done; git commit -m "gurus: портфели фондов [skip ci]" || exit 0
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
