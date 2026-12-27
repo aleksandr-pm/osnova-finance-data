@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-27T09:28:55Z",
+ "collected_at": "2026-12-27T09:30:47Z",
  "day": "2026-12-27",
  "rows": [
   {
@@ -8,9 +8,9 @@
    "day": "2026-12-27",
    "followers": 162,
    "posts": 313,
-   "views": 85259,
-   "reach": 45223,
-   "notes": "w7 v=13329 r=8934; w90 v=128740; api"
+   "views": 86704,
+   "reach": 46174,
+   "notes": "w7 v=17398 r=11167; w90 v=128710; api"
   },
   {
    "platform": "instagram",
@@ -18,9 +18,9 @@
    "day": "2026-12-27",
    "followers": 4,
    "posts": 142,
-   "views": 1960,
+   "views": 1962,
    "reach": 1406,
-   "notes": "w7 v=220 r=139; w90 v=3709; api"
+   "notes": "w7 v=399 r=256; w90 v=3708; api"
   },
   {
    "platform": "instagram",
@@ -28,9 +28,9 @@
    "day": "2026-12-27",
    "followers": 770,
    "posts": 84,
-   "views": 20781,
-   "reach": 14098,
-   "notes": "w7 v=1030 r=473; w90 v=104276; api"
+   "views": 25277,
+   "reach": 16939,
+   "notes": "w7 v=1066 r=486; w90 v=105144; api"
   },
   {
    "platform": "instagram",
@@ -40,7 +40,7 @@
    "posts": 67,
    "views": 2059,
    "reach": 1825,
-   "notes": "w7 v=342 r=316; w90 v=2059; api"
+   "notes": "w7 v=470 r=425; w90 v=2059; api"
   },
   {
    "platform": "threads",
@@ -63,8 +63,8 @@
    "handle": "aleksandr_markets",
    "day": "2026-12-27",
    "followers": 793,
-   "views": 23791,
-   "notes": "w1 v=1971; w7 v=17009; w90 v=89822; API+8; api"
+   "views": 23797,
+   "notes": "w1 v=1977; w7 v=17015; w90 v=89828; API+8; api"
   },
   {
    "platform": "telegram",
