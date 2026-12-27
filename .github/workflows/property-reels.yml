@@ -3,12 +3,12 @@ name: property-reels
 # Публикация только при наличии property/LIVE. Пауза: дата в property/pause_until.txt.
 on:
   # 27.12: cron GitHub опаздывал на 3-6 часов. Запуск идёт сразу после workflow reels, который воркер Cloudflare
-  # запускает по точному времени (12:48 и 18:48 по Дубаю). Окна и защита от повторов: WINDOWS в property/publish.py.
+  # запускает по точному времени (08:48 и 18:48 по Дубаю, запас: conversion 09:40, reels 21:48). Окна и защита от повторов: WINDOWS в property/publish.py.
   workflow_run:
-    workflows: ["reels"]
+    workflows: ["reels", "conversion"]
     types: [completed]
   schedule:   # запасной запуск, вне окна ничего не публикует
-    - cron: "20 9 * * *"
+    - cron: "10 5 * * *"
     - cron: "20 15 * * *"
   push:
     branches: [main]

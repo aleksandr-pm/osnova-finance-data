@@ -16,7 +16,8 @@ import requests
 IG = "https://graph.facebook.com/v25.0"
 USERNAME = "osnova.property"
 SLOT_OF = {"reel": "reel", "post": "post", "carousel": "post", "vreel": "vreel"}
-WINDOWS = [("12:45", "15:00"), ("18:45", "21:00")]
+# 27.12 (Александр): в 09:00 спокойная статистика (part=work), сильные ролики только после 18:00 (part=prime)
+WINDOWS = [("08:45", "10:30", "work"), ("18:00", "22:30", "prime")]
 BUSINESS_ID = "167573054295268"  # бизнес-портфолио «Александр Максименко», как в scripts/publish.py
 HERE = os.path.dirname(os.path.abspath(__file__))
 QUEUE, STATE = os.path.join(HERE, "queue.json"), os.path.join(HERE, "state.json")
@@ -271,6 +272,14 @@ def main():
         if any(p.get("post") != "failed" and dt.datetime.fromisoformat(p["at"]) >= start for p in st["posted"]):
             log("В этом окне ролик уже вышел: пропуск")
             return 0
+        todo = [q for q in todo if q.get("part", "prime") == win[2]]
+        if not todo:
+            log(f"Нет роликов для части дня {win[2]}: пропуск")
+            return 0
+        if win[2] == "work" and dubai.hour < 9:   # запуск приходит около 08:50, выходим не раньше 09:00
+            wait = (dubai.replace(hour=9, minute=0, second=0, microsecond=0) - dubai).total_seconds()
+            log(f"Ждём 09:00, {int(wait)} с")
+            time.sleep(wait)
     item = todo[0]
     log(f"Следующий: {item['id']} ({item.get('file') or item.get('files')})\n---\n{item['caption']}\n---")
     if dry:
