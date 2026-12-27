@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-27T09:30:47Z",
+ "collected_at": "2026-12-27T09:54:38Z",
  "day": "2026-12-27",
  "rows": [
   {
@@ -47,24 +47,24 @@
    "handle": "osnova_finance",
    "day": "2026-12-27",
    "followers": 8,
-   "views": 6038,
-   "notes": "w1 v=358; w7 v=2603; w90 v=21148; api"
+   "views": 6046,
+   "notes": "w1 v=366; w7 v=2611; w90 v=21156; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
    "day": "2026-12-27",
    "followers": 113,
-   "views": 16712,
-   "notes": "w1 v=1177; w7 v=12724; w90 v=22288; api"
+   "views": 16717,
+   "notes": "w1 v=1182; w7 v=12729; w90 v=22293; api"
   },
   {
    "platform": "threads",
    "handle": "aleksandr_markets",
    "day": "2026-12-27",
    "followers": 793,
-   "views": 23797,
-   "notes": "w1 v=1977; w7 v=17015; w90 v=89828; API+8; api"
+   "views": 23804,
+   "notes": "w1 v=1984; w7 v=17022; w90 v=89835; API+8; api"
   },
   {
    "platform": "telegram",
