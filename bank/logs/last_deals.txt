@@ -1,10 +1,12 @@
-deal_buys_1656456_2026-09-30, осталось после него 28
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f00002b49fc6/bank/cards_deals/deal_buys_1656456_2026-09-30.jpg
-Четыре крупнейшие покупки Дэвида Теппера за квартал, всего $1,1 млрд:
-1. SpaceX: $524 млн
-2. Micron: $293 млн
-3. Oracle: $172 млн (новая позиция)
-4. Applied Materials: $115 млн (новая позиция)
+в очереди людей: 14
+deal_cross_sells_Alphabet_2026-09-30, осталось после него 41
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/c0f2801b84be/bank/cards_deals/deal_cross_sells_Alphabet_2026-09-30.jpg
+Google: акции продавали как минимум четыре из 16 известных крупных инвесторов за один квартал.
+• Tiger Global: −$845 млн (−42% акций)
+• Фонд Сороса: −$411 млн (−67% акций)
+• Bridgewater: −$314 млн (−65% акций)
+• Appaloosa: −$290 млн (−46% акций)
+Google всё ещё в 10 портфелях из 16.
 
-SEC, отчёт 13F на 30 сентября 2026.
-опубликовано: 18136600678765479
+SEC, отчёты 13F на 30 сентября 2026.
+опубликовано: 18083993678758010
