@@ -53,13 +53,22 @@ BIO = {
     "Tiger Global": "Кто это: Tiger Global основал Чейз Коулман в 2001 году. Фонд известен ставками на технологические компании.",
     "Coatue": "Кто это: Coatue основал Филипп Лаффон в 1999 году. Фонд специализируется на технологических компаниях.",
     "Berkshire Hathaway": "Кто это: Berkshire Hathaway, компания Уоррена Баффета. С 2026 года ею руководит Грег Абель, Баффет умер 1 декабря 2026 года.",
+    "Gates Foundation Trust": "Кто это: траст, который управляет деньгами благотворительного фонда Билла Гейтса, основателя Microsoft.",
+    "Public Investment Fund": "Кто это: государственный фонд Саудовской Аравии. Вкладывает нефтяные доходы страны по всему миру.",
+    "Norges Bank": "Кто это: центральный банк Норвегии управляет нефтяным фондом страны, крупнейшим государственным фондом в мире.",
+    "NVIDIA": "Кто это: NVIDIA делает чипы для искусственного интеллекта и сама вкладывает деньги в другие компании.",
+    "Alphabet": "Кто это: Alphabet, владелец Google и YouTube. Компания держит доли в десятках других компаний.",
+    "Greenlight Capital": "Кто это: Дэвид Айнхорн основал Greenlight Capital в 1996 году. Известен ставками против переоценённых компаний.",
+    "Lone Pine Capital": "Кто это: Lone Pine, американский хедж-фонд. Его основал Стивен Мандел в 1997 году.",
+    "Viking Global": "Кто это: Viking Global, американский хедж-фонд. Его основал Андреас Халворсен в 1999 году.",
 }
 QUARTER = {"03": "первый", "06": "второй", "09": "третий", "12": "четвёртый"}
 MON = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
 # не берём по правилам проекта
 BAN = ("reit", "realty", "real estate", "propert", "недвижим",
        "lennar", "horton", "pulte", "toll brothers", "nvr", "kb home", "taylor morrison", "meritage", " homes")
-FUND_SHORT = {"Soros Fund Management": "Фонд Сороса", "Berkshire Hathaway": "Холдинг Баффета"}
+FUND_SHORT = {"Soros Fund Management": "Фонд Сороса", "Berkshire Hathaway": "Холдинг Баффета", "Gates Foundation Trust": "Фонд Гейтса",
+              "Public Investment Fund": "Фонд Саудовской Аравии", "Norges Bank": "Фонд Норвегии", "Alphabet": "Google"}
 
 
 def short(name):
@@ -217,11 +226,18 @@ DESC = {"Appaloosa": "американский миллиардер Дэвид �
         "Himalaya Capital": "инвестор Ли Лу, ученик партнёра Баффета", "Icahn": "миллиардер Карл Айкан",
         "ARK Investment": "технологический фонд ARK", "Bridgewater": "хедж-фонд Bridgewater",
         "Soros Fund Management": "фонд Джорджа Сороса", "Tiger Global": "американский фонд Tiger Global",
-        "Coatue": "американский фонд Coatue", "Berkshire Hathaway": "холдинг Баффета Berkshire Hathaway"}
+        "Coatue": "американский фонд Coatue", "Berkshire Hathaway": "холдинг Баффета Berkshire Hathaway",
+        "Gates Foundation Trust": "фонд Билла Гейтса", "Public Investment Fund": "суверенный фонд Саудовской Аравии",
+        "Norges Bank": "нефтяной фонд Норвегии", "NVIDIA": "производитель чипов NVIDIA", "Alphabet": "холдинг Google",
+        "Greenlight Capital": "американский миллиардер Дэвид Айнхорн", "Lone Pine Capital": "американский фонд Lone Pine",
+        "Viking Global": "американский фонд Viking Global"}
 DESC_SHORT = {"Appaloosa": "Миллиардер из США", "Third Point": "Миллиардер из США", "Himalaya Capital": "Ученик партнёра Баффета",
               "Icahn": "Миллиардер из США", "ARK Investment": "Фонд ARK", "Bridgewater": "Фонд Bridgewater",
               "Soros Fund Management": "Фонд Сороса", "Tiger Global": "Фонд Tiger Global", "Coatue": "Фонд Coatue",
-              "Berkshire Hathaway": "Холдинг Баффета"}
+              "Berkshire Hathaway": "Холдинг Баффета", "Gates Foundation Trust": "Фонд Билла Гейтса",
+              "Public Investment Fund": "Фонд Саудовской Аравии", "Norges Bank": "Фонд Норвегии", "NVIDIA": "NVIDIA",
+              "Alphabet": "Google", "Greenlight Capital": "Миллиардер из США", "Lone Pine Capital": "Фонд Lone Pine",
+              "Viking Global": "Фонд Viking Global"}
 
 
 def brand(nm):
@@ -316,14 +332,14 @@ def build(funds):
             holders = sum(1 for f in funds if any(short(v) == nm for v in f["cusips"].values()))
             # в gurus.json у фонда только 4 крупнейшие покупки и продажи, поэтому счёт это нижняя граница
             num = {3: "три", 4: "четыре"}.get(len(lst), str(len(lst)))
-            head = f"{brand(nm)}: акции {word} как минимум {num} из {len(funds)} известных фондов США за один квартал."
+            head = f"{brand(nm)}: акции {word} как минимум {num} из {len(funds)} известных крупных инвесторов за один квартал."
             lines = [f"• {FUND_SHORT.get(f['name'], f['name'])}: {money(c['dv'], sign=True)} ({note(c)})" for f, c in lst[:5]]
             last = f"\n{brand(nm).split(' (')[0]} всё ещё в {holders} портфелях из {len(funds)}." if holders else ""
             pid = f"deal_cross_{side}_{nm.replace(' ', '_')}_{period}"
             out["cross"].append({"id": pid, "kind": "cross", "fund": "", "known": nm in KNOWN,
                                  "text": head + "\n" + "\n".join(lines) + last + f"\n\nSEC, отчёты 13F на {date_ru(period)}.",
-                                 "card": card(pid, [(f"{cap(word)} {brand(nm).split(' (')[0]}:", False), (f"минимум {len(lst)} из {len(funds)} фондов", True)],
-                                              f"Известные фонды США · {quarter(period)}", [(FUND_SHORT.get(f["name"], f["name"]), c["dv"], note(c)) for f, c in lst[:6]],
+                                 "card": card(pid, [(f"{cap(word)} {brand(nm).split(' (')[0]}:", False), (f"минимум {len(lst)} из {len(funds)} инвесторов", True)],
+                                              f"Известные инвесторы · {quarter(period)}", [(FUND_SHORT.get(f["name"], f["name"]), c["dv"], note(c)) for f, c in lst[:6]],
                                               f"Источник: SEC, отчёты 13F на {date_dot(period)}", hero=nm),
                                  "link": ""})
 

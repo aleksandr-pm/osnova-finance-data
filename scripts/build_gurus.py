@@ -48,6 +48,15 @@ FUNDS = [
     (1029160, "Soros Fund Management", "", "", "SOROS"),
     (1167483, "Tiger Global", "", "", "TIGER"),
     (1135730, "Coatue", "", "", "COATUE"),
+    # 27.12.2026: инвесторы с именами, знакомыми аудитории из СНГ. Номер CIK сверяется с именем в SEC, при несовпадении пропуск.
+    (1166559, "Gates Foundation Trust", "", "", "GATES"),
+    (1767640, "Public Investment Fund", "", "", "PUBLIC INVESTMENT FUND"),
+    (1374170, "Norges Bank", "", "", "NORGES"),
+    (1045810, "NVIDIA", "", "", "NVIDIA"),
+    (1652044, "Alphabet", "", "", "ALPHABET"),
+    (1079114, "Greenlight Capital", "Дэвида Айнхорна", "Дэвид Айнхорн", "GREENLIGHT"),
+    (1061165, "Lone Pine Capital", "", "", "LONE PINE"),
+    (1103804, "Viking Global", "", "", "VIKING"),
 ]
 NAMES = {"BANK OF AMER": "Bank of America", "ASML": "ASML", "LAM RESEARCH": "Lam Research", "LIVE NATION": "Live Nation",
          "STATE STR SPDR S&P 500": "фонд SPDR S&P 500", "BENDING SPOONS": "Bending Spoons", "CVR PARTNERS": "CVR Partners",
