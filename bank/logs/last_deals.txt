@@ -1,0 +1,10 @@
+deal_buys_1656456_2026-09-30, осталось после него 28
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f00002b49fc6/bank/cards_deals/deal_buys_1656456_2026-09-30.jpg
+Четыре крупнейшие покупки Дэвида Теппера за квартал, всего $1,1 млрд:
+1. SpaceX: $524 млн
+2. Micron: $293 млн
+3. Oracle: $172 млн (новая позиция)
+4. Applied Materials: $115 млн (новая позиция)
+
+SEC, отчёт 13F на 30 сентября 2026.
+опубликовано: 18136600678765479
