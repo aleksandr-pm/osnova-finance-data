@@ -42,9 +42,9 @@ def get(url):
             if r.status_code == 200:
                 time.sleep(0.14)
                 return r.text
+            print("  HTTP", r.status_code, url, flush=True)
             if r.status_code in (403, 404):
                 return None
-            print("  HTTP", r.status_code, url, flush=True)
         except Exception as e:  # noqa: BLE001
             print("  ошибка", e, url, flush=True)
         time.sleep(4 * (a + 1))
@@ -116,8 +116,16 @@ def parse(txt, path):
 
 def collect():
     raw = json.load(open(RAW, encoding="utf-8")) if os.path.exists(RAW) else {"days": {}, "buys": []}
-    today = dt.datetime.utcnow().date()
+    today = dt.datetime.now(dt.timezone.utc).date()
     read = 0
+    # что лежит в каталоге дневных индексов (для журнала: имена файлов и доступность)
+    q = (today.month - 1) // 3 + 1
+    lst = get(f"https://www.sec.gov/Archives/edgar/daily-index/{today.year}/QTR{q}/index.json")
+    try:
+        names = [i["name"] for i in json.loads(lst)["directory"]["item"]]
+        print("каталог индексов:", len(names), "файлов, последние:", [n for n in names if n.startswith("form")][-4:], flush=True)
+    except Exception as e:  # noqa: BLE001
+        print("каталог индексов не прочитан:", e, (lst or "")[:200], flush=True)
     for back in range(DAYS_BACK, 0, -1):
         day = today - dt.timedelta(days=back)
         key = day.isoformat()
@@ -161,7 +169,7 @@ def role(b):
 
 
 def summarize(raw):
-    today = dt.datetime.utcnow().date()
+    today = dt.datetime.now(dt.timezone.utc).date()
     cut = (today - dt.timedelta(days=WINDOW)).isoformat()
     seen, buys = set(), []
     for b in raw["buys"]:  # один отчёт мог попасть дважды
