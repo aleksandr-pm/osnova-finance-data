@@ -74,7 +74,9 @@ def get(url, **params):
 
 def ig_total(uid, tok, metric, days):
     """Сумма метрики за последние days дней (запросы окнами до 30 дней, как отдаёт Instagram)."""
-    total, end = 0, NOW
+    # 27.12.2026: окно заканчивается в полночь UTC. Текущий неполный день Instagram не отдаёт,
+    # и при until=NOW окно теряло целый день (20 781 вместо 25 277 при 26 899 в приложении).
+    total, end = 0, NOW // 86400 * 86400
     left = days
     while left > 0:
         span = min(30, left)
@@ -146,22 +148,6 @@ for handle, tvar in TH_ACCOUNTS:
     rows.append({"platform": "threads", "handle": handle, "day": DAY, "followers": fol,
                  "views": res.get(30, {}).get("views"), "notes": (notes + "; api").strip("; ")})
 
-
-# DEBUG_IG_WINDOW (временно, 27.12.2026): сверка окна Instagram с отчётом в приложении
-try:
-    _tok = os.environ.get("IG_TOKEN"); _uid = KNOWN_UID["aleksandr_markets"]
-    _dxb0 = (NOW + 4 * 3600) // 86400 * 86400 - 4 * 3600   # сегодня 00:00 Дубай
-    _utc0 = NOW // 86400 * 86400
-    _pt0 = (NOW - 8 * 3600) // 86400 * 86400 + 8 * 3600      # последняя граница 08:00 UTC
-    for name, until in (("now", NOW), ("dxb0", _dxb0), ("utc0", _utc0), ("pt0", _pt0), ("dxb0+1d", _dxb0 + 86400), ("pt0+1d", _pt0 + 86400)):
-        for d in (30, 29, 31, 7):
-            for metric in ("views", "reach"):
-                r = get(f"{IG}/{_uid}/insights", metric=metric, period="day", metric_type="total_value",
-                        since=until - d * 86400, until=until, access_token=_tok)
-                v = next((x.get("total_value", {}).get("value") for x in r.get("data", [])), r.get("error", {}).get("message", "")[:80])
-                print("DEBUGIG", name, d, metric, v)
-except Exception as e:
-    print("DEBUGIG error", e)
 
 # ---------- Telegram: публичная лента t.me/s (сервер, без браузера) ----------
 import re
