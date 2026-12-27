@@ -1868,6 +1868,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "col_duel_ne_exp_gnfs_cd_kz_uz_az",
+   "block": "cis",
+   "fmt": "columns",
+   "at": "2026-12-27T17:53:22.461682+00:00",
+   "post": "18194504278414881",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "cis",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
