@@ -662,10 +662,10 @@
   "card": "cards/wdi_sl_uem_totl_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9620082,
+   "pixabay_id": 647400,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/bridge-city-dark-japan-japanese-9620082/",
-   "author": "Michael_Pointner"
+   "page": "https://pixabay.com/photos/buildings-skyline-city-lights-647400/",
+   "author": "zephylwer0"
   },
   "cover": "covers/wdi_sl_uem_totl_zs_desc.jpg"
  },
@@ -934,10 +934,10 @@
   "card": "cards/wdi_ny_gns_ictr_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 647400,
+   "pixabay_id": 9620082,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-skyline-city-lights-647400/",
-   "author": "zephylwer0"
+   "page": "https://pixabay.com/photos/bridge-city-dark-japan-japanese-9620082/",
+   "author": "Michael_Pointner"
   },
   "cover": "covers/wdi_ny_gns_ictr_zs_desc.jpg"
  },
@@ -1463,10 +1463,10 @@
   "card": "cards/wdi_bx_klt_dinv_cd_wd_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8081967,
+   "pixabay_id": 4474168,
    "query": "new york skyline",
-   "page": "https://pixabay.com/photos/park-little-island-usa-architecture-8081967/",
-   "author": "Paphop"
+   "page": "https://pixabay.com/photos/road-pedestrian-nyc-new-york-city-4474168/",
+   "author": "bohdanchreptak"
   },
   "cover": "covers/wdi_bx_klt_dinv_cd_wd_desc.jpg"
  },
@@ -2269,10 +2269,10 @@
   "card": "cards/wdi_bn_cab_xoka_gd_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6175173,
+   "pixabay_id": 3021474,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/river-bridges-buildings-structures-6175173/",
-   "author": "TobiasBrunner"
+   "page": "https://pixabay.com/photos/city-buildings-illuminated-panorama-3021474/",
+   "author": "Felix-Mittermeier"
   },
   "cover": "covers/wdi_bn_cab_xoka_gd_zs_desc.jpg"
  },
@@ -2629,10 +2629,10 @@
   "card": "cards/cis_fp_cpi_totl_zg.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3021474,
+   "pixabay_id": 6175173,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/city-buildings-illuminated-panorama-3021474/",
-   "author": "Felix-Mittermeier"
+   "page": "https://pixabay.com/photos/river-bridges-buildings-structures-6175173/",
+   "author": "TobiasBrunner"
   },
   "cover": "covers/cis_fp_cpi_totl_zg.jpg"
  },
@@ -2989,10 +2989,10 @@
   "card": "cards/cis_bx_klt_dinv_cd_wd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4630827,
+   "pixabay_id": 8214498,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/street-city-building-moscow-russia-4630827/",
-   "author": "serbuxarev"
+   "page": "https://pixabay.com/photos/sunset-skyscrapers-buildings-city-8214498/",
+   "author": "soultrain"
   },
   "cover": "covers/cis_bx_klt_dinv_cd_wd.jpg"
  },
@@ -4633,9 +4633,9 @@
   "card": "cards/fao_prod_515.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2788599,
+   "pixabay_id": 2788651,
    "query": "apple orchard",
-   "page": "https://pixabay.com/photos/apples-red-apple-ripe-apple-orchard-2788599/",
+   "page": "https://pixabay.com/photos/apples-apple-tree-fruits-orchard-2788651/",
    "author": "pixel2013"
   },
   "cover": "covers/fao_prod_515.jpg"
@@ -60220,10 +60220,10 @@
   "card": "cards/fao_exp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1543076,
+   "pixabay_id": 10572101,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/soy-agriculture-plant-farm-1543076/",
-   "author": "charlesricardo"
+   "page": "https://pixabay.com/photos/green-leaves-vine-garden-10572101/",
+   "author": "Designmine99"
   },
   "cover": "covers/fao_exp_236.jpg"
  },
@@ -61478,9 +61478,9 @@
   "card": "cards/fao_exp_515.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2788651,
+   "pixabay_id": 2788599,
    "query": "apple orchard",
-   "page": "https://pixabay.com/photos/apples-apple-tree-fruits-orchard-2788651/",
+   "page": "https://pixabay.com/photos/apples-red-apple-ripe-apple-orchard-2788599/",
    "author": "pixel2013"
   },
   "cover": "covers/fao_exp_515.jpg"
@@ -62498,10 +62498,10 @@
   "card": "cards/fao_imp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 10572101,
+   "pixabay_id": 1331667,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/green-leaves-vine-garden-10572101/",
-   "author": "Designmine99"
+   "page": "https://pixabay.com/photos/floors-soybean-soy-nature-1331667/",
+   "author": "jcesar2015"
   },
   "cover": "covers/fao_imp_236.jpg"
  },
@@ -64909,10 +64909,10 @@
   "card": "cards/share_exp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1331667,
+   "pixabay_id": 1543076,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/floors-soybean-soy-nature-1331667/",
-   "author": "jcesar2015"
+   "page": "https://pixabay.com/photos/soy-agriculture-plant-farm-1543076/",
+   "author": "charlesricardo"
   },
   "cover": "covers/share_exp_236.jpg"
  },
@@ -69403,10 +69403,10 @@
   "card": "cards/line_agro_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 194840,
+   "pixabay_id": 9363974,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
-   "author": "Alois_Wonaschuetz"
+   "page": "https://pixabay.com/photos/grasshopper-insect-wheat-field-9363974/",
+   "author": "jonathansautter"
   },
   "cover": "covers/line_agro_exp_15.jpg"
  },
@@ -72277,10 +72277,10 @@
   "card": "cards/line_agro_imp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1846341,
+   "pixabay_id": 194840,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/agriculture-wheat-field-clouds-1846341/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
+   "author": "Alois_Wonaschuetz"
   },
   "cover": "covers/line_agro_imp_15.jpg"
  },
@@ -92936,10 +92936,10 @@
   "card": "cards/line_agro_exp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9743627,
+   "pixabay_id": 6632524,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/drink-caffeine-espresso-beverage-9743627/",
-   "author": "indraprojects"
+   "page": "https://pixabay.com/photos/coffee-beans-seed-caffeine-cafe-6632524/",
+   "author": "Ri_Ya"
   },
   "cover": "covers/line_agro_exp_656.jpg"
  },
@@ -95923,10 +95923,10 @@
   "card": "cards/line_agro_imp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6632524,
+   "pixabay_id": 8286087,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/coffee-beans-seed-caffeine-cafe-6632524/",
-   "author": "Ri_Ya"
+   "page": "https://pixabay.com/photos/coffee-beans-coffee-grains-seeds-8286087/",
+   "author": "gosiak1980"
   },
   "cover": "covers/line_agro_imp_656.jpg"
  },
@@ -101784,10 +101784,10 @@
   "card": "cards/line_agro_imp_661.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2475758,
+   "pixabay_id": 7001846,
    "query": "cocoa beans",
-   "page": "https://pixabay.com/photos/chocolate-cocoa-beans-cocoa-sweets-2475758/",
-   "author": "summa"
+   "page": "https://pixabay.com/photos/roasted-cocoa-beans-cocoa-beans-7001846/",
+   "author": "mrpixel000"
   },
   "cover": "covers/line_agro_imp_661.jpg"
  },
@@ -151260,10 +151260,10 @@
   "card": "cards/line_cis_agro_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8214498,
+   "pixabay_id": 4630827,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/sunset-skyscrapers-buildings-city-8214498/",
-   "author": "soultrain"
+   "page": "https://pixabay.com/photos/street-city-building-moscow-russia-4630827/",
+   "author": "serbuxarev"
   },
   "cover": "covers/line_cis_agro_exp_15.jpg"
  },
@@ -171595,10 +171595,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4580845,
+   "pixabay_id": 197035,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580845/",
-   "author": "falco"
+   "page": "https://pixabay.com/photos/station-tashkent-uzbekistan-arrive-197035/",
+   "author": "LoggaWiggler"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd.jpg"
  },
@@ -184159,10 +184159,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd_2.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 197035,
+   "pixabay_id": 4580845,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/station-tashkent-uzbekistan-arrive-197035/",
-   "author": "LoggaWiggler"
+   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580845/",
+   "author": "falco"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd_2.jpg"
  },
@@ -216527,10 +216527,10 @@
   "card": "cards/line_economy_ny_gdp_pcap_cd_europe.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2800896,
+   "pixabay_id": 4044183,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/america-architecture-buildings-city-2800896/",
-   "author": "KaiPilger"
+   "page": "https://pixabay.com/photos/dubai-emirates-burj-khalifa-skyline-4044183/",
+   "author": "enjoytheworld"
   },
   "cover": "covers/line_economy_ny_gdp_pcap_cd_europe.jpg"
  },
@@ -219618,10 +219618,10 @@
   "card": "cards/line_economy_ne_exp_gnfs_cd_europe.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4044183,
+   "pixabay_id": 1839726,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/dubai-emirates-burj-khalifa-skyline-4044183/",
-   "author": "enjoytheworld"
+   "page": "https://pixabay.com/photos/buildings-illuminated-water-1839726/",
+   "author": "Pexels"
   },
   "cover": "covers/line_economy_ne_exp_gnfs_cd_europe.jpg"
  },
@@ -227464,10 +227464,10 @@
   "card": "cards/line_economy_ny_gdp_mktp_cd_asia.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9069634,
+   "pixabay_id": 4131606,
    "query": "ho chi minh city skyline",
-   "page": "https://pixabay.com/photos/vietnam-bitexco-financial-tower-9069634/",
-   "author": "Chans2011"
+   "page": "https://pixabay.com/photos/vietnam-me-ho-chi-saigon-twilight-4131606/",
+   "author": "InstagramFOTOGRAFIN"
   },
   "cover": "covers/line_economy_ny_gdp_mktp_cd_asia.jpg"
  },
@@ -229502,10 +229502,10 @@
   "card": "cards/line_economy_ny_gdp_pcap_cd_asia.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4131606,
+   "pixabay_id": 9944334,
    "query": "ho chi minh city skyline",
-   "page": "https://pixabay.com/photos/vietnam-me-ho-chi-saigon-twilight-4131606/",
-   "author": "InstagramFOTOGRAFIN"
+   "page": "https://pixabay.com/photos/cityscape-bridge-reflection-sunset-9944334/",
+   "author": "Nguyen_May"
   },
   "cover": "covers/line_economy_ny_gdp_pcap_cd_asia.jpg"
  },
@@ -231540,10 +231540,10 @@
   "card": "cards/line_economy_ne_exp_gnfs_cd_asia.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9944334,
+   "pixabay_id": 9069634,
    "query": "ho chi minh city skyline",
-   "page": "https://pixabay.com/photos/cityscape-bridge-reflection-sunset-9944334/",
-   "author": "Nguyen_May"
+   "page": "https://pixabay.com/photos/vietnam-bitexco-financial-tower-9069634/",
+   "author": "Chans2011"
   },
   "cover": "covers/line_economy_ne_exp_gnfs_cd_asia.jpg"
  },
@@ -233578,10 +233578,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd_turkic.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1839726,
+   "pixabay_id": 2800896,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-illuminated-water-1839726/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/america-architecture-buildings-city-2800896/",
+   "author": "KaiPilger"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd_turkic.jpg"
  },
@@ -273390,10 +273390,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_tr_pl.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1483524,
+   "pixabay_id": 4304023,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-cathedral-mosque-prospekt-mira-1483524/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/moscow-city-skyscraper-moscow-4304023/",
+   "author": "Sunriseforever"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_tr_pl.jpg"
  },
@@ -275480,10 +275480,10 @@
   "card": "cards/duel_ny_gdp_mktp_pp_cd_ru_de_jp.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4304023,
+   "pixabay_id": 1483524,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-skyscraper-moscow-4304023/",
-   "author": "Sunriseforever"
+   "page": "https://pixabay.com/photos/moscow-cathedral-mosque-prospekt-mira-1483524/",
+   "author": "xusenru"
   },
   "cover": "covers/duel_ny_gdp_mktp_pp_cd_ru_de_jp.jpg"
  },
@@ -279533,10 +279533,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_de_fr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1741759,
+   "pixabay_id": 3227572,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
+   "author": "8370633"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg"
  },
@@ -280632,10 +280632,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_cn_br.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3227572,
+   "pixabay_id": 1741759,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
-   "author": "8370633"
+   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
+   "author": "xusenru"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg"
  },
@@ -281384,10 +281384,10 @@
   "card": "cards/duel_ny_gdp_pcap_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6571901,
+   "pixabay_id": 2352080,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
-   "author": "soultrain"
+   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
+   "author": "Evgeny_Ovchinnikov"
   },
   "cover": "covers/duel_ny_gdp_pcap_cd_ru_us.jpg"
  },
@@ -282487,10 +282487,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_de_fr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2352080,
+   "pixabay_id": 6571901,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
-   "author": "Evgeny_Ovchinnikov"
+   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
+   "author": "soultrain"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_de_fr.jpg"
  },
@@ -287228,10 +287228,10 @@
   "card": "cards/duel_ne_exp_gnfs_cd_ru_sa_ae.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2212978,
+   "pixabay_id": 1767540,
    "query": "dubai skyline",
-   "page": "https://pixabay.com/photos/burj-khalifa-emirates-dubai-uae-2212978/",
-   "author": "JESHOOTS-com"
+   "page": "https://pixabay.com/photos/dubai-skyscraper-city-lights-1767540/",
+   "author": "bulletrain743"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_ru_sa_ae.jpg"
  },
@@ -289771,10 +289771,10 @@
   "card": "cards/duel_sp_pop_totl_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4474168,
+   "pixabay_id": 8081967,
    "query": "new york skyline",
-   "page": "https://pixabay.com/photos/road-pedestrian-nyc-new-york-city-4474168/",
-   "author": "bohdanchreptak"
+   "page": "https://pixabay.com/photos/park-little-island-usa-architecture-8081967/",
+   "author": "Paphop"
   },
   "cover": "covers/duel_sp_pop_totl_ru_us.jpg"
  },
