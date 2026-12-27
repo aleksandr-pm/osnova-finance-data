@@ -526,10 +526,10 @@
   "card": "cards/wdi_ny_gdp_mktp_kd_zg_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8650941,
+   "pixabay_id": 647400,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
-   "author": "LoboStudioHamburg"
+   "page": "https://pixabay.com/photos/buildings-skyline-city-lights-647400/",
+   "author": "zephylwer0"
   },
   "cover": "covers/wdi_ny_gdp_mktp_kd_zg_desc.jpg"
  },
@@ -662,10 +662,10 @@
   "card": "cards/wdi_sl_uem_totl_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 647400,
+   "pixabay_id": 8650941,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-skyline-city-lights-647400/",
-   "author": "zephylwer0"
+   "page": "https://pixabay.com/photos/tokyo-japan-buildings-city-8650941/",
+   "author": "LoboStudioHamburg"
   },
   "cover": "covers/wdi_sl_uem_totl_zs_desc.jpg"
  },
@@ -60220,10 +60220,10 @@
   "card": "cards/fao_exp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1543076,
+   "pixabay_id": 10572101,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/soy-agriculture-plant-farm-1543076/",
-   "author": "charlesricardo"
+   "page": "https://pixabay.com/photos/green-leaves-vine-garden-10572101/",
+   "author": "Designmine99"
   },
   "cover": "covers/fao_exp_236.jpg"
  },
@@ -62498,10 +62498,10 @@
   "card": "cards/fao_imp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1331667,
+   "pixabay_id": 1543076,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/floors-soybean-soy-nature-1331667/",
-   "author": "jcesar2015"
+   "page": "https://pixabay.com/photos/soy-agriculture-plant-farm-1543076/",
+   "author": "charlesricardo"
   },
   "cover": "covers/fao_imp_236.jpg"
  },
@@ -64909,10 +64909,10 @@
   "card": "cards/share_exp_236.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 10572101,
+   "pixabay_id": 1331667,
    "query": "soybean field",
-   "page": "https://pixabay.com/photos/green-leaves-vine-garden-10572101/",
-   "author": "Designmine99"
+   "page": "https://pixabay.com/photos/floors-soybean-soy-nature-1331667/",
+   "author": "jcesar2015"
   },
   "cover": "covers/share_exp_236.jpg"
  },
@@ -65089,10 +65089,10 @@
   "card": "cards/share_exp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6632524,
+   "pixabay_id": 9743627,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/coffee-beans-seed-caffeine-cafe-6632524/",
-   "author": "Ri_Ya"
+   "page": "https://pixabay.com/photos/drink-caffeine-espresso-beverage-9743627/",
+   "author": "indraprojects"
   },
   "cover": "covers/share_exp_656.jpg"
  },
@@ -69403,10 +69403,10 @@
   "card": "cards/line_agro_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 194840,
+   "pixabay_id": 1846341,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
-   "author": "Alois_Wonaschuetz"
+   "page": "https://pixabay.com/photos/agriculture-wheat-field-clouds-1846341/",
+   "author": "Pexels"
   },
   "cover": "covers/line_agro_exp_15.jpg"
  },
@@ -72277,10 +72277,10 @@
   "card": "cards/line_agro_imp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1846341,
+   "pixabay_id": 194840,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/agriculture-wheat-field-clouds-1846341/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
+   "author": "Alois_Wonaschuetz"
   },
   "cover": "covers/line_agro_imp_15.jpg"
  },
@@ -95923,10 +95923,10 @@
   "card": "cards/line_agro_imp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9743627,
+   "pixabay_id": 8286087,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/drink-caffeine-espresso-beverage-9743627/",
-   "author": "indraprojects"
+   "page": "https://pixabay.com/photos/coffee-beans-coffee-grains-seeds-8286087/",
+   "author": "gosiak1980"
   },
   "cover": "covers/line_agro_imp_656.jpg"
  },
@@ -101784,10 +101784,10 @@
   "card": "cards/line_agro_imp_661.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 7001846,
+   "pixabay_id": 2475758,
    "query": "cocoa beans",
-   "page": "https://pixabay.com/photos/roasted-cocoa-beans-cocoa-beans-7001846/",
-   "author": "mrpixel000"
+   "page": "https://pixabay.com/photos/chocolate-cocoa-beans-cocoa-sweets-2475758/",
+   "author": "summa"
   },
   "cover": "covers/line_agro_imp_661.jpg"
  },
@@ -171595,10 +171595,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4580845,
+   "pixabay_id": 197035,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580845/",
-   "author": "falco"
+   "page": "https://pixabay.com/photos/station-tashkent-uzbekistan-arrive-197035/",
+   "author": "LoggaWiggler"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd.jpg"
  },
@@ -184159,10 +184159,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd_2.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 197035,
+   "pixabay_id": 4580845,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/station-tashkent-uzbekistan-arrive-197035/",
-   "author": "LoggaWiggler"
+   "page": "https://pixabay.com/photos/uzbekistan-tashkent-capital-city-4580845/",
+   "author": "falco"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd_2.jpg"
  },
@@ -219618,10 +219618,10 @@
   "card": "cards/line_economy_ne_exp_gnfs_cd_europe.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1839726,
+   "pixabay_id": 2800896,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-illuminated-water-1839726/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/america-architecture-buildings-city-2800896/",
+   "author": "KaiPilger"
   },
   "cover": "covers/line_economy_ne_exp_gnfs_cd_europe.jpg"
  },
@@ -233578,10 +233578,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd_turkic.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2800896,
+   "pixabay_id": 1839726,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/america-architecture-buildings-city-2800896/",
-   "author": "KaiPilger"
+   "page": "https://pixabay.com/photos/buildings-illuminated-water-1839726/",
+   "author": "Pexels"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd_turkic.jpg"
  },
@@ -261502,10 +261502,10 @@
   "card": "cards/duel_fi_res_totl_cd_cn_jp.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 8218390,
+   "pixabay_id": 2048295,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-coins-bullions-gold-bars-8218390/",
-   "author": "soofiatailor"
+   "page": "https://pixabay.com/photos/gold-gold-is-money-business-money-2048295/",
+   "author": "Global_Intergold"
   },
   "cover": "covers/duel_fi_res_totl_cd_cn_jp.jpg"
  },
@@ -262569,10 +262569,10 @@
   "card": "cards/duel_fi_res_totl_cd_ch_ru_in.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2048295,
+   "pixabay_id": 8218390,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-gold-is-money-business-money-2048295/",
-   "author": "Global_Intergold"
+   "page": "https://pixabay.com/photos/gold-coins-bullions-gold-bars-8218390/",
+   "author": "soofiatailor"
   },
   "cover": "covers/duel_fi_res_totl_cd_ch_ru_in.jpg"
  },
@@ -279533,10 +279533,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_de_fr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3227572,
+   "pixabay_id": 1741759,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
-   "author": "8370633"
+   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
+   "author": "xusenru"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg"
  },
@@ -280632,10 +280632,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_cn_br.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1741759,
+   "pixabay_id": 3227572,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/moscow-night-map-plane-view-air-3227572/",
+   "author": "8370633"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg"
  },
@@ -283586,10 +283586,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_it_es.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2210338,
+   "pixabay_id": 3089967,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-moscow-russia-city-2210338/",
-   "author": "joneybrain"
+   "page": "https://pixabay.com/photos/russia-moscow-kremel-religion-3089967/",
+   "author": "Makalu"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_it_es.jpg"
  },
@@ -284685,10 +284685,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_ru_in_kr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3089967,
+   "pixabay_id": 2210338,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/russia-moscow-kremel-religion-3089967/",
-   "author": "Makalu"
+   "page": "https://pixabay.com/photos/moscow-city-moscow-russia-city-2210338/",
+   "author": "joneybrain"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_ru_in_kr.jpg"
  },
@@ -289019,10 +289019,10 @@
   "card": "cards/duel_fi_res_totl_cd_ru_sa_kr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 163553,
+   "pixabay_id": 2430051,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-bullion-bank-finance-savings-163553/",
-   "author": "PublicDomainPictures"
+   "page": "https://pixabay.com/photos/gold-is-money-gold-bar-shop-gold-2430051/",
+   "author": "hamiltonleen"
   },
   "cover": "covers/duel_fi_res_totl_cd_ru_sa_kr.jpg"
  },
