@@ -216,7 +216,7 @@ def main():
     key, out = sys.argv[1], sys.argv[2]
     broll = sys.argv[3] if len(sys.argv) > 3 else os.path.join(ROOT, "broll")
     st = stories(broll)[key]
-    full, strip = Video(st["full"], W, H, 0.38), Video(st["strip"], W, STRIP, 0.34)
+    full, strip = Video(st["full"], W, H, 0.5), Video(st["strip"], W, STRIP, 0.34)
     music = os.path.join(ROOT, "assets", "music", "mixkit-driving-ambition-32.mp3")
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-stream_loop", "-1", "-i", music, "-t", str(DUR), "-filter:a", f"volume=0.18,afade=t=out:st={DUR - 1.2}:d=1.2",
