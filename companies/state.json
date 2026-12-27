@@ -94,7 +94,8 @@
   "mondelez",
   "kraftheinz",
   "colgate",
-  "philipmorris"
+  "philipmorris",
+  "altria"
  ],
  "log": [
   {
@@ -697,6 +698,13 @@
    "t": "2026-12-27 10:38",
    "ts": 1798367882,
    "link": true
+  },
+  {
+   "id": "altria",
+   "post": "18083398409439183",
+   "t": "2026-12-27 13:51",
+   "ts": 1798379473,
+   "link": false
   }
  ],
  "finance_done": [
