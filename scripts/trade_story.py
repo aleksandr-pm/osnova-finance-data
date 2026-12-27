@@ -180,7 +180,8 @@ def frame(st, t, full, strip):
                 continue
             h = (base - top - 80) * abs(v) / mx * a
             d.rectangle([x0, base - h, x1, base], fill=OX if i == len(rows) - 1 else BAR)
-            d.text(((x0 + x1) / 2, base - h - 16), money(v * a).replace(" млрд", "").replace(" млн", ""), font=F(42, 700), fill=INK, anchor="mb")
+            lab = (f"${v * a / 1e9:.1f}".replace(".0", "").replace(".", ",") if mx >= 1e9 else f"${v * a / 1e6:.0f}")  # одна единица на весь график
+            d.text(((x0 + x1) / 2, base - h - 16), lab, font=F(42, 700), fill=INK, anchor="mb")
         d.rectangle([M, base, W - M, base + 2], fill=LINE)
     else:  # строки с логотипами
         rh = (bottom - top) / len(rows)
