@@ -37,7 +37,7 @@ def main():
                "timeset": p.get("timeset", ""), "dubai_time": p.get("dubai_time", ""), "at": p["at"]}
         sc, d = get(pid, fields="like_count,comments_count,permalink,timestamp")
         row.update({"likes": d.get("like_count"), "comments": d.get("comments_count"), "permalink": d.get("permalink")})
-        sc, ins = get(f"{pid}/insights", metric=REEL_M if row["type"] == "reel" else POST_M)
+        sc, ins = get(f"{pid}/insights", metric=REEL_M if row["type"] in ("reel", "vreel") else POST_M)
         if sc == 200:
             for m in ins.get("data", []):
                 row[m["name"]] = (m.get("values") or [{}])[0].get("value", m.get("total_value", {}).get("value"))
@@ -48,7 +48,9 @@ def main():
     out = {"at": dt.datetime.now(dt.timezone.utc).isoformat(), "followers": acc.get("followers_count"), "media": rows, "notes": notes[:5]}
     sc, onl = get(f"{UID}/insights", metric="online_followers", period="lifetime")
     if sc == 200:
-        out["online_followers"] = onl.get("data", [{}])[0].get("values", [{}])[0].get("value")
+        # 27.12: у аккаунта меньше 100 подписчиков Instagram отдаёт пустой список, из-за этого отчёт не сохранялся с 05.12
+        vals = ((onl.get("data") or [{}])[0].get("values") or [{}])[0]
+        out["online_followers"] = vals.get("value")
     json.dump(out, open(os.path.join(HERE, "stats.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     # отчёт: что сравнивать в понедельник
