@@ -1356,6 +1356,691 @@
     }
    ],
    "link": "https://www.sec.gov/Archives/edgar/data/1135730/000091957426007862/0000919574-26-007862-index.htm"
+  },
+  {
+   "cik": 1166559,
+   "name": "Gates Foundation Trust",
+   "gen": "",
+   "who": "",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total": 29893737492.0,
+   "count": 25,
+   "cusips": {
+    "084670": "Berkshire Hathaway",
+    "136375": "Canadian Natl RY",
+    "149123": "Caterpillar",
+    "191241": "Coca-cola Femsa SAB de CV",
+    "244199": "Deere",
+    "278865": "Ecolab",
+    "31428X": "Fedex",
+    "931142": "Walmart",
+    "94106B": "Waste Connections",
+    "94106L": "Waste Mgmt"
+   },
+   "top": [
+    {
+     "name": "Berkshire Hathaway",
+     "w": 20.73722773092183,
+     "v": 6199132421.0
+    },
+    {
+     "name": "Canadian Natl RY",
+     "w": 20.61369829265777,
+     "v": 6162204855.0
+    },
+    {
+     "name": "Caterpillar",
+     "w": 17.232528038284283,
+     "v": 5151446695.0
+    },
+    {
+     "name": "Waste Mgmt",
+     "w": 13.99297903154277,
+     "v": 4183024419.0
+    },
+    {
+     "name": "Deere",
+     "w": 7.991497204520913,
+     "v": 2388957196.0
+    },
+    {
+     "name": "Ecolab",
+     "w": 4.792878516389696,
+     "v": 1432770522.0
+    },
+    {
+     "name": "Walmart",
+     "w": 2.9167927571229373,
+     "v": 871938370.0
+    },
+    {
+     "name": "Fedex",
+     "w": 2.2739136020777364,
+     "v": 679757763.0
+    },
+    {
+     "name": "Coca-cola Femsa SAB de CV",
+     "w": 2.246083284767208,
+     "v": 671438241.0
+    },
+    {
+     "name": "Waste Connections",
+     "w": 1.050019951784221,
+     "v": 313890208.0
+    }
+   ],
+   "buys": [
+    {
+     "name": "Dollar Tree",
+     "dv": 155183728.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    }
+   ],
+   "sells": [
+    {
+     "name": "Waste Mgmt",
+     "dv": -1265869697.8447337,
+     "new": false,
+     "closed": false,
+     "pct": -23.231680974152518
+    },
+    {
+     "name": "Berkshire Hathaway",
+     "dv": -1115675399.2129905,
+     "new": false,
+     "closed": false,
+     "pct": -15.252285864982637
+    }
+   ],
+   "link": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/0001104659-26-128337-index.htm"
+  },
+  {
+   "cik": 1767640,
+   "name": "Public Investment Fund",
+   "gen": "",
+   "who": "",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total": 28992772744.0,
+   "count": 4,
+   "cusips": {
+    "549498": "Lucid",
+    "84615Q": "Space Exploration Techn",
+    "90353T": "Uber"
+   },
+   "top": [
+    {
+     "name": "Space Exploration Techn",
+     "w": 80.20823580184305,
+     "v": 23254591528.0
+    },
+    {
+     "name": "Uber",
+     "w": 17.212239436577292,
+     "v": 4990305464.0
+    },
+    {
+     "name": "Lucid",
+     "w": 2.485970194586367,
+     "v": 720751689.0
+    },
+    {
+     "name": "Claritev",
+     "w": 0.09355456699329757,
+     "v": 27124063.0
+    }
+   ],
+   "buys": [],
+   "sells": [
+    {
+     "name": "Electronic Arts",
+     "dv": -5086618377.0,
+     "new": false,
+     "closed": true,
+     "pct": -100.0
+    }
+   ],
+   "link": "https://www.sec.gov/Archives/edgar/data/1767640/000101143826000707/0001011438-26-000707-index.htm"
+  },
+  {
+   "cik": 1045810,
+   "name": "NVIDIA",
+   "gen": "",
+   "who": "",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total": 48330717074.0,
+   "count": 8,
+   "cusips": {
+    "19247G": "Coherent",
+    "21873S": "Coreweave",
+    "458140": "Intel",
+    "654902": "Nokia",
+    "84615Q": "Space Exploration Techn",
+    "871607": "Synopsys"
+   },
+   "top": [
+    {
+     "name": "Space Exploration Techn",
+     "w": 40.72595371565208,
+     "v": 19683145466.0
+    },
+    {
+     "name": "Intel",
+     "w": 40.07171568000311,
+     "v": 19366947532.0
+    },
+    {
+     "name": "Coreweave",
+     "w": 8.510586148974712,
+     "v": 4113227313.0
+    },
+    {
+     "name": "Coherent",
+     "w": 4.637859218119988,
+     "v": 2241510617.0
+    },
+    {
+     "name": "Synopsys",
+     "w": 3.9183408909502164,
+     "v": 1893762250.0
+    },
+    {
+     "name": "Nokia",
+     "w": 1.5286300715729373,
+     "v": 738797875.0
+    },
+    {
+     "name": "Nebius N.v",
+     "w": 0.5810165791044394,
+     "v": 280809479.0
+    },
+    {
+     "name": "Generate Biomedicines",
+     "w": 0.02589769562250795,
+     "v": 12516542.0
+    }
+   ],
+   "buys": [
+    {
+     "name": "Space Exploration Techn",
+     "dv": 1162846983.2295392,
+     "new": false,
+     "closed": false,
+     "pct": 6.278770206167803
+    }
+   ],
+   "sells": [
+    {
+     "name": "Intel",
+     "dv": -6455646933.04,
+     "new": false,
+     "closed": false,
+     "pct": -24.99999348159999
+    },
+    {
+     "name": "Nokia",
+     "dv": -948390143.8202828,
+     "new": false,
+     "closed": false,
+     "pct": -56.211289627543536
+    },
+    {
+     "name": "Synopsys",
+     "dv": -203395341.55918694,
+     "new": false,
+     "closed": false,
+     "pct": -9.698619807010655
+    }
+   ],
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/0001045810-26-000084-index.htm"
+  },
+  {
+   "cik": 1652044,
+   "name": "Alphabet",
+   "gen": "",
+   "who": "",
+   "period": "2026-09-30",
+   "filed": "2026-11-06",
+   "total": 88346124056.0,
+   "count": 29,
+   "cusips": {
+    "12572Q": "CME",
+    "84615Q": "Space Exploration Techn"
+   },
+   "top": [
+    {
+     "name": "Space Exploration Techn",
+     "w": 94.77933792423488,
+     "v": 83733871462.0
+    },
+    {
+     "name": "CME",
+     "w": 1.0331449961759938,
+     "v": 912743560.0
+    },
+    {
+     "name": "Planet Labs PBC",
+     "w": 0.6539385696578996,
+     "v": 577729380.0
+    },
+    {
+     "name": "ARM",
+     "w": 0.6428812798170823,
+     "v": 567960693.0
+    },
+    {
+     "name": "Revolution Medicines",
+     "w": 0.6212457726522358,
+     "v": 548846561.0
+    },
+    {
+     "name": "Qualcomm",
+     "w": 0.620155974983931,
+     "v": 547883767.0
+    },
+    {
+     "name": "AST Spacemobile",
+     "w": 0.5958536286960614,
+     "v": 526413586.0
+    },
+    {
+     "name": "Freshworks",
+     "w": 0.2075537166562847,
+     "v": 183365664.0
+    },
+    {
+     "name": "Parabilis Medicines",
+     "w": 0.17980482075173926,
+     "v": 158850590.0
+    },
+    {
+     "name": "Tempus AI",
+     "w": 0.14379267382401076,
+     "v": 127035254.0
+    }
+   ],
+   "buys": [
+    {
+     "name": "Space Exploration Techn",
+     "dv": 581423491.6027775,
+     "new": false,
+     "closed": false,
+     "pct": 0.6992259467932536
+    },
+    {
+     "name": "Qualcomm",
+     "dv": 547883767.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    },
+    {
+     "name": "Neutron",
+     "dv": 53493365.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    },
+    {
+     "name": "Freenome",
+     "dv": 31848563.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    }
+   ],
+   "sells": [
+    {
+     "name": "Ethos Technologies",
+     "dv": -102411898.34334254,
+     "new": false,
+     "closed": false,
+     "pct": -84.2128203910778
+    },
+    {
+     "name": "Gitlab",
+     "dv": -83185457.0,
+     "new": false,
+     "closed": true,
+     "pct": -100.0
+    },
+    {
+     "name": "Revolution Medicines",
+     "dv": -55976454.56532365,
+     "new": false,
+     "closed": false,
+     "pct": -9.255013966854895
+    },
+    {
+     "name": "Freshworks",
+     "dv": -23917300.003913052,
+     "new": false,
+     "closed": false,
+     "pct": -11.538478388152315
+    }
+   ],
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000086/0001652044-26-000086-index.htm"
+  },
+  {
+   "cik": 1061165,
+   "name": "Lone Pine Capital",
+   "gen": "",
+   "who": "",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total": 15329467248.0,
+   "count": 31,
+   "cusips": {
+    "02079K": "Alphabet (Google)",
+    "023135": "Amazon",
+    "N07059": "ASML",
+    "144285": "Carpenter Technology",
+    "146869": "Carvana",
+    "17253J": "Cipher Digital",
+    "184496": "Clean Harbors",
+    "235851": "Danaher",
+    "44812J": "HUT 8",
+    "458140": "Intel",
+    "45841N": "Interactive Brokers IN",
+    "48251W": "KKR",
+    "50212V": "LPL Finl",
+    "58155Q": "Mckesson",
+    "58507V": "Medline",
+    "58733R": "Mercadolibre",
+    "30303M": "Meta",
+    "N97284": "Nebius N.v",
+    "G6683N": "Nubank",
+    "H5919C": "ON AG",
+    "71377A": "Performance Food",
+    "81141R": "Sea",
+    "874039": "TSMC",
+    "880770": "Teradyne",
+    "88080T": "Terawulf",
+    "883556": "Thermo Fisher Scientific",
+    "912008": "US Foods",
+    "92826C": "Visa"
+   },
+   "top": [
+    {
+     "name": "Amazon",
+     "w": 9.09925146408454,
+     "v": 1394866773.0
+    },
+    {
+     "name": "Danaher",
+     "w": 7.144203900124997,
+     "v": 1095168397.0
+    },
+    {
+     "name": "Meta",
+     "w": 5.926137544789906,
+     "v": 908445314.0
+    },
+    {
+     "name": "Visa",
+     "w": 5.226548588011308,
+     "v": 801202054.0
+    },
+    {
+     "name": "TSMC",
+     "w": 5.106996879504341,
+     "v": 782875414.0
+    },
+    {
+     "name": "ASML",
+     "w": 5.045327658734563,
+     "v": 773421851.0
+    },
+    {
+     "name": "Alphabet (Google)",
+     "w": 4.845075135255607,
+     "v": 742724206.0
+    },
+    {
+     "name": "Intel",
+     "w": 4.701332057668388,
+     "v": 720689158.0
+    },
+    {
+     "name": "Thermo Fisher Scientific",
+     "w": 4.389016742168781,
+     "v": 672812884.0
+    },
+    {
+     "name": "Mckesson",
+     "w": 4.230884188650572,
+     "v": 648572006.0
+    }
+   ],
+   "buys": [
+    {
+     "name": "Amazon",
+     "dv": 1394866773.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    },
+    {
+     "name": "Danaher",
+     "dv": 1095168397.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    },
+    {
+     "name": "Meta",
+     "dv": 908445314.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    },
+    {
+     "name": "Visa",
+     "dv": 741567647.1724604,
+     "new": false,
+     "closed": false,
+     "pct": 1243.5231381055676
+    }
+   ],
+   "sells": [
+    {
+     "name": "Seagate Technology Hldngs PL",
+     "dv": -965105185.0,
+     "new": false,
+     "closed": true,
+     "pct": -100.0
+    },
+    {
+     "name": "Home Depot",
+     "dv": -918092696.9999999,
+     "new": false,
+     "closed": true,
+     "pct": -100.0
+    },
+    {
+     "name": "Linde",
+     "dv": -808550554.0,
+     "new": false,
+     "closed": true,
+     "pct": -100.0
+    },
+    {
+     "name": "Corning",
+     "dv": -696827855.0,
+     "new": false,
+     "closed": true,
+     "pct": -100.0
+    }
+   ],
+   "link": "https://www.sec.gov/Archives/edgar/data/1061165/000091957426008115/0000919574-26-008115-index.htm"
+  },
+  {
+   "cik": 1103804,
+   "name": "Viking Global",
+   "gen": "",
+   "who": "",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total": 32703894076.0,
+   "count": 79,
+   "cusips": {
+    "00650F": "Adaptive Biotechnologies COR",
+    "009158": "Air Products and Chemicals I",
+    "01609W": "Alibaba",
+    "02079K": "Alphabet (Google)",
+    "023135": "Amazon",
+    "G0403H": "Aon",
+    "09061G": "Biomarin Pharmaceutical",
+    "097023": "Boeing",
+    "10806X": "Bridgebio Pharma",
+    "133131": "Camden Ppty TR",
+    "146869": "Carvana",
+    "253868": "Digital Rlty TR",
+    "254687": "Disney Walt",
+    "29452E": "Equitable",
+    "31428X": "Fedex",
+    "314352": "Fedex Fght",
+    "N3167Y": "Ferrari",
+    "34959J": "Fortive",
+    "372460": "Genuine Parts",
+    "418056": "Hasbro",
+    "43849R": "Honeywell Aerospace",
+    "46625H": "Jpmorgan Chase",
+    "526107": "Lennox Intl",
+    "57636Q": "Mastercard",
+    "580135": "Mcdonalds",
+    "30303M": "Meta",
+    "59522J": "Mid-amer APT Cmntys",
+    "617446": "Morgan Stanley",
+    "55354G": "Msci",
+    "758750": "Regal Rexnord",
+    "81141R": "Sea",
+    "824348": "Sherwin Williams",
+    "874039": "TSMC",
+    "88160R": "Tesla",
+    "883556": "Thermo Fisher Scientific",
+    "892356": "Tractor Supply",
+    "G93A5A": "Viking",
+    "92826C": "Visa",
+    "989207": "Zebra Technologies Corporati"
+   },
+   "top": [
+    {
+     "name": "TSMC",
+     "w": 5.445446798663977,
+     "v": 1780873153.0
+    },
+    {
+     "name": "Visa",
+     "w": 4.733132196437585,
+     "v": 1547918540.0
+    },
+    {
+     "name": "Air Products and Chemicals I",
+     "w": 4.179007887635503,
+     "v": 1366698313.0
+    },
+    {
+     "name": "Jpmorgan Chase",
+     "w": 3.4741126801587434,
+     "v": 1136170131.0
+    },
+    {
+     "name": "Fortive",
+     "w": 3.322216576029495,
+     "v": 1086494190.0
+    },
+    {
+     "name": "Sherwin Williams",
+     "w": 2.775225200677414,
+     "v": 907606710.0
+    },
+    {
+     "name": "Adaptive Biotechnologies COR",
+     "w": 2.6505044291839273,
+     "v": 866818161.0
+    },
+    {
+     "name": "Msci",
+     "w": 2.56077790630623,
+     "v": 837474094.0
+    },
+    {
+     "name": "Tesla",
+     "w": 2.539963522599565,
+     "v": 830666980.0
+    },
+    {
+     "name": "Mastercard",
+     "w": 2.5014702227780052,
+     "v": 818078172.0
+    }
+   ],
+   "buys": [
+    {
+     "name": "Mastercard",
+     "dv": 818078172.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    },
+    {
+     "name": "Honeywell Aerospace",
+     "dv": 670940600.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    },
+    {
+     "name": "Tesla",
+     "dv": 636296384.9464027,
+     "new": false,
+     "closed": false,
+     "pct": 327.36247207091435
+    },
+    {
+     "name": "Alphabet (Google)",
+     "dv": 594939782.0,
+     "new": true,
+     "closed": false,
+     "pct": 0
+    }
+   ],
+   "sells": [
+    {
+     "name": "Schwab Charles",
+     "dv": -981648443.0,
+     "new": false,
+     "closed": true,
+     "pct": -100.0
+    },
+    {
+     "name": "Visa",
+     "dv": -749495185.2754741,
+     "new": false,
+     "closed": false,
+     "pct": -32.623431166522046
+    },
+    {
+     "name": "Thermo Fisher Scientific",
+     "dv": -687058464.1179774,
+     "new": false,
+     "closed": false,
+     "pct": -52.53334985018697
+    },
+    {
+     "name": "Meta",
+     "dv": -685353839.7439097,
+     "new": false,
+     "closed": false,
+     "pct": -50.603522452920004
+    }
+   ],
+   "link": "https://www.sec.gov/Archives/edgar/data/1103804/000110380426000010/0001103804-26-000010-index.htm"
   }
  ],
  "posts": [
@@ -1405,7 +2090,7 @@
    "id": "guru_common_2026-09-30",
    "kind": "common",
    "fund": "",
-   "text": "Какие акции держат сразу несколько крупных фондов из 10. Считаем позиции от 1% портфеля\n\n• Alphabet (Google): 8 (Berkshire Hathaway, Appaloosa, Third Point, Himalaya Capital)\n• NVIDIA: 7 (Appaloosa, Third Point, ARK Investment, Bridgewater)\n• Amazon: 6 (Appaloosa, ARK Investment, Bridgewater, Soros Fund Management)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "text": "Какие акции держат сразу несколько крупных фондов из 16. Считаем позиции от 1% портфеля\n\n• Alphabet (Google): 10 (Berkshire Hathaway, Appaloosa, Third Point, Himalaya Capital)\n• Amazon: 8 (Appaloosa, ARK Investment, Bridgewater, Soros Fund Management)\n• Meta: 8 (Appaloosa, Third Point, ARK Investment, Soros Fund Management)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": ""
   },
   {
@@ -1505,6 +2190,90 @@
    "fund": "Coatue",
    "text": "Что купил и продал за квартал Coatue\n\nПокупки:\n• Salesforce: +$1,8 млрд (новая позиция)\n• Microsoft: +$1,8 млрд (+120% акций)\n• SK Hynix: +$1,7 млрд (новая позиция)\nПродажи:\n• Forgent Power Solutions: −$1,1 млрд (вышел полностью)\n• Cerebras Systems: −$667 млн (−54% акций)\n• Eaton: −$525 млн (−25% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
    "link": "https://www.sec.gov/Archives/edgar/data/1135730/000091957426007862/0000919574-26-007862-index.htm"
+  },
+  {
+   "id": "guru_top_1166559_2026-09-30",
+   "kind": "top",
+   "fund": "Gates Foundation Trust",
+   "text": "Портфель фонда Gates Foundation Trust: $29,9 млрд, бумаг в портфеле: 25. Пять крупнейших занимают 80,6%\n\n1. Berkshire Hathaway: 20,7%\n2. Canadian Natl RY: 20,6%\n3. Caterpillar: 17,2%\n4. Waste Mgmt: 14,0%\n5. Deere: 8,0%\n6. Ecolab: 4,8%\n7. Walmart: 2,9%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/0001104659-26-128337-index.htm"
+  },
+  {
+   "id": "guru_chg_1166559_2026-09-30",
+   "kind": "chg",
+   "fund": "Gates Foundation Trust",
+   "text": "Что купил и продал за квартал Gates Foundation Trust\n\nПокупки:\n• Dollar Tree: +$155 млн (новая позиция)\nПродажи:\n• Waste Mgmt: −$1,3 млрд (−23% акций)\n• Berkshire Hathaway: −$1,1 млрд (−15% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/0001104659-26-128337-index.htm"
+  },
+  {
+   "id": "guru_top_1767640_2026-09-30",
+   "kind": "top",
+   "fund": "Public Investment Fund",
+   "text": "Портфель фонда Public Investment Fund: $29 млрд, бумаг в портфеле: 4. Пять крупнейших занимают 100,0%\n\n1. Space Exploration Techn: 80,2%\n2. Uber: 17,2%\n3. Lucid: 2,5%\n4. Claritev: 0,1%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1767640/000101143826000707/0001011438-26-000707-index.htm"
+  },
+  {
+   "id": "guru_chg_1767640_2026-09-30",
+   "kind": "chg",
+   "fund": "Public Investment Fund",
+   "text": "Что купил и продал за квартал Public Investment Fund\n\nПродажи:\n• Electronic Arts: −$5,1 млрд (вышел полностью)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1767640/000101143826000707/0001011438-26-000707-index.htm"
+  },
+  {
+   "id": "guru_top_1045810_2026-09-30",
+   "kind": "top",
+   "fund": "NVIDIA",
+   "text": "Портфель фонда NVIDIA: $48,3 млрд, бумаг в портфеле: 8. Пять крупнейших занимают 97,9%\n\n1. Space Exploration Techn: 40,7%\n2. Intel: 40,1%\n3. Coreweave: 8,5%\n4. Coherent: 4,6%\n5. Synopsys: 3,9%\n6. Nokia: 1,5%\n7. Nebius N.v: 0,6%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/0001045810-26-000084-index.htm"
+  },
+  {
+   "id": "guru_chg_1045810_2026-09-30",
+   "kind": "chg",
+   "fund": "NVIDIA",
+   "text": "Что купил и продал за квартал NVIDIA\n\nПокупки:\n• Space Exploration Techn: +$1,2 млрд (+6% акций)\nПродажи:\n• Intel: −$6,5 млрд (−25% акций)\n• Nokia: −$948 млн (−56% акций)\n• Synopsys: −$203 млн (−10% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/0001045810-26-000084-index.htm"
+  },
+  {
+   "id": "guru_top_1652044_2026-09-30",
+   "kind": "top",
+   "fund": "Alphabet",
+   "text": "Портфель фонда Alphabet: $88,3 млрд, бумаг в портфеле: 29. Пять крупнейших занимают 97,7%\n\n1. Space Exploration Techn: 94,8%\n2. CME: 1,0%\n3. Planet Labs PBC: 0,7%\n4. ARM: 0,6%\n5. Revolution Medicines: 0,6%\n6. Qualcomm: 0,6%\n7. AST Spacemobile: 0,6%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000086/0001652044-26-000086-index.htm"
+  },
+  {
+   "id": "guru_chg_1652044_2026-09-30",
+   "kind": "chg",
+   "fund": "Alphabet",
+   "text": "Что купил и продал за квартал Alphabet\n\nПокупки:\n• Space Exploration Techn: +$581 млн (+1% акций)\n• Qualcomm: +$548 млн (новая позиция)\n• Neutron: +$53,5 млн (новая позиция)\nПродажи:\n• Ethos Technologies: −$102 млн (−84% акций)\n• Gitlab: −$83,2 млн (вышел полностью)\n• Revolution Medicines: −$56 млн (−9% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000086/0001652044-26-000086-index.htm"
+  },
+  {
+   "id": "guru_top_1061165_2026-09-30",
+   "kind": "top",
+   "fund": "Lone Pine Capital",
+   "text": "Портфель фонда Lone Pine Capital: $15,3 млрд, бумаг в портфеле: 31. Пять крупнейших занимают 32,5%\n\n1. Amazon: 9,1%\n2. Danaher: 7,1%\n3. Meta: 5,9%\n4. Visa: 5,2%\n5. TSMC: 5,1%\n6. ASML: 5,0%\n7. Alphabet (Google): 4,8%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1061165/000091957426008115/0000919574-26-008115-index.htm"
+  },
+  {
+   "id": "guru_chg_1061165_2026-09-30",
+   "kind": "chg",
+   "fund": "Lone Pine Capital",
+   "text": "Что купил и продал за квартал Lone Pine Capital\n\nПокупки:\n• Amazon: +$1,4 млрд (новая позиция)\n• Danaher: +$1,1 млрд (новая позиция)\n• Meta: +$908 млн (новая позиция)\nПродажи:\n• Seagate Technology Hldngs PL: −$965 млн (вышел полностью)\n• Home Depot: −$918 млн (вышел полностью)\n• Linde: −$809 млн (вышел полностью)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1061165/000091957426008115/0000919574-26-008115-index.htm"
+  },
+  {
+   "id": "guru_top_1103804_2026-09-30",
+   "kind": "top",
+   "fund": "Viking Global",
+   "text": "Портфель фонда Viking Global: $32,7 млрд, бумаг в портфеле: 79. Пять крупнейших занимают 21,2%\n\n1. TSMC: 5,4%\n2. Visa: 4,7%\n3. Air Products and Chemicals I: 4,2%\n4. Jpmorgan Chase: 3,5%\n5. Fortive: 3,3%\n6. Sherwin Williams: 2,8%\n7. Adaptive Biotechnologies COR: 2,7%\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1103804/000110380426000010/0001103804-26-000010-index.htm"
+  },
+  {
+   "id": "guru_chg_1103804_2026-09-30",
+   "kind": "chg",
+   "fund": "Viking Global",
+   "text": "Что купил и продал за квартал Viking Global\n\nПокупки:\n• Mastercard: +$818 млн (новая позиция)\n• Honeywell Aerospace: +$671 млн (новая позиция)\n• Tesla: +$636 млн (+327% акций)\nПродажи:\n• Schwab Charles: −$982 млн (вышел полностью)\n• Visa: −$749 млн (−33% акций)\n• Thermo Fisher Scientific: −$687 млн (−53% акций)\n\nОтчёт 13F на 30 сентября 2026: только бумаги на биржах США, выходит с задержкой до 45 дней. Не индивидуальная инвестиционная рекомендация.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1103804/000110380426000010/0001103804-26-000010-index.htm"
   }
  ]
 }
