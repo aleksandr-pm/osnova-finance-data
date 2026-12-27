@@ -1,0 +1,25 @@
+name: property-research
+# Разбор чужих публичных аккаунтов по недвижимости (только чтение). Запуск: изменить property/research/request.txt
+on:
+  push:
+    branches: [main]
+    paths: ["property/research/request.txt"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN_PROP || secrets.IG_TOKEN }}
+          IG_USER_ID_PROP: ${{ secrets.IG_USER_ID_PROP }}
+        run: python property/research.py
+      - run: |
+          git config user.name "osnova-bot"; git config user.email "osnova-bot@users.noreply.github.com"
+          git add property/research; git commit -m "property: research [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
