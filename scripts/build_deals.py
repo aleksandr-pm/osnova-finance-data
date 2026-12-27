@@ -78,7 +78,14 @@ def short(name):
 
 def money(v, sign=False):
     a = abs(v)
-    s = f"{a / 1e9:.1f} млрд".replace(".0 ", " ").replace(".", ",") if a >= 1e9 else f"{a / 1e6:.0f} млн"
+    if a >= 1e9:
+        s = f"{a / 1e9:.1f} млрд".replace(".0 ", " ").replace(".", ",")
+    elif a >= 1e7:
+        s = f"{a / 1e6:.0f} млн"
+    elif a >= 1e6:  # мелкие суммы бывают в покупках директоров
+        s = f"{a / 1e6:.1f} млн".replace(".0 ", " ").replace(".", ",")
+    else:
+        s = f"{a / 1e3:.0f} тыс."
     pre = ("+" if v > 0 else "−") if sign else ""
     return f"{pre}${s}"
 
