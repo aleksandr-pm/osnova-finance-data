@@ -1,0 +1,16 @@
+name: threads-delete
+# Удаление постов Threads @osnova_finance по id из bank/threads_delete.txt. Только ручной запуск, удаление необратимо.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: python scripts/threads_delete.py

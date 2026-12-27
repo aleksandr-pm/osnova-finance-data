@@ -140,17 +140,17 @@ def logo_of(name):
     return p if os.path.exists(p) else None
 
 
-def header(d, im, hero, compact=False):
+def header(d, im, hero, compact=False, label="СДЕЛКИ ИНВЕСТОРОВ"):
     """Шапка: с логотипом компании бордовая панель, без него строка бренда на светлом. Возвращает y начала заголовка."""
     lp = logo_of(hero) if hero else None
     if not lp:
         ring(d, M + 16, 96, 16, OX, BG)
-        spaced(d, M + 46, 85, "OSNOVA · СДЕЛКИ ИНВЕСТОРОВ", font(20, 500), OX, 3)
+        spaced(d, M + 46, 85, "OSNOVA · " + label, font(20, 500), OX, 3)
         return 170
     ph = 330 if compact else 430
     d.rectangle([0, 0, W, ph], fill=OX)
     ring(d, M + 16, 70, 16, BG, OX)
-    spaced(d, M + 46, 59, "OSNOVA · СДЕЛКИ ИНВЕСТОРОВ", font(20, 500), BG, 3)
+    spaced(d, M + 46, 59, "OSNOVA · " + label, font(20, 500), BG, 3)
     s = 190 if compact else 270
     x0, y0 = (W - s) // 2, 112 if compact else 120
     d.rectangle([x0, y0, x0 + s, y0 + s], fill=BG)
@@ -186,10 +186,10 @@ def bars(d, y, foot, rows, lead=None):
         y += rh
 
 
-def card(pid, hook, sub, rows, source, hero=None, facts=None, rows_title=None):
+def card(pid, hook, sub, rows, source, hero=None, facts=None, rows_title=None, label="СДЕЛКИ ИНВЕСТОРОВ", lead=None, folder=None):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
-    y = header(d, im, hero, compact=bool(facts))
+    y = header(d, im, hero, compact=bool(facts), label=label)
     y = draw_hook(d, y, hook, T)
     d.text((M, y + 10), sub, font=font(28), fill=SUB)
     y += 84
@@ -205,10 +205,11 @@ def card(pid, hook, sub, rows, source, hero=None, facts=None, rows_title=None):
             d.rectangle([M, y, W - M, y], fill=LINE)
             d.text((M, y + 24), rows_title, font=font(28, 500), fill=INK)
             y += 80
-        bars(d, y, foot, rows, lead=hero)
-    os.makedirs(CARDS, exist_ok=True)
-    im.save(os.path.join(CARDS, pid + ".jpg"), quality=90)
-    return f"cards_deals/{pid}.jpg"
+        bars(d, y, foot, rows, lead=lead or hero)
+    out = os.path.join(ROOT, "bank", folder) if folder else CARDS
+    os.makedirs(out, exist_ok=True)
+    im.save(os.path.join(out, pid + ".jpg"), quality=90)
+    return f"{folder or 'cards_deals'}/{pid}.jpg"
 
 
 # ───────── посты ─────────

@@ -1,7 +1,7 @@
 name: deals
 # Сделки инвесторов в Threads @osnova_finance (scripts/publish_deals.py). С 27.12.2026.
 # Формат по образцу Eaves и stockstoearn: имя, действие, сумма, карточка с логотипом компании.
-# 4 поста в день по Дубаю: 08:23, 12:23, 16:23, 21:23. Очередь bank/deals.json собирает scripts/build_deals.py
+# 4 поста в день по Дубаю: 08:23, 12:23, 16:23, 21:23. Каждый третий пост о людях (bank/people.json, scripts/build_people.py). Очередь bank/deals.json собирает scripts/build_deals.py
 # из bank/gurus.json (workflow build-gurus). Ручной запуск из сессии Claude: изменить bank/deals_now.txt.
 on:
   workflow_dispatch:

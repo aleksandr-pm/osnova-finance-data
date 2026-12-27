@@ -13,6 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from publish import post_threads, raw  # noqa: E402
 
 SRC = "bank/deals.json"
+PEOPLE = "bank/people.json"
 STATE = "bank/state_deals.json"
 DRY = os.environ.get("DRY_RUN") == "yes"
 LINK = "https://t.me/+sUoaHcDSC5NjNTQ6"  # пригласительная ссылка Telegram для Threads @osnova_finance (код th)
@@ -28,11 +29,18 @@ def main():
     posts = json.load(open(SRC, encoding="utf-8"))["posts"]
     st = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"done": [], "log": []}
     todo = [p for p in posts if p["id"] not in st["done"]]
+    # 27.12: посты о людях (bank/people.json) идут каждым третьим, пока не кончатся
+    if os.path.exists(PEOPLE):
+        ppl = [p for p in json.load(open(PEOPLE, encoding="utf-8"))["posts"] if p["id"] not in st["done"]]
+        if ppl and (len(st["done"]) % 3 == 2 or not todo):
+            todo = [ppl[0]] + todo
+        if ppl and todo and todo[0]["kind"] != "people":
+            print(f"в очереди людей: {len(ppl)}")
     if not todo:
         print("все сделки вышли, новые появятся со свежими отчётами 13F")
         return 0
     if len(todo) <= 8:
-        print(f"ВНИМАНИЕ: в очереди сделок осталось {len(todo)} постов")
+        print(f"ВНИМАНИЕ: в очереди осталось {len(todo)} постов")
     p = todo[0]
     img = raw(p["card"])
     print(f"{p['id']}, осталось после него {len(todo) - 1}\n{img}\n{p['text']}")
@@ -47,7 +55,7 @@ def main():
     st["log"].append({"id": p["id"], "kind": p["kind"], "post": pid, "t": time.strftime("%Y-%m-%d %H:%M"), "link": True, "img": True})
     json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     try:
-        post_threads(tok, REPLY.format(LINK), [], reply_to=pid)
+        post_threads(tok, p["reply"].format(link=LINK) if p.get("reply") else REPLY.format(LINK), [], reply_to=pid)
     except Exception as e:  # noqa: BLE001  ссылка в ответе не должна ломать пост
         print("ответ со ссылкой не вышел:", e)
     print("опубликовано:", pid)
