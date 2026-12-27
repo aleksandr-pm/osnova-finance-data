@@ -1,15 +1,29 @@
 каталог индексов: 342 файлов, последние: ['form.20261218.idx', 'form.20261221.idx', 'form.20261222.idx', 'form.20261223.idx']
-2026-12-07: отчётов 1182, покупок 293
-2026-12-08: отчётов 1210, покупок 242
-2026-12-09: отчётов 1195, покупок 305
-2026-12-10: отчётов 1072, покупок 251
-2026-12-11: отчётов 1492, покупок 275
-2026-12-14: отчётов 1489, покупок 268
-2026-12-15: отчётов 1468, покупок 378
-2026-12-16: отчётов 1677, покупок 302
-2026-12-17: отчётов 2179, покупок 289
-2026-12-18: отчётов 1398, покупок 254
-2026-12-21: отчётов 1398, покупок 315
-2026-12-22: отчётов 1240, покупок 196
-2026-12-23: отчётов 907, покупок 415
-SEC ответил 403: нужен секрет SEC_UA с названием и контактным адресом (см. workflow build-insiders)
+2026-12-24 индекса нет
+2026-12-25 индекса нет
+дней прочитано: 13, покупок за 90 дней: 3451, серий: 238, кластеров: 32
+  14 дн.    2,462,831 API    Agora, Inc.                  Zhao Bin                   Chief Executive Offi
+  14 дн.    2,288,894 YSG    Yatsen Holding Ltd           Yang Donghao               Chief Financial Offi
+  13 дн.   45,512,863 TEAM   Atlassian Corp               Cannon-Brookes Michael     CEO, Co-Founder
+  12 дн.    7,901,613 MXF    MEXICO FUND INC              Saba Capital Management, L 10% owner
+  12 дн.      375,200 DCM    DeFi Capital Markets, Inc.   AULT MILTON C III          Director
+  11 дн.    2,431,703 BBCI   Bradbury Capital Inc.        LOO SEE YUEN               Chief Executive Offi
+  11 дн.      435,907 BZUN   Baozun Inc.                  Qiu Wenbin                 Chief Executive Offi
+  10 дн.   11,637,419 LEO    BNY MELLON STRATEGIC MUNICIP Saba Capital Management, L 10% owner
+  10 дн.    2,930,727 VANI   Vivani Medical, Inc.         Williams Gregg             Director
+  10 дн.    2,427,888 LX     LexinFintech Holdings Ltd.   Xiao Wenjie                Chief Executive Offi
+  9 дн.    1,786,328 GLP    GLOBAL PARTNERS LP           Global GP LLC              
+  9 дн.      430,928 AMS    AMERICAN SHARED HOSPITAL SER Stachowiak Raymond C       Executive Chairman
+  8 дн.   15,043,785 GF     NEW GERMANY FUND INC         Saba Capital Management, L 10% owner
+  8 дн.    2,423,441 TISI   TEAM INC                     Roeder Clinton William     Chief Financial Offi
+  7 дн.    9,997,825 TCPC   BlackRock TCP Capital Corp.  Saba Capital Management, L 10% owner
+  кластер 30 чел.      575,508 TSM    TAIWAN SEMICONDUCTOR MANUFACTU
+  кластер 9 чел.    2,748,190 MTDR   Matador Resources Co
+  кластер 8 чел.      669,148 LFMD   LifeMD, Inc.
+  кластер 7 чел.      310,753 UBCP   UNITED BANCORP INC /OH/
+  кластер 6 чел.      815,647 CTRN   Citi Trends Inc
+  кластер 5 чел.  143,910,327 NONE   Sixth Street Lending Partners
+  кластер 5 чел.    1,386,588 CAPL   CrossAmerica Partners LP
+  кластер 5 чел.      536,771 OPAL   OPAL Fuels Inc.
+  кластер 5 чел.      342,812 FISI   FINANCIAL INSTITUTIONS INC
+  кластер 4 чел.  134,587,500 NONE   Diameter Credit Co
