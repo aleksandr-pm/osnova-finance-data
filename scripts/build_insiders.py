@@ -35,14 +35,21 @@ BAN = re.compile(r"\b(REIT|REALTY|REAL ESTATE|PROPERT|HOMES|HOMEBUILD|LAND CO)",
 BAN_SIC = re.compile(r"^(65\d\d|6798|1531)$")
 
 
+OK_SEEN = False  # был ли хоть один удачный ответ SEC за этот запуск
+
+
 def get(url):
+    global OK_SEEN
     for a in range(4):
         try:
             r = requests.get(url, headers=UA, timeout=60)
             if r.status_code == 200:
+                OK_SEEN = True
                 time.sleep(0.14)
                 return r.text
-            if r.status_code == 403:  # SEC не принял строку User-Agent: дни не помечаем прочитанными
+            if r.status_code == 403 and OK_SEEN:  # SEC отвечает 403 и на файл, которого ещё нет (индекс за последний день)
+                return None
+            if r.status_code == 403:  # первый же запрос отклонён: SEC не принял строку User-Agent
                 raise SystemExit("SEC ответил 403: нужен секрет SEC_UA с названием и контактным адресом (см. workflow build-insiders)")
             if r.status_code == 404:
                 return None
