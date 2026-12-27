@@ -8,7 +8,7 @@ on:
       days_back: { description: "сколько календарных дней читать", default: "21" }
   push:
     branches: [main]
-    paths: ["scripts/build_insiders.py"]
+    paths: ["scripts/build_insiders.py", "bank/insiders_now.txt"]
   schedule:
     - cron: "11 2 * * *"
 permissions:
@@ -24,7 +24,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q requests
       - env:
-          SEC_UA: "OSNOVA Finance ${{ github.repository_owner }}@users.noreply.github.com"
+          # SEC отвечает 403 без настоящего контакта в User-Agent. Секрет SEC_UA задаёт владелец репозитория:
+          # строка вида «OSNOVA Finance адрес@почты». Без секрета сборка останавливается с понятной ошибкой.
+          SEC_UA: ${{ secrets.SEC_UA }}
           DAYS_BACK: ${{ github.event.inputs.days_back || '21' }}
         run: mkdir -p bank/logs && python scripts/build_insiders.py 2>&1 | tee bank/logs/insiders.txt
       - if: always()

@@ -26,7 +26,7 @@ import requests
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "bank", "insiders_raw.json")
 OUT = os.path.join(ROOT, "bank", "insiders.json")
-UA = {"User-Agent": os.environ.get("SEC_UA", "OSNOVA Finance data"), "Accept-Encoding": "gzip, deflate"}
+UA = {"User-Agent": os.environ.get("SEC_UA") or "OSNOVA Finance data", "Accept-Encoding": "gzip, deflate"}
 DAYS_BACK = int(os.environ.get("DAYS_BACK", "21"))
 MAX_FILINGS = int(os.environ.get("MAX_FILINGS", "60000"))  # предохранитель на один запуск
 WINDOW = 90          # дней для серии и кластера
@@ -42,9 +42,11 @@ def get(url):
             if r.status_code == 200:
                 time.sleep(0.14)
                 return r.text
-            print("  HTTP", r.status_code, url, flush=True)
-            if r.status_code in (403, 404):
+            if r.status_code == 403:  # SEC не принял строку User-Agent: дни не помечаем прочитанными
+                raise SystemExit("SEC ответил 403: нужен секрет SEC_UA с названием и контактным адресом (см. workflow build-insiders)")
+            if r.status_code == 404:
                 return None
+            print("  HTTP", r.status_code, url, flush=True)
         except Exception as e:  # noqa: BLE001
             print("  ошибка", e, url, flush=True)
         time.sleep(4 * (a + 1))
