@@ -1923,6 +1923,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "col_duel_ny_gdp_pcap_pp_cd_ru_tr_pl",
+   "block": "cis",
+   "fmt": "columns",
+   "at": "2026-12-28T17:55:52.412618+00:00",
+   "post": "18122312333016154",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "cis",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
