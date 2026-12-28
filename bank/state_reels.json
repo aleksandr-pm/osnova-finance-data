@@ -1912,6 +1912,17 @@
    "slot": "stocks",
    "prog": "invest_stock",
    "voice": false
+  },
+  {
+   "id": "inv_qqq_5y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-28T14:51:11.102035+00:00",
+   "post": "18115352861315787",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "insiders",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
