@@ -1901,6 +1901,17 @@
    "slot": "markets",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "inv_dis_10y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-28T11:51:00.062715+00:00",
+   "post": "18138273478826627",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "stocks",
+   "prog": "invest_stock",
+   "voice": false
   }
  ]
 }
