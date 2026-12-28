@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-21-CRWD",
-  "caption": "📊 Акции <b>CrowdStrike</b> выросли на 5,82% за 18 декабря\nЗа полгода: +51,10%, цена $255,14\n\n#графикдня",
-  "t": 1797855538,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-21-CRWD.png"
- },
- {
   "id": "alert-2026-12-21-AMAT-d",
   "caption": "⚡️🔻 <b>Applied Materials</b> (AMAT) −5,02% за день, $311,8\n\n#алерт",
   "t": 1797870711
@@ -164,5 +158,11 @@
   "id": "alert-2026-12-28-MSTR-d",
   "caption": "⚡️🔻 <b>Strategy</b> (MSTR) −5,01% за день, $62,6\n\n#алерт",
   "t": 1798475523
+ },
+ {
+  "id": "chart-2026-12-28-BZF",
+  "caption": "📊 <b>Нефть Brent</b> −3,51% за день\nЗа полгода: +19,77%, цена $87,61\n\n#графикдня",
+  "t": 1798476494,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-28-BZF.png"
  }
 ]
