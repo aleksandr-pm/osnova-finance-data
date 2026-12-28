@@ -102,7 +102,8 @@
   "booking",
   "ford",
   "deere",
-  "lockheed"
+  "lockheed",
+  "ebay"
  ],
  "log": [
   {
@@ -761,6 +762,13 @@
    "t": "2026-12-28 20:17",
    "ts": 1798489063,
    "link": true
+  },
+  {
+   "id": "ebay",
+   "post": "17920113738569827",
+   "t": "2026-12-28 22:48",
+   "ts": 1798498139,
+   "link": false
   }
  ],
  "finance_done": [
