@@ -100,7 +100,8 @@
   "elililly",
   "amgen",
   "booking",
-  "ford"
+  "ford",
+  "deere"
  ],
  "log": [
   {
@@ -745,6 +746,13 @@
    "t": "2026-12-28 12:03",
    "ts": 1798459421,
    "link": true
+  },
+  {
+   "id": "deere",
+   "post": "18120518048130193",
+   "t": "2026-12-28 17:07",
+   "ts": 1798477678,
+   "link": false
   }
  ],
  "finance_done": [
