@@ -1,11 +1,5 @@
 [
  {
-  "id": "reel-col_duel_ny_gdp_mktp_cd_jp_cn",
-  "t": 1798307450,
-  "caption": "📈 <b>Китай обогнал Японию в 2010 году</b>\n\n<b>ВВП: Япония и Китай, 2025 год и рост с 2000</b>\n1. 🇨🇳 Китай: $19,5 трлн, рост в 15,9 раза\n2. 🇯🇵 Япония: $4,4 трлн\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_mktp_cd_jp_cn.jpg"
- },
- {
   "id": "report-kraftheinz",
   "t": 1798313609,
   "caption": "📊 <b>Kraft Heinz: убыток при выручке $24,9 млрд</b>\n\nKraft Heinz: кетчуп Heinz, сыр Philadelphia и десятки других продуктовых марок\n\nВыручка: $24,9 млрд, −3% за год, −6% за три года\nЧистый убыток: $5,8 млрд, годом раньше была прибыль $2,7 млрд\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: $26,48 млрд · $2,36 млрд\n2023: $26,64 млрд · $2,85 млрд\n2024: $25,85 млрд · $2,74 млрд\n2025: $24,94 млрд · −$5,85 млрд\n\n#разбор",
@@ -112,5 +106,11 @@
   "t": 1798477678,
   "caption": "📊 <b>Deere: прибыль −29% за год</b>\n\nDeere выпускает тракторы и комбайны John Deere\n\nВыручка: $45,7 млрд, −12% за год, −25% за два года\nЧистая прибыль: $5 млрд, −29%\n\nИз каждого доллара выручки в прибыли остаются 11 центов, годом раньше было 14\n\n<b>Выручка · чистая прибыль по годам</b>\n2023: $61,25 млрд · $10,17 млрд\n2024: $51,72 млрд · $7,1 млрд\n2025: $45,68 млрд · $5,03 млрд\n\n#разбор",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/deere.jpg"
+ },
+ {
+  "id": "reel-col_duel_ny_gdp_pcap_pp_cd_ru_tr_pl",
+  "t": 1798480552,
+  "caption": "📈 <b>Россия обогнала Турцию в 2005 году</b>\n\n<b>ВВП на человека по паритету: Россия, Турция, Польша, 2025 год и рост с 2000</b>\n1. 🇵🇱 Польша: $54 591, рост в 5,1 раза\n2. 🇷🇺 Россия: $49 568, рост в 7,3 раза\n3. 🇹🇷 Турция: $45 446, рост в 4,9 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_ny_gdp_pcap_pp_cd_ru_tr_pl.jpg"
  }
 ]
