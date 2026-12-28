@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-21-AMAT-d",
-  "caption": "⚡️🔻 <b>Applied Materials</b> (AMAT) −5,02% за день, $311,8\n\n#алерт",
-  "t": 1797870711
- },
- {
   "id": "chart-2026-12-21-AMAT",
   "caption": "📊 Акции <b>Applied Materials</b> упали на 5,15% за день\nЗа полгода: −51,35%, цена $311,42\n\n#графикдня",
   "t": 1797871675,
@@ -164,5 +159,11 @@
   "caption": "📊 <b>Нефть Brent</b> −3,51% за день\nЗа полгода: +19,77%, цена $87,61\n\n#графикдня",
   "t": 1798476494,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-28-BZF.png"
+ },
+ {
+  "id": "evening-2026-12-28",
+  "caption": "📈 <b>Итоги дня 28 декабря</b>\n\nS&P 500 −0,16%, Nasdaq −0,38%, Dow Jones −0,11%\nНефть Brent −2,89%, Золото −1,03%\n\n#итогидня",
+  "t": 1798493215,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-28.png"
  }
 ]
