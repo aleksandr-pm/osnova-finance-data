@@ -1890,6 +1890,17 @@
    "slot": "world",
    "prog": "country",
    "voice": false
+  },
+  {
+   "id": "col_duel_ny_gdp_mktp_cd_jp_de",
+   "block": "economy",
+   "fmt": "columns",
+   "at": "2026-12-28T08:50:56.271744+00:00",
+   "post": "18084695129387927",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "markets",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
