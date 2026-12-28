@@ -1,11 +1,5 @@
 [
  {
-  "id": "chart-2026-12-18-MU",
-  "caption": "📊 Акции <b>Micron</b> упали на 8,28% за день\nЗа полгода: −30,46%, цена $788,54\n\n#графикдня",
-  "t": 1797612449,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-18-MU.png"
- },
- {
   "id": "evening-2026-12-18",
   "caption": "📈 <b>Итоги дня 18 декабря</b>\n\nS&P 500 +1,46%, Nasdaq +1,92%, Dow Jones +1,23%\nНефть Brent −1,70%, Золото −1,70%\n\n#итогидня",
   "t": 1797628879,
@@ -165,5 +159,11 @@
   "caption": "📊 Акции <b>ServiceNow</b> выросли на 2,79% за 24 декабря\nЗа полгода: −10,34%, цена $80,26\n\n#графикдня",
   "t": 1798217269,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-25-NOW.png"
+ },
+ {
+  "id": "chart-2026-12-28-DELL",
+  "caption": "📊 Акции <b>Dell</b> выросли на 2,48% за 24 декабря\nЗа полгода: −9,71%, цена $369,71\n\n#графикдня",
+  "t": 1798460313,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-28-DELL.png"
  }
 ]
