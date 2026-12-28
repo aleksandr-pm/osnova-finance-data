@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_es (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/33e2ad952489/bank/cards_markets/mkt_country_cap_es.jpg
+threads_report: mkt_country_earn_us (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/2a2634320ae7/bank/cards_markets/mkt_country_earn_us.jpg
 ---
-Самые дорогие компании Испании, декабрь 2026:
-1. 🇪🇸 Inditex · $198 млрд
-2. 🇪🇸 Iberdrola · $165 млрд
-3. 🇪🇸 Santander · $156 млрд
-4. 🇪🇸 Banco Bilbao Vizcaya Argentaria · $121 млрд
-5. 🇪🇸 CaixaBank · $78,1 млрд
-6. 🇪🇸 Endesa · $46,7 млрд
-7. 🇪🇸 Aena · $45 млрд
-8. 🇪🇸 Ferrovial · $43,5 млрд
-9. 🇪🇸 Repsol · $30,7 млрд
-10. 🇪🇸 Naturgy · $30,7 млрд
-№1: Inditex, $198 млрд.
+Самые прибыльные компании США, декабрь 2026:
+1. 🇺🇸 Alphabet (Google) · $288 млрд
+2. 🇺🇸 NVIDIA · $230 млрд
+3. 🇺🇸 Microsoft · $178 млрд
+4. 🇺🇸 Amazon · $174 млрд
+5. 🇺🇸 Apple · $159 млрд
+6. 🇺🇸 Micron Technology · $99,7 млрд
+7. 🇺🇸 Berkshire Hathaway · $96 млрд
+8. 🇺🇸 JPMorgan Chase · $85,3 млрд
+9. 🇺🇸 Meta · $78,9 млрд
+10. 🇺🇸 Exxon Mobil · $55,7 млрд
+Alphabet (Google): прибыль $288 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Threads: без ссылки на Telegram
-Опубликовано: 18436293901151572. Осталось новых рейтингов: 42
-exit=0 2026-12-27T18:50:48Z
+Threads: с картинкой
+Ответ со ссылкой: 17967102275998299
+Опубликовано: 18105804323432492. Осталось новых рейтингов: 41
+exit=0 2026-12-28T14:07:57Z
