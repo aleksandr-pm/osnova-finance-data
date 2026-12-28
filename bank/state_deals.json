@@ -5,7 +5,8 @@
   "people_world_5",
   "deal_one_1029160_2026-09-30",
   "deal_cross_buys_SpaceX_2026-09-30",
-  "people_exussr_1"
+  "people_exussr_1",
+  "deal_one_1167483_2026-09-30"
  ],
  "log": [
   {
@@ -53,6 +54,14 @@
    "kind": "people",
    "post": "17922686484264672",
    "t": "2026-12-28 19:19",
+   "link": true,
+   "img": true
+  },
+  {
+   "id": "deal_one_1167483_2026-09-30",
+   "kind": "deal",
+   "post": "18519417022111187",
+   "t": "2026-12-28 22:45",
    "link": true,
    "img": true
   }
