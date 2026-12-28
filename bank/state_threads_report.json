@@ -150,6 +150,15 @@
    "post": "18105804323432492",
    "link": true,
    "img": true
+  },
+  {
+   "id": "mkt_country_cap_kz",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-28T23:49:45.885122+00:00",
+   "post": "18434141206158626",
+   "link": true,
+   "img": false
   }
  ]
 }
