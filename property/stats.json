@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T23:23:35.527042+00:00",
+ "at": "2026-12-28T06:54:26.731936+00:00",
  "followers": 4,
  "media": [
   {
@@ -959,7 +959,7 @@
    "comments": 0,
    "permalink": "https://www.instagram.com/p/DgjmGL4mOPY/",
    "reach": 0,
-   "views": 0,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -2258,8 +2258,8 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/p/DhYgp1UGiAA/",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -2368,12 +2368,30 @@
    "likes": 1,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhdL4mrikIb/",
-   "reach": 18,
-   "views": 21,
+   "reach": 26,
+   "views": 31,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5155
+   "ig_reels_avg_watch_time": 5670
+  },
+  {
+   "id": "v6_b6_bldpsf",
+   "post": "18143509966634151",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "09:00",
+   "at": "2026-12-28T05:00:38.358623+00:00",
+   "likes": 1,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/Dhes4C8qGAV/",
+   "reach": 65,
+   "views": 86,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2896
   }
  ],
  "notes": [],
