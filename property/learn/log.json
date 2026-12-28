@@ -617,5 +617,470 @@
    ],
    "note": "Фоны с лицами не использовать: officein_2, window_0, window_2 (в дополнение к officein_1); keys_0 не по теме."
   }
+ },
+ {
+  "date": "2026-12-28",
+  "measured_at": "2026-12-28T07:30Z",
+  "stats_at": "2026-12-28T06:54:26.731936+00:00",
+  "followers": 4,
+  "reels": [
+   {
+    "id": "v5_ln_5",
+    "format": "v5",
+    "posted_at": "2026-12-15T07:06:08Z",
+    "age_h": 312,
+    "dubai_time": "11:06",
+    "views": 17,
+    "reach": 15,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 2528
+   },
+   {
+    "id": "v7_fx_t10",
+    "format": "v7",
+    "posted_at": "2026-12-16T04:34:08Z",
+    "age_h": 290,
+    "dubai_time": "08:34",
+    "views": 24,
+    "reach": 22,
+    "likes": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 2375
+   },
+   {
+    "id": "v5_rk_10y",
+    "format": "v5",
+    "posted_at": "2026-12-16T19:40:49Z",
+    "age_h": 275,
+    "dubai_time": "23:40",
+    "views": 135,
+    "reach": 110,
+    "likes": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 4125
+   },
+   {
+    "id": "st10_d2",
+    "format": "st10",
+    "posted_at": "2026-12-16T23:15:34Z",
+    "age_h": 272,
+    "dubai_time": "03:15",
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1642
+   },
+   {
+    "id": "v7_fx_t11",
+    "format": "v7",
+    "posted_at": "2026-12-17T16:04:39Z",
+    "age_h": 255,
+    "dubai_time": "20:04",
+    "views": 16,
+    "reach": 13,
+    "likes": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1030
+   },
+   {
+    "id": "st10_e2",
+    "format": "st10",
+    "posted_at": "2026-12-17T20:45:34Z",
+    "age_h": 250,
+    "dubai_time": "00:45",
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 4284
+   },
+   {
+    "id": "v5_ln_6",
+    "format": "v5",
+    "posted_at": "2026-12-18T15:58:24Z",
+    "age_h": 231,
+    "dubai_time": "19:58",
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 869
+   },
+   {
+    "id": "v7_fx_wait_JLT",
+    "format": "v7",
+    "posted_at": "2026-12-19T15:12:26Z",
+    "age_h": 208,
+    "dubai_time": "19:12",
+    "views": 37,
+    "reach": 32,
+    "likes": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 2072
+   },
+   {
+    "id": "st10_a1",
+    "format": "st10",
+    "posted_at": "2026-12-19T19:10:14Z",
+    "age_h": 204,
+    "dubai_time": "23:10",
+    "views": 19,
+    "reach": 18,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 6808
+   },
+   {
+    "id": "sq_oil",
+    "format": "sq",
+    "posted_at": "2026-12-20T08:35:53Z",
+    "age_h": 190,
+    "dubai_time": "12:35",
+    "views": 17,
+    "reach": 15,
+    "likes": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 2726
+   },
+   {
+    "id": "sn_sales",
+    "format": "sn",
+    "posted_at": "2026-12-20T12:17:30Z",
+    "age_h": 187,
+    "dubai_time": "16:17",
+    "views": 7,
+    "reach": 6,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1666
+   },
+   {
+    "id": "sq_occ",
+    "format": "sq",
+    "posted_at": "2026-12-20T15:29:04Z",
+    "age_h": 184,
+    "dubai_time": "19:29",
+    "views": 55,
+    "reach": 49,
+    "likes": 0,
+    "saves": 1,
+    "shares": 0,
+    "avg_watch_ms": 2600
+   },
+   {
+    "id": "st10_n1",
+    "format": "st10",
+    "posted_at": "2026-12-20T20:18:37Z",
+    "age_h": 179,
+    "dubai_time": "00:18",
+    "views": 86,
+    "reach": 73,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 4352
+   },
+   {
+    "id": "sn_adgm",
+    "format": "sn",
+    "posted_at": "2026-12-21T12:56:11Z",
+    "age_h": 162,
+    "dubai_time": "16:56",
+    "views": 17,
+    "reach": 16,
+    "likes": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 2524
+   },
+   {
+    "id": "sq_cost",
+    "format": "sq",
+    "posted_at": "2026-12-21T19:28:27Z",
+    "age_h": 156,
+    "dubai_time": "23:28",
+    "views": 25,
+    "reach": 22,
+    "likes": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1691
+   },
+   {
+    "id": "st10_n2",
+    "format": "st10",
+    "posted_at": "2026-12-21T23:15:38Z",
+    "age_h": 152,
+    "dubai_time": "03:15",
+    "views": 13,
+    "reach": 10,
+    "likes": 0,
+    "saves": 1,
+    "shares": 0,
+    "avg_watch_ms": 4625
+   },
+   {
+    "id": "sn_retail",
+    "format": "sn",
+    "posted_at": "2026-12-22T12:38:20Z",
+    "age_h": 138,
+    "dubai_time": "16:38",
+    "views": 6,
+    "reach": 6,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 874
+   },
+   {
+    "id": "sv_bb_jlt",
+    "format": "sv",
+    "posted_at": "2026-12-22T17:16:18Z",
+    "age_h": 134,
+    "dubai_time": "21:16",
+    "views": 7,
+    "reach": 7,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 2156
+   },
+   {
+    "id": "st10_n3",
+    "format": "st10",
+    "posted_at": "2026-12-22T21:40:44Z",
+    "age_h": 129,
+    "dubai_time": "01:40",
+    "views": 16,
+    "reach": 14,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 8729
+   },
+   {
+    "id": "sq_difc",
+    "format": "sq",
+    "posted_at": "2026-12-23T12:14:58Z",
+    "age_h": 115,
+    "dubai_time": "16:14",
+    "views": 3,
+    "reach": 3,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1044
+   },
+   {
+    "id": "sv_bh_dso",
+    "format": "sv",
+    "posted_at": "2026-12-23T16:53:49Z",
+    "age_h": 110,
+    "dubai_time": "20:53",
+    "views": 10,
+    "reach": 10,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1488
+   },
+   {
+    "id": "st10_n4",
+    "format": "st10",
+    "posted_at": "2026-12-23T21:32:05Z",
+    "age_h": 105,
+    "dubai_time": "01:32",
+    "views": 3,
+    "reach": 3,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 7487
+   },
+   {
+    "id": "sn_vac",
+    "format": "sn",
+    "posted_at": "2026-12-24T12:23:37Z",
+    "age_h": 91,
+    "dubai_time": "16:23",
+    "views": 7,
+    "reach": 7,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1887
+   },
+   {
+    "id": "sv_bb_shop",
+    "format": "sv",
+    "posted_at": "2026-12-24T16:52:58Z",
+    "age_h": 86,
+    "dubai_time": "20:52",
+    "views": 7,
+    "reach": 7,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 2051
+   },
+   {
+    "id": "st10_n5",
+    "format": "st10",
+    "posted_at": "2026-12-24T21:28:40Z",
+    "age_h": 82,
+    "dubai_time": "01:28",
+    "views": 9,
+    "reach": 9,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1758
+   },
+   {
+    "id": "sm_asked",
+    "format": "sm",
+    "posted_at": "2026-12-25T12:09:20Z",
+    "age_h": 67,
+    "dubai_time": "16:09",
+    "views": 13,
+    "reach": 13,
+    "likes": 2,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1210
+   },
+   {
+    "id": "sq_jlt",
+    "format": "sq",
+    "posted_at": "2026-12-25T16:52:37Z",
+    "age_h": 62,
+    "dubai_time": "20:52",
+    "views": 10,
+    "reach": 10,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1637
+   },
+   {
+    "id": "st10_n6",
+    "format": "st10",
+    "posted_at": "2026-12-25T21:33:58Z",
+    "age_h": 57,
+    "dubai_time": "01:33",
+    "views": 13,
+    "reach": 12,
+    "likes": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_ms": 1014
+   }
+  ],
+  "overall_median_views": 13.0,
+  "formats": {
+   "v5": {
+    "n": 3,
+    "median_views": 17,
+    "views": [
+     17,
+     135,
+     2
+    ]
+   },
+   "v7": {
+    "n": 3,
+    "median_views": 24,
+    "views": [
+     24,
+     16,
+     37
+    ]
+   },
+   "st10": {
+    "n": 9,
+    "median_views": 13,
+    "views": [
+     1,
+     1,
+     19,
+     86,
+     13,
+     16,
+     3,
+     9,
+     13
+    ]
+   },
+   "sq": {
+    "n": 5,
+    "median_views": 17,
+    "views": [
+     17,
+     55,
+     25,
+     3,
+     10
+    ]
+   },
+   "sn": {
+    "n": 4,
+    "median_views": 7.0,
+    "views": [
+     7,
+     17,
+     6,
+     7
+    ]
+   },
+   "sv": {
+    "n": 3,
+    "median_views": 7,
+    "views": [
+     7,
+     10,
+     7
+    ]
+   },
+   "sm": {
+    "n": 1,
+    "median_views": 13,
+    "views": [
+     13
+    ]
+   }
+  },
+  "under_48h": {
+   "sx_indians": {
+    "views": 31,
+    "shares": 0,
+    "avg_watch_ms": 5670,
+    "dubai_time": "18:53"
+   },
+   "v6_b6_bldpsf": {
+    "views": 86,
+    "shares": 0,
+    "avg_watch_ms": 2896,
+    "dubai_time": "09:00"
+   }
+  },
+  "decisions": {
+   "series": "sx_* (вечер): вышел 1 (sx_indians, 31 за 16 ч, 5,7 с, пересылок 0), v6_* (утро): вышел 1 (v6_b6_bldpsf, 86 за 2,5 ч). Оба моложе 48 ч, выводов нет.",
+   "windows": "оба новых ролика внутри окон (18:53 и 09:00)",
+   "queue": "sx_* 5, v6_* 19: новых не делал",
+   "made": []
+  }
  }
 ]
