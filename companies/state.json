@@ -99,7 +99,8 @@
   "abbott",
   "elililly",
   "amgen",
-  "booking"
+  "booking",
+  "ford"
  ],
  "log": [
   {
@@ -737,6 +738,13 @@
    "t": "2026-12-27 22:36",
    "ts": 1798410962,
    "link": false
+  },
+  {
+   "id": "ford",
+   "post": "18113445758256808",
+   "t": "2026-12-28 12:03",
+   "ts": 1798459421,
+   "link": true
   }
  ],
  "finance_done": [
