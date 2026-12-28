@@ -101,7 +101,8 @@
   "amgen",
   "booking",
   "ford",
-  "deere"
+  "deere",
+  "lockheed"
  ],
  "log": [
   {
@@ -753,6 +754,13 @@
    "t": "2026-12-28 17:07",
    "ts": 1798477678,
    "link": false
+  },
+  {
+   "id": "lockheed",
+   "post": "18123010235041171",
+   "t": "2026-12-28 20:17",
+   "ts": 1798489063,
+   "link": true
   }
  ],
  "finance_done": [
