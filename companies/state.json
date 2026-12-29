@@ -107,7 +107,8 @@
   "intuit",
   "spglobal",
   "moodys",
-  "cvs"
+  "cvs",
+  "delta"
  ],
  "log": [
   {
@@ -801,6 +802,13 @@
    "t": "2026-12-29 15:44",
    "ts": 1798559072,
    "link": false
+  },
+  {
+   "id": "delta",
+   "post": "18126352495944706",
+   "t": "2026-12-29 17:30",
+   "ts": 1798565428,
+   "link": true
   }
  ],
  "finance_done": [
