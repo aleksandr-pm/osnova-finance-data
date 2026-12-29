@@ -1977,6 +1977,17 @@
    "fmt": "bars",
    "post": "failed",
    "at": "2026-12-29T14:55:02.061681+00:00"
+  },
+  {
+   "id": "col_duel_ny_gdp_pcap_pp_cd_ru_cn_br",
+   "block": "economy",
+   "fmt": "columns",
+   "at": "2026-12-29T17:53:19.174444+00:00",
+   "post": "18115286453567159",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "cis",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
