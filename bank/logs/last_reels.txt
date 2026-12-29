@@ -1,40 +1,56 @@
-Рендер col_duel_ny_gdp_pcap_pp_cd_ru_tr_pl: 33.0 с, тема light, музыка mixkit-driving-ambition-32.mp3
-Файл: 2.1 МБ, 0.5 Мбит/с в среднем
-reels: col_duel_ny_gdp_pcap_pp_cd_ru_tr_pl (cis, columns)
+Заставка: Pixabay https://pixabay.com/videos/id-145582/
+Рендер col_duel_ny_gdp_mktp_pp_cd_ru_fr_gb: 33.0 с, тема light, музыка nastelbom-breaking-news-news-629327.mp3
+Файл: 2.2 МБ, 0.5 Мбит/с в среднем
+reels: col_duel_ny_gdp_mktp_pp_cd_ru_fr_gb (economy, columns)
 ---
-Россия обогнала Турцию в 2005 году.
+Великобритания обогнала Францию в 2003 году.
 
-Экономика в графиках, выпуск №199. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №200. Подписывайтесь: новые выпуски каждый день.
 
-ВВП на человека по паритету: Россия, Турция, Польша, 2025 год и рост с 2000:
-1. 🇵🇱 Польша: $54 591, рост в 5,1 раза
-2. 🇷🇺 Россия: $49 568, рост в 7,3 раза
-3. 🇹🇷 Турция: $45 446, рост в 4,9 раза
+ВВП по паритету: Россия, Франция, Великобритания, 2025 год и рост с 2000:
+1. 🇷🇺 Россия: $7,2 трлн, рост в 7,2 раза
+2. 🇬🇧 Великобритания: $4,5 трлн, рост в 2,9 раза
+3. 🇫🇷 Франция: $4,4 трлн, рост в 2,8 раза
 
-Россия впереди. Кого удастся обогнать следующим?
+Великобритания впереди. Кого удастся обогнать следующим?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
 Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
 
-#снг #экономикаснг #казахстан #узбекистан #россия #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#экономика #мироваяэкономика #ввп #макроэкономика #великобритания #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Россия обогнала Турцию в 2005 году</b>
+📈 <b>Великобритания обогнала Францию в 2003 году</b>
 
-<b>ВВП на человека по паритету: Россия, Турция, Польша, 2025 год и рост с 2000</b>
-1. 🇵🇱 Польша: $54 591, рост в 5,1 раза
-2. 🇷🇺 Россия: $49 568, рост в 7,3 раза
-3. 🇹🇷 Турция: $45 446, рост в 4,9 раза
+<b>ВВП по паритету: Россия, Франция, Великобритания, 2025 год и рост с 2000</b>
+1. 🇷🇺 Россия: $7,2 трлн, рост в 7,2 раза
+2. 🇬🇧 Великобритания: $4,5 трлн, рост в 2,9 раза
+3. 🇫🇷 Франция: $4,4 трлн, рост в 2,8 раза
 
 Источник: World Bank, World Development Indicators, 2000-2025.
 #рейтинг
 ---
-Загрузка: 2.1 МБ
-Ошибка публикации col_duel_ny_gdp_pcap_pp_cd_ru_tr_pl (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.1 МБ
-Ошибка публикации col_duel_ny_gdp_pcap_pp_cd_ru_tr_pl (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.1 МБ
-Опубликовано: 18122312333016154
-В Telegram: reel-col_duel_ny_gdp_pcap_pp_cd_ru_tr_pl с карточкой
-exit=0 2026-12-28T17:55:52Z
+Загрузка: 2.2 МБ
+Ошибка публикации col_duel_ny_gdp_mktp_pp_cd_ru_fr_gb (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.2 МБ
+Ошибка публикации col_duel_ny_gdp_mktp_pp_cd_ru_fr_gb (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.2 МБ
+Ошибка публикации col_duel_ny_gdp_mktp_pp_cd_ru_fr_gb (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Рендер col_duel_fi_res_totl_cd_ru_sa_kr: 33.0 с, тема light, музыка nastelbom-breaking-news-news-629327.mp3
+Файл: 1.7 МБ, 0.4 Мбит/с в среднем
+reels (замена): col_duel_fi_res_totl_cd_ru_sa_kr (money, columns)
+Загрузка: 1.7 МБ
+Ошибка публикации col_duel_fi_res_totl_cd_ru_sa_kr (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 1.7 МБ
+Ошибка публикации col_duel_fi_res_totl_cd_ru_sa_kr (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 1.7 МБ
+Ошибка публикации col_duel_fi_res_totl_cd_ru_sa_kr (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Traceback (most recent call last):
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3093, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3078, in main
+    raise RuntimeError("Reels: Instagram не принял ролик и замену")
+RuntimeError: Reels: Instagram не принял ролик и замену
+exit=1 2026-12-29T04:59:54Z
