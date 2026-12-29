@@ -9,7 +9,8 @@
   "deal_one_1167483_2026-09-30",
   "deal_buys_1040273_2026-09-30",
   "people_exussr_2",
-  "deal_cross_buys_Meta_2026-09-30"
+  "deal_cross_buys_Meta_2026-09-30",
+  "deal_one_1135730_2026-09-30"
  ],
  "log": [
   {
@@ -89,6 +90,14 @@
    "kind": "cross",
    "post": "18080059055734715",
    "t": "2026-12-29 16:41",
+   "link": true,
+   "img": true
+  },
+  {
+   "id": "deal_one_1135730_2026-09-30",
+   "kind": "deal",
+   "post": "18135180310882714",
+   "t": "2026-12-29 20:12",
    "link": true,
    "img": true
   }

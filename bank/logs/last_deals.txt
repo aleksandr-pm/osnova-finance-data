@@ -1,12 +1,10 @@
 в очереди людей: 11
-deal_cross_buys_Meta_2026-09-30, осталось после него 36
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/e14853bafee1/bank/cards_deals/deal_cross_buys_Meta_2026-09-30.jpg
-Meta (владелец Instagram): акции покупали как минимум четыре из 16 известных крупных инвесторов за один квартал.
-• Coatue: +$1,4 млрд (+79% акций)
-• Lone Pine Capital: +$908 млн (новая позиция)
-• Third Point: +$475 млн (новая позиция)
-• Фонд Сороса: +$94 млн (+596% акций)
-Meta всё ещё в 8 портфелях из 16.
+deal_one_1135730_2026-09-30, осталось после него 35
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0a1c0f1cbb0b/bank/cards_deals/deal_one_1135730_2026-09-30.jpg
+Microsoft: американский фонд Coatue увеличил ставку в 2,2 раза за квартал. Докупил на $1,8 млрд.
+А продавал Forgent Power Solutions: −$1,1 млрд (вышел полностью).
 
-SEC, отчёты 13F на 30 сентября 2026.
-опубликовано: 18080059055734715
+Кто это: Coatue основал Филипп Лаффон в 1999 году. Фонд специализируется на технологических компаниях.
+
+SEC, отчёт 13F на 30 сентября 2026.
+опубликовано: 18135180310882714
