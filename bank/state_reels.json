@@ -1952,6 +1952,24 @@
    "slot": "markets",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "stk_us_top_15",
+   "block": "stocks",
+   "fmt": "line",
+   "post": "failed",
+   "at": "2026-12-29T11:55:01.500357+00:00"
+  },
+  {
+   "id": "stk_duel_tsla_tm_f",
+   "block": "stocks",
+   "fmt": "line",
+   "at": "2026-12-29T11:58:20.881730+00:00",
+   "post": "18355360858254131",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "stocks",
+   "prog": "stocks1000",
+   "voice": false
   }
  ]
 }
