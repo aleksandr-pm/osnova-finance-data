@@ -1,23 +1,23 @@
-каталог индексов: 342 файлов, последние: ['form.20261218.idx', 'form.20261221.idx', 'form.20261222.idx', 'form.20261223.idx']
-2026-12-24 индекса нет
+каталог индексов: 348 файлов, последние: ['form.20261221.idx', 'form.20261222.idx', 'form.20261223.idx', 'form.20261228.idx']
 2026-12-25 индекса нет
-дней прочитано: 13, покупок за 90 дней: 3451, серий: 238, кластеров: 32
-  14 дн.    2,462,831 API    Agora, Inc.                  Zhao Bin                   Chief Executive Offi
-  14 дн.    2,288,894 YSG    Yatsen Holding Ltd           Yang Donghao               Chief Financial Offi
-  13 дн.   45,512,863 TEAM   Atlassian Corp               Cannon-Brookes Michael     CEO, Co-Founder
-  12 дн.    7,901,613 MXF    MEXICO FUND INC              Saba Capital Management, L 10% owner
-  12 дн.      375,200 DCM    DeFi Capital Markets, Inc.   AULT MILTON C III          Director
-  11 дн.    2,431,703 BBCI   Bradbury Capital Inc.        LOO SEE YUEN               Chief Executive Offi
+2026-12-28: отчётов 849, покупок 224
+дней прочитано: 14, покупок за 90 дней: 3659, серий: 248, кластеров: 33
+  16 дн.    3,303,446 BBCI   Bradbury Capital Inc.        LOO SEE YUEN               Chief Executive Offi
+  16 дн.    2,723,685 API    Agora, Inc.                  Zhao Bin                   Chief Executive Offi
+  16 дн.    2,554,873 YSG    Yatsen Holding Ltd           Yang Donghao               Chief Financial Offi
+  15 дн.   52,318,152 TEAM   Atlassian Corp               Cannon-Brookes Michael     CEO, Co-Founder
+  15 дн.      433,083 DCM    DeFi Capital Markets, Inc.   AULT MILTON C III          Director
+  14 дн.    8,180,730 MXF    MEXICO FUND INC              Saba Capital Management, L 10% owner
+  13 дн.    2,974,486 VANI   Vivani Medical, Inc.         Williams Gregg             Director
+  12 дн.    2,780,154 LX     LexinFintech Holdings Ltd.   Xiao Wenjie                Chief Executive Offi
   11 дн.      435,907 BZUN   Baozun Inc.                  Qiu Wenbin                 Chief Executive Offi
   10 дн.   11,637,419 LEO    BNY MELLON STRATEGIC MUNICIP Saba Capital Management, L 10% owner
-  10 дн.    2,930,727 VANI   Vivani Medical, Inc.         Williams Gregg             Director
-  10 дн.    2,427,888 LX     LexinFintech Holdings Ltd.   Xiao Wenjie                Chief Executive Offi
+  9 дн.   15,055,861 GF     NEW GERMANY FUND INC         Saba Capital Management, L 10% owner
   9 дн.    1,786,328 GLP    GLOBAL PARTNERS LP           Global GP LLC              
   9 дн.      430,928 AMS    AMERICAN SHARED HOSPITAL SER Stachowiak Raymond C       Executive Chairman
-  8 дн.   15,043,785 GF     NEW GERMANY FUND INC         Saba Capital Management, L 10% owner
   8 дн.    2,423,441 TISI   TEAM INC                     Roeder Clinton William     Chief Financial Offi
-  7 дн.    9,997,825 TCPC   BlackRock TCP Capital Corp.  Saba Capital Management, L 10% owner
-  кластер 30 чел.      575,508 TSM    TAIWAN SEMICONDUCTOR MANUFACTU
+  7 дн.  356,723,844 UTI    UNIVERSAL TECHNICAL INSTITUT Coliseum Capital Managemen Director
+  кластер 30 чел.      704,428 TSM    TAIWAN SEMICONDUCTOR MANUFACTU
   кластер 9 чел.    2,748,190 MTDR   Matador Resources Co
   кластер 8 чел.      669,148 LFMD   LifeMD, Inc.
   кластер 7 чел.      310,753 UBCP   UNITED BANCORP INC /OH/
