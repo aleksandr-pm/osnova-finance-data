@@ -103,7 +103,8 @@
   "ford",
   "deere",
   "lockheed",
-  "ebay"
+  "ebay",
+  "intuit"
  ],
  "log": [
   {
@@ -769,6 +770,13 @@
    "t": "2026-12-28 22:48",
    "ts": 1798498139,
    "link": false
+  },
+  {
+   "id": "intuit",
+   "post": "18117920738143007",
+   "t": "2026-12-29 00:17",
+   "ts": 1798503466,
+   "link": true
   }
  ],
  "finance_done": [
