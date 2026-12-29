@@ -104,7 +104,8 @@
   "deere",
   "lockheed",
   "ebay",
-  "intuit"
+  "intuit",
+  "spglobal"
  ],
  "log": [
   {
@@ -777,6 +778,13 @@
    "t": "2026-12-29 00:17",
    "ts": 1798503466,
    "link": true
+  },
+  {
+   "id": "spglobal",
+   "post": "18065227553804348",
+   "t": "2026-12-29 02:04",
+   "ts": 1798509841,
+   "link": false
   }
  ],
  "finance_done": [
