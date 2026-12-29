@@ -1,61 +1,82 @@
-Рендер stk_us_top_15: 31.3 с, тема light, музыка sub_clair-trap-instrumental-629686.mp3
-Файл: 4.2 МБ, 1.1 Мбит/с в среднем
-reels: stk_us_top_15 (stocks, line)
+Рендер bil_country_se: 42.0 с, тема dark, музыка hot_dope-epic-4-625768.mp3
+Файл: 2.7 МБ, 0.5 Мбит/с в среднем
+reels: bil_country_se (billionaires, bars)
 ---
-NVIDIA: $1 000 за 15 лет превратились в $448 211.
+Самые богатые люди Швеции: №1 Стефан Перссон, $20,7 млрд. В 1,5 раза больше, чем у №2.
 
-Экономика в графиках, выпуск №202. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №204. Подписывайтесь: новые выпуски каждый день.
 
-$1 000 в акции крупнейших компаний США 15 лет назад: лидеры роста, 2026 год и рост с 2011:
-1. 🇺🇸 NVIDIA: $448 211, рост в 448 раз
-2. 🇺🇸 Tesla: $206 681, рост в 207 раз
-3. 🇺🇸 Broadcom: $194 448, рост в 194 раза
-4. 🇺🇸 Micron Technology: $123 958, рост в 124 раза
-5. 🇺🇸 AMD: $89 093, рост в 89 раз
-6. 🇺🇸 Netflix: $66 262, рост в 66 раз
-7. 🇺🇸 Lam Research: $57 160, рост в 57 раз
-8. 🇺🇸 KLA: $48 421, рост в 48 раз
-9. 🇺🇸 Fortinet: $46 341, рост в 46 раз
-10. 🇺🇸 Eli Lilly: $44 694, рост в 45 раз
+1. 🇸🇪 Стефан Перссон: $20,7 млрд
+2. 🇸🇪 Даниэль Эк: $13,8 млрд
+3. 🇸🇪 Мартин Лоренцон: $13,2 млрд
+4. 🇸🇪 Антония Аксон Юнсон с семьёй: $12,2 млрд
+5. 🇸🇪 Финн Раусинг: $11 млрд
+6. 🇸🇪 Йорн Раусинг: $11 млрд
+7. 🇸🇪 Кирстен Раусинг: $11 млрд
+8. 🇸🇪 Карл Беннет: $9,5 млрд
+9. 🇸🇪 Фредрик Паульсен: $7,1 млрд
+10. 🇸🇪 Карл Дуглас: $5,6 млрд
 
-Какую компанию вы бы купили 10 лет назад?
+Кого вы ожидали увидеть в топе?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: Yahoo Finance, цены акций с учётом дивидендов, 2011-2026. Не индивидуальная инвестиционная рекомендация.
+Источник: Forbes Real-Time Billionaires, на 28 декабря 2026. Не индивидуальная инвестиционная рекомендация.
 
-#акции #инвестиции #фондовыйрынок #компании #финансы #nvidia #статистика #рейтинг #топ10 #рилс
+#миллиардеры #forbes #богатство #бизнес #успех #стефанперссон #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>NVIDIA: $1 000 за 15 лет превратились в $448 211</b>
+📈 <b>Самые богатые люди Швеции: №1 Стефан Перссон, $20,7 млрд</b>
 
-<b>$1 000 в акции крупнейших компаний США 15 лет назад: лидеры роста, 2026 год и рост с 2011</b>
-1. 🇺🇸 NVIDIA: $448 211, рост в 448 раз
-2. 🇺🇸 Tesla: $206 681, рост в 207 раз
-3. 🇺🇸 Broadcom: $194 448, рост в 194 раза
-4. 🇺🇸 Micron Technology: $123 958, рост в 124 раза
-5. 🇺🇸 AMD: $89 093, рост в 89 раз
-6. 🇺🇸 Netflix: $66 262, рост в 66 раз
-7. 🇺🇸 Lam Research: $57 160, рост в 57 раз
-8. 🇺🇸 KLA: $48 421, рост в 48 раз
-9. 🇺🇸 Fortinet: $46 341, рост в 46 раз
-10. 🇺🇸 Eli Lilly: $44 694, рост в 45 раз
+<b>Топ-10</b>
+1. 🇸🇪 Стефан Перссон: $20,7 млрд
+2. 🇸🇪 Даниэль Эк: $13,8 млрд
+3. 🇸🇪 Мартин Лоренцон: $13,2 млрд
+4. 🇸🇪 Антония Аксон Юнсон с семьёй: $12,2 млрд
+5. 🇸🇪 Финн Раусинг: $11 млрд
+6. 🇸🇪 Йорн Раусинг: $11 млрд
+7. 🇸🇪 Кирстен Раусинг: $11 млрд
+8. 🇸🇪 Карл Беннет: $9,5 млрд
+9. 🇸🇪 Фредрик Паульсен: $7,1 млрд
+10. 🇸🇪 Карл Дуглас: $5,6 млрд
 
-Источник: Yahoo Finance, цены акций с учётом дивидендов, 2011-2026.
+Источник: Forbes Real-Time Billionaires, на 28 декабря 2026.
 #рейтинг
 ---
-Загрузка: 4.2 МБ
-Ошибка публикации stk_us_top_15 (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 4.2 МБ
-Ошибка публикации stk_us_top_15 (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 4.2 МБ
-Ошибка публикации stk_us_top_15 (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Рендер stk_duel_tsla_tm_f: 32.9 с, тема light, музыка sub_clair-trap-instrumental-629686.mp3
-Файл: 3.5 МБ, 0.9 Мбит/с в среднем
-reels (замена): stk_duel_tsla_tm_f (stocks, line)
-Загрузка: 3.5 МБ
-Ошибка публикации stk_duel_tsla_tm_f (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.5 МБ
-Опубликовано: 18355360858254131
-В Telegram: reel-stk_duel_tsla_tm_f без карточки
-exit=0 2026-12-29T11:58:20Z
+Загрузка: 2.7 МБ
+Ошибка публикации bil_country_se (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.7 МБ
+Ошибка публикации bil_country_se (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.7 МБ
+Ошибка публикации bil_country_se (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Рендер bil_country_ch: 42.0 с, тема dark, музыка hot_dope-epic-4-625768.mp3
+Файл: 2.8 МБ, 0.5 Мбит/с в среднем
+reels (замена): bil_country_ch (billionaires, bars)
+Загрузка: 2.8 МБ
+Ошибка публикации bil_country_ch (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.8 МБ
+Ошибка публикации bil_country_ch (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 2.8 МБ
+Ошибка публикации bil_country_ch (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Traceback (most recent call last):
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3093, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3078, in main
+    raise RuntimeError("Reels: Instagram не принял ролик и замену")
+RuntimeError: Reels: Instagram не принял ролик и замену
+[vost#0:0/rawvideo @ 0x55e861f97280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55e861f97180] Error muxing a packet
+[out#0/rawvideo @ 0x55e861f97180] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5596eec07280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5596eec07180] Error muxing a packet
+[out#0/rawvideo @ 0x5596eec07180] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5596eec07180] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e861f97180] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e861f97180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55e861f97180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5596eec07180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5596eec07180] Error closing file: Broken pipe
+exit=1 2026-12-29T15:00:14Z

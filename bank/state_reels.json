@@ -1970,6 +1970,13 @@
    "slot": "stocks",
    "prog": "stocks1000",
    "voice": false
+  },
+  {
+   "id": "bil_country_se",
+   "block": "billionaires",
+   "fmt": "bars",
+   "post": "failed",
+   "at": "2026-12-29T14:55:02.061681+00:00"
   }
  ]
 }
