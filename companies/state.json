@@ -106,7 +106,8 @@
   "ebay",
   "intuit",
   "spglobal",
-  "moodys"
+  "moodys",
+  "cvs"
  ],
  "log": [
   {
@@ -793,6 +794,13 @@
    "t": "2026-12-29 11:27",
    "ts": 1798543674,
    "link": true
+  },
+  {
+   "id": "cvs",
+   "post": "18121637279089667",
+   "t": "2026-12-29 15:44",
+   "ts": 1798559072,
+   "link": false
   }
  ],
  "finance_done": [
