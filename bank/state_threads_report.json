@@ -168,6 +168,15 @@
    "post": "18007863050805816",
    "link": false,
    "img": true
+  },
+  {
+   "id": "mkt_country_cap_il",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-29T21:11:20.833950+00:00",
+   "post": "18141198701493986",
+   "link": false,
+   "img": false
   }
  ]
 }

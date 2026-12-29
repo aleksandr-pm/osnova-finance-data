@@ -1,21 +1,20 @@
-threads_report: mkt_country_cap_za (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/cc87d9d17f14/bank/cards_markets/mkt_country_cap_za.jpg
+threads_report: mkt_country_cap_il (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/05d9e111ac41/bank/cards_markets/mkt_country_cap_il.jpg
 ---
-Самые дорогие компании ЮАР, декабрь 2026:
-1. 🇿🇦 AngloGold Ashanti · $38,5 млрд
-2. 🇿🇦 Gold Fields · $32,4 млрд
-3. 🇿🇦 Naspers · $30,2 млрд
-4. 🇿🇦 Capitec Bank · $30 млрд
-5. 🇿🇦 FirstRand · $27,8 млрд
-6. 🇿🇦 Standard Bank Group · $26,5 млрд
-7. 🇿🇦 MTN Group · $23,3 млрд
-8. 🇿🇦 Vodacom · $21,4 млрд
-9. 🇿🇦 Discovery · $11,4 млрд
-10. 🇿🇦 Shoprite · $10,9 млрд
-№1: AngloGold Ashanti, $38,5 млрд.
+Самые дорогие компании Израиля, декабрь 2026:
+1. 🇮🇱 Teva Pharmaceutical Industries · $47,6 млрд
+2. 🇮🇱 Elbit Systems · $39,1 млрд
+3. 🇮🇱 Bank Leumi · $33,2 млрд
+4. 🇮🇱 Bank Hapoalim · $29,5 млрд
+5. 🇮🇱 Check Point Software · $18,9 млрд
+6. 🇮🇱 Mizrahi-Tefahot · $16,9 млрд
+7. 🇮🇱 Tower Semiconductor · $15,1 млрд
+8. 🇮🇱 The Phoenix Holdings · $12,8 млрд
+9. 🇮🇱 Israel Discount Bank · $11,5 млрд
+№1: Teva Pharmaceutical Industries, $47,6 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
+Threads: текстом
 Threads: без ссылки на Telegram
-Опубликовано: 18007863050805816. Осталось новых рейтингов: 39
-exit=0 2026-12-29T13:28:42Z
+Опубликовано: 18141198701493986. Осталось новых рейтингов: 38
+exit=0 2026-12-29T21:11:20Z
