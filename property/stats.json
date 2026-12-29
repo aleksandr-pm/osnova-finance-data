@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T06:54:26.731936+00:00",
+ "at": "2026-12-29T02:40:54.484103+00:00",
  "followers": 4,
  "media": [
   {
@@ -959,7 +959,7 @@
    "comments": 0,
    "permalink": "https://www.instagram.com/p/DgjmGL4mOPY/",
    "reach": 0,
-   "views": 1,
+   "views": 2,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -2204,12 +2204,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhWKwteyTZ8/",
-   "reach": 9,
-   "views": 9,
+   "reach": 10,
+   "views": 10,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1758
+   "ig_reels_avg_watch_time": 1745
   },
   {
    "id": "sm_asked",
@@ -2240,12 +2240,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhYP9hayO8t/",
-   "reach": 10,
-   "views": 10,
+   "reach": 11,
+   "views": 11,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1637
+   "ig_reels_avg_watch_time": 1635
   },
   {
    "id": "v5p_ln_1",
@@ -2277,12 +2277,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhYwKXpNORv/",
-   "reach": 12,
-   "views": 13,
+   "reach": 13,
+   "views": 14,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1014
+   "ig_reels_avg_watch_time": 1002
   },
   {
    "id": "sq_fdi",
@@ -2368,12 +2368,12 @@
    "likes": 1,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhdL4mrikIb/",
-   "reach": 26,
-   "views": 31,
+   "reach": 35,
+   "views": 40,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5670
+   "ig_reels_avg_watch_time": 5249
   },
   {
    "id": "v6_b6_bldpsf",
@@ -2386,12 +2386,30 @@
    "likes": 1,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/Dhes4C8qGAV/",
-   "reach": 65,
-   "views": 86,
+   "reach": 101,
+   "views": 127,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2896
+   "ig_reels_avg_watch_time": 2870
+  },
+  {
+   "id": "sx_tenm",
+   "post": "17919914928355929",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "18:11",
+   "at": "2026-12-28T14:11:17.669051+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/Dhfr4drzkX5/",
+   "reach": 7,
+   "views": 7,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1532
   }
  ],
  "notes": [],
