@@ -159,6 +159,15 @@
    "post": "18434141206158626",
    "link": true,
    "img": false
+  },
+  {
+   "id": "mkt_country_cap_za",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-29T13:28:42.399017+00:00",
+   "post": "18007863050805816",
+   "link": false,
+   "img": true
   }
  ]
 }

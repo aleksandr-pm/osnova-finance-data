@@ -1,16 +1,21 @@
-threads_report: mkt_country_cap_kz (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/0178f2f90ca4/bank/cards_markets/mkt_country_cap_kz.jpg
+threads_report: mkt_country_cap_za (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/cc87d9d17f14/bank/cards_markets/mkt_country_cap_za.jpg
 ---
-Самые дорогие компании Казахстана, декабрь 2026:
-1. 🇰🇿 Kaspi.kz · $17,3 млрд
-2. 🇰🇿 Казатомпром · $15 млрд
-3. 🇰🇿 Freedom Holding · $12,3 млрд
-4. 🇰🇿 Халык Банк · $9 млрд
-5. 🇰🇿 Эйр Астана · $500 млн
-№1: Kaspi.kz, $17,3 млрд.
+Самые дорогие компании ЮАР, декабрь 2026:
+1. 🇿🇦 AngloGold Ashanti · $38,5 млрд
+2. 🇿🇦 Gold Fields · $32,4 млрд
+3. 🇿🇦 Naspers · $30,2 млрд
+4. 🇿🇦 Capitec Bank · $30 млрд
+5. 🇿🇦 FirstRand · $27,8 млрд
+6. 🇿🇦 Standard Bank Group · $26,5 млрд
+7. 🇿🇦 MTN Group · $23,3 млрд
+8. 🇿🇦 Vodacom · $21,4 млрд
+9. 🇿🇦 Discovery · $11,4 млрд
+10. 🇿🇦 Shoprite · $10,9 млрд
+№1: AngloGold Ashanti, $38,5 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18444470932197025
-Опубликовано: 18434141206158626. Осталось новых рейтингов: 40
-exit=0 2026-12-28T23:49:45Z
+Threads: с картинкой
+Threads: без ссылки на Telegram
+Опубликовано: 18007863050805816. Осталось новых рейтингов: 39
+exit=0 2026-12-29T13:28:42Z
