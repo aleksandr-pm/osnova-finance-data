@@ -1,10 +1,5 @@
 [
  {
-  "id": "calendar-2026-12-22",
-  "caption": "🗓 <b>Экономический календарь на 22 декабря</b>\n\n19:00 🇺🇸 Доверие потребителей (Conference Board) (прогноз 101,6 · ранее 103,3)\n\nСпокойный день: важной статистики нет.\n\nВремя по Дубаю · #календарь",
-  "t": 1797912466
- },
- {
   "id": "chart-2026-12-22-SHOP",
   "caption": "📊 Акции <b>Shopify</b> выросли на 4,79% за 21 декабря\nЗа полгода: +60,82%, цена $173,65\n\n#графикдня",
   "t": 1797941885,
@@ -165,5 +160,11 @@
   "caption": "📊 Акции <b>Micron</b> упали на 2,55% за день\nЗа полгода: −36,51%, цена $727,17\n\n#графикдня",
   "t": 1798562889,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-29-MU.png"
+ },
+ {
+  "id": "evening-2026-12-29",
+  "caption": "📈 <b>Итоги дня 29 декабря</b>\n\nS&P 500 −0,34%, Nasdaq −0,61%, Dow Jones −0,05%\nНефть Brent −3,64%, Золото −1,39%\n\n#итогидня",
+  "t": 1798579350,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-29.png"
  }
 ]
