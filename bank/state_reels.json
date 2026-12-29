@@ -1941,6 +1941,17 @@
    "fmt": "columns",
    "post": "failed",
    "at": "2026-12-29T04:54:59.863578+00:00"
+  },
+  {
+   "id": "inv_sif_5y",
+   "block": "invest",
+   "fmt": "invest",
+   "at": "2026-12-29T09:09:43.544576+00:00",
+   "post": "18126589051745728",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "markets",
+   "prog": "invest_asset",
+   "voice": false
   }
  ]
 }
