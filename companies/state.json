@@ -105,7 +105,8 @@
   "lockheed",
   "ebay",
   "intuit",
-  "spglobal"
+  "spglobal",
+  "moodys"
  ],
  "log": [
   {
@@ -785,6 +786,13 @@
    "t": "2026-12-29 02:04",
    "ts": 1798509841,
    "link": false
+  },
+  {
+   "id": "moodys",
+   "post": "18023157851980070",
+   "t": "2026-12-29 11:27",
+   "ts": 1798543674,
+   "link": true
   }
  ],
  "finance_done": [
