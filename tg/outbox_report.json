@@ -1,10 +1,5 @@
 [
  {
-  "id": "reel-cty_fr",
-  "t": 1798433490,
-  "caption": "📈 <b>Экономика Франции за минуту</b>\n\nРазмер экономики, ВВП: $3,4 трлн (2025), 7-е место в мире\nВВП на человека: $48 986 (2025), 24-е место в мире\nРост экономики за год: +0,8% (2025)\nИнфляция за год: 0,9% (2025)\nЭкспорт товаров и услуг: $1,1 трлн (2025)\nРезервы, включая золото: $428,2 млрд (2025)\n\nИсточник: World Bank, World Development Indicators\n#рейтинг"
- },
- {
   "id": "reel-col_duel_ny_gdp_mktp_cd_jp_de",
   "t": 1798447856,
   "caption": "📈 <b>Германия обогнала Японию в 2023 году</b>\n\n<b>ВВП: Япония и Германия, 2025 год и рост с 2000</b>\n1. 🇩🇪 Германия: $5,1 трлн, рост в 2,6 раза\n2. 🇯🇵 Япония: $4,4 трлн\n\nИсточник: World Bank, World Development Indicators, 2000-2025.\n#рейтинг",
@@ -113,5 +108,11 @@
   "t": 1798631606,
   "caption": "📈 <b>Самые дорогие компании Индии: №1 Reliance Industries, $178 млрд</b>\n\n<b>Топ-10</b>\n1. 🇮🇳 Reliance Industries: $178 млрд\n2. 🇮🇳 HDFC Bank: $145 млрд\n3. 🇮🇳 Jio Platforms: $136 млрд\n4. 🇮🇳 ICICI Bank: $133 млрд\n5. 🇮🇳 Bharti Airtel: $130 млрд\n6. 🇮🇳 Государственный банк Индии: $109 млрд\n7. 🇮🇳 Tata Consultancy Services: $95,9 млрд\n8. 🇮🇳 Bajaj Finance: $74 млрд\n9. 🇮🇳 National Stock Exchange of India: $67,3 млрд\n10. 🇮🇳 Larsen &amp; Toubro: $62,2 млрд\n\nИсточник: companiesmarketcap.com, на 28 декабря 2026.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/mkt_country_cap_in.jpg"
+ },
+ {
+  "id": "reel-bil_country_jp",
+  "t": 1798642717,
+  "caption": "📈 <b>Самые богатые люди Японии: №1 Тадаси Янаи с семьёй, $63,5 млрд</b>\n\n<b>Топ-10</b>\n1. 🇯🇵 Тадаси Янаи с семьёй: $63,5 млрд\n2. 🇯🇵 Масаёси Сон: $52,3 млрд\n3. 🇯🇵 Такэмицу Такидзаки: $23,1 млрд\n4. 🇯🇵 Ясумицу Сигэта: $6,6 млрд\n5. 🇯🇵 Масахиро Нода: $5,1 млрд\n6. 🇯🇵 Кагэмаса Кодзуки: $4,9 млрд\n7. 🇯🇵 Масахиро Мики: $4,1 млрд\n8. 🇯🇵 Такао Ясуда: $4,1 млрд\n9. 🇯🇵 Юдзи Оцука: $4 млрд\n10. 🇯🇵 Такахиса Такахара: $3,9 млрд\n\nИсточник: Forbes Real-Time Billionaires, на 28 декабря 2026.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/bil_country_jp.jpg"
  }
 ]
