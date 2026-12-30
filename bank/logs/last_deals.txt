@@ -1,9 +1,11 @@
 в очереди людей: 10
-deal_exit_1767640_2026-09-30, осталось после него 34
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/49a42398ec39/bank/cards_deals/deal_exit_1767640_2026-09-30.jpg
-Electronic Arts: суверенный фонд Саудовской Аравии продал все акции, на $5,1 млрд.
+deal_cross_buys_NVIDIA_2026-09-30, осталось после него 33
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/aac3efbc2b6c/bank/cards_deals/deal_cross_buys_NVIDIA_2026-09-30.jpg
+NVIDIA: акции покупали как минимум три из 16 известных крупных инвесторов за один квартал.
+• Third Point: +$343 млн (новая позиция)
+• ARK Investment: +$269 млн (+85% акций)
+• Tiger Global: +$183 млн (+7% акций)
+NVIDIA всё ещё в 7 портфелях из 16.
 
-Кто это: государственный фонд Саудовской Аравии. Вкладывает нефтяные доходы страны по всему миру.
-
-SEC, отчёт 13F на 30 сентября 2026.
-опубликовано: 18176257876478596
+SEC, отчёты 13F на 30 сентября 2026.
+опубликовано: 18188207536429118

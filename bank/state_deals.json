@@ -12,7 +12,8 @@
   "deal_cross_buys_Meta_2026-09-30",
   "deal_one_1135730_2026-09-30",
   "people_exussr_3",
-  "deal_exit_1767640_2026-09-30"
+  "deal_exit_1767640_2026-09-30",
+  "deal_cross_buys_NVIDIA_2026-09-30"
  ],
  "log": [
   {
@@ -116,6 +117,14 @@
    "kind": "exit",
    "post": "18176257876478596",
    "t": "2026-12-30 12:03",
+   "link": true,
+   "img": true
+  },
+  {
+   "id": "deal_cross_buys_NVIDIA_2026-09-30",
+   "kind": "cross",
+   "post": "18188207536429118",
+   "t": "2026-12-30 16:22",
    "link": true,
    "img": true
   }
