@@ -1,6 +1,6 @@
 {
- "at": "2026-12-29T02:40:54.484103+00:00",
- "followers": 4,
+ "at": "2026-12-30T01:01:26.366684+00:00",
+ "followers": 5,
  "media": [
   {
    "id": "p_yield_ranking",
@@ -2404,12 +2404,48 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/Dhfr4drzkX5/",
-   "reach": 7,
-   "views": 7,
+   "reach": 14,
+   "views": 14,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1532
+   "ig_reels_avg_watch_time": 2705
+  },
+  {
+   "id": "v6_b6_offplan",
+   "post": "18111309125004865",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "09:01",
+   "at": "2026-12-29T05:01:52.440291+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DhhRzMTuR9q/",
+   "reach": 11,
+   "views": 12,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1825
+  },
+  {
+   "id": "sx_million",
+   "post": "17940783372424591",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "19:02",
+   "at": "2026-12-29T15:02:18.844633+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DhiWhDkuOcn/",
+   "reach": 3,
+   "views": 6,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2173
   }
  ],
  "notes": [],
