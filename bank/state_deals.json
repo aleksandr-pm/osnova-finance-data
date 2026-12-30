@@ -11,7 +11,8 @@
   "people_exussr_2",
   "deal_cross_buys_Meta_2026-09-30",
   "deal_one_1135730_2026-09-30",
-  "people_exussr_3"
+  "people_exussr_3",
+  "deal_exit_1767640_2026-09-30"
  ],
  "log": [
   {
@@ -107,6 +108,14 @@
    "kind": "people",
    "post": "17927783304531979",
    "t": "2026-12-29 22:47",
+   "link": true,
+   "img": true
+  },
+  {
+   "id": "deal_exit_1767640_2026-09-30",
+   "kind": "exit",
+   "post": "18176257876478596",
+   "t": "2026-12-30 12:03",
    "link": true,
    "img": true
   }
