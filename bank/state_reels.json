@@ -2006,6 +2006,24 @@
    "slot": "world",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "col_duel_ny_gdp_mktp_cd_ru_it_es",
+   "block": "economy",
+   "fmt": "columns",
+   "post": "failed",
+   "at": "2026-12-30T08:54:32.596632+00:00"
+  },
+  {
+   "id": "col_duel_fi_res_totl_cd_ru_sa_kr",
+   "block": "money",
+   "fmt": "columns",
+   "at": "2026-12-30T08:55:25.985656+00:00",
+   "post": "17985062268151976",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "markets",
+   "prog": "overtake",
+   "voice": false
   }
  ]
 }
