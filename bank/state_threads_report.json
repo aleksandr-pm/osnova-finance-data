@@ -177,6 +177,15 @@
    "post": "18141198701493986",
    "link": false,
    "img": false
+  },
+  {
+   "id": "mkt_country_cap_us",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-30T12:48:03.693632+00:00",
+   "post": "18136789429698043",
+   "link": true,
+   "img": true
   }
  ]
 }

@@ -1,20 +1,21 @@
-threads_report: mkt_country_cap_il (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/05d9e111ac41/bank/cards_markets/mkt_country_cap_il.jpg
+threads_report: mkt_country_cap_us (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/b6fb32e670f5/bank/cards_markets/mkt_country_cap_us.jpg
 ---
-Самые дорогие компании Израиля, декабрь 2026:
-1. 🇮🇱 Teva Pharmaceutical Industries · $47,6 млрд
-2. 🇮🇱 Elbit Systems · $39,1 млрд
-3. 🇮🇱 Bank Leumi · $33,2 млрд
-4. 🇮🇱 Bank Hapoalim · $29,5 млрд
-5. 🇮🇱 Check Point Software · $18,9 млрд
-6. 🇮🇱 Mizrahi-Tefahot · $16,9 млрд
-7. 🇮🇱 Tower Semiconductor · $15,1 млрд
-8. 🇮🇱 The Phoenix Holdings · $12,8 млрд
-9. 🇮🇱 Israel Discount Bank · $11,5 млрд
-№1: Teva Pharmaceutical Industries, $47,6 млрд.
+Самые дорогие компании США, декабрь 2026:
+1. 🇺🇸 Apple · $5 трлн
+2. 🇺🇸 Alphabet (Google) · $3,6 трлн
+3. 🇺🇸 Microsoft · $3,5 трлн
+4. 🇺🇸 NVIDIA · $3,4 трлн
+5. 🇺🇸 Amazon · $3 трлн
+6. 🇺🇸 SpaceX · $2,1 трлн
+7. 🇺🇸 Anthropic · $2,1 трлн
+8. 🇺🇸 Broadcom · $1,9 трлн
+9. 🇺🇸 Meta · $1,9 трлн
+10. 🇺🇸 Tesla · $1,6 трлн
+№1: Apple, $5 трлн.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Threads: без ссылки на Telegram
-Опубликовано: 18141198701493986. Осталось новых рейтингов: 38
-exit=0 2026-12-29T21:11:20Z
+Threads: с картинкой
+Ответ со ссылкой: 17953598946363805
+Опубликовано: 18136789429698043. Осталось новых рейтингов: 37
+exit=0 2026-12-30T12:48:03Z
