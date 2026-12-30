@@ -13,7 +13,8 @@
   "deal_one_1135730_2026-09-30",
   "people_exussr_3",
   "deal_exit_1767640_2026-09-30",
-  "deal_cross_buys_NVIDIA_2026-09-30"
+  "deal_cross_buys_NVIDIA_2026-09-30",
+  "people_exussr_4"
  ],
  "log": [
   {
@@ -125,6 +126,14 @@
    "kind": "cross",
    "post": "18188207536429118",
    "t": "2026-12-30 16:22",
+   "link": true,
+   "img": true
+  },
+  {
+   "id": "people_exussr_4",
+   "kind": "people",
+   "post": "18023752703986770",
+   "t": "2026-12-30 19:46",
    "link": true,
    "img": true
   }
