@@ -2035,6 +2035,24 @@
    "slot": "stocks",
    "prog": "company_top",
    "voice": false
+  },
+  {
+   "id": "bil_country_ch",
+   "block": "billionaires",
+   "fmt": "bars",
+   "post": "failed",
+   "at": "2026-12-30T14:55:08.210326+00:00"
+  },
+  {
+   "id": "bil_country_jp",
+   "block": "billionaires",
+   "fmt": "bars",
+   "at": "2026-12-30T14:58:37.352273+00:00",
+   "post": "18123733943098022",
+   "music": "hot_dope-epic-4-625768.mp3",
+   "slot": "insiders",
+   "prog": "billionaires",
+   "voice": false
   }
  ]
 }
