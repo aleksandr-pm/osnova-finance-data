@@ -1,11 +1,5 @@
 [
  {
-  "id": "report-booking",
-  "t": 1798410962,
-  "caption": "📊 <b>Booking Holdings: 20 центов прибыли с каждого доллара выручки</b>\n\nBooking Holdings владеет сервисами Booking.com, Agoda и Kayak и берёт комиссию с бронирований\n\nВыручка: $26,9 млрд, +13% за год, +58% за три года\nЧистая прибыль: $5,4 млрд, −8%\n\nИз каждого доллара выручки в прибыли остаются 20 центов, годом раньше было 25\n\n<b>Выручка · чистая прибыль по годам</b>\n2022: $17,09 млрд · $3,06 млрд\n2023: $21,36 млрд · $4,29 млрд\n2024: $23,74 млрд · $5,88 млрд\n2025: $26,92 млрд · $5,4 млрд\n\n#разбор",
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/companies/cards/booking.jpg"
- },
- {
   "id": "reel-cty_fr",
   "t": 1798433490,
   "caption": "📈 <b>Экономика Франции за минуту</b>\n\nРазмер экономики, ВВП: $3,4 трлн (2025), 7-е место в мире\nВВП на человека: $48 986 (2025), 24-е место в мире\nРост экономики за год: +0,8% (2025)\nИнфляция за год: 0,9% (2025)\nЭкспорт товаров и услуг: $1,1 трлн (2025)\nРезервы, включая золото: $428,2 млрд (2025)\n\nИсточник: World Bank, World Development Indicators\n#рейтинг"
@@ -113,5 +107,11 @@
   "t": 1798620925,
   "caption": "📈 <b>Россия обогнала Южную Корею в 2006 году</b>\n\n<b>Резервы: Россия, Саудовская Аравия, Южная Корея, 2024 год и рост с 2000</b>\n1. 🇷🇺 Россия: $608 млрд, рост в 22 раза\n2. 🇸🇦 Саудовская Аравия: $464 млрд, рост в 22,3 раза\n3. 🇰🇷 Южная Корея: $418 млрд, рост в 4,3 раза\n\nИсточник: World Bank, World Development Indicators, 2000-2024.\n#рейтинг",
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards/duel_fi_res_totl_cd_ru_sa_kr.jpg"
+ },
+ {
+  "id": "reel-mkt_country_cap_in",
+  "t": 1798631606,
+  "caption": "📈 <b>Самые дорогие компании Индии: №1 Reliance Industries, $178 млрд</b>\n\n<b>Топ-10</b>\n1. 🇮🇳 Reliance Industries: $178 млрд\n2. 🇮🇳 HDFC Bank: $145 млрд\n3. 🇮🇳 Jio Platforms: $136 млрд\n4. 🇮🇳 ICICI Bank: $133 млрд\n5. 🇮🇳 Bharti Airtel: $130 млрд\n6. 🇮🇳 Государственный банк Индии: $109 млрд\n7. 🇮🇳 Tata Consultancy Services: $95,9 млрд\n8. 🇮🇳 Bajaj Finance: $74 млрд\n9. 🇮🇳 National Stock Exchange of India: $67,3 млрд\n10. 🇮🇳 Larsen &amp; Toubro: $62,2 млрд\n\nИсточник: companiesmarketcap.com, на 28 декабря 2026.\n#рейтинг",
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/bank/cards_markets/mkt_country_cap_in.jpg"
  }
 ]
