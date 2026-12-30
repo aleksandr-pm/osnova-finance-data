@@ -1167,6 +1167,14 @@
    "type": "reel",
    "dubai_time": "09:00",
    "timeset": "manual"
+  },
+  {
+   "id": "sx_opus",
+   "at": "2026-12-30T15:03:17.921192+00:00",
+   "post": "17918620869577280",
+   "type": "reel",
+   "dubai_time": "19:03",
+   "timeset": "manual"
   }
  ]
 }
