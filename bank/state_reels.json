@@ -1988,6 +1988,24 @@
    "slot": "cis",
    "prog": "overtake",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_prod_867",
+   "block": "cis",
+   "fmt": "line",
+   "post": "failed",
+   "at": "2026-12-30T04:55:08.590668+00:00"
+  },
+  {
+   "id": "line_agro_imp_486",
+   "block": "agro",
+   "fmt": "line",
+   "at": "2026-12-30T04:58:25.344100+00:00",
+   "post": "18126405361958753",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "world",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
