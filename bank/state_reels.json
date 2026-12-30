@@ -2053,6 +2053,24 @@
    "slot": "insiders",
    "prog": "billionaires",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_prod_388",
+   "block": "cis",
+   "fmt": "line",
+   "post": "failed",
+   "at": "2026-12-30T17:55:06.490260+00:00"
+  },
+  {
+   "id": "line_agro_exp_44",
+   "block": "agro",
+   "fmt": "line",
+   "at": "2026-12-30T17:56:38.072376+00:00",
+   "post": "17996691156088152",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "cis",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
