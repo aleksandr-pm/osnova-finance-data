@@ -2,7 +2,7 @@
  "day": "2026-12-29",
  "label": "29 декабря",
  "wd": "вторник",
- "t": 1798579350,
+ "t": 1798595767,
  "rows": [
   {
    "t": "^GSPC",
@@ -32,75 +32,75 @@
    "t": "^GDAXI",
    "name": "DAX",
    "flag": "🇩🇪",
-   "value": "26 494",
-   "chg": 0.15,
+   "value": "26 455",
+   "chg": 0.57,
    "grp": "idx"
   },
   {
    "t": "^FTSE",
    "name": "FTSE 100",
    "flag": "🇬🇧",
-   "value": "10 945",
-   "chg": 0.07,
+   "value": "10 938",
+   "chg": 0.28,
    "grp": "idx"
   },
   {
    "t": "^N225",
    "name": "Nikkei 225",
    "flag": "🇯🇵",
-   "value": "59 947",
-   "chg": -0.49,
+   "value": "61 144",
+   "chg": 2.0,
    "grp": "idx"
   },
   {
    "t": "^HSI",
    "name": "Hang Seng",
    "flag": "🇭🇰",
-   "value": "22 384",
-   "chg": -1.38,
+   "value": "22 599",
+   "chg": 0.96,
    "grp": "idx"
   },
   {
    "t": "000001.SS",
    "name": "Шанхай",
    "flag": "🇨🇳",
-   "value": "3 554",
-   "chg": -0.11,
+   "value": "3 570",
+   "chg": 0.46,
    "grp": "idx"
   },
   {
    "t": "BZ=F",
    "name": "Нефть Brent",
-   "value": "$86,87",
-   "chg": -3.64,
+   "value": "$86,68",
+   "chg": -3.85,
    "grp": "com"
   },
   {
    "t": "GC=F",
    "name": "Золото",
-   "value": "$3 553",
-   "chg": -1.39,
+   "value": "$3 561",
+   "chg": -1.17,
    "grp": "com"
   },
   {
    "t": "SI=F",
    "name": "Серебро",
-   "value": "$41,31",
-   "chg": -0.6,
+   "value": "$41,38",
+   "chg": -0.4,
    "grp": "com"
   },
   {
    "t": "HG=F",
    "name": "Медь",
-   "value": "$5,44",
-   "chg": 0.75,
+   "value": "$5,45",
+   "chg": 1.04,
    "grp": "com"
   },
   {
    "t": "BTC-USD",
    "name": "Биткоин",
-   "value": "$47 971",
-   "chg": -2.03,
+   "value": "$48 194",
+   "chg": -1.57,
    "grp": "oth"
   },
   {
