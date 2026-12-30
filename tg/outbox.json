@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-22-INTC-d",
-  "caption": "⚡️🔻 <b>Intel</b> (INTC) −5,35% за день, $56,03\n\n#алерт",
-  "t": 1797951112
- },
- {
   "id": "alert-2026-12-22-ARM-d",
   "caption": "⚡️🔻 <b>Arm</b> (ARM) −6,09% за день, $185,2\n\n#алерт",
   "t": 1797951112
@@ -167,5 +162,11 @@
   "caption": "📊 Акции <b>CrowdStrike</b> выросли на 5,29% за день\nЗа полгода: +45,22%, цена $277,05\n\n#графикдня",
   "t": 1798649280,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-30-CRWD.png"
+ },
+ {
+  "id": "evening-2026-12-30",
+  "caption": "📈 <b>Итоги дня 30 декабря</b>\n\nS&P 500 −0,84%, Nasdaq −0,83%, Dow Jones −0,98%\nНефть Brent −4,78%, Золото −0,89%\n\n#итогидня",
+  "t": 1798665714,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-30.png"
  }
 ]
