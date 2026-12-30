@@ -1,22 +1,3 @@
-Слот reel: в очереди 20 из 171; LIVE=да
-Следующий: sx_opus (media/sx_opus.mp4)
----
-The Dubai office building with a hole in the middle.
-
-The Opus by Zaha Hadid, median ready office price: AED 5,575 per sq ft (16 sales in 2026). Business Bay overall: AED 1,950 (704 sales).
-
-Are buyers paying for the office, or for the architect?
-
-More Dubai numbers: osnova.property/office-business-bay (link in bio). Questions? Send us a DM.
-
-Source: DLD registered ready office sales, 2026 to 26 Dec, medians. Market statistics, not an offer or investment advice.
-
-#dubai #uae #dubaiproperty #dubairealestate #movingtodubai
----
-Контейнер 17935116465242274, загрузка 9.6 МБ, попытка 1
-Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Контейнер 17935116597242274, загрузка 9.6 МБ, попытка 2
-Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Контейнер 17935116687242274, загрузка 9.6 МБ, попытка 3
-Опубликовано: sx_opus → 17918620869577280
-exit=0 2026-12-30T15:03:17.922533+00:00
+Слот reel: в очереди 19 из 171; LIVE=да
+В этом окне ролик уже вышел: пропуск
+exit=0 2026-12-30T17:57:52.572886+00:00
