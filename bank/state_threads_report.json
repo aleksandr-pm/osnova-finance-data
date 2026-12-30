@@ -186,6 +186,15 @@
    "post": "18136789429698043",
    "link": true,
    "img": true
+  },
+  {
+   "id": "mkt_country_cap_kr",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-30T20:43:34.062117+00:00",
+   "post": "18143674609638268",
+   "link": true,
+   "img": false
   }
  ]
 }
