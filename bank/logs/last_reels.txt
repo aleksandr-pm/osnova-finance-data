@@ -1,45 +1,58 @@
-Рендер col_duel_ny_gdp_mktp_cd_ru_it_es: 33.0 с, тема light, музыка nastelbom-cinematic-cinematic-music-623748.mp3
-Файл: 2.0 МБ, 0.5 Мбит/с в среднем
-reels: col_duel_ny_gdp_mktp_cd_ru_it_es (economy, columns)
+Рендер mkt_country_cap_in: 42.0 с, тема dark, музыка vaitsez-vlog-vlog-beat-620108.mp3
+Файл: 3.3 МБ, 0.6 Мбит/с в среднем
+reels: mkt_country_cap_in (companies, bars)
 ---
-Россия обогнала Испанию в 2008 году.
+Самые дорогие компании Индии: №1 Reliance Industries, $178 млрд. В 2,9 раза больше, чем у №10.
 
-Экономика в графиках, выпуск №208. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №210. Подписывайтесь: новые выпуски каждый день.
 
-ВВП: Россия, Италия, Испания, 2025 год и рост с 2000:
-1. 🇷🇺 Россия: $2,6 трлн, рост в 9,9 раза
-2. 🇮🇹 Италия: $2,6 трлн, рост в 2,2 раза
-3. 🇪🇸 Испания: $1,9 трлн, рост в 3,2 раза
+1. 🇮🇳 Reliance Industries: $178 млрд
+2. 🇮🇳 HDFC Bank: $145 млрд
+3. 🇮🇳 Jio Platforms: $136 млрд
+4. 🇮🇳 ICICI Bank: $133 млрд
+5. 🇮🇳 Bharti Airtel: $130 млрд
+6. 🇮🇳 Государственный банк Индии: $109 млрд
+7. 🇮🇳 Tata Consultancy Services: $95,9 млрд
+8. 🇮🇳 Bajaj Finance: $74 млрд
+9. 🇮🇳 National Stock Exchange of India: $67,3 млрд
+10. 🇮🇳 Larsen & Toubro: $62,2 млрд
 
-Россия впереди. Кого удастся обогнать следующим?
+Кого не хватает в этом списке?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: World Bank, World Development Indicators, 2000-2025. Не индивидуальная инвестиционная рекомендация.
+Источник: companiesmarketcap.com, на 28 декабря 2026. Не индивидуальная инвестиционная рекомендация.
 
-#экономика #мироваяэкономика #ввп #макроэкономика #россия #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#акции #компании #капитализация #фондовыйрынок #бизнес #relianceindustries #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Россия обогнала Испанию в 2008 году</b>
+📈 <b>Самые дорогие компании Индии: №1 Reliance Industries, $178 млрд</b>
 
-<b>ВВП: Россия, Италия, Испания, 2025 год и рост с 2000</b>
-1. 🇷🇺 Россия: $2,6 трлн, рост в 9,9 раза
-2. 🇮🇹 Италия: $2,6 трлн, рост в 2,2 раза
-3. 🇪🇸 Испания: $1,9 трлн, рост в 3,2 раза
+<b>Топ-10</b>
+1. 🇮🇳 Reliance Industries: $178 млрд
+2. 🇮🇳 HDFC Bank: $145 млрд
+3. 🇮🇳 Jio Platforms: $136 млрд
+4. 🇮🇳 ICICI Bank: $133 млрд
+5. 🇮🇳 Bharti Airtel: $130 млрд
+6. 🇮🇳 Государственный банк Индии: $109 млрд
+7. 🇮🇳 Tata Consultancy Services: $95,9 млрд
+8. 🇮🇳 Bajaj Finance: $74 млрд
+9. 🇮🇳 National Stock Exchange of India: $67,3 млрд
+10. 🇮🇳 Larsen &amp; Toubro: $62,2 млрд
 
-Источник: World Bank, World Development Indicators, 2000-2025.
+Источник: companiesmarketcap.com, на 28 декабря 2026.
 #рейтинг
 ---
-Загрузка: 2.0 МБ
-Ошибка публикации col_duel_ny_gdp_mktp_cd_ru_it_es (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.0 МБ
-Ошибка публикации col_duel_ny_gdp_mktp_cd_ru_it_es (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 2.0 МБ
-Ошибка публикации col_duel_ny_gdp_mktp_cd_ru_it_es (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Рендер col_duel_fi_res_totl_cd_ru_sa_kr: 33.0 с, тема light, музыка nastelbom-cinematic-cinematic-music-623748.mp3
-Файл: 1.7 МБ, 0.4 Мбит/с в среднем
-reels (замена): col_duel_fi_res_totl_cd_ru_sa_kr (money, columns)
-Загрузка: 1.7 МБ
-Опубликовано: 17985062268151976
-В Telegram: reel-col_duel_fi_res_totl_cd_ru_sa_kr с карточкой
-exit=0 2026-12-30T08:55:26Z
+Загрузка: 3.3 МБ
+Ошибка публикации mkt_country_cap_in (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Загрузка: 3.3 МБ
+Опубликовано: 18165522946518710
+В Telegram: reel-mkt_country_cap_in с карточкой
+[vost#0:0/rawvideo @ 0x55db24645bc0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55db24645ac0] Error muxing a packet
+[out#0/rawvideo @ 0x55db24645ac0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55db24645ac0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55db24645ac0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55db24645ac0] Error closing file: Broken pipe
+exit=0 2026-12-30T11:53:27Z
