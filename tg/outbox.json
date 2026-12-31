@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-22-ARM-d",
-  "caption": "⚡️🔻 <b>Arm</b> (ARM) −6,09% за день, $185,2\n\n#алерт",
-  "t": 1797951112
- },
- {
   "id": "alert-2026-12-22-ASML-d",
   "caption": "⚡️🔻 <b>ASML</b> (ASML) −5,18% за день, $1 336\n\n#алерт",
   "t": 1797951112
@@ -168,5 +163,11 @@
   "caption": "📈 <b>Итоги дня 30 декабря</b>\n\nS&P 500 −0,84%, Nasdaq −0,83%, Dow Jones −0,98%\nНефть Brent −4,78%, Золото −0,89%\n\n#итогидня",
   "t": 1798665714,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/evening-2026-12-30.png"
+ },
+ {
+  "id": "chart-2026-12-31-SIF",
+  "caption": "📊 <b>Серебро</b> +4,89% за день\nЗа полгода: −28,97%, цена $42,24\n\n#графикдня",
+  "t": 1798719515,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-31-SIF.png"
  }
 ]
