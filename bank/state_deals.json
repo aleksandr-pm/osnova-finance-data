@@ -15,7 +15,8 @@
   "deal_exit_1767640_2026-09-30",
   "deal_cross_buys_NVIDIA_2026-09-30",
   "people_exussr_4",
-  "deal_exit_1045810_2026-09-30"
+  "deal_exit_1045810_2026-09-30",
+  "deal_buys_1697748_2026-09-30"
  ],
  "log": [
   {
@@ -143,6 +144,14 @@
    "kind": "exit",
    "post": "18137301436773180",
    "t": "2026-12-30 22:52",
+   "link": true,
+   "img": true
+  },
+  {
+   "id": "deal_buys_1697748_2026-09-30",
+   "kind": "buys",
+   "post": "17936188236424224",
+   "t": "2026-12-31 12:33",
    "link": true,
    "img": true
   }
