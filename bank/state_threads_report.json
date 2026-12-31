@@ -195,6 +195,15 @@
    "post": "18143674609638268",
    "link": true,
    "img": false
+  },
+  {
+   "id": "mkt_world_rev",
+   "block": "companies",
+   "type": "bars",
+   "at": "2026-12-31T13:00:35.123816+00:00",
+   "post": "18103565672395838",
+   "link": false,
+   "img": true
   }
  ]
 }

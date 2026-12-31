@@ -1,21 +1,21 @@
-threads_report: mkt_country_cap_kr (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/4b2812b53b72/bank/cards_markets/mkt_country_cap_kr.jpg
+threads_report: mkt_world_rev (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/1f66f0502ae1/bank/cards_markets/mkt_world_rev.jpg
 ---
-Самые дорогие компании Южной Кореи, декабрь 2026:
-1. 🇰🇷 Samsung · $871 млрд
-2. 🇰🇷 SK Hynix · $599 млрд
-3. 🇰🇷 SK Square · $68,1 млрд
-4. 🇰🇷 Hyundai · $61,2 млрд
-5. 🇰🇷 LG Energy Solution · $59,9 млрд
-6. 🇰🇷 Samsung Biologics · $53,2 млрд
-7. 🇰🇷 Samsung C&T · $38,5 млрд
-8. 🇰🇷 Celltrion · $37,8 млрд
-9. 🇰🇷 KB Financial Group · $37,4 млрд
-10. 🇰🇷 Samsung Life Insurance · $36,9 млрд
-№1: Samsung, $871 млрд.
+Крупнейшие компании мира по выручке за 12 месяцев, декабрь 2026:
+1. 🇺🇸 Amazon · $797 млрд
+2. 🇺🇸 Walmart · $745 млрд
+3. 🇺🇸 Apple · $479 млрд
+4. 🇸🇦 Saudi Aramco · $477 млрд
+5. 🇺🇸 Alphabet (Google) · $471 млрд
+6. 🇺🇸 UnitedHealth · $450 млрд
+7. 🇨🇳 PetroChina · $441 млрд
+8. 🇰🇷 Samsung · $438 млрд
+9. 🇺🇸 CVS Health · $421 млрд
+10. 🇺🇸 McKesson · $419 млрд
+Газпром (Россия) на 69-м, Kaspi.kz (Казахстан) на 1273-м месте.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 18117291434351307
-Опубликовано: 18143674609638268. Осталось новых рейтингов: 36
-exit=0 2026-12-30T20:43:34Z
+Threads: с картинкой
+Threads: без ссылки на Telegram
+Опубликовано: 18103565672395838. Осталось новых рейтингов: 35
+exit=0 2026-12-31T13:00:35Z
