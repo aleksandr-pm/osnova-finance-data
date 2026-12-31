@@ -70,7 +70,11 @@ def background(clip, ss, n):
     p.stdout.close(); p.wait()
 
 
-NUM = [('Three point two five million', '3.25 million'), ('three point one seven', '3.17 million'), ('nineteen ninety', '1990'), ('six and a half million', '6.5 million'), ('eighteen and a half million', '18.5 million'),
+NUM = [('eight million seats', '8 million seats'), ('to fifty four million', 'to 54 million'), ('Singapore, forty three', 'Singapore, 43'), ('Seoul, forty five', 'Seoul, 45'), ('forty eight million', '48 million'),
+       ('Dubai, fifty four million', 'Dubai, 54 million'), ('three hundred metre', '300 metre'), ('Thirty one in', '31 in'), ('Thirty seven in', '37 in'), ('one hundred and twenty two', '122'),
+       ('Eight hundred and twenty eight', '828'), ('Seven hundred and twenty five', '725'), ('twenty twenty five', '2025'), ('Nine thousand eight hundred', '9,800'), ('seven thousand eight hundred', '7,800'),
+       ('sixteen thousand five hundred', '16,500'), ('sixty three billion dollars', '$63\u00a0billion'),
+       ('Three point two five million', '3.25 million'), ('three point one seven', '3.17 million'), ('nineteen ninety', '1990'), ('six and a half million', '6.5 million'), ('eighteen and a half million', '18.5 million'),
        ('One million dollars', '$1 million'), ('sixteen square', '16 square'), ('twenty two', '22'), ('twenty eight', '28'), ('thirty three', '33'), ('thirty four', '34'), ('sixty two. Almost', '62. Almost'),
        ('a hundred and eighty three', '183'), ('two hundred and seventy eight thousand', '278,000'), ('the year two thousand', '2000'), ('eight hundred and sixty two thousand', '862,000'), ('four point eight six million', '4.86 million'),
        ('a hundred and forty thousand', '140,000'), ('ten million dollar', '$10 million'), ('forty two', '42'), ('sixty two', '62'), ('seventy eight', '78'), ('eighty six', '86'), ('five hundred and twenty five homes', '525 homes'),
@@ -207,8 +211,10 @@ m2 = lambda v: '%d m²' % round(v)
 mil = lambda v: '%.2fM' % v
 MR = [('Monaco', 16, m2, 0), ('Hong Kong', 23, m2, 0), ('Singapore', 28, m2, 0), ('London', 33, m2, 0), ('New York', 34, m2, 0), ('Dubai', 62, m2, 1)]
 TR = [('London', 42, i0, 0), ('New York', 62, i0, 0), ('Hong Kong', 78, i0, 0), ('Dubai', 86, i0, 1)]
-FL = {'Monaco': 'mc', 'Hong Kong': 'hk', 'Singapore': 'sg', 'London': 'gb', 'New York': 'us', 'Dubai': 'ae', 'UAE': 'ae', 'United States': 'us'}
+FL = {'Monaco': 'mc', 'Hong Kong': 'hk', 'Singapore': 'sg', 'London': 'gb', 'New York': 'us', 'Dubai': 'ae', 'UAE': 'ae', 'United States': 'us', 'Amsterdam': 'nl', 'Seoul': 'kr', 'China': 'cn', 'United Kingdom': 'gb'}
 aed = lambda v: 'AED ' + i0(v)
+m1 = lambda v: '%.1fM' % v
+AR = [('Amsterdam', 41.8, m1, 0), ('Singapore', 43.3, m1, 0), ('Seoul', 45.0, m1, 0), ('London', 48.3, m1, 0), ('Dubai', 54.0, m1, 1)]
 SPECS = {
  'sx_indians': {'music': M[2], 'flags': FL, 'src': 'UN DESA, International Migrant Stock 2024', 'scenes': [
    hero('More Indians live in the UAE than in the USA', 'airport_1', 1),
@@ -253,6 +259,27 @@ SPECS = {
    bars('Office price, 2026', 'AED per sq ft', [('Business Bay', 1950, aed, 0), ('The Opus', 5575, aed, 1)], 1, 'downtown_0', 9000),
    count('Same district', 1, 2.9, lambda v: '%.1fx' % v, 'the price per sq ft', 'downtown_1'),
    ask('Paying for the office, or the architect?', 'downtown_3')]},
+ 'sx_airport': {'music': M[4], 'flags': FL, 'src': 'OAG Busiest Airports 2026, scheduled international departing seats, via Khaleej Times, 2 Dec 2026', 'scenes': [
+   hero('Lost 8 million seats. Still number one', 'airport_1', 2, 'Dubai airport, 2026'),
+   count('Dubai International', 62.4, 54.0, m1, 'international departing seats in 2026. Down 13% in a year', 'plane_3'),
+   bars('Busiest international airports', 'million departing seats, 2026', AR[:3], 0, 'traffic_2', 62),
+   bars('Busiest international airports', 'million departing seats, 2026', AR[:4], 3, 'traffic_2', 62),
+   bars('Busiest international airports', 'million departing seats, 2026', AR, 4, 'airport_1', 62),
+   ask('Which airport did you fly through this year?', 'night_0')]},
+ 'sx_towers': {'music': M[3], 'flags': FL, 'src': 'CTBUH, completed buildings of 300 m or taller, July 2025, via Gulf News; Khaleej Times', 'scenes': [
+   hero('The UAE has more 300-metre towers than the USA', 'downtown_0', 1),
+   bars('Towers of 300 m or taller', 'completed, July 2025', [('United States', 31, i0, 0), ('UAE', 37, i0, 1)], 0, 'szr_1', 122),
+   bars('Towers of 300 m or taller', 'completed, July 2025', [('United States', 31, i0, 0), ('UAE', 37, i0, 1), ('China', 122, i0, 0)], 2, 'szr_1', 122),
+   count('Burj Khalifa', 0, 828, lambda v: '%d m' % round(v), 'the tallest building on Earth', 'downtown_2', bar=1),
+   count('Burj Azizi, under construction', 0, 725, lambda v: '%d m' % round(v), 'planned height, Sheikh Zayed Road', 'timelapse_3', bar=.876),
+   ask('How high would you live?', 'downtown_3')]},
+ 'sx_wealth': {'music': M[1], 'flags': FL, 'src': 'Henley & Partners / New World Wealth, 2025 forecast, via Khaleej Times, 24 Jun 2025', 'scenes': [
+   hero('No country attracted more millionaires than the UAE', 'marina_2', 1, '2025'),
+   count('Millionaires moving to the UAE', 0, 9800, lambda v: '+' + i0(v), 'net inflow, 2025 forecast. A record', 'plane_3'),
+   bars('Millionaires moving out', 'net outflow, 2025 forecast', [('China', 7800, i0, 0), ('United Kingdom', 16500, i0, 1)], 0, 'airport_1', 20000),
+   count('Wealth arriving in the UAE', 0, 63, lambda v: '$%dB' % round(v), 'with the new millionaires, 2025 estimate', 'money_1'),
+   hero('Homes. Offices. Schools.', 'timelapse_1', 1, 'That money needs'),
+   ask('What would make you move?', 'downtown_3')]},
 }
 
 if __name__ == '__main__':
