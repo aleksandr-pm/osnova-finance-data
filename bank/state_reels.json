@@ -2089,6 +2089,17 @@
    "slot": "world",
    "prog": "country",
    "voice": false
+  },
+  {
+   "id": "mkt_country_cap_gb",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2026-12-31T08:55:45.023151+00:00",
+   "post": "18138513073745515",
+   "music": "vaitsez-vlog-vlog-beat-620108.mp3",
+   "slot": "markets",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
