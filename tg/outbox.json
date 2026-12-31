@@ -1,10 +1,5 @@
 [
  {
-  "id": "alert-2026-12-22-ASML-d",
-  "caption": "⚡️🔻 <b>ASML</b> (ASML) −5,18% за день, $1 336\n\n#алерт",
-  "t": 1797951112
- },
- {
   "id": "alert-2026-12-22-DELL-d",
   "caption": "⚡️🔻 <b>Dell</b> (DELL) −5,01% за день, $337,85\n\n#алерт",
   "t": 1797952325
@@ -169,5 +164,10 @@
   "caption": "📊 <b>Серебро</b> +4,89% за день\nЗа полгода: −28,97%, цена $42,24\n\n#графикдня",
   "t": 1798719515,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2026-12-31-SIF.png"
+ },
+ {
+  "id": "alert-2026-12-31-MSTR-u",
+  "caption": "⚡️🔺 <b>Strategy</b> (MSTR) +7,02% за день, $66,81\n\n#алерт",
+  "t": 1798729923
  }
 ]
