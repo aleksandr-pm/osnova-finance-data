@@ -1,9 +1,93 @@
 {
- "built": "2026-12-30 09:16",
+ "built": "2026-12-31 09:25",
  "window_days": 90,
- "days_read": 14,
- "buys": 3659,
+ "days_read": 16,
+ "buys": 3954,
  "series": [
+  {
+   "issuer": "Agora, Inc.",
+   "ticker": "API",
+   "cik": "1802883",
+   "owner": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "director": true,
+   "officer": true,
+   "ten": false,
+   "days": 18,
+   "trades": 36,
+   "first": "2026-12-04",
+   "last": "2026-12-30",
+   "total": 3034684,
+   "shares": 853264,
+   "avg_price": 3.56,
+   "top_day": "2026-12-04",
+   "top_day_value": 266515,
+   "after": 3050130.0,
+   "file": "edgar/data/1843236/0001193125-26-515606.txt"
+  },
+  {
+   "issuer": "Yatsen Holding Ltd",
+   "ticker": "YSG",
+   "cik": "1819580",
+   "owner": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "director": true,
+   "officer": true,
+   "ten": false,
+   "days": 18,
+   "trades": 36,
+   "first": "2026-12-03",
+   "last": "2026-12-29",
+   "total": 2924163,
+   "shares": 23292040,
+   "avg_price": 0.13,
+   "top_day": "2026-12-29",
+   "top_day_value": 192630,
+   "after": 96306640.0,
+   "file": "edgar/data/1819580/0001193125-26-513915.txt"
+  },
+  {
+   "issuer": "Atlassian Corp",
+   "ticker": "TEAM",
+   "cik": "1650372",
+   "owner": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "director": true,
+   "officer": true,
+   "ten": true,
+   "days": 17,
+   "trades": 178,
+   "first": "2026-12-04",
+   "last": "2026-12-29",
+   "total": 59172510,
+   "shares": 455600,
+   "avg_price": 129.88,
+   "top_day": "2026-12-04",
+   "top_day_value": 3812144,
+   "after": 718140.0,
+   "file": "edgar/data/1666120/0001666120-26-000065.txt"
+  },
+  {
+   "issuer": "MEXICO FUND INC",
+   "ticker": "MXF",
+   "cik": "65433",
+   "owner": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 16,
+   "trades": 32,
+   "first": "2026-12-04",
+   "last": "2026-12-29",
+   "total": 8721499,
+   "shares": 443138,
+   "avg_price": 19.68,
+   "top_day": "2026-12-17",
+   "top_day_value": 1946100,
+   "after": 3132183.0,
+   "file": "edgar/data/65433/0001510281-26-000577.txt"
+  },
   {
    "issuer": "Bradbury Capital Inc.",
    "ticker": "BBCI",
@@ -26,67 +110,46 @@
    "file": "edgar/data/2159016/0001493152-26-058366.txt"
   },
   {
-   "issuer": "Agora, Inc.",
-   "ticker": "API",
-   "cik": "1802883",
-   "owner": "Zhao Bin",
+   "issuer": "LexinFintech Holdings Ltd.",
+   "ticker": "LX",
+   "cik": "1708259",
+   "owner": "Xiao Wenjie",
    "role": "Chief Executive Officer",
    "director": true,
    "officer": true,
    "ten": false,
-   "days": 16,
-   "trades": 32,
-   "first": "2026-12-04",
-   "last": "2026-12-28",
-   "total": 2723685,
-   "shares": 774154,
-   "avg_price": 3.52,
-   "top_day": "2026-12-04",
-   "top_day_value": 266515,
-   "after": 3010575.0,
-   "file": "edgar/data/1843236/0001193125-26-511001.txt"
-  },
-  {
-   "issuer": "Yatsen Holding Ltd",
-   "ticker": "YSG",
-   "cik": "1819580",
-   "owner": "Yang Donghao",
-   "role": "Chief Financial Officer",
-   "director": true,
-   "officer": true,
-   "ten": false,
-   "days": 16,
-   "trades": 32,
-   "first": "2026-12-03",
-   "last": "2026-12-24",
-   "total": 2554873,
-   "shares": 20465480,
-   "avg_price": 0.12,
+   "days": 15,
+   "trades": 30,
+   "first": "2026-12-08",
+   "last": "2026-12-29",
+   "total": 3079643,
+   "shares": 3452278,
+   "avg_price": 0.89,
    "top_day": "2026-12-16",
-   "top_day_value": 179487,
-   "after": 94893360.0,
-   "file": "edgar/data/1819580/0001193125-26-509106.txt"
+   "top_day_value": 645400,
+   "after": 8415215.0,
+   "file": "edgar/data/1730801/0001193125-26-515352.txt"
   },
   {
-   "issuer": "Atlassian Corp",
-   "ticker": "TEAM",
-   "cik": "1650372",
-   "owner": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
+   "issuer": "Vivani Medical, Inc.",
+   "ticker": "VANI",
+   "cik": "1266806",
+   "owner": "Williams Gregg",
+   "role": "Director",
    "director": true,
-   "officer": true,
+   "officer": false,
    "ten": true,
    "days": 15,
-   "trades": 164,
+   "trades": 30,
    "first": "2026-12-04",
-   "last": "2026-12-24",
-   "total": 52318152,
-   "shares": 402000,
-   "avg_price": 130.14,
-   "top_day": "2026-12-04",
-   "top_day_value": 3812144,
-   "after": 691340.0,
-   "file": "edgar/data/1666120/0001666120-26-000063.txt"
+   "last": "2026-12-29",
+   "total": 3018712,
+   "shares": 2111688,
+   "avg_price": 1.43,
+   "top_day": "2026-12-08",
+   "top_day_value": 1416024,
+   "after": 43919076.0,
+   "file": "edgar/data/1624919/0001554855-26-002537.txt"
   },
   {
    "issuer": "DeFi Capital Markets, Inc.",
@@ -110,67 +173,25 @@
    "file": "edgar/data/1212502/0001214659-26-015849.txt"
   },
   {
-   "issuer": "MEXICO FUND INC",
-   "ticker": "MXF",
-   "cik": "65433",
+   "issuer": "NEW GERMANY FUND INC",
+   "ticker": "GF",
+   "cik": "858706",
    "owner": "Saba Capital Management, L.P.",
    "role": "10% owner",
    "director": false,
    "officer": false,
    "ten": true,
-   "days": 14,
-   "trades": 28,
-   "first": "2026-12-04",
-   "last": "2026-12-24",
-   "total": 8180730,
-   "shares": 416276,
-   "avg_price": 19.65,
-   "top_day": "2026-12-17",
-   "top_day_value": 1946100,
-   "after": 3118752.0,
-   "file": "edgar/data/65433/0001510281-26-000572.txt"
-  },
-  {
-   "issuer": "Vivani Medical, Inc.",
-   "ticker": "VANI",
-   "cik": "1266806",
-   "owner": "Williams Gregg",
-   "role": "Director",
-   "director": true,
-   "officer": false,
-   "ten": true,
-   "days": 13,
-   "trades": 26,
-   "first": "2026-12-04",
-   "last": "2026-12-24",
-   "total": 2974486,
-   "shares": 2080262,
-   "avg_price": 1.43,
-   "top_day": "2026-12-08",
-   "top_day_value": 1416024,
-   "after": 43903363.0,
-   "file": "edgar/data/1624919/0001753926-26-002502.txt"
-  },
-  {
-   "issuer": "LexinFintech Holdings Ltd.",
-   "ticker": "LX",
-   "cik": "1708259",
-   "owner": "Xiao Wenjie",
-   "role": "Chief Executive Officer",
-   "director": true,
-   "officer": true,
-   "ten": false,
-   "days": 12,
-   "trades": 24,
-   "first": "2026-12-08",
-   "last": "2026-12-23",
-   "total": 2780154,
-   "shares": 3151538,
-   "avg_price": 0.88,
-   "top_day": "2026-12-16",
-   "top_day_value": 645400,
-   "after": 8264845.0,
-   "file": "edgar/data/1730801/0001193125-26-510786.txt"
+   "days": 11,
+   "trades": 22,
+   "first": "2026-12-09",
+   "last": "2026-12-29",
+   "total": 15195798,
+   "shares": 1558828,
+   "avg_price": 9.75,
+   "top_day": "2026-12-11",
+   "top_day_value": 7551973,
+   "after": 4743730.0,
+   "file": "edgar/data/858706/0001510281-26-000578.txt"
   },
   {
    "issuer": "Baozun Inc.",
@@ -215,27 +236,6 @@
    "file": "edgar/data/818972/0001510281-26-000568.txt"
   },
   {
-   "issuer": "NEW GERMANY FUND INC",
-   "ticker": "GF",
-   "cik": "858706",
-   "owner": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "director": false,
-   "officer": false,
-   "ten": true,
-   "days": 9,
-   "trades": 18,
-   "first": "2026-12-09",
-   "last": "2026-12-23",
-   "total": 15055861,
-   "shares": 1544950,
-   "avg_price": 9.75,
-   "top_day": "2026-12-11",
-   "top_day_value": 7551973,
-   "after": 4736791.0,
-   "file": "edgar/data/858706/0001510281-26-000573.txt"
-  },
-  {
    "issuer": "GLOBAL PARTNERS LP",
    "ticker": "GLP",
    "cik": "1323468",
@@ -276,6 +276,27 @@
    "top_day_value": 109429,
    "after": 978828.0,
    "file": "edgar/data/744825/0001437749-26-040617.txt"
+  },
+  {
+   "issuer": "SAN JUAN BASIN ROYALTY TRUST",
+   "ticker": "SJT",
+   "cik": "319655",
+   "owner": "OLIVER ERIC L",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 8,
+   "trades": 32,
+   "first": "2026-12-15",
+   "last": "2026-12-29",
+   "total": 7059706,
+   "shares": 1508116,
+   "avg_price": 4.68,
+   "top_day": "2026-12-29",
+   "top_day_value": 1664695,
+   "after": 6795034.0,
+   "file": "edgar/data/319655/0001104659-26-141698.txt"
   },
   {
    "issuer": "TEAM INC",
@@ -404,25 +425,25 @@
    "file": "edgar/data/1839530/0000902664-26-004993.txt"
   },
   {
-   "issuer": "SAN JUAN BASIN ROYALTY TRUST",
-   "ticker": "SJT",
-   "cik": "319655",
-   "owner": "OLIVER ERIC L",
-   "role": "10% owner",
-   "director": false,
+   "issuer": "MIND TECHNOLOGY, INC",
+   "ticker": "MIND",
+   "cik": "926423",
+   "owner": "BLUM PETER H",
+   "role": "Director",
+   "director": true,
    "officer": false,
-   "ten": true,
+   "ten": false,
    "days": 6,
-   "trades": 24,
-   "first": "2026-12-15",
-   "last": "2026-12-22",
-   "total": 4110908,
-   "shares": 910964,
-   "avg_price": 4.51,
+   "trades": 18,
+   "first": "2026-12-11",
+   "last": "2026-12-29",
+   "total": 552014,
+   "shares": 153248,
+   "avg_price": 3.6,
    "top_day": "2026-12-15",
-   "top_day_value": 1098109,
-   "after": 6645746.0,
-   "file": "edgar/data/319655/0001104659-26-140616.txt"
+   "top_day_value": 173800,
+   "after": 235502.0,
+   "file": "edgar/data/926423/0001437749-26-040899.txt"
   },
   {
    "issuer": "TREELINE BIOSCIENCES, INC.",
@@ -572,6 +593,27 @@
    "file": "edgar/data/935596/0000935596-26-000037.txt"
   },
   {
+   "issuer": "Bank of N.T. Butterfield & Son Ltd",
+   "ticker": "NTB",
+   "cik": "1653242",
+   "owner": "Lynch Mark T",
+   "role": "Director",
+   "director": true,
+   "officer": false,
+   "ten": false,
+   "days": 5,
+   "trades": 10,
+   "first": "2026-12-04",
+   "last": "2026-12-17",
+   "total": 1031668,
+   "shares": 20000,
+   "avg_price": 51.58,
+   "top_day": "2026-12-10",
+   "top_day_value": 312600,
+   "after": 260972.0,
+   "file": "edgar/data/1829065/0001653242-26-000191.txt"
+  },
+  {
    "issuer": "Stellus Capital Investment Corp",
    "ticker": "SCM",
    "cik": "1551901",
@@ -654,6 +696,27 @@
    "top_day_value": 2962572,
    "after": 4849621.0,
    "file": "edgar/data/1415921/0001193125-26-501828.txt"
+  },
+  {
+   "issuer": "PROTHENA CORP PUBLIC LTD CO",
+   "ticker": "PRTA",
+   "cik": "1559053",
+   "owner": "SCULLY WILLIAM P",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 4,
+   "trades": 8,
+   "first": "2026-12-08",
+   "last": "2026-12-29",
+   "total": 5067616,
+   "shares": 642000,
+   "avg_price": 7.89,
+   "top_day": "2026-12-16",
+   "top_day_value": 2054840,
+   "after": 1491013.0,
+   "file": "edgar/data/1559053/0001045463-26-000033.txt"
   },
   {
    "issuer": "TSAKOS ENERGY NAVIGATION LTD",
@@ -761,27 +824,6 @@
    "file": "edgar/data/881787/0001104659-26-140613.txt"
   },
   {
-   "issuer": "Bank of N.T. Butterfield & Son Ltd",
-   "ticker": "NTB",
-   "cik": "1653242",
-   "owner": "Lynch Mark T",
-   "role": "Director",
-   "director": true,
-   "officer": false,
-   "ten": false,
-   "days": 4,
-   "trades": 8,
-   "first": "2026-12-04",
-   "last": "2026-12-15",
-   "total": 845686,
-   "shares": 16364,
-   "avg_price": 51.68,
-   "top_day": "2026-12-10",
-   "top_day_value": 312600,
-   "after": 259154.0,
-   "file": "edgar/data/1829065/0001653242-26-000190.txt"
-  },
-  {
    "issuer": "Cosmos Health Inc.",
    "ticker": "COSM",
    "cik": "1474167",
@@ -801,27 +843,6 @@
    "top_day_value": 270002,
    "after": 945899.0,
    "file": "edgar/data/1660125/0001477932-26-007603.txt"
-  },
-  {
-   "issuer": "MIND TECHNOLOGY, INC",
-   "ticker": "MIND",
-   "cik": "926423",
-   "owner": "BLUM PETER H",
-   "role": "Director",
-   "director": true,
-   "officer": false,
-   "ten": false,
-   "days": 4,
-   "trades": 14,
-   "first": "2026-12-11",
-   "last": "2026-12-16",
-   "total": 336312,
-   "shares": 96306,
-   "avg_price": 3.49,
-   "top_day": "2026-12-15",
-   "top_day_value": 173800,
-   "after": 207031.0,
-   "file": "edgar/data/926423/0001437749-26-040168.txt"
   },
   {
    "issuer": "DELTA AIR LINES, INC.",
@@ -971,6 +992,27 @@
    "file": "edgar/data/1865200/0001865200-26-000123.txt"
   },
   {
+   "issuer": "Evernorth Holdings Inc.",
+   "ticker": "XRPN",
+   "cik": "2092592",
+   "owner": "SBI Holdings USA, Inc.",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 3,
+   "trades": 9,
+   "first": "2026-12-23",
+   "last": "2026-12-29",
+   "total": 6460432,
+   "shares": 810366,
+   "avg_price": 7.97,
+   "top_day": "2026-12-28",
+   "top_day_value": 3268507,
+   "after": 6799909.0,
+   "file": "edgar/data/2107413/0001140361-26-049789.txt"
+  },
+  {
    "issuer": "LENZ Therapeutics, Inc.",
    "ticker": "LENZ",
    "cik": "1815776",
@@ -990,27 +1032,6 @@
    "top_day_value": 5034345,
    "after": 4371059.0,
    "file": "edgar/data/1815776/0001373604-26-000095.txt"
-  },
-  {
-   "issuer": "PROTHENA CORP PUBLIC LTD CO",
-   "ticker": "PRTA",
-   "cik": "1559053",
-   "owner": "SCULLY WILLIAM P",
-   "role": "10% owner",
-   "director": false,
-   "officer": false,
-   "ten": true,
-   "days": 3,
-   "trades": 6,
-   "first": "2026-12-08",
-   "last": "2026-12-16",
-   "total": 4325406,
-   "shares": 542000,
-   "avg_price": 7.98,
-   "top_day": "2026-12-16",
-   "top_day_value": 2054840,
-   "after": 1158000.0,
-   "file": "edgar/data/1559053/0001045463-26-000031.txt"
   },
   {
    "issuer": "ECARX Holdings Inc.",
@@ -1095,6 +1116,27 @@
    "top_day_value": 1446186,
    "after": 774528.0,
    "file": "edgar/data/1887311/0001772921-26-000088.txt"
+  },
+  {
+   "issuer": "GAIA, INC",
+   "ticker": "GAIA",
+   "cik": "1089872",
+   "owner": "Carson, LLC",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 3,
+   "trades": 24,
+   "first": "2026-12-21",
+   "last": "2026-12-29",
+   "total": 1597547,
+   "shares": 1286600,
+   "avg_price": 1.24,
+   "top_day": "2026-12-22",
+   "top_day_value": 728875,
+   "after": 2342553.0,
+   "file": "edgar/data/2165314/0002162082-26-000012.txt"
   },
   {
    "issuer": "Terra Innovatum Global N.V.",
@@ -1223,6 +1265,27 @@
    "file": "edgar/data/2007274/0001193125-26-497575.txt"
   },
   {
+   "issuer": "GENERAL AMERICAN INVESTORS CO INC",
+   "ticker": "GAM",
+   "cik": "40417",
+   "owner": "Priest Jeffrey W",
+   "role": "President & CEO",
+   "director": false,
+   "officer": true,
+   "ten": false,
+   "days": 3,
+   "trades": 6,
+   "first": "2026-12-16",
+   "last": "2026-12-30",
+   "total": 285802,
+   "shares": 11276,
+   "avg_price": 25.35,
+   "top_day": "2026-12-16",
+   "top_day_value": 215988,
+   "after": 46249.0,
+   "file": "edgar/data/40417/0000040417-26-000064.txt"
+  },
+  {
    "issuer": "SPECIAL OPPORTUNITIES FUND, INC.",
    "ticker": "SPE",
    "cik": "897802",
@@ -1284,6 +1347,27 @@
    "top_day_value": 153040,
    "after": 253684.0,
    "file": "edgar/data/898243/0000898243-26-000042.txt"
+  },
+  {
+   "issuer": "Kymera Therapeutics, Inc.",
+   "ticker": "KYMR",
+   "cik": "1815442",
+   "owner": "BAKER BROS. ADVISORS LP",
+   "role": "Director",
+   "director": true,
+   "officer": false,
+   "ten": true,
+   "days": 2,
+   "trades": 70,
+   "first": "2026-12-28",
+   "last": "2026-12-29",
+   "total": 199998626,
+   "shares": 1314600,
+   "avg_price": 152.14,
+   "top_day": "2026-12-28",
+   "top_day_value": 140074754,
+   "after": 131460.0,
+   "file": "edgar/data/2172823/0001193125-26-515534.txt"
   },
   {
    "issuer": "Keenova Therapeutics plc",
@@ -1391,6 +1475,27 @@
    "file": "edgar/data/939930/0000902664-26-004943.txt"
   },
   {
+   "issuer": "Borr Drilling Ltd",
+   "ticker": "BORR",
+   "cik": "1715497",
+   "owner": "Troim Tor Olav",
+   "role": "Director",
+   "director": true,
+   "officer": false,
+   "ten": false,
+   "days": 2,
+   "trades": 4,
+   "first": "2026-12-21",
+   "last": "2026-12-30",
+   "total": 41398500,
+   "shares": 9000000,
+   "avg_price": 4.6,
+   "top_day": "2026-12-30",
+   "top_day_value": 36400000,
+   "after": 55117808.0,
+   "file": "edgar/data/1715497/0001628280-26-081463.txt"
+  },
+  {
    "issuer": "Biglari Holdings Inc.",
    "ticker": "BH",
    "cik": "1726173",
@@ -1452,6 +1557,27 @@
    "top_day_value": 7962066,
    "after": 4780019.0,
    "file": "edgar/data/884624/0001794034-26-000009.txt"
+  },
+  {
+   "issuer": "Bambusa Therapeutics, Inc.",
+   "ticker": "BBTX",
+   "cik": "2044950",
+   "owner": "RA CAPITAL MANAGEMENT, L.P.",
+   "role": "Director",
+   "director": true,
+   "officer": false,
+   "ten": true,
+   "days": 2,
+   "trades": 12,
+   "first": "2026-12-24",
+   "last": "2026-12-29",
+   "total": 7655701,
+   "shares": 516582,
+   "avg_price": 14.82,
+   "top_day": "2026-12-29",
+   "top_day_value": 6566932,
+   "after": 6019884.0,
+   "file": "edgar/data/2044950/0001231919-26-001797.txt"
   },
   {
    "issuer": "SIFCO INDUSTRIES INC",
@@ -1622,6 +1748,27 @@
    "file": "edgar/data/1539638/0001628280-26-079736.txt"
   },
   {
+   "issuer": "Verano Holdings Corp.",
+   "ticker": "VRNO",
+   "cik": "1848416",
+   "owner": "Archos George Peter",
+   "role": "CEO, President",
+   "director": true,
+   "officer": true,
+   "ten": false,
+   "days": 2,
+   "trades": 4,
+   "first": "2026-12-28",
+   "last": "2026-12-29",
+   "total": 2570000,
+   "shares": 1400000,
+   "avg_price": 1.84,
+   "top_day": "2026-12-29",
+   "top_day_value": 2220000,
+   "after": 3977173.0,
+   "file": "edgar/data/1935777/0001493152-26-058850.txt"
+  },
+  {
    "issuer": "Zevia PBC",
    "ticker": "ZVIA",
    "cik": "1854139",
@@ -1769,27 +1916,6 @@
    "file": "edgar/data/1621434/0001319960-26-000018.txt"
   },
   {
-   "issuer": "GAIA, INC",
-   "ticker": "GAIA",
-   "cik": "1089872",
-   "owner": "Carson, LLC",
-   "role": "10% owner",
-   "director": false,
-   "officer": false,
-   "ten": true,
-   "days": 2,
-   "trades": 16,
-   "first": "2026-12-21",
-   "last": "2026-12-22",
-   "total": 1418347,
-   "shares": 1143240,
-   "avg_price": 1.24,
-   "top_day": "2026-12-22",
-   "top_day_value": 728875,
-   "after": 2324633.0,
-   "file": "edgar/data/2165314/0002162082-26-000010.txt"
-  },
-  {
    "issuer": "Pasithea Therapeutics Corp.",
    "ticker": "KTTA",
    "cik": "1841330",
@@ -1809,6 +1935,27 @@
    "top_day_value": 1241593,
    "after": 7267698.0,
    "file": "edgar/data/2068530/0001104659-26-140009.txt"
+  },
+  {
+   "issuer": "PIMCO MUNICIPAL INCOME FUND II",
+   "ticker": "PML",
+   "cik": "1170299",
+   "owner": "HAMMER DAVID S",
+   "role": "",
+   "director": false,
+   "officer": false,
+   "ten": false,
+   "days": 2,
+   "trades": 4,
+   "first": "2026-12-21",
+   "last": "2026-12-23",
+   "total": 1280100,
+   "shares": 200000,
+   "avg_price": 6.4,
+   "top_day": "2026-12-21",
+   "top_day_value": 642500,
+   "after": 100000.0,
+   "file": "edgar/data/1651747/0001651747-26-000005.txt"
   },
   {
    "issuer": "Pampa Energy Inc.",
@@ -1914,6 +2061,27 @@
    "top_day_value": 396900,
    "after": 269153.0,
    "file": "edgar/data/1857888/0001628280-26-078012.txt"
+  },
+  {
+   "issuer": "LEE ENTERPRISES, Inc",
+   "ticker": "LEE",
+   "cik": "58361",
+   "owner": "Quint Digital Ltd",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 2,
+   "trades": 4,
+   "first": "2026-12-28",
+   "last": "2026-12-29",
+   "total": 695255,
+   "shares": 90354,
+   "avg_price": 7.69,
+   "top_day": "2026-12-29",
+   "top_day_value": 617720,
+   "after": 3289977.0,
+   "file": "edgar/data/58361/0002011620-26-000008.txt"
   },
   {
    "issuer": "TriSalus Life Sciences, Inc.",
@@ -2273,6 +2441,27 @@
    "file": "edgar/data/2134151/0001628280-26-077984.txt"
   },
   {
+   "issuer": "51Talk Online Education Group",
+   "ticker": "COE",
+   "cik": "1659494",
+   "owner": "Huang Jack Jiajia",
+   "role": "Chief Executive Officer",
+   "director": true,
+   "officer": true,
+   "ten": true,
+   "days": 2,
+   "trades": 4,
+   "first": "2026-12-22",
+   "last": "2026-12-23",
+   "total": 259588,
+   "shares": 27480,
+   "avg_price": 9.45,
+   "top_day": "2026-12-23",
+   "top_day_value": 172400,
+   "after": 38441040.0,
+   "file": "edgar/data/2029760/0002029760-26-000012.txt"
+  },
+  {
    "issuer": "COASTAL FINANCIAL CORP",
    "ticker": "CCB",
    "cik": "1437958",
@@ -2376,6 +2565,27 @@
    "top_day_value": 248393672,
    "after": 1586691.0,
    "file": "edgar/data/1269797/0001008886-26-000272.txt"
+  },
+  {
+   "issuer": "AGL Private Credit Income Fund",
+   "ticker": "NONE",
+   "cik": "2011498",
+   "owner": "Abu Dhabi Investment Authority",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 1,
+   "trades": 5,
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "total": 189602220,
+   "shares": 8168988,
+   "avg_price": 23.21,
+   "top_day": "2026-12-29",
+   "top_day_value": 189602220,
+   "after": 21953358.291,
+   "file": "edgar/data/2042774/0001193125-26-515031.txt"
   },
   {
    "issuer": "Sixth Street Lending Partners",
@@ -2840,6 +3050,27 @@
    "file": "edgar/data/1869719/0000945621-26-001516.txt"
   },
   {
+   "issuer": "SAGTEC GLOBAL Ltd",
+   "ticker": "SAGT",
+   "cik": "2029138",
+   "owner": "Ng Chen Lok",
+   "role": "Chief Executive Officer",
+   "director": true,
+   "officer": true,
+   "ten": true,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "total": 11550000,
+   "shares": 7700000,
+   "avg_price": 1.5,
+   "top_day": "2026-12-24",
+   "top_day_value": 11550000,
+   "after": 12862600.0,
+   "file": "edgar/data/2070001/0001213900-26-133349.txt"
+  },
+  {
    "issuer": "CRH PUBLIC LTD CO",
    "ticker": "CRH",
    "cik": "849395",
@@ -2901,6 +3132,27 @@
    "top_day_value": 9780000,
    "after": 97574894.0,
    "file": "edgar/data/1729638/0001729638-26-000007.txt"
+  },
+  {
+   "issuer": "SPROTT FOCUS TRUST INC.",
+   "ticker": "FUND",
+   "cik": "825202",
+   "owner": "GEORGE W WHITNEY",
+   "role": "Director",
+   "director": true,
+   "officer": false,
+   "ten": true,
+   "days": 1,
+   "trades": 14,
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "total": 9616347,
+   "shares": 1126036,
+   "avg_price": 8.54,
+   "top_day": "2026-12-29",
+   "top_day_value": 9616347,
+   "after": 2953856.0,
+   "file": "edgar/data/825202/0001193125-26-515397.txt"
   },
   {
    "issuer": "GOLAR LNG LTD",
@@ -3069,27 +3321,6 @@
    "top_day_value": 5592000,
    "after": 2455537.0,
    "file": "edgar/data/1970622/0001458423-26-000014.txt"
-  },
-  {
-   "issuer": "Borr Drilling Ltd",
-   "ticker": "BORR",
-   "cik": "1715497",
-   "owner": "Troim Tor Olav",
-   "role": "Director",
-   "director": true,
-   "officer": false,
-   "ten": false,
-   "days": 1,
-   "trades": 2,
-   "first": "2026-12-21",
-   "last": "2026-12-21",
-   "total": 4998500,
-   "shares": 1000000,
-   "avg_price": 5.0,
-   "top_day": "2026-12-21",
-   "top_day_value": 4998500,
-   "after": 51117808.0,
-   "file": "edgar/data/1715497/0001628280-26-080780.txt"
   },
   {
    "issuer": "LOBO TECHNOLOGIES LTD.",
@@ -3302,6 +3533,27 @@
    "file": "edgar/data/1996810/0001628280-26-079346.txt"
   },
   {
+   "issuer": "PAVmed Inc.",
+   "ticker": "PAVM",
+   "cik": "1624326",
+   "owner": "Tasso Partners, LLC",
+   "role": "10% owner",
+   "director": false,
+   "officer": false,
+   "ten": true,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "total": 2029500,
+   "shares": 2050000,
+   "avg_price": 0.99,
+   "top_day": "2026-12-28",
+   "top_day_value": 2029500,
+   "after": 1937996.0,
+   "file": "edgar/data/1965743/0001104659-26-141426.txt"
+  },
+  {
    "issuer": "Lemonade, Inc.",
    "ticker": "LMND",
    "cik": "1691421",
@@ -3384,6 +3636,27 @@
    "top_day_value": 1977826,
    "after": 5649003.0,
    "file": "edgar/data/1843974/0001510281-26-000513.txt"
+  },
+  {
+   "issuer": "MIMEDX GROUP, INC.",
+   "ticker": "MDXG",
+   "cik": "1376339",
+   "owner": "Capper Joseph H",
+   "role": "Chief Executive Officer",
+   "director": true,
+   "officer": true,
+   "ten": false,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "total": 1916742,
+   "shares": 573000,
+   "avg_price": 3.35,
+   "top_day": "2026-12-24",
+   "top_day_value": 1916742,
+   "after": 1191156.0,
+   "file": "edgar/data/1456817/0001376339-26-000101.txt"
   },
   {
    "issuer": "Borr Drilling Ltd",
@@ -3552,6 +3825,27 @@
    "top_day_value": 1350000,
    "after": 47000.0,
    "file": "edgar/data/2117342/0002117342-26-000004.txt"
+  },
+  {
+   "issuer": "PGIM Global High Yield Fund, Inc.",
+   "ticker": "SDHY",
+   "cik": "1554697",
+   "owner": "Cignarella Robert",
+   "role": "",
+   "director": false,
+   "officer": false,
+   "ten": false,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "total": 1336662,
+   "shares": 90000,
+   "avg_price": 14.85,
+   "top_day": "2026-12-29",
+   "top_day_value": 1336662,
+   "after": 80000.0,
+   "file": "edgar/data/1601702/0001601702-26-000001.txt"
   },
   {
    "issuer": "Stride, Inc.",
@@ -4163,27 +4457,6 @@
    "file": "edgar/data/1531376/0001531376-26-000015.txt"
   },
   {
-   "issuer": "PIMCO MUNICIPAL INCOME FUND II",
-   "ticker": "PML",
-   "cik": "1170299",
-   "owner": "HAMMER DAVID S",
-   "role": "",
-   "director": false,
-   "officer": false,
-   "ten": false,
-   "days": 1,
-   "trades": 2,
-   "first": "2026-12-21",
-   "last": "2026-12-21",
-   "total": 642500,
-   "shares": 100000,
-   "avg_price": 6.42,
-   "top_day": "2026-12-21",
-   "top_day_value": 642500,
-   "after": 50000.0,
-   "file": "edgar/data/1651747/0001651747-26-000003.txt"
-  },
-  {
    "issuer": "Calidi Biotherapeutics, Inc.",
    "ticker": "CLDI",
    "cik": "1855485",
@@ -4224,6 +4497,27 @@
    "top_day_value": 593470,
    "after": 482377.0,
    "file": "edgar/data/1583731/0001140361-26-048942.txt"
+  },
+  {
+   "issuer": "STERLING INFRASTRUCTURE, INC.",
+   "ticker": "STRL",
+   "cik": "874238",
+   "owner": "ROSE B ANDREW",
+   "role": "Director",
+   "director": true,
+   "officer": false,
+   "ten": false,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "total": 593214,
+   "shares": 2000,
+   "avg_price": 296.61,
+   "top_day": "2026-12-23",
+   "top_day_value": 593214,
+   "after": 1654.0,
+   "file": "edgar/data/874238/0000874238-26-000130.txt"
   },
   {
    "issuer": "TSS, Inc.",
@@ -4709,6 +5003,27 @@
    "file": "edgar/data/2133572/0002133572-26-000005.txt"
   },
   {
+   "issuer": "PIMCO CALIFORNIA MUNICIPAL INCOME FUND",
+   "ticker": "PCQ",
+   "cik": "1140411",
+   "owner": "HAMMER DAVID S",
+   "role": "",
+   "director": false,
+   "officer": false,
+   "ten": false,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "total": 381900,
+   "shares": 50000,
+   "avg_price": 7.64,
+   "top_day": "2026-12-23",
+   "top_day_value": 381900,
+   "after": 25000.0,
+   "file": "edgar/data/1651747/0001651747-26-000007.txt"
+  },
+  {
    "issuer": "Commercial Vehicle Group, Inc.",
    "ticker": "CVGI",
    "cik": "1290900",
@@ -5024,6 +5339,27 @@
    "file": "edgar/data/1855485/0001493152-26-058528.txt"
   },
   {
+   "issuer": "Blackstone Private Equity Strategies Fund L.P.",
+   "ticker": "NONE",
+   "cik": "1930054",
+   "owner": "Solotar Joan",
+   "role": "Director",
+   "director": true,
+   "officer": false,
+   "ten": false,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "total": 286000,
+   "shares": 6861,
+   "avg_price": 41.69,
+   "top_day": "2026-12-29",
+   "top_day_value": 286000,
+   "after": 218992.52,
+   "file": "edgar/data/1930054/0001193125-26-515355.txt"
+  },
+  {
    "issuer": "Avantor, Inc.",
    "ticker": "AVTR",
    "cik": "1722482",
@@ -5148,6 +5484,27 @@
    "top_day_value": 271704,
    "after": 20532.0,
    "file": "edgar/data/97216/0001111318-26-000014.txt"
+  },
+  {
+   "issuer": "Vitesse Energy, Inc.",
+   "ticker": "VTS",
+   "cik": "1944558",
+   "owner": "Henderson James P",
+   "role": "Chief Financial Officer",
+   "director": false,
+   "officer": true,
+   "ten": false,
+   "days": 1,
+   "trades": 2,
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "total": 263400,
+   "shares": 20000,
+   "avg_price": 13.17,
+   "top_day": "2026-12-30",
+   "top_day_value": 263400,
+   "after": 212477.0,
+   "file": "edgar/data/1944558/0001400706-26-000013.txt"
   },
   {
    "issuer": "Grace Therapeutics, Inc.",
@@ -5595,6 +5952,37 @@
    ]
   },
   {
+   "issuer": "Borr Drilling Ltd",
+   "ticker": "BORR",
+   "cik": "1715497",
+   "people": 4,
+   "total": 44054500,
+   "first": "2026-12-09",
+   "last": "2026-12-30",
+   "buyers": [
+    {
+     "owner": "Troim Tor Olav",
+     "role": "Director",
+     "total": 41398500
+    },
+    {
+     "owner": "Vaaler Magnus",
+     "role": "Chief Financial Officer",
+     "total": 1826000
+    },
+    {
+     "owner": "Snowling Harvey Edward",
+     "role": "Chief Operating Officer",
+     "total": 498000
+    },
+    {
+     "owner": "Mawjee Jehan",
+     "role": "Chief Accounting Officer",
+     "total": 332000
+    }
+   ]
+  },
+  {
    "issuer": "Jushi Holdings Inc.",
    "ticker": "JUSH",
    "cik": "1909747",
@@ -5622,37 +6010,6 @@
      "owner": "Arsenault Denis J.",
      "role": "10% owner",
      "total": 15600
-    }
-   ]
-  },
-  {
-   "issuer": "Borr Drilling Ltd",
-   "ticker": "BORR",
-   "cik": "1715497",
-   "people": 4,
-   "total": 7654500,
-   "first": "2026-12-09",
-   "last": "2026-12-21",
-   "buyers": [
-    {
-     "owner": "Troim Tor Olav",
-     "role": "Director",
-     "total": 4998500
-    },
-    {
-     "owner": "Vaaler Magnus",
-     "role": "Chief Financial Officer",
-     "total": 1826000
-    },
-    {
-     "owner": "Snowling Harvey Edward",
-     "role": "Chief Operating Officer",
-     "total": 498000
-    },
-    {
-     "owner": "Mawjee Jehan",
-     "role": "Chief Accounting Officer",
-     "total": 332000
     }
    ]
   },
@@ -5688,6 +6045,37 @@
    ]
   },
   {
+   "issuer": "GENERAL AMERICAN INVESTORS CO INC",
+   "ticker": "GAM",
+   "cik": "40417",
+   "people": 4,
+   "total": 839525,
+   "first": "2026-12-07",
+   "last": "2026-12-30",
+   "buyers": [
+    {
+     "owner": "Stark Eugene S",
+     "role": "VP Administration",
+     "total": 433000
+    },
+    {
+     "owner": "Priest Jeffrey W",
+     "role": "President & CEO",
+     "total": 285802
+    },
+    {
+     "owner": "Majmudar Anang K.",
+     "role": "Senior Vice-President",
+     "total": 61245
+    },
+    {
+     "owner": "DAVIDSON SPENCER",
+     "role": "",
+     "total": 59478
+    }
+   ]
+  },
+  {
    "issuer": "RING ENERGY, INC.",
    "ticker": "REI",
    "cik": "1384195",
@@ -5715,37 +6103,6 @@
      "owner": "Dyes Alexander",
      "role": "EVP Chief Operations Officer",
      "total": 100241
-    }
-   ]
-  },
-  {
-   "issuer": "GENERAL AMERICAN INVESTORS CO INC",
-   "ticker": "GAM",
-   "cik": "40417",
-   "people": 4,
-   "total": 784560,
-   "first": "2026-12-07",
-   "last": "2026-12-17",
-   "buyers": [
-    {
-     "owner": "Stark Eugene S",
-     "role": "VP Administration",
-     "total": 433000
-    },
-    {
-     "owner": "Priest Jeffrey W",
-     "role": "President & CEO",
-     "total": 230837
-    },
-    {
-     "owner": "Majmudar Anang K.",
-     "role": "Senior Vice-President",
-     "total": 61245
-    },
-    {
-     "owner": "DAVIDSON SPENCER",
-     "role": "",
-     "total": 59478
     }
    ]
   },
@@ -5870,6 +6227,32 @@
      "owner": "Clem Kerry M",
      "role": "Chief Commercial Officer",
      "total": 52800
+    }
+   ]
+  },
+  {
+   "issuer": "AGL Private Credit Income Fund",
+   "ticker": "NONE",
+   "cik": "2011498",
+   "people": 3,
+   "total": 189715980,
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "buyers": [
+    {
+     "owner": "Abu Dhabi Investment Authority",
+     "role": "10% owner",
+     "total": 189602220
+    },
+    {
+     "owner": "Comer Wynne Richards",
+     "role": "Director",
+     "total": 75840
+    },
+    {
+     "owner": "Boswell Taylor",
+     "role": "Chief Executive Officer",
+     "total": 37920
     }
    ]
   },
@@ -6130,6 +6513,58 @@
      "owner": "Oroho Steven Vincent Jr",
      "role": "Chief Financial Officer",
      "total": 76320
+    }
+   ]
+  },
+  {
+   "issuer": "Blackstone Private Equity Strategies Fund L.P.",
+   "ticker": "NONE",
+   "cik": "1930054",
+   "people": 3,
+   "total": 472000,
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "buyers": [
+    {
+     "owner": "Solotar Joan",
+     "role": "Director",
+     "total": 286000
+    },
+    {
+     "owner": "James Christopher J.",
+     "role": "Chairperson",
+     "total": 179000
+    },
+    {
+     "owner": "Morrison Thomas M",
+     "role": "President",
+     "total": 7000
+    }
+   ]
+  },
+  {
+   "issuer": "BYLINE BANCORP, INC.",
+   "ticker": "BY",
+   "cik": "1702750",
+   "people": 3,
+   "total": 425130,
+   "first": "2026-11-23",
+   "last": "2026-12-09",
+   "buyers": [
+    {
+     "owner": "Howe Douglas D",
+     "role": "Sr. Vice President, Treasurer",
+     "total": 224790
+    },
+    {
+     "owner": "Stewart Pamela C",
+     "role": "Director",
+     "total": 130340
+    },
+    {
+     "owner": "KENT STEVEN P.",
+     "role": "Director",
+     "total": 70000
     }
    ]
   },
