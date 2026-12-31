@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T00:45:04.056077+00:00",
+ "at": "2026-12-31T15:32:13.374257+00:00",
  "followers": 5,
  "media": [
   {
@@ -2458,12 +2458,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/Dhj2d4WizWI/",
-   "reach": 24,
-   "views": 31,
+   "reach": 27,
+   "views": 37,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2202
+   "ig_reels_avg_watch_time": 3364
   },
   {
    "id": "sx_opus",
@@ -2476,12 +2476,48 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/Dhk7bMFSMEW/",
-   "reach": 2,
-   "views": 2,
+   "reach": 6,
+   "views": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1306
+   "ig_reels_avg_watch_time": 1868
+  },
+  {
+   "id": "v6_b6_yoy",
+   "post": "18117476003184682",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "09:02",
+   "at": "2026-12-31T05:02:08.965790+00:00",
+   "likes": 1,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DhmbbKbNq9c/",
+   "reach": 52,
+   "views": 65,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3488
+  },
+  {
+   "id": "sx_residents",
+   "post": "18194244277419967",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "18:56",
+   "at": "2026-12-31T14:56:02.317586+00:00",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DhnfY1KT7yt/",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0
   }
  ],
  "notes": [],
