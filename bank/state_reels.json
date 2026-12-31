@@ -2118,6 +2118,17 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_exp_15",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2026-12-31T17:51:29.697616+00:00",
+   "post": "18124133962811337",
+   "music": "mixkit-driving-ambition-32.mp3",
+   "slot": "cis",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
