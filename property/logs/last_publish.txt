@@ -1,3 +1,22 @@
 Слот reel: в очереди 18 из 171; LIVE=да
-Сейчас 17:29 по Дубаю, вне окон [('08:45', '10:30', 'work'), ('18:00', '22:30', 'prime')]: пропуск
-exit=0 2026-12-31T13:29:56.275036+00:00
+Следующий: sx_residents (media/sx_residents.mp4)
+---
+Dubai gets one more resident every 2 minutes.
+
+2000: 862,387 people. 24 December 2026: 4,858,397. This year alone the city added about 278,000.
+
+How many do you think will stay?
+
+More Dubai numbers: osnova.property/offices (link in bio). Questions? Send us a DM.
+
+Source: Digital Dubai population dashboard, Khaleej Times; Dubai Municipality yearbook 2000. Market statistics, not an offer or investment advice.
+
+#dubai #uae #dubaiproperty #dubairealestate #movingtodubai
+---
+Контейнер 17935348956242274, загрузка 8.9 МБ, попытка 1
+Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Контейнер 17935349085242274, загрузка 8.9 МБ, попытка 2
+Загрузка не прошла: загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+Контейнер 17935349304242274, загрузка 8.9 МБ, попытка 3
+Опубликовано: sx_residents → 18194244277419967
+exit=0 2026-12-31T14:56:02.318644+00:00
