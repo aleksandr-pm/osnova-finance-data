@@ -1,68 +1,50 @@
-Рендер mkt_country_cap_de: 42.0 с, тема light, музыка hot_dope-epic-4-625768.mp3
-Файл: 3.2 МБ, 0.6 Мбит/с в среднем
-reels: mkt_country_cap_de (companies, bars)
+Рендер inv_tlt_5y: 25.3 с, тема dark, музыка leberch-dark-documentary-628700.mp3
+Файл: 2.2 МБ, 0.7 Мбит/с в среднем
+reels: inv_tlt_5y (invest, invest)
 ---
-Самые дорогие компании Германии: №1 SAP, $237 млрд. В 3,8 раза больше, чем у №10.
+Если бы вы вложили $10 000 в долгосрочные облигации США 5 лет назад, сегодня у вас было бы $6 502: −35% за 5 лет.
 
-Экономика в графиках, выпуск №218. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №219. Подписывайтесь: новые выпуски каждый день.
 
-1. 🇩🇪 SAP: $237 млрд
-2. 🇩🇪 Siemens: $216 млрд
-3. 🇩🇪 Allianz: $193 млрд
-4. 🇩🇪 Deutsche Telekom: $150 млрд
-5. 🇩🇪 Siemens Energy: $123 млрд
-6. 🇩🇪 Munich Re: $80,3 млрд
-7. 🇩🇪 Merck KGaA: $72,1 млрд
-8. 🇩🇪 DHL Group: $69,5 млрд
-9. 🇩🇪 Infineon: $67,9 млрд
-10. 🇩🇪 Deutsche Börse: $61,9 млрд
+Как это было по пути:
+• в среднем −8,2% в год
+• худшая просадка −40,8%: с $10 000 до $5 915
+• лучший год 2025: 4,2%, худший 2022: −31,2%
 
-Кто будет №1 через пять лет?
+Те же $10 000 за тот же срок:
+• S&P 500: $16 423
+• Золото: $20 690
+• Биткоин: $9 658
+
+Прошлая доходность не гарантирует будущую. Расчёт без налогов и комиссий.
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: companiesmarketcap.com, на 28 декабря 2026. Не индивидуальная инвестиционная рекомендация.
+Источник: Yahoo Finance, цены с учётом дивидендов и сплитов, без налогов и комиссий. Расчёт с декабря 2021 года по декабрь 2026 года. Не индивидуальная инвестиционная рекомендация.
 
-#акции #компании #капитализация #фондовыйрынок #бизнес #sap #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#инвестиции #акции #финансоваяграмотность #деньги #фондовыйрынок #сложныйпроцент #финансы
 ---
 Telegram:
-📈 <b>Самые дорогие компании Германии: №1 SAP, $237 млрд</b>
+📈 <b>Если бы вы вложили $10 000 в долгосрочные облигации США 5 лет назад, сегодня у вас было бы $6 502</b>
 
-<b>Топ-10</b>
-1. 🇩🇪 SAP: $237 млрд
-2. 🇩🇪 Siemens: $216 млрд
-3. 🇩🇪 Allianz: $193 млрд
-4. 🇩🇪 Deutsche Telekom: $150 млрд
-5. 🇩🇪 Siemens Energy: $123 млрд
-6. 🇩🇪 Munich Re: $80,3 млрд
-7. 🇩🇪 Merck KGaA: $72,1 млрд
-8. 🇩🇪 DHL Group: $69,5 млрд
-9. 🇩🇪 Infineon: $67,9 млрд
-10. 🇩🇪 Deutsche Börse: $61,9 млрд
+В среднем −8,2% в год, худшая просадка −40,8%.
 
-Источник: companiesmarketcap.com, на 28 декабря 2026.
+<b>Те же $10 000 за тот же срок</b>
+S&amp;P 500: $16 423
+Золото: $20 690
+Биткоин: $9 658
+
+Источник: Yahoo Finance, цены с учётом дивидендов и сплитов, без налогов и комиссий. Прошлая доходность не гарантирует будущую.
 #рейтинг
 ---
-Загрузка: 3.2 МБ
-Ошибка публикации mkt_country_cap_de (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.2 МБ
-Ошибка публикации mkt_country_cap_de (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.2 МБ
-Ошибка публикации mkt_country_cap_de (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Рендер mkt_country_cap_fr: 42.0 с, тема light, музыка hot_dope-epic-4-625768.mp3
-Файл: 3.1 МБ, 0.6 Мбит/с в среднем
-reels (замена): mkt_country_cap_fr (companies, bars)
-Загрузка: 3.1 МБ
-Ошибка публикации mkt_country_cap_fr (попытка 1): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.1 МБ
-Ошибка публикации mkt_country_cap_fr (попытка 2): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Загрузка: 3.1 МБ
-Ошибка публикации mkt_country_cap_fr (попытка 3): Instagram загрузка видео: HTTP 400 {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
-Traceback (most recent call last):
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3093, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/osnova-finance-data/osnova-finance-data/scripts/reel.py", line 3078, in main
-    raise RuntimeError("Reels: Instagram не принял ролик и замену")
-RuntimeError: Reels: Instagram не принял ролик и замену
-exit=1 2026-12-31T12:00:13Z
+Загрузка: 2.2 МБ
+Опубликовано: 18052753967841147
+В Telegram: reel-inv_tlt_5y без карточки
+[vost#0:0/rawvideo @ 0x56144ec71980] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x56144ec71880] Error muxing a packet
+[out#0/rawvideo @ 0x56144ec71880] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56144ec71880] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x56144ec71880] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x56144ec71880] Error closing file: Broken pipe
+exit=0 2026-12-31T14:51:02Z
