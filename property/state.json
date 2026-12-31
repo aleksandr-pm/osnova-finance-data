@@ -1175,6 +1175,14 @@
    "type": "reel",
    "dubai_time": "19:03",
    "timeset": "manual"
+  },
+  {
+   "id": "v6_b6_yoy",
+   "at": "2026-12-31T05:02:08.965790+00:00",
+   "post": "18117476003184682",
+   "type": "reel",
+   "dubai_time": "09:02",
+   "timeset": "manual"
   }
  ]
 }
