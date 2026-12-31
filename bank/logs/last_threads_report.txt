@@ -1,21 +1,21 @@
-threads_report: mkt_world_rev (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/1f66f0502ae1/bank/cards_markets/mkt_world_rev.jpg
+threads_report: mkt_country_earn_br (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/5d79a51d6575/bank/cards_markets/mkt_country_earn_br.jpg
 ---
-Крупнейшие компании мира по выручке за 12 месяцев, декабрь 2026:
-1. 🇺🇸 Amazon · $797 млрд
-2. 🇺🇸 Walmart · $745 млрд
-3. 🇺🇸 Apple · $479 млрд
-4. 🇸🇦 Saudi Aramco · $477 млрд
-5. 🇺🇸 Alphabet (Google) · $471 млрд
-6. 🇺🇸 UnitedHealth · $450 млрд
-7. 🇨🇳 PetroChina · $441 млрд
-8. 🇰🇷 Samsung · $438 млрд
-9. 🇺🇸 CVS Health · $421 млрд
-10. 🇺🇸 McKesson · $419 млрд
-Газпром (Россия) на 69-м, Kaspi.kz (Казахстан) на 1273-м месте.
+Самые прибыльные компании Бразилии, декабрь 2026:
+1. 🇧🇷 Petrobras · $37,4 млрд
+2. 🇧🇷 Itaú Unibanco · $10,7 млрд
+3. 🇧🇷 Banco Bradesco · $5,4 млрд
+4. 🇧🇷 BTG Pactual · $5,1 млрд
+5. 🇧🇷 Nu Holdings · $4,6 млрд
+6. 🇧🇷 Itaúsa · $3,9 млрд
+7. 🇧🇷 Ambev · $3,9 млрд
+8. 🇧🇷 Vale · $3,7 млрд
+9. 🇧🇷 Rede D'Or Sao Luiz · $3,4 млрд
+10. 🇧🇷 Banco Santander Brasil · $2,8 млрд
+Petrobras: прибыль $37,4 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
+Threads: текстом
 Threads: без ссылки на Telegram
-Опубликовано: 18103565672395838. Осталось новых рейтингов: 35
-exit=0 2026-12-31T13:00:35Z
+Опубликовано: 18013513842006046. Осталось новых рейтингов: 34
+exit=0 2026-12-31T20:55:12Z
