@@ -1,21 +1,21 @@
-threads_report: mkt_country_earn_de (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/593db3339a7e/bank/cards_markets/mkt_country_earn_de.jpg
+threads_report: mkt_country_earn_sa (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/eef3641090c9/bank/cards_markets/mkt_country_earn_sa.jpg
 ---
-Самые прибыльные компании Германии, декабрь 2026:
-1. 🇩🇪 Deutsche Telekom · $21,5 млрд
-2. 🇩🇪 Talanx · $20,9 млрд
-3. 🇩🇪 Allianz · $20 млрд
-4. 🇩🇪 Siemens · $14,2 млрд
-5. 🇩🇪 SAP · $13,1 млрд
-6. 🇩🇪 Deutsche Bank · $11,8 млрд
-7. 🇩🇪 Munich Re · $9,8 млрд
-8. 🇩🇪 BMW · $9,4 млрд
-9. 🇩🇪 DHL Group · $8,2 млрд
-10. 🇩🇪 Mercedes-Benz · $8,1 млрд
-Deutsche Telekom: прибыль $21,5 млрд за год.
+Самые прибыльные компании Саудовской Аравии, декабрь 2026:
+1. 🇸🇦 Saudi Aramco · $224 млрд
+2. 🇸🇦 Аль-Раджхи Банк · $8,1 млрд
+3. 🇸🇦 Национальный банк Саудовской Аравии · $7,9 млрд
+4. 🇸🇦 Saudi Telecom (STC) · $4,2 млрд
+5. 🇸🇦 Saudi Electricity · $3,7 млрд
+6. 🇸🇦 Riyad Bank · $3,3 млрд
+7. 🇸🇦 Bahri · $3,1 млрд
+8. 🇸🇦 SABIC · $3 млрд
+9. 🇸🇦 The Saudi British Bank · $2,6 млрд
+10. 🇸🇦 Ma'aden · $2,6 млрд
+Saudi Aramco: прибыль $224 млрд за год.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: с картинкой
-Ответ со ссылкой: 18187444018432842
-Опубликовано: 18437436886147585. Осталось новых рейтингов: 33
-exit=0 2027-01-01T13:35:30Z
+Threads: текстом
+Ответ со ссылкой: 17925267771467751
+Опубликовано: 18146516275712158. Осталось новых рейтингов: 32
+exit=0 2027-01-01T21:18:46Z
