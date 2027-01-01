@@ -1,5 +1,5 @@
 {
- "collected_at": "2027-01-01T17:41:46Z",
+ "collected_at": "2027-01-01T17:54:58Z",
  "day": "2027-01-01",
  "rows": [
   {
@@ -37,7 +37,7 @@
    "handle": "osnovatrade",
    "day": "2027-01-01",
    "followers": 11,
-   "posts": 88,
+   "posts": 89,
    "views": 3882,
    "reach": 3192,
    "notes": "w7 v=1931 r=1516; w90 v=3882; api"
@@ -47,16 +47,16 @@
    "handle": "osnova_finance",
    "day": "2027-01-01",
    "followers": 10,
-   "views": 7852,
-   "notes": "w1 v=258; w7 v=3088; w90 v=23345; api"
+   "views": 7858,
+   "notes": "w1 v=264; w7 v=3094; w90 v=23351; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
    "day": "2027-01-01",
    "followers": 116,
-   "views": 19657,
-   "notes": "w1 v=289; w7 v=5666; w90 v=25551; api"
+   "views": 19658,
+   "notes": "w1 v=290; w7 v=5667; w90 v=25552; api"
   },
   {
    "platform": "threads",
