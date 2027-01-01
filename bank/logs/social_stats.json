@@ -1,23 +1,23 @@
 {
- "collected_at": "2027-01-01T09:58:18Z",
+ "collected_at": "2027-01-01T17:41:46Z",
  "day": "2027-01-01",
  "rows": [
   {
    "platform": "instagram",
    "handle": "osnova_finance",
    "day": "2027-01-01",
-   "followers": 166,
-   "posts": 339,
-   "views": 81909,
+   "followers": 167,
+   "posts": 341,
+   "views": 81926,
    "reach": 42885,
-   "notes": "w7 v=9761 r=6494; w90 v=135109; api"
+   "notes": "w7 v=9777 r=6495; w90 v=135126; api"
   },
   {
    "platform": "instagram",
    "handle": "osnova.property",
    "day": "2027-01-01",
    "followers": 5,
-   "posts": 152,
+   "posts": 153,
    "views": 2446,
    "reach": 1777,
    "notes": "w7 v=556 r=422; w90 v=4195; api"
@@ -27,7 +27,7 @@
    "handle": "aleksandr_markets",
    "day": "2027-01-01",
    "followers": 767,
-   "posts": 85,
+   "posts": 86,
    "views": 14692,
    "reach": 9435,
    "notes": "w7 v=1038 r=473; w90 v=100743; api"
@@ -36,35 +36,35 @@
    "platform": "instagram",
    "handle": "osnovatrade",
    "day": "2027-01-01",
-   "followers": 9,
-   "posts": 87,
-   "views": 3880,
+   "followers": 11,
+   "posts": 88,
+   "views": 3882,
    "reach": 3192,
-   "notes": "w7 v=1929 r=1516; w90 v=3880; api"
+   "notes": "w7 v=1931 r=1516; w90 v=3882; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_finance",
    "day": "2027-01-01",
    "followers": 10,
-   "views": 7718,
-   "notes": "w1 v=124; w7 v=2954; w90 v=23211; api"
+   "views": 7852,
+   "notes": "w1 v=258; w7 v=3088; w90 v=23345; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
    "day": "2027-01-01",
    "followers": 116,
-   "views": 19458,
-   "notes": "w1 v=90; w7 v=5467; w90 v=25352; api"
+   "views": 19657,
+   "notes": "w1 v=289; w7 v=5666; w90 v=25551; api"
   },
   {
    "platform": "threads",
    "handle": "aleksandr_markets",
    "day": "2027-01-01",
    "followers": 794,
-   "views": 22857,
-   "notes": "w1 v=85; w7 v=6854; w90 v=81453; API+8; api"
+   "views": 22870,
+   "notes": "w1 v=98; w7 v=6867; w90 v=81466; API+8; api"
   },
   {
    "platform": "telegram",
