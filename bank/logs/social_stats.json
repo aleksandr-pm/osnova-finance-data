@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-31T22:49:55Z",
+ "collected_at": "2027-01-01T09:58:18Z",
  "day": "2027-01-01",
  "rows": [
   {
@@ -7,20 +7,20 @@
    "handle": "osnova_finance",
    "day": "2027-01-01",
    "followers": 166,
-   "posts": 337,
-   "views": 81448,
-   "reach": 42973,
-   "notes": "w7 v=10615 r=6851; w90 v=133368; api"
+   "posts": 339,
+   "views": 81909,
+   "reach": 42885,
+   "notes": "w7 v=9761 r=6494; w90 v=135109; api"
   },
   {
    "platform": "instagram",
    "handle": "osnova.property",
    "day": "2027-01-01",
    "followers": 5,
-   "posts": 151,
-   "views": 2246,
-   "reach": 1591,
-   "notes": "w7 v=379 r=263; w90 v=3995; api"
+   "posts": 152,
+   "views": 2446,
+   "reach": 1777,
+   "notes": "w7 v=556 r=422; w90 v=4195; api"
   },
   {
    "platform": "instagram",
@@ -28,43 +28,43 @@
    "day": "2027-01-01",
    "followers": 767,
    "posts": 85,
-   "views": 14982,
-   "reach": 9725,
-   "notes": "w7 v=991 r=481; w90 v=102552; api"
+   "views": 14692,
+   "reach": 9435,
+   "notes": "w7 v=1038 r=473; w90 v=100743; api"
   },
   {
    "platform": "instagram",
    "handle": "osnovatrade",
    "day": "2027-01-01",
    "followers": 9,
-   "posts": 86,
-   "views": 3523,
-   "reach": 2942,
-   "notes": "w7 v=1685 r=1347; w90 v=3523; api"
+   "posts": 87,
+   "views": 3880,
+   "reach": 3192,
+   "notes": "w7 v=1929 r=1516; w90 v=3880; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_finance",
    "day": "2027-01-01",
    "followers": 10,
-   "views": 7841,
-   "notes": "w1 v=343; w7 v=3090; w90 v=23169; api"
+   "views": 7718,
+   "notes": "w1 v=124; w7 v=2954; w90 v=23211; api"
   },
   {
    "platform": "threads",
    "handle": "osnova_report",
    "day": "2027-01-01",
    "followers": 116,
-   "views": 19637,
-   "notes": "w1 v=1057; w7 v=6630; w90 v=25331; api"
+   "views": 19458,
+   "notes": "w1 v=90; w7 v=5467; w90 v=25352; api"
   },
   {
    "platform": "threads",
    "handle": "aleksandr_markets",
    "day": "2027-01-01",
    "followers": 794,
-   "views": 23003,
-   "notes": "w1 v=247; w7 v=9230; w90 v=85075; API+8; api"
+   "views": 22857,
+   "notes": "w1 v=85; w7 v=6854; w90 v=81453; API+8; api"
   },
   {
    "platform": "telegram",
