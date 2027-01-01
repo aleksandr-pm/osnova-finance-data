@@ -79,7 +79,9 @@ NUM = [('eight million seats', '8 million seats'), ('to fifty four million', 'to
        ('a hundred and eighty three', '183'), ('two hundred and seventy eight thousand', '278,000'), ('the year two thousand', '2000'), ('eight hundred and sixty two thousand', '862,000'), ('four point eight six million', '4.86 million'),
        ('a hundred and forty thousand', '140,000'), ('ten million dollar', '$10 million'), ('forty two', '42'), ('sixty two', '62'), ('seventy eight', '78'), ('eighty six', '86'), ('five hundred and twenty five homes', '525 homes'),
        ('nine billion dollars', '$9 billion'), ('twenty twenty nine', '2029'), ('Thirty kilometres, fourteen', '30 km, 14'), ('eight hundred and fifty dirhams', 'AED 850'), ('one thousand and forty nine', 'AED 1,049'),
-       ('twenty three percent', '23%'), ('fifteen to thirty percent', '15 to 30%'), ('one thousand nine hundred and fifty dirhams', 'AED 1,950'), ('five thousand five hundred and seventy five', 'AED 5,575'), ('Five million is', '5 million is')]
+       ('twenty three percent', '23%'), ('fifteen to thirty percent', '15 to 30%'), ('one thousand nine hundred and fifty dirhams', 'AED 1,950'), ('five thousand five hundred and seventy five', 'AED 5,575'), ('Five million is', '5 million is'),
+       ('two hundred and sixty million', '260 million'), ('a hundred and six million', '106 million'), ('Ninety five million', '95 million'), ('twenty thirty two', '2032'), ('Four hundred gates', '400 gates'),
+       ('a hundred and fifty million', '150 million'), ('two thousand and one', '2001'), ('Seven million tons', '7 million tons'), ('Five hundred and sixty hectares', '560 hectares'), ('eighty thousand', '80,000')]
 
 
 def chunks(text):
@@ -280,6 +282,20 @@ SPECS = {
    count('Wealth arriving in the UAE', 0, 63, lambda v: '$%dB' % round(v), 'with the new millionaires, 2025 estimate', 'money_1'),
    hero('Homes. Offices. Schools.', 'timelapse_1', 1, 'That money needs'),
    ask('What would make you move?', 'downtown_3')]},
+ 'sx_dwc': {'music': M[0], 'src': 'Dubai Media Office, 28 Apr 2024; Gulf News, Aug 2026; ACI World, 2025 total passengers', 'scenes': [
+   hero('Dubai is building an airport for 260 million people a year', 'plane_3', 2),
+   bars('Passengers a year', 'million. Busiest airports, 2025', [('Atlanta, busiest on Earth', 106.3, m1, 0), ('Dubai International', 95.2, m1, 0)], 0, 'airport_1', 330),
+   bars('Passengers a year', 'million. 2025 traffic vs planned capacity', [('Atlanta, busiest on Earth', 106.3, m1, 0), ('Dubai International', 95.2, m1, 0), ('Al Maktoum, planned', 260, lambda v: '%dM' % round(v), 1)], 2, 'airport_1', 330),
+   count('Al Maktoum International', 0, 400, i0, 'aircraft gates. Five parallel runways', 'traffic_2'),
+   count('First phase', 2026, 2032, lambda v: '%d' % round(v), 'for 150 million passengers a year', 'timelapse_3'),
+   ask('Where will everyone who works there live?', 'night_0')]},
+ 'sx_palm': {'music': M[2], 'src': 'Gulf News, 2021; CNN Travel, 2021 (Nakheel figures)', 'scenes': [
+   hero('In 2001 this island was open sea', 'palm_0', 2, 'Palm Jumeirah, Dubai'),
+   count('Rock from the Hajar mountains', 0, 7, lambda v: '%dM tons' % round(v), 'went into the island', 'palm_0', ss=6),
+   count('New land', 0, 560, lambda v: '%d ha' % round(v), 'made of sand from the seabed', 'marina_2'),
+   hero('Six years later people moved in', 'downtown_2', 2, '2007'),
+   count('Palm Jumeirah today', 0, 80000, i0, 'residents, nearly. Source: Nakheel', 'timelapse_1'),
+   ask('Would you live on land that did not exist?', 'downtown_3')]},
 }
 
 if __name__ == '__main__':
