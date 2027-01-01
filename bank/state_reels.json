@@ -2136,6 +2136,17 @@
    "fmt": "line",
    "post": "failed",
    "at": "2027-01-01T04:55:16.457827+00:00"
+  },
+  {
+   "id": "mkt_country_cap_fr",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2027-01-01T08:51:05.330445+00:00",
+   "post": "18354653770281844",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "markets",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
