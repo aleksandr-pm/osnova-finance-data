@@ -1,56 +1,36 @@
-Рендер mkt_country_cap_fr: 42.0 с, тема dark, музыка nastelbom-cinematic-cinematic-music-623748.mp3
-Файл: 3.2 МБ, 0.6 Мбит/с в среднем
-reels: mkt_country_cap_fr (companies, bars)
+Рендер stk_duel_amzn_wmt_tgt: 37.9 с, тема light, музыка sub_clair-trap-instrumental-629686.mp3
+Файл: 4.1 МБ, 0.9 Мбит/с в среднем
+reels: stk_duel_amzn_wmt_tgt (stocks, line)
 ---
-Самые дорогие компании Франции: №1 L'Oréal, $259 млрд. В 1,3 раза больше, чем у №2.
+$1 000 за 20 лет: Amazon $138 981 против $4 629 у Target.
 
-Экономика в графиках, выпуск №222. Подписывайтесь: новые выпуски каждый день.
+Экономика в графиках, выпуск №223. Подписывайтесь: новые выпуски каждый день.
 
-1. 🇫🇷 L'Oréal: $259 млрд
-2. 🇫🇷 LVMH: $197 млрд
-3. 🇫🇷 TotalEnergies: $185 млрд
-4. 🇫🇷 Schneider Electric: $148 млрд
-5. 🇫🇷 Safran: $146 млрд
-6. 🇫🇷 Hermès: $135 млрд
-7. 🇫🇷 Sanofi: $130 млрд
-8. 🇫🇷 Air Liquide: $126 млрд
-9. 🇫🇷 BNP Paribas: $113 млрд
-10. 🇫🇷 AXA: $106 млрд
+Amazon против Walmart против Target: $1 000 за 20 лет, 2026 год и рост с 2006:
+1. 🇺🇸 Amazon: $138 981, рост в 139 раз
+2. 🇺🇸 Walmart: $12 072, рост в 12 раз
+3. 🇺🇸 Target: $4 629, рост в 4,6 раза
 
-Кого не хватает в этом списке?
+Какую компанию вы бы купили 10 лет назад?
 
 В Telegram @osnovafin утром и вечером главное на рынках в 6 строк, там же полная таблица этого выпуска. Ссылка в профиле.
 
-Источник: companiesmarketcap.com, на 28 декабря 2026. Не индивидуальная инвестиционная рекомендация.
+Источник: Yahoo Finance, цены акций с учётом дивидендов, 2006-2026. Не индивидуальная инвестиционная рекомендация.
 
-#акции #компании #капитализация #фондовыйрынок #бизнес #loréal #инвестиции #финансы #статистика #рейтинг #топ10 #рилс
+#акции #инвестиции #фондовыйрынок #компании #финансы #amazon #статистика #рейтинг #топ10 #рилс
 ---
 Telegram:
-📈 <b>Самые дорогие компании Франции: №1 L&#x27;Oréal, $259 млрд</b>
+📈 <b>$1 000 за 20 лет: Amazon $138 981 против $4 629 у Target</b>
 
-<b>Топ-10</b>
-1. 🇫🇷 L&#x27;Oréal: $259 млрд
-2. 🇫🇷 LVMH: $197 млрд
-3. 🇫🇷 TotalEnergies: $185 млрд
-4. 🇫🇷 Schneider Electric: $148 млрд
-5. 🇫🇷 Safran: $146 млрд
-6. 🇫🇷 Hermès: $135 млрд
-7. 🇫🇷 Sanofi: $130 млрд
-8. 🇫🇷 Air Liquide: $126 млрд
-9. 🇫🇷 BNP Paribas: $113 млрд
-10. 🇫🇷 AXA: $106 млрд
+<b>Amazon против Walmart против Target: $1 000 за 20 лет, 2026 год и рост с 2006</b>
+1. 🇺🇸 Amazon: $138 981, рост в 139 раз
+2. 🇺🇸 Walmart: $12 072, рост в 12 раз
+3. 🇺🇸 Target: $4 629, рост в 4,6 раза
 
-Источник: companiesmarketcap.com, на 28 декабря 2026.
+Источник: Yahoo Finance, цены акций с учётом дивидендов, 2006-2026.
 #рейтинг
 ---
-Загрузка: 3.2 МБ
-Опубликовано: 18354653770281844
-В Telegram: reel-mkt_country_cap_fr с карточкой
-[vost#0:0/rawvideo @ 0x559984929bc0] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x559984929ac0] Error muxing a packet
-[out#0/rawvideo @ 0x559984929ac0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x559984929ac0] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x559984929ac0] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x559984929ac0] Error closing file: Broken pipe
-exit=0 2027-01-01T08:51:05Z
+Загрузка: 4.1 МБ
+Опубликовано: 17984305275178871
+В Telegram: reel-stk_duel_amzn_wmt_tgt без карточки
+exit=0 2027-01-01T11:51:21Z

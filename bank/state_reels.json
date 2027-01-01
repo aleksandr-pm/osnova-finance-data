@@ -2147,6 +2147,17 @@
    "slot": "markets",
    "prog": "company_top",
    "voice": false
+  },
+  {
+   "id": "stk_duel_amzn_wmt_tgt",
+   "block": "stocks",
+   "fmt": "line",
+   "at": "2027-01-01T11:51:21.112680+00:00",
+   "post": "17984305275178871",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "stocks",
+   "prog": "stocks1000",
+   "voice": false
   }
  ]
 }
