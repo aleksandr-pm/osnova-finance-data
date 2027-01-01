@@ -2129,6 +2129,13 @@
    "slot": "cis",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "line_agro_imp_564",
+   "block": "agro",
+   "fmt": "line",
+   "post": "failed",
+   "at": "2027-01-01T04:55:16.457827+00:00"
   }
  ]
 }
