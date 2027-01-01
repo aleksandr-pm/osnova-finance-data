@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T01:02:48.278564+00:00",
+ "at": "2027-01-01T20:31:36.309302+00:00",
  "followers": 5,
  "media": [
   {
@@ -2458,12 +2458,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/Dhj2d4WizWI/",
-   "reach": 27,
-   "views": 37,
+   "reach": 28,
+   "views": 38,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3364
+   "ig_reels_avg_watch_time": 3380
   },
   {
    "id": "sx_opus",
@@ -2494,12 +2494,12 @@
    "likes": 1,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhmbbKbNq9c/",
-   "reach": 65,
-   "views": 81,
+   "reach": 72,
+   "views": 88,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3493
+   "ig_reels_avg_watch_time": 3466
   },
   {
    "id": "sx_residents",
@@ -2512,12 +2512,48 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhnfY1KT7yt/",
-   "reach": 0,
-   "views": 0,
+   "reach": 122,
+   "views": 131,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 5446
+  },
+  {
+   "id": "v6_b6_whyoy",
+   "post": "18138679663786582",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "09:02",
+   "at": "2027-01-01T05:02:46.087771+00:00",
+   "likes": 1,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DhpASTRAAEE/",
+   "reach": 16,
+   "views": 21,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2221
+  },
+  {
+   "id": "sx_metro",
+   "post": "17970594189247609",
+   "type": "reel",
+   "word": "",
+   "timeset": "manual",
+   "dubai_time": "18:58",
+   "at": "2027-01-01T14:58:28.375717+00:00",
+   "likes": 3,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DhqEdH7hi6q/",
+   "reach": 66,
+   "views": 74,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 5137
   }
  ],
  "notes": [],
