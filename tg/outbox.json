@@ -1,11 +1,5 @@
 [
  {
-  "id": "calendar-2026-12-23",
-  "caption": "🗓 <b>Экономический календарь на 23 декабря</b>\n\nГлавное:\n17:30 🇨🇦 ВВП, м/м\n17:30 🇺🇸 Базовый индекс цен PCE, м/м\n17:30 🇺🇸 ВВП, кв/кв\n\nВремя по Дубаю · #календарь",
-  "t": 1797998856,
-  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/calendar-2026-12-23.png"
- },
- {
   "id": "chart-2026-12-23-BZF",
   "caption": "📊 <b>Нефть Brent</b> −5,56% за день\nЗа полгода: +15,05%, цена $88,68\n\n#графикдня",
   "t": 1798028277,
@@ -170,5 +164,11 @@
   "caption": "📊 <b>Нефть Brent</b> +3,79% за 31 декабря\nЗа полгода: +26,21%, цена $90,33\n\n#графикдня",
   "t": 1798805883,
   "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2027-01-01-BZF.png"
+ },
+ {
+  "id": "chart-2027-01-01-MSTR",
+  "caption": "📊 Акции <b>Strategy</b> выросли на 2,69% за 31 декабря\nЗа полгода: −31,36%, цена $64,1\n\n#графикдня",
+  "t": 1798822083,
+  "photo": "https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/main/tg/img/chart-2027-01-01-MSTR.png"
  }
 ]
