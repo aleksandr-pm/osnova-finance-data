@@ -1,10 +1,13 @@
 в очереди людей: 7
-deal_one_1103804_2026-09-30, осталось после него 28
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/71138f502d0f/bank/cards_deals/deal_one_1103804_2026-09-30.jpg
-Tesla Илона Маска: американский фонд Viking Global увеличил ставку в 4,3 раза за квартал. Докупил на $636 млн.
-А продавал Visa: −$749 млн (−33% акций).
+deal_exit_1103804_2026-09-30, осталось после него 27
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/f76fbf2ef8b2/bank/cards_deals/deal_exit_1103804_2026-09-30.jpg
+Visa: американский фонд Viking Global продал 33% пакета, на $749 млн.
+Что ещё продал за квартал:
+• Schwab Charles: −$982 млн (вышел полностью)
+• Thermo Fisher Scientific: −$687 млн (−53% акций)
+• Meta: −$685 млн (−51% акций)
 
 Кто это: Viking Global, американский хедж-фонд. Его основал Андреас Халворсен в 1999 году.
 
 SEC, отчёт 13F на 30 сентября 2026.
-опубликовано: 17919513084596403
+опубликовано: 17962400874297246
