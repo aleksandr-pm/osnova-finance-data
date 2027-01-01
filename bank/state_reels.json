@@ -2176,6 +2176,24 @@
    "slot": "insiders",
    "prog": "invest_asset",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_exp_268",
+   "block": "cis",
+   "fmt": "line",
+   "post": "failed",
+   "at": "2027-01-01T17:54:58.358262+00:00"
+  },
+  {
+   "id": "line_money_bx_trf_pwkr_cd_dt",
+   "block": "money",
+   "fmt": "line",
+   "at": "2027-01-01T17:58:24.574434+00:00",
+   "post": "18116775719186353",
+   "music": "leberch-dark-documentary-628700.mp3",
+   "slot": "cis",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
