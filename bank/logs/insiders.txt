@@ -1,22 +1,21 @@
-каталог индексов: 360 файлов, последние: ['form.20261223.idx', 'form.20261228.idx', 'form.20261229.idx', 'form.20261230.idx']
-2026-12-29: отчётов 701, покупок 108
-2026-12-30: отчётов 650, покупок 218
-дней прочитано: 16, покупок за 90 дней: 3954, серий: 265, кластеров: 36
+каталог индексов: 0 файлов, последние: []
+2026-12-31: отчётов 621, покупок 151
+дней прочитано: 17, покупок за 90 дней: 4105, серий: 270, кластеров: 36
+  19 дн.   66,028,395 TEAM   Atlassian Corp               Cannon-Brookes Michael     CEO, Co-Founder
   18 дн.    3,034,684 API    Agora, Inc.                  Zhao Bin                   Chief Executive Offi
   18 дн.    2,924,163 YSG    Yatsen Holding Ltd           Yang Donghao               Chief Financial Offi
-  17 дн.   59,172,510 TEAM   Atlassian Corp               Cannon-Brookes Michael     CEO, Co-Founder
-  16 дн.    8,721,499 MXF    MEXICO FUND INC              Saba Capital Management, L 10% owner
+  17 дн.    9,095,337 MXF    MEXICO FUND INC              Saba Capital Management, L 10% owner
   16 дн.    3,303,446 BBCI   Bradbury Capital Inc.        LOO SEE YUEN               Chief Executive Offi
   15 дн.    3,079,643 LX     LexinFintech Holdings Ltd.   Xiao Wenjie                Chief Executive Offi
   15 дн.    3,018,712 VANI   Vivani Medical, Inc.         Williams Gregg             Director
   15 дн.      433,083 DCM    DeFi Capital Markets, Inc.   AULT MILTON C III          Director
-  11 дн.   15,195,798 GF     NEW GERMANY FUND INC         Saba Capital Management, L 10% owner
+  12 дн.   15,281,482 GF     NEW GERMANY FUND INC         Saba Capital Management, L 10% owner
+  12 дн.      279,347 CVSI   CV Sciences, Inc.            CHEEVER CHARLIE E III      10% owner
+  11 дн.   11,670,757 LEO    BNY MELLON STRATEGIC MUNICIP Saba Capital Management, L 10% owner
   11 дн.      435,907 BZUN   Baozun Inc.                  Qiu Wenbin                 Chief Executive Offi
-  10 дн.   11,637,419 LEO    BNY MELLON STRATEGIC MUNICIP Saba Capital Management, L 10% owner
   9 дн.    1,786,328 GLP    GLOBAL PARTNERS LP           Global GP LLC              
   9 дн.      430,928 AMS    AMERICAN SHARED HOSPITAL SER Stachowiak Raymond C       Executive Chairman
   8 дн.    7,059,706 SJT    SAN JUAN BASIN ROYALTY TRUST OLIVER ERIC L              10% owner
-  8 дн.    2,423,441 TISI   TEAM INC                     Roeder Clinton William     Chief Financial Offi
   кластер 30 чел.      704,428 TSM    TAIWAN SEMICONDUCTOR MANUFACTU
   кластер 9 чел.    2,748,190 MTDR   Matador Resources Co
   кластер 8 чел.      669,148 LFMD   LifeMD, Inc.
