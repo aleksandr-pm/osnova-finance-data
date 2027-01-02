@@ -1,0 +1,75 @@
+{
+ "ticker": "CAR",
+ "name": "Avis Budget Group, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Rental & Leasing Services",
+ "summary": "Avis Budget Group, Inc., together with its subsidiaries, provides car and truck rentals, car sharing, and ancillary products and services to businesses and consumers in the Americas, Europe, the Middle East and Africa, Asia, and Australasia. The company operates the Avis brand, which offers vehicle rental and other mobility solutions to the commercial and leisure segments of the travel industry and the Zipcar brand, a car sharing network that offers vehicle rental and other mobility solutions comprising budget car rental and budget truck. It also operates various other car rental brands, such as Payless, Apex, Maggiore, Morini Rent, FranceCars, AmicoBlu, Turiscar, and ACL Hire and McNicoll vehicle Hire. The company was formerly known as Cendant Corporation and changed its name to Avis Budget Group, Inc. in September 2006. Avis Budget Group, Inc. was founded in 1946 and is based in Parsippany, New Jersey.",
+ "market_cap": 4839868416,
+ "price": 136.96,
+ "dividend_yield": 0.0,
+ "employees": 17000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 11652000000.0,
+  "2024": 11789000000.0,
+  "2023": 12008000000.0,
+  "2022": 11994000000.0
+ },
+ "gross_profit": {
+  "2025": 7719000000.0,
+  "2024": 7872000000.0,
+  "2023": 9533000000.0,
+  "2022": 10764000000.0
+ },
+ "pretax_income": {
+  "2025": -929000000.0,
+  "2024": -2627000000.0,
+  "2023": 1914000000.0,
+  "2022": 3636000000.0
+ },
+ "net_income": {
+  "2025": -889000000.0,
+  "2024": -1821000000.0,
+  "2023": 1632000000.0,
+  "2022": 2764000000.0
+ },
+ "operating_income": {
+  "2025": 184000000.0,
+  "2024": 269000000.0,
+  "2023": 2234000000.0,
+  "2022": 3906000000.0
+ },
+ "ebitda": {
+  "2025": 4135000000.0,
+  "2024": 4269000000.0,
+  "2023": 5681000000.0,
+  "2022": 6724000000.0
+ },
+ "total_debt": {
+  "2025": 28555000000.0,
+  "2024": 26041000000.0,
+  "2023": 26453000000.0,
+  "2022": 20919000000.0
+ },
+ "cash": {
+  "2025": 519000000.0,
+  "2024": 534000000.0,
+  "2023": 555000000.0,
+  "2022": 570000000.0
+ },
+ "equity": {
+  "2025": -3129000000.0,
+  "2024": -2327000000.0,
+  "2023": -349000000.0,
+  "2022": -703000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 128.32,
+  "end": 136.96,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0673
+ }
+}

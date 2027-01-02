@@ -1,0 +1,68 @@
+{
+ "ticker": "MSGS",
+ "name": "Madison Square Garden Sports Corp",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Entertainment",
+ "summary": "Madison Square Garden Sports Corp. operates as a professional sports company in the United States. It owns and operates a portfolio of assets that consists of the New York Knickerbockers of the National Basketball Association (NBA) and the New York Rangers of the National Hockey League. The company's other professional franchises include development league teams, the Hartford Wolf Pack of the American Hockey League and the Westchester Knicks of the NBA G League. It also operates the Madison Square Garden Training Center, a professional sports team performance center in Greenburgh. The company was formerly known as The Madison Square Garden Company. Madison Square Garden Sports Corp. was incorporated in 2015 and is based in New York, New York.",
+ "market_cap": 9256088576,
+ "price": 384.39,
+ "dividend_yield": 0.0,
+ "employees": 522,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 1153822000.0,
+  "2025": 1039220000.0,
+  "2024": 1027149000.0,
+  "2023": 887447000.0
+ },
+ "gross_profit": {
+  "2026": 320120000.0,
+  "2025": 284102000.0,
+  "2024": 410635000.0,
+  "2023": 338636000.0
+ },
+ "pretax_income": {
+  "2026": 17983000.0,
+  "2025": -17272000.0,
+  "2024": 105668000.0,
+  "2023": 89921000.0
+ },
+ "net_income": {
+  "2026": 7735000.0,
+  "2025": -22457000.0,
+  "2024": 58771000.0,
+  "2023": 45751000.0
+ },
+ "operating_income": {
+  "2026": 30946000.0,
+  "2025": 14808000.0,
+  "2024": 146038000.0,
+  "2023": 85174000.0
+ },
+ "ebitda": {
+  "2026": 44325000.0,
+  "2025": 7598000.0,
+  "2024": 136421000.0,
+  "2023": 116382000.0
+ },
+ "total_debt": {
+  "2026": 1160309000.0,
+  "2025": 1184668000.0,
+  "2024": 1105219000.0,
+  "2023": 1121182000.0
+ },
+ "cash": {
+  "2026": 164511000.0,
+  "2025": 144617000.0,
+  "2024": 89136000.0,
+  "2023": 40398000.0
+ },
+ "equity": {
+  "2026": -263296000.0,
+  "2025": -281439000.0,
+  "2024": -266310000.0,
+  "2023": -337234000.0
+ },
+ "price_year": null
+}

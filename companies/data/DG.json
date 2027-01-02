@@ -1,0 +1,75 @@
+{
+ "ticker": "DG",
+ "name": "Dollar General Corporation",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Discount Stores",
+ "summary": "Dollar General Corporation, a discount retailer, provides various merchandise products in the southern, southwestern, midwestern, and eastern United States. It offers consumable products, including paper towels, bath tissues, paper dinnerware, trash and storage bags, disinfectants, and laundry products; packaged food, such as cereals, pasta, canned soups, canned meats, fruits and vegetables, condiments, spices, sugar, and flour; and perishables, including milk, eggs, bread, refrigerated and frozen food, beer, wine, and produce; candy, cookies, crackers, salty snacks, and carbonated beverages; over-the-counter medicines and personal care products including soap, body wash, shampoo, cosmetics, dental hygiene and foot care products; pet supplies and pet food; and tobacco products. The company also provides seasonal products comprising holiday items, toys, batteries, small electronics, greeting cards, stationery, prepaid phones and accessories, gardening supplies, hardware, automotive, and home office supplies; home products include kitchen supplies, cookware, small appliances, light bulbs, storage containers, frames, candles, craft supplies and kitchen, and bed and bath soft goods; and apparel products for infants, toddlers, girls, boys, women and men, as well as socks, underwear, disposable diapers, shoes and accessories. The company was formerly known as J.L. Turner & Son, Inc. and changed its name to Dollar General Corporation in 1968. Dollar General Corporation was founded i",
+ "market_cap": 30749143040,
+ "price": 140.8,
+ "dividend_yield": 1.68,
+ "employees": 194000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 42724369000.0,
+  "2025": 40612308000.0,
+  "2024": 38691609000.0,
+  "2023": 37844863000.0
+ },
+ "gross_profit": {
+  "2026": 13099689000.0,
+  "2025": 12017497000.0,
+  "2024": 11719024000.0,
+  "2023": 11820098000.0
+ },
+ "pretax_income": {
+  "2026": 1964592000.0,
+  "2025": 1439754000.0,
+  "2024": 2119519000.0,
+  "2023": 3116614000.0
+ },
+ "net_income": {
+  "2026": 1512311000.0,
+  "2025": 1125253000.0,
+  "2024": 1661274000.0,
+  "2023": 2415989000.0
+ },
+ "operating_income": {
+  "2026": 2203668000.0,
+  "2025": 1714074000.0,
+  "2024": 2446300000.0,
+  "2023": 3328302000.0
+ },
+ "ebitda": {
+  "2026": 3241477000.0,
+  "2025": 2685777000.0,
+  "2024": 3295093000.0,
+  "2023": 4052764000.0
+ },
+ "total_debt": {
+  "2026": 15718656000.0,
+  "2025": 17463385000.0,
+  "2024": 18090766000.0,
+  "2023": 17661099000.0
+ },
+ "cash": {
+  "2026": 1138501000.0,
+  "2025": 932576000.0,
+  "2024": 537283000.0,
+  "2023": 381576000.0
+ },
+ "equity": {
+  "2026": 8511962000.0,
+  "2025": 7413707000.0,
+  "2024": 6749119000.0,
+  "2023": 5541772000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 132.77,
+  "end": 140.8,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0605
+ }
+}

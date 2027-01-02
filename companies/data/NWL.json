@@ -1,0 +1,75 @@
+{
+ "ticker": "NWL",
+ "name": "Newell Brands Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "Newell Brands Inc. engages in the design, manufacture, sourcing, and distribution of consumer and commercial products worldwide. The company operates in three segments: Home and Commercial Solutions, Learning and Development, and Outdoor and Recreation. The Commercial Solutions segment provides commercial cleaning and maintenance solution products under the Rubbermaid, Rubbermaid Commercial Products, Mapa, and Spontex brands; closet and garage organization products; hygiene systems and material handling solutions; household products, such as kitchen appliances under the Crockpot, Mr. Coffee, Oster, and Sunbeam brands; small appliances under the Breville brand name in Europe; food and home storage products under the FoodSaver, Rubbermaid, Ball, and Sistema brands; fresh preserving products; vacuum sealing products; and gourmet cookware, bakeware, and cutlery under the Calphalon brand; and home fragrance products under the Chesapeake Bay, WoodWick, and Yankee Candle brands. The Learning and Development segment offers writing instruments, including markers and highlighters, pens, and pencils; art products; activity-based products; labeling solutions; and baby gear and infant care products under the Dymo, Elmer's, EXPO, Graco, NUK, Paper Mate, Parker, and Sharpie brands. The Outdoor and Recreation segment provides outdoor and outdoor-related products, inlcuding technical apparel and on-the-go beverageware under the Bubba, Campingaz, Coleman, Contigo, and Marmot brands. It serves ",
+ "market_cap": 2266320128,
+ "price": 5.32,
+ "dividend_yield": 5.26,
+ "employees": 21900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 7204000000.0,
+  "2024": 7582000000.0,
+  "2023": 8133000000.0,
+  "2022": 9459000000.0
+ },
+ "gross_profit": {
+  "2025": 2432000000.0,
+  "2024": 2548000000.0,
+  "2023": 2353000000.0,
+  "2022": 2834000000.0
+ },
+ "pretax_income": {
+  "2025": -301000000.0,
+  "2024": -260000000.0,
+  "2023": -543000000.0,
+  "2022": 157000000.0
+ },
+ "net_income": {
+  "2025": -285000000.0,
+  "2024": -216000000.0,
+  "2023": -388000000.0,
+  "2022": 197000000.0
+ },
+ "operating_income": {
+  "2025": 471000000.0,
+  "2024": 478000000.0,
+  "2023": 352000000.0,
+  "2022": 803000000.0
+ },
+ "ebitda": {
+  "2025": 774000000.0,
+  "2024": 793000000.0,
+  "2023": 511000000.0,
+  "2022": 1091000000.0
+ },
+ "total_debt": {
+  "2025": 5219000000.0,
+  "2024": 5123000000.0,
+  "2023": 5472000000.0,
+  "2022": 6010000000.0
+ },
+ "cash": {
+  "2025": 203000000.0,
+  "2024": 198000000.0,
+  "2023": 332000000.0,
+  "2022": 287000000.0
+ },
+ "equity": {
+  "2025": 2391000000.0,
+  "2024": 2751000000.0,
+  "2023": 3112000000.0,
+  "2022": 3519000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 3.72,
+  "end": 5.32,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4301
+ }
+}

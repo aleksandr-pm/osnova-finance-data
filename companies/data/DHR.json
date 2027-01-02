@@ -1,0 +1,75 @@
+{
+ "ticker": "DHR",
+ "name": "Danaher Corporation",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Diagnostics & Research",
+ "summary": "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally. The company operates through Biotechnology, Life Sciences, and Diagnostics segments. The Biotechnology segment provides technologies, consumables, services, and solutions that advance, accelerate, and integrate the development and manufacture of therapeutics; cell line and cell culture media development services; cell culture media, process liquids and buffers for manufacturing, chromatography resins, filtration technologies, and aseptic fill finish; single-use hardware, consumables, and services, such as the design and installation of full manufacturing suites; lab filtration, separation, and purification; lab-scale protein purification and analytical tools; reagents, membranes, and services for diagnostic and assay development; and healthcare filtration solutions. The Life Sciences segment provides mass spectrometers; bioanalytical measurement systems; flow cytometry, genomics, lab automation, centrifugation, liquid handling automation instruments, antibodies and reagents, and particle counting and characterization; genome sample preparation; microscopes; protein consumables; filtration products; and genomic medicines, such as custom nucleic acid products, and plasmid DNA, RNA, and proteins under the ABCAM, ALDEVRON, BECKMAN COULTER, GENEDATA, IDT, LEICA MICROSYSTEMS, MOLECULAR DEVICES, PALL, PHENOMENE",
+ "market_cap": 166265438208,
+ "price": 236.33,
+ "dividend_yield": 0.68,
+ "employees": 58000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 24568000000.0,
+  "2024": 23875000000.0,
+  "2023": 23890000000.0,
+  "2022": 26643000000.0
+ },
+ "gross_profit": {
+  "2025": 14523000000.0,
+  "2024": 14206000000.0,
+  "2023": 14034000000.0,
+  "2022": 16188000000.0
+ },
+ "pretax_income": {
+  "2025": 4233000000.0,
+  "2024": 4646000000.0,
+  "2023": 5044000000.0,
+  "2022": 7146000000.0
+ },
+ "net_income": {
+  "2025": 3614000000.0,
+  "2024": 3899000000.0,
+  "2023": 4743000000.0,
+  "2022": 7103000000.0
+ },
+ "operating_income": {
+  "2025": 4690000000.0,
+  "2024": 4863000000.0,
+  "2023": 5202000000.0,
+  "2022": 7536000000.0
+ },
+ "ebitda": {
+  "2025": 7173000000.0,
+  "2024": 7333000000.0,
+  "2023": 7678000000.0,
+  "2022": 9753000000.0
+ },
+ "total_debt": {
+  "2025": 19696000000.0,
+  "2024": 17146000000.0,
+  "2023": 19536000000.0,
+  "2022": 20616000000.0
+ },
+ "cash": {
+  "2025": 4615000000.0,
+  "2024": 2078000000.0,
+  "2023": 5864000000.0,
+  "2022": 5995000000.0
+ },
+ "equity": {
+  "2025": 52534000000.0,
+  "2024": 49543000000.0,
+  "2023": 53486000000.0,
+  "2022": 50082000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 228.92,
+  "end": 236.33,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0324
+ }
+}

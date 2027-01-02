@@ -1,0 +1,75 @@
+{
+ "ticker": "GPRO",
+ "name": "GoPro, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Consumer Electronics",
+ "summary": "GoPro, Inc. provides cameras, mountable and wearable accessories, and subscription and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers cameras under the HERO13 Black, HERO12 Black, LIT HERO, HERO, MAX2, and MAX names; and camera attachments, including the Ultra Wide Lens Mod, Macro Lens Mod, ND Filter 4-Pack, Anamorphic Lens Mod, Media Mod, and Max Lens Mod 2.0. The company also provides equipment-based mounts comprising helmet, handlebar, roll bar, and tripod mounts; floating mounts, such as the Handler and Floaty; magnetic swivel clip, chest harness, and head strap mounts; and spare batteries, dive filters and charging accessories, and cables to connect GoPro cameras to computers, laptops, and television monitors. In addition, it offers Premium, Premium+, and Quik subscription, which are subscription services that include cloud storage for its content through its Quik mobile app. Further, the company provides mobile and web applications, and desktop plugins that offer a media workflow for archiving, editing, multi-clip story creation, and sharing content on the fly; and a lifestyle gear lineup, including bags, backpacks, and cases, as well as of t-shirts, hats, and other soft goods. It sells its products through retailers, distributors, and on GoPro.com. The company was formerly known as Woodman Labs, Inc. and changed its name to GoPro, Inc. in February 2014. GoPro, Inc. was founded in 2002 and is headquartered in San Mateo, Califo",
+ "market_cap": 153482192,
+ "price": 0.695,
+ "dividend_yield": 0.0,
+ "employees": 636,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 651542000.0,
+  "2024": 801473000.0,
+  "2023": 1005459000.0,
+  "2022": 1093541000.0
+ },
+ "gross_profit": {
+  "2025": 219166000.0,
+  "2024": 271295000.0,
+  "2023": 323573000.0,
+  "2022": 406828000.0
+ },
+ "pretax_income": {
+  "2025": -90606000.0,
+  "2024": -133089000.0,
+  "2023": -67733000.0,
+  "2022": 34453000.0
+ },
+ "net_income": {
+  "2025": -92645000.0,
+  "2024": -432311000.0,
+  "2023": -53183000.0,
+  "2022": 28847000.0
+ },
+ "operating_income": {
+  "2025": -62119000.0,
+  "2024": -127172000.0,
+  "2023": -74500000.0,
+  "2022": 39169000.0
+ },
+ "ebitda": {
+  "2025": -52463000.0,
+  "2024": -115408000.0,
+  "2023": -55911000.0,
+  "2022": 49479000.0
+ },
+ "total_debt": {
+  "2025": 75640000.0,
+  "2024": 122211000.0,
+  "2023": 128662000.0,
+  "2022": 184016000.0
+ },
+ "cash": {
+  "2025": 49674000.0,
+  "2024": 102811000.0,
+  "2023": 222708000.0,
+  "2022": 223735000.0
+ },
+ "equity": {
+  "2025": 77392000.0,
+  "2024": 151689000.0,
+  "2023": 555846000.0,
+  "2022": 611559000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 1.41,
+  "end": 0.695,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5071
+ }
+}

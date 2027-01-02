@@ -1,0 +1,75 @@
+{
+ "ticker": "MPWR",
+ "name": "Monolithic Power Systems, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally. The company offers direct current (DC) to DC solutions to convert and control voltages within a range of electronic systems, such as cloud-based and on-premises CPU servers and workstations, AI systems, memory, storage solutions, notebooks, infotainment, power sources, home appliances, network infrastructure, and satellite communications. It also provides alternating current (AC) to DC; driver metal-oxide-semiconductor field-effect transistors; power management integrated circuits (ICs); and current limit switch and lighting control products. The company serves storage and computing, enterprise data, automotive, communications, consumer, and industrial end markets through third-party distributors and value-added resellers. Monolithic Power Systems, Inc. was incorporated in 1997 and is based in West Palm Beach, Florida.",
+ "market_cap": 67469062144,
+ "price": 1383.47,
+ "dividend_yield": 0.58,
+ "employees": 4501,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2790459000.0,
+  "2024": 2207100000.0,
+  "2023": 1821072000.0,
+  "2022": 1794148000.0
+ },
+ "gross_profit": {
+  "2025": 1539741000.0,
+  "2024": 1220870000.0,
+  "2023": 1021119000.0,
+  "2022": 1048552000.0
+ },
+ "pretax_income": {
+  "2025": 766216000.0,
+  "2024": 572912000.0,
+  "2023": 505841000.0,
+  "2022": 524937000.0
+ },
+ "net_income": {
+  "2025": 621483000.0,
+  "2024": 1592058000.0,
+  "2023": 427374000.0,
+  "2022": 437672000.0
+ },
+ "operating_income": {
+  "2025": 728636000.0,
+  "2024": 539358000.0,
+  "2023": 481736000.0,
+  "2022": 526785000.0
+ },
+ "ebitda": {
+  "2025": 771116000.0,
+  "2024": 566388000.0,
+  "2023": 513399000.0,
+  "2022": 570499000.0
+ },
+ "total_debt": {
+  "2025": 19972000.0,
+  "2024": 12974000.0,
+  "2023": 5565000.0,
+  "2022": 1664000.0
+ },
+ "cash": {
+  "2025": 1099302000.0,
+  "2024": 691816000.0,
+  "2023": 527843000.0,
+  "2022": 288607000.0
+ },
+ "equity": {
+  "2025": 3531497000.0,
+  "2024": 2951125000.0,
+  "2023": 2049939000.0,
+  "2022": 1668602000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 906.36,
+  "end": 1383.47,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.5264
+ }
+}

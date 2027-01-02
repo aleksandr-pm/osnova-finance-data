@@ -1,0 +1,75 @@
+{
+ "ticker": "AEO",
+ "name": "American Eagle Outfitters, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "summary": "American Eagle Outfitters, Inc. operates as a multi-brand specialty retailer in the United States and internationally. It provides jeans, apparel and accessories, and personal care products for women and men under the American Eagle brand; and intimates, apparel, activewear, and swim collections under the Aerie and OFFLINE by Aerie brands. The company also offers menswear products under the Todd Snyder New York brand; and fashion clothing and accessories under the Unsubscribed brand. It sells its products through its own and licensed retail stores, concession-based shops-within-shops, wholesale markets, and online marketplaces; and digital channels, such as www.ae.com, www.aerie.com, www.toddsnyder.com, and www.unsubscribed.com. American Eagle Outfitters, Inc. was founded in 1977 and is headquartered in Pittsburgh, Pennsylvania.",
+ "market_cap": 3195846656,
+ "price": 19.06,
+ "dividend_yield": 2.62,
+ "employees": 10000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 5547236000.0,
+  "2025": 5328652000.0,
+  "2024": 5261770000.0,
+  "2023": 4989833000.0
+ },
+ "gross_profit": {
+  "2026": 2025321000.0,
+  "2025": 2088933000.0,
+  "2024": 2024578000.0,
+  "2023": 1745248000.0
+ },
+ "pretax_income": {
+  "2026": 249388000.0,
+  "2025": 439757000.0,
+  "2024": 238916000.0,
+  "2023": 178494000.0
+ },
+ "net_income": {
+  "2026": 191983000.0,
+  "2025": 329380000.0,
+  "2024": 170038000.0,
+  "2023": 125136000.0
+ },
+ "operating_income": {
+  "2026": 327825000.0,
+  "2025": 444864000.0,
+  "2024": 364412000.0,
+  "2023": 269256000.0
+ },
+ "ebitda": {
+  "2026": 651608000.0,
+  "2025": 682950000.0,
+  "2024": 741320000.0,
+  "2023": 503964000.0
+ },
+ "total_debt": {
+  "2026": 1700323000.0,
+  "2025": 1446330000.0,
+  "2024": 1185630000.0,
+  "2023": 1367369000.0
+ },
+ "cash": {
+  "2026": 238923000.0,
+  "2025": 308962000.0,
+  "2024": 354094000.0,
+  "2023": 170209000.0
+ },
+ "equity": {
+  "2026": 1693153000.0,
+  "2025": 1763631000.0,
+  "2024": 1736759000.0,
+  "2023": 1599163000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 26.37,
+  "end": 19.06,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2772
+ }
+}

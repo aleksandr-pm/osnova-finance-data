@@ -1,0 +1,75 @@
+{
+ "ticker": "EOG",
+ "name": "EOG Resources, Inc.",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas E&P",
+ "summary": "EOG Resources, Inc., together with its subsidiaries, explores for, develops, produces, and markets crude oil, natural gas liquids, and natural gas in producing basins in the United States, the Republic of Trinidad and Tobago, and internationally. The company also offers crude oil and condensate, and gathering, processing and marketing. The company was formerly known as Enron Oil & Gas Company. EOG Resources, Inc. was incorporated in 1985 and is headquartered in Houston, Texas.",
+ "market_cap": 77357842432,
+ "price": 149.2,
+ "dividend_yield": 2.95,
+ "employees": 3400,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 22582000000.0,
+  "2024": 23378000000.0,
+  "2023": 23182000000.0,
+  "2022": 29492000000.0
+ },
+ "gross_profit": {
+  "2025": 14312000000.0,
+  "2024": 15976000000.0,
+  "2023": 16616000000.0,
+  "2022": 23032000000.0
+ },
+ "pretax_income": {
+  "2025": 6362000000.0,
+  "2024": 8218000000.0,
+  "2023": 9689000000.0,
+  "2022": 9901000000.0
+ },
+ "net_income": {
+  "2025": 4980000000.0,
+  "2024": 6403000000.0,
+  "2023": 7594000000.0,
+  "2022": 7759000000.0
+ },
+ "operating_income": {
+  "2025": 7250000000.0,
+  "2024": 8253000000.0,
+  "2023": 8892000000.0,
+  "2022": 14256000000.0
+ },
+ "ebitda": {
+  "2025": 11923000000.0,
+  "2024": 12635000000.0,
+  "2023": 12618000000.0,
+  "2022": 17912000000.0
+ },
+ "total_debt": {
+  "2025": 8408000000.0,
+  "2024": 5067000000.0,
+  "2023": 4124000000.0,
+  "2022": 5374000000.0
+ },
+ "cash": {
+  "2025": 3396000000.0,
+  "2024": 7092000000.0,
+  "2023": 5278000000.0,
+  "2022": 5972000000.0
+ },
+ "equity": {
+  "2025": 29833000000.0,
+  "2024": 29351000000.0,
+  "2023": 28090000000.0,
+  "2022": 24779000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 105.01,
+  "end": 149.2,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4208
+ }
+}

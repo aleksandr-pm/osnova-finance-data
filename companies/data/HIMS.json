@@ -1,0 +1,75 @@
+{
+ "ticker": "HIMS",
+ "name": "Hims & Hers Health, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - Specialty & Generic",
+ "summary": "Hims & Hers Health, Inc. operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally. The company offers a range of curated prescription and non-prescription health and wellness products and services available to purchase on its websites and mobile application directly by customers. It also provides personalized health and wellness products; over-the-counter drug and device products, cosmetics, and supplement products primarily focusing on general wellness, skincare, sexual health and wellness, and hair care under the Hims & Hers brand name; and laboratory testing services to measure a set of biomarkers. Additionally, it offers medical consultation, post-consultation support services, and delivery of laboratory testing results services. Further, the company provides treatments and products for various chronic conditions related to hormone health, weight loss, dermatology, and mental health. The company offers its products through retail partnerships, in stores, and online. The company was formerly known as Hims, Inc. and changed its name to Hims & Hers Health, Inc. in January 2021. The company was founded in 2017 and is based in San Francisco, California.",
+ "market_cap": 2812948992,
+ "price": 12.0,
+ "dividend_yield": 0.0,
+ "employees": 2442,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2347637000.0,
+  "2024": 1476514000.0,
+  "2023": 872000000.0,
+  "2022": 526916000.0
+ },
+ "gross_profit": {
+  "2025": 1733378000.0,
+  "2024": 1173135000.0,
+  "2023": 714949000.0,
+  "2022": 408722000.0
+ },
+ "pretax_income": {
+  "2025": 123924000.0,
+  "2024": 71711000.0,
+  "2023": -21571000.0,
+  "2022": -65709000.0
+ },
+ "net_income": {
+  "2025": 128365000.0,
+  "2024": 126038000.0,
+  "2023": -23546000.0,
+  "2022": -65678000.0
+ },
+ "operating_income": {
+  "2025": 105613000.0,
+  "2024": 61903000.0,
+  "2023": -29453000.0,
+  "2022": -68697000.0
+ },
+ "ebitda": {
+  "2025": 155678000.0,
+  "2024": 78991000.0,
+  "2023": -19938000.0,
+  "2022": -61223000.0
+ },
+ "total_debt": {
+  "2025": 1120590000.0,
+  "2024": 11345000.0,
+  "2023": 9948000.0,
+  "2022": 5307000.0
+ },
+ "cash": {
+  "2025": 228616000.0,
+  "2024": 220584000.0,
+  "2023": 96663000.0,
+  "2022": 46772000.0
+ },
+ "equity": {
+  "2025": 540928000.0,
+  "2024": 476716000.0,
+  "2023": 344029000.0,
+  "2022": 311741000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 32.47,
+  "end": 12.0,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.6304
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "BKR",
+ "name": "Baker Hughes Company",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Equipment & Services",
+ "summary": "Baker Hughes Company provides a portfolio of technologies and services to energy and industrial value chain. Its Oilfield Services & Equipment segment designs and manufactures exploration, appraisal, development, production, rejuvenation, and decommissioning products and related services for onshore and offshore oilfield operations. This segment also provides drilling services, drill bits, and drilling and completions fluids; completions, intervention, measurements, pressure pumping, and wireline services; artificial lift systems, and oilfield and industrial chemicals; subsea projects and services, flexible pipe systems, and surface pressure control systems; and integrated well services and solutions. It serves oil and natural gas companies; the United States and international independent oil and natural gas companies; national or state-owned oil companies; engineering, procurement, and construction contractors; geothermal companies; and other oilfield service companies. The company's Industrial & Energy Technology segment offers gas technology equipment, such as drivers, driven equipment, and turnkey solutions for the mechanical and electric-drive, compression, and power-generation applications; aftermarket support and uptime gas technology services; non-destructive testing technologies, software, and services; pre-commissioning and maintenance services; flow control and safety solutions; mechanical and electromechanical gear transmission systems; Cordant, a software solutio",
+ "market_cap": 47498944512,
+ "price": 47.83,
+ "dividend_yield": 1.92,
+ "employees": 65600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 27733000000.0,
+  "2024": 27829000000.0,
+  "2023": 25506000000.0,
+  "2022": 21156000000.0
+ },
+ "gross_profit": {
+  "2025": 6544000000.0,
+  "2024": 6483000000.0,
+  "2023": 5902000000.0,
+  "2022": 4400000000.0
+ },
+ "pretax_income": {
+  "2025": 2877000000.0,
+  "2024": 3265000000.0,
+  "2023": 2655000000.0,
+  "2022": 22000000.0
+ },
+ "net_income": {
+  "2025": 2588000000.0,
+  "2024": 2979000000.0,
+  "2023": 1943000000.0,
+  "2022": -601000000.0
+ },
+ "operating_income": {
+  "2025": 3557000000.0,
+  "2024": 3382000000.0,
+  "2023": 2640000000.0,
+  "2022": 1890000000.0
+ },
+ "ebitda": {
+  "2025": 4712000000.0,
+  "2024": 4498000000.0,
+  "2023": 3735000000.0,
+  "2022": 2040000000.0
+ },
+ "total_debt": {
+  "2025": 6087000000.0,
+  "2024": 6023000000.0,
+  "2023": 6021000000.0,
+  "2022": 6658000000.0
+ },
+ "cash": {
+  "2025": 3715000000.0,
+  "2024": 3364000000.0,
+  "2023": 2646000000.0,
+  "2022": 2488000000.0
+ },
+ "equity": {
+  "2025": 18834000000.0,
+  "2024": 16895000000.0,
+  "2023": 15368000000.0,
+  "2022": 14394000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 45.54,
+  "end": 47.83,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0503
+ }
+}

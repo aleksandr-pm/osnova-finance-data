@@ -1,0 +1,75 @@
+{
+ "ticker": "FSLR",
+ "name": "First Solar, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Solar",
+ "summary": "First Solar, Inc., a solar technology company, provides photovoltaic (PV) solar energy solutions in the United States, France, India, Chile, and internationally. The company manufactures and sells PV solar modules with thin film semiconductor technology that provides conventional crystalline silicon PV solar modules. It also designs, manufactures, and sells cadmium telluride solar modules that convert sunlight into electricity. The company serves system developers, independent power producers, utilities, commercial and industrial companies, large corporate energy buyers, and other system owners and operators. The company was formerly known as First Solar Holdings, Inc. and changed its name to First Solar, Inc. in 2006. First Solar, Inc. was founded in 1999 and is headquartered in Phoenix, Arizona.",
+ "market_cap": 15805104128,
+ "price": 147.05,
+ "dividend_yield": 0.0,
+ "employees": 7900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5219376000.0,
+  "2024": 4206289000.0,
+  "2023": 3318602000.0,
+  "2022": 2619319000.0
+ },
+ "gross_profit": {
+  "2025": 2120339000.0,
+  "2024": 1857864000.0,
+  "2023": 1300679000.0,
+  "2022": 69858000.0
+ },
+ "pretax_income": {
+  "2025": 1580913000.0,
+  "2024": 1406338000.0,
+  "2023": 891290000.0,
+  "2022": 8598000.0
+ },
+ "net_income": {
+  "2025": 1528229000.0,
+  "2024": 1292044000.0,
+  "2023": 830777000.0,
+  "2022": -44166000.0
+ },
+ "operating_income": {
+  "2025": 1596864000.0,
+  "2024": 1393735000.0,
+  "2023": 885973000.0,
+  "2022": -280747000.0
+ },
+ "ebitda": {
+  "2025": 2192829000.0,
+  "2024": 1892997000.0,
+  "2023": 1262489000.0,
+  "2022": 53450000.0
+ },
+ "total_debt": {
+  "2025": 655335000.0,
+  "2024": 718802000.0,
+  "2023": 624389000.0,
+  "2022": 234131000.0
+ },
+ "cash": {
+  "2025": 2803514000.0,
+  "2024": 1621376000.0,
+  "2023": 1946994000.0,
+  "2022": 1481269000.0
+ },
+ "equity": {
+  "2025": 9537993000.0,
+  "2024": 7977577000.0,
+  "2023": 6687469000.0,
+  "2022": 5836055000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 261.23,
+  "end": 147.05,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4371
+ }
+}

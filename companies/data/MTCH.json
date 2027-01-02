@@ -1,0 +1,75 @@
+{
+ "ticker": "MTCH",
+ "name": "Match Group, Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "summary": "Match Group, Inc. provides digital technologies in the United States and internationally. It operates through four segments: Tinder, Hinge, Evergreen and Emerging, and Match Group Asia. The company's portfolio of brands includes Tinder, Hinge, Match, Meetic, OkCupid, Pairs, Plenty Of Fish, Azar, BLK, and other brands, built to increase users' likelihood of connecting with others. It provides tailored services to meet the various preferences of its users. Match Group, Inc. was incorporated in 1986 and is based in Dallas, Texas.",
+ "market_cap": 9538034688,
+ "price": 41.92,
+ "dividend_yield": 1.91,
+ "employees": 2200,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 3487197000.0,
+  "2024": 3479373000.0,
+  "2023": 3364504000.0,
+  "2022": 3188843000.0
+ },
+ "gross_profit": {
+  "2025": 2538823000.0,
+  "2024": 2488100000.0,
+  "2023": 2410490000.0,
+  "2022": 2228880000.0
+ },
+ "pretax_income": {
+  "2025": 746003000.0,
+  "2024": 704056000.0,
+  "2023": 776781000.0,
+  "2022": 377491000.0
+ },
+ "net_income": {
+  "2025": 613446000.0,
+  "2024": 551276000.0,
+  "2023": 651539000.0,
+  "2022": 361946000.0
+ },
+ "operating_income": {
+  "2025": 911077000.0,
+  "2024": 897487000.0,
+  "2023": 964627000.0,
+  "2022": 881262000.0
+ },
+ "ebitda": {
+  "2025": 1007530000.0,
+  "2024": 1026380000.0,
+  "2023": 1054125000.0,
+  "2022": 934861000.0
+ },
+ "total_debt": {
+  "2025": 3972679000.0,
+  "2024": 3848983000.0,
+  "2023": 3842242000.0,
+  "2022": 3835726000.0
+ },
+ "cash": {
+  "2025": 1027838000.0,
+  "2024": 965993000.0,
+  "2023": 862440000.0,
+  "2022": 572395000.0
+ },
+ "equity": {
+  "2025": -253504000.0,
+  "2024": -63659000.0,
+  "2023": -19548000.0,
+  "2022": -359875000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 32.29,
+  "end": 41.92,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2982
+ }
+}

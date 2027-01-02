@@ -1,0 +1,75 @@
+{
+ "ticker": "TPR",
+ "name": "Tapestry, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Luxury Goods",
+ "summary": "Tapestry, Inc. provides accessories and lifestyle brand products in North America, Greater China, rest of Asia, and internationally. The company operates in two segments, Coach and Kate Spade. It offers handbags, fashion designs, business cases, computer bags, messenger style bags, backpacks, travel bags, and totes; accessories, such as small leather goods which includes mini and micro handbags, money pieces, wristlets, pouches, and cosmetic cases, as well as novelty accessories, including address books, time management and travel accessories, sketchbooks, and portfolios; and belts, key rings, technology accessories, gifting, straps, and charms. The company also provides women's and men's footwear, which casual and dress shoes, boots, sneakers, and sandals; and other products which includes outerwear, ready-to-wear, jewelry, watches, eyewear, fragrance, scarves, hats, gloves, and other products. It offers its products through retail and outlet stores, brand e-commerce sites, and concession shop-in-shops, as well as third-party digital platforms, including marketplaces. The company was formerly known as Coach, Inc. and changed its name to Tapestry, Inc. in October 2017. Tapestry, Inc. was founded in 1941 and is headquartered in New York, New York.",
+ "market_cap": 25969653760,
+ "price": 132.15,
+ "dividend_yield": 1.4,
+ "employees": 12600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 8004200000.0,
+  "2025": 7010700000.0,
+  "2024": 6671200000.0,
+  "2023": 6660900000.0
+ },
+ "gross_profit": {
+  "2026": 6229000000.0,
+  "2025": 5288900000.0,
+  "2024": 4889500000.0,
+  "2023": 4714900000.0
+ },
+ "pretax_income": {
+  "2026": 1860600000.0,
+  "2025": 216100000.0,
+  "2024": 1011900000.0,
+  "2023": 1143100000.0
+ },
+ "net_income": {
+  "2026": 1527700000.0,
+  "2025": 183200000.0,
+  "2024": 816000000.0,
+  "2023": 936000000.0
+ },
+ "operating_income": {
+  "2026": 1914400000.0,
+  "2025": 1269800000.0,
+  "2024": 1140100000.0,
+  "2023": 1172400000.0
+ },
+ "ebitda": {
+  "2026": 2133000000.0,
+  "2025": 1501300000.0,
+  "2024": 1365900000.0,
+  "2023": 1394900000.0
+ },
+ "total_debt": {
+  "2026": 3953000000.0,
+  "2025": 3899200000.0,
+  "2024": 8764500000.0,
+  "2023": 3292000000.0
+ },
+ "cash": {
+  "2026": 974700000.0,
+  "2025": 1100000000.0,
+  "2024": 6142000000.0,
+  "2023": 726100000.0
+ },
+ "equity": {
+  "2026": 692100000.0,
+  "2025": 857800000.0,
+  "2024": 2896900000.0,
+  "2023": 2277800000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 127.77,
+  "end": 132.15,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0343
+ }
+}

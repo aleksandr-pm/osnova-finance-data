@@ -1,0 +1,68 @@
+{
+ "ticker": "UTZ",
+ "name": "Utz Brands Inc",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "Utz Brands, Inc. manufactures branded salty snacks in the United States. The company provides a range of salty snack food products, such as potato chips, tortilla chips, pretzels, cheese snacks, pub and party mixes, pork skins, and ready-to-eat popcorn, as well as other snacks which include salsa and dips; and non-branded and non-salty snacks comprising partner brands, private label, and co-manufacturing products. It offers its products under the Utz, On The Border, Zapp's, Boulder Canyon, Golden Flake, Miguelito's, Hawaiian, Bachman, Tim's Cascade, Dirty Potato Chips, TGI Fridays, and Vitner's brand names. The company distributes its products through direct-to-warehouse, direct-store-delivery, third-party distributors, and direct-to-consumer. Utz Brands, Inc. was founded in 1921 and is headquartered in Hanover, Pennsylvania.",
+ "market_cap": 2057219968,
+ "price": 14.29,
+ "dividend_yield": 0.0176,
+ "employees": 3100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1438800000.0,
+  "2024": 1409200000.0,
+  "2023": 1438200000.0,
+  "2022": 1408401000.0
+ },
+ "gross_profit": {
+  "2025": 358300000.0,
+  "2024": 369100000.0,
+  "2023": 350800000.0,
+  "2022": 449057000.0
+ },
+ "pretax_income": {
+  "2025": -600000.0,
+  "2024": 69400000.0,
+  "2023": -39200000.0,
+  "2022": -37960000.0
+ },
+ "net_income": {
+  "2025": 800000.0,
+  "2024": 15900000.0,
+  "2023": -24900000.0,
+  "2022": -392000.0
+ },
+ "operating_income": {
+  "2025": 10300000.0,
+  "2024": 59000000.0,
+  "2023": 23400000.0,
+  "2022": 4653000.0
+ },
+ "ebitda": {
+  "2025": 123500000.0,
+  "2024": 182000000.0,
+  "2023": 99300000.0,
+  "2022": 91332000.0
+ },
+ "total_debt": {
+  "2025": 1028100000.0,
+  "2024": 940800000.0,
+  "2023": 985340000.0,
+  "2022": 992455000.0
+ },
+ "cash": {
+  "2025": 120400000.0,
+  "2024": 56100000.0,
+  "2023": 52023000.0,
+  "2022": 72930000.0
+ },
+ "equity": {
+  "2025": 713700000.0,
+  "2024": 696900000.0,
+  "2023": 669496000.0,
+  "2022": 703146000.0
+ },
+ "price_year": null
+}

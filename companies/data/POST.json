@@ -1,0 +1,75 @@
+{
+ "ticker": "POST",
+ "name": "Post Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "Post Holdings, Inc. operates as a consumer packaged goods holding company in the United States and internationally. It operates through four segments: Post Consumer Brands, Foodservice, Refrigerated Retail, and Weetabix. The Post Consumer Brands segment manufactures, markets, and sells branded and private label ready-to-eat (RTE) cereals under Honey Bunches of Oats, Pebbles, and Malt-O-Meal brands; hot cereal; peanut butter under the Peter Pan brand; and branded and private label pet food under Rachael Ray Nutrish, Nature's Recipe, 9Lives, Kibbles 'n Bits and Gravy Train brands. Its Foodservice segment produces and distributes egg products primarily under Papetti's and Abbotsford Farms brands, as well as potato products in the foodservice and food ingredient channels. This segment also manufactures certain meat products. The Refrigerated Retail segment produces and distributes side dish, potato, sausage products under Bob Evans, Bob Evans Farms, and Simply Potatoes brands; eggs and egg products under Bob Evans Egg Whites and Egg Beaters brands; and cheese and other dairy products under Crystal Farms brand. Its Weetabix segment manufactures, markets, and distributes branded and private label RTE cereal under Weetabix and Alpen brands; hot cereals and other cereal-based food products; private label cereals; and protein-based shakes under the UFIT brand, and nutritional snacks. It serves grocery stores, mass merchandise customers, supercenters, club stores, natural/specialty sto",
+ "market_cap": 3106986240,
+ "price": 72.35,
+ "dividend_yield": 0.0,
+ "employees": 11820,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 8120000000.0,
+  "2025": 8158100000.0,
+  "2024": 7922700000.0,
+  "2023": 6991000000.0
+ },
+ "gross_profit": {
+  "2026": 2389000000.0,
+  "2025": 2339400000.0,
+  "2024": 2304900000.0,
+  "2023": 1881700000.0
+ },
+ "pretax_income": {
+  "2026": 427400000.0,
+  "2025": 442400000.0,
+  "2024": 462600000.0,
+  "2023": 412900000.0
+ },
+ "net_income": {
+  "2026": 316600000.0,
+  "2025": 334600000.0,
+  "2024": 357600000.0,
+  "2023": 312300000.0
+ },
+ "operating_income": {
+  "2026": 837600000.0,
+  "2025": 827500000.0,
+  "2024": 784000000.0,
+  "2023": 641100000.0
+ },
+ "ebitda": {
+  "2026": 1417400000.0,
+  "2025": 1356800000.0,
+  "2024": 1273800000.0,
+  "2023": 1060900000.0
+ },
+ "total_debt": {
+  "2026": 7950600000.0,
+  "2025": 7700800000.0,
+  "2024": 7061200000.0,
+  "2023": 6232500000.0
+ },
+ "cash": {
+  "2026": 329700000.0,
+  "2025": 176700000.0,
+  "2024": 787400000.0,
+  "2023": 93300000.0
+ },
+ "equity": {
+  "2026": 3085800000.0,
+  "2025": 3755500000.0,
+  "2024": 4090600000.0,
+  "2023": 3842100000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 99.05,
+  "end": 72.35,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2696
+ }
+}

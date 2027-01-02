@@ -1,0 +1,75 @@
+{
+ "ticker": "BJ",
+ "name": "BJ's Wholesale Club Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Discount Stores",
+ "summary": "BJ's Wholesale Club Holdings, Inc., together with its subsidiaries, operates membership warehouse clubs on the eastern half of the United States. The company offers groceries, fresh food, general merchandise, gasoline, and other ancillary services. It sells its products through its clubs; the BJs.com website; and its mobile app. The company was formerly known as Beacon Holding Inc. and changed its name to BJ's Wholesale Club Holdings, Inc. in February 2018. BJ's Wholesale Club Holdings, Inc. was founded in 1984 and is headquartered in Marlborough, Massachusetts.",
+ "market_cap": 11916445696,
+ "price": 94.36,
+ "dividend_yield": 0.0,
+ "employees": 35000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 21457274000.0,
+  "2025": 20501804000.0,
+  "2024": 19968689000.0,
+  "2023": 19315165000.0
+ },
+ "gross_profit": {
+  "2026": 3999622000.0,
+  "2025": 3764426000.0,
+  "2024": 3642560000.0,
+  "2023": 3431488000.0
+ },
+ "pretax_income": {
+  "2026": 774211000.0,
+  "2025": 720847000.0,
+  "2024": 735892000.0,
+  "2023": 690524000.0
+ },
+ "net_income": {
+  "2026": 578377000.0,
+  "2025": 534417000.0,
+  "2024": 523741000.0,
+  "2023": 513177000.0
+ },
+ "operating_income": {
+  "2026": 846045000.0,
+  "2025": 800543000.0,
+  "2024": 820047000.0,
+  "2023": 762919000.0
+ },
+ "ebitda": {
+  "2026": 1133721000.0,
+  "2025": 1061671000.0,
+  "2024": 1047395000.0,
+  "2023": 961449000.0
+ },
+ "total_debt": {
+  "2026": 2726040000.0,
+  "2025": 2843916000.0,
+  "2024": 2984440000.0,
+  "2023": 3116325000.0
+ },
+ "cash": {
+  "2026": 46245000.0,
+  "2025": 28272000.0,
+  "2024": 36049000.0,
+  "2023": 33915000.0
+ },
+ "equity": {
+  "2026": 2197659000.0,
+  "2025": 1847454000.0,
+  "2024": 1458851000.0,
+  "2023": 1046837000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 90.03,
+  "end": 94.36,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0481
+ }
+}

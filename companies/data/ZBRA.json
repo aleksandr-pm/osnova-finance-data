@@ -1,0 +1,75 @@
+{
+ "ticker": "ZBRA",
+ "name": "Zebra Technologies Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Communication Equipment",
+ "summary": "Zebra Technologies Corporation, together with its subsidiaries, operates in the automatic identification and data capture solutions industry worldwide. It operates in two segments, Connected Frontline, and Asset Visibility and Automation. The company designs, manufactures, and sells printers that produce labels, wristbands, tickets, receipts, and plastic cards; dye-sublimination thermal card printers that produce images, which are used for personal identification, access control, and financial transactions; radio frequency identification device (RFID) printers that encode data into passive RFID transponders; accessories and options for printers, including carrying cases, vehicle mounts, and battery chargers; stock and customized thermal labels, receipts, ribbons, plastic cards, and RFID tags for printers; and electronic sensors and temperature-monitoring labels. It also provides various maintenance, technical support, repair, and managed and professional services; fixed readers, RFID enabled mobile computers, and RFID sleds; tags, sensors, exciters, middleware software, and application software; and physical inventory management solutions; rugged and enterprise-grade mobile computing products and accessories, as well as real-time location systems and services. In addition, the company offers barcode scanners and imagers, RFID readers, industrial machine vision cameras, and fixed industrial scanners; point-of-sale solutions, self-serve kiosks, and interactive touchscreen displ",
+ "market_cap": 15223373824,
+ "price": 323.3,
+ "dividend_yield": 0.0,
+ "employees": 10700,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5396000000.0,
+  "2024": 4981000000.0,
+  "2023": 4584000000.0,
+  "2022": 5781000000.0
+ },
+ "gross_profit": {
+  "2025": 2593000000.0,
+  "2024": 2413000000.0,
+  "2023": 2123000000.0,
+  "2022": 2624000000.0
+ },
+ "pretax_income": {
+  "2025": 560000000.0,
+  "2024": 635000000.0,
+  "2023": 334000000.0,
+  "2022": 544000000.0
+ },
+ "net_income": {
+  "2025": 419000000.0,
+  "2024": 528000000.0,
+  "2023": 296000000.0,
+  "2022": 463000000.0
+ },
+ "operating_income": {
+  "2025": 800000000.0,
+  "2024": 765000000.0,
+  "2023": 585000000.0,
+  "2022": 936000000.0
+ },
+ "ebitda": {
+  "2025": 971000000.0,
+  "2024": 923000000.0,
+  "2023": 749000000.0,
+  "2022": 1550000000.0
+ },
+ "total_debt": {
+  "2025": 2697000000.0,
+  "2024": 2362000000.0,
+  "2023": 2414000000.0,
+  "2022": 2199000000.0
+ },
+ "cash": {
+  "2025": 125000000.0,
+  "2024": 901000000.0,
+  "2023": 137000000.0,
+  "2022": 105000000.0
+ },
+ "equity": {
+  "2025": 3588000000.0,
+  "2024": 3586000000.0,
+  "2023": 3036000000.0,
+  "2022": 2733000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 242.82,
+  "end": 323.3,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3314
+ }
+}

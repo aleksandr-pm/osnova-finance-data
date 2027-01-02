@@ -1,0 +1,75 @@
+{
+ "ticker": "RKLB",
+ "name": "Rocket Lab Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "Rocket Lab Corporation, a space company, provides launch services and space systems solutions in the United States, Canada, Japan, and internationally. The company operates through launch services and space systems segments. The company provides launch services, spacecraft design services, spacecraft components, spacecraft manufacturing, optical systems, and other spacecraft and on-orbit management solutions and constellation management services, as well as designs and manufactures small and medium-class rockets and develops flight and ground software. It also designs, manufactures, and sells Electron, an orbital small launch vehicle for small spacecraft launch services, as well as develops Neutron launch vehicles for large constellation deployments, interplanetary missions, and potentially for human spaceflight. In addition, the company designs and manufactures a range of components and subsystems for its launch vehicles and spacecraft. It serves commercial, aerospace prime contractors, and government customers. Rocket Lab Corporation was formerly known as Rocket Lab USA, Inc. and changed its name to Rocket Lab Corporation in August 2021. The company was founded in 2006 and is headquartered in Long Beach, California.",
+ "market_cap": 34960904192,
+ "price": 51.95,
+ "dividend_yield": 0.0,
+ "employees": 2600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 601799000.0,
+  "2024": 436214000.0,
+  "2023": 244592000.0,
+  "2022": 210996000.0
+ },
+ "gross_profit": {
+  "2025": 207181000.0,
+  "2024": 116149000.0,
+  "2023": 51409000.0,
+  "2022": 18990000.0
+ },
+ "pretax_income": {
+  "2025": -225897000.0,
+  "2024": -189411000.0,
+  "2023": -178921000.0,
+  "2022": -132946000.0
+ },
+ "net_income": {
+  "2025": -198209000.0,
+  "2024": -190175000.0,
+  "2023": -182571000.0,
+  "2022": -135944000.0
+ },
+ "operating_income": {
+  "2025": -228838000.0,
+  "2024": -189801000.0,
+  "2023": -177918000.0,
+  "2022": -135204000.0
+ },
+ "ebitda": {
+  "2025": -155010000.0,
+  "2024": -129490000.0,
+  "2023": -131182000.0,
+  "2022": -104247000.0
+ },
+ "total_debt": {
+  "2025": 253955000.0,
+  "2024": 468421000.0,
+  "2023": 176688000.0,
+  "2022": 152783000.0
+ },
+ "cash": {
+  "2025": 828660000.0,
+  "2024": 271042000.0,
+  "2023": 162518000.0,
+  "2022": 242515000.0
+ },
+ "equity": {
+  "2025": 1721854000.0,
+  "2024": 382453000.0,
+  "2023": 554544000.0,
+  "2022": 673206000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 69.76,
+  "end": 51.95,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2553
+ }
+}

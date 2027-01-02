@@ -1,0 +1,75 @@
+{
+ "ticker": "LNG",
+ "name": "Cheniere Energy, Inc.",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Midstream",
+ "summary": "Cheniere Energy, Inc., an energy infrastructure company, primarily engages in the liquefied natural gas (LNG) related businesses in the United States. The company owns and operates the Sabine Pass LNG terminal in Cameron Parish, Louisiana; and the Corpus Christi LNG terminal near Corpus Christi, Texas. It also owns and operates the Creole Trail pipeline, a 94-mile natural gas supply pipeline that interconnects the Sabine Pass LNG Terminal with several large interstate and intrastate pipelines; and the Corpus Christi pipeline, a 21-mile natural gas supply pipeline that interconnects the Corpus Christi LNG terminal with interstate and intrastate natural gas pipelines. In addition, the company engages in the LNG and natural gas marketing business. Cheniere Energy, Inc. was incorporated in 1983 and is headquartered in Houston, Texas.",
+ "market_cap": 63666696192,
+ "price": 311.78,
+ "dividend_yield": 0.8,
+ "employees": 1717,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 19976000000.0,
+  "2024": 15703000000.0,
+  "2023": 20394000000.0,
+  "2022": 33428000000.0
+ },
+ "gross_profit": {
+  "2025": 9531000000.0,
+  "2024": 6605000000.0,
+  "2023": 16007000000.0,
+  "2022": 4996000000.0
+ },
+ "pretax_income": {
+  "2025": 8282000000.0,
+  "2024": 5303000000.0,
+  "2023": 14578000000.0,
+  "2022": 3094000000.0
+ },
+ "net_income": {
+  "2025": 5330000000.0,
+  "2024": 3252000000.0,
+  "2023": 9881000000.0,
+  "2022": 1428000000.0
+ },
+ "operating_income": {
+  "2025": 9112000000.0,
+  "2024": 6128000000.0,
+  "2023": 15489000000.0,
+  "2022": 4559000000.0
+ },
+ "ebitda": {
+  "2025": 10567000000.0,
+  "2024": 7542000000.0,
+  "2023": 16900000000.0,
+  "2022": 5685000000.0
+ },
+ "total_debt": {
+  "2025": 25515000000.0,
+  "2024": 25587000000.0,
+  "2023": 26323000000.0,
+  "2022": 27949000000.0
+ },
+ "cash": {
+  "2025": 1099000000.0,
+  "2024": 2638000000.0,
+  "2023": 4066000000.0,
+  "2022": 1353000000.0
+ },
+ "equity": {
+  "2025": 7915000000.0,
+  "2024": 5699000000.0,
+  "2023": 5060000000.0,
+  "2022": -2969000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 194.39,
+  "end": 311.78,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.6039
+ }
+}

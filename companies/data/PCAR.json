@@ -1,0 +1,75 @@
+{
+ "ticker": "PCAR",
+ "name": "PACCAR Inc",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Farm & Heavy Construction Machinery",
+ "summary": "PACCAR Inc designs, manufactures, and distributes light, medium, and heavy-duty commercial trucks in the United States, Canada, Australia, Mexico, Europe, Central and South America, and internationally. It operates through three segments: Truck, Parts, and Financial Services. The Truck segment designs, manufactures, and distributes trucks for the over-the-road and off-highway hauling of commercial and consumer goods; and diesel engine products. It sells its trucks through a network of independent dealers under the Kenworth, Peterbilt, and DAF nameplates. The Parts segment distributes aftermarket parts for trucks and related commercial vehicles. The Financial Services segment conducts full-service leasing operations under the PacLease trade name, as well as provides finance and leasing products and services to customers and dealers. This segment offers equipment financing and administrative support services for its franchisees; retail loan and leasing services for small, medium, and large commercial trucking companies, as well as independent owners/operators and other businesses; and truck inventory financing services to independent dealers. In addition, this segment offers loans and leases directly to customers for the acquisition of trucks and related equipment; and operates its own full-service lease outlets. The company manufactures and markets industrial winches under the Braden, Carco, and Gearmatic nameplates. PACCAR Inc was founded in 1905 and is headquartered in Belle",
+ "market_cap": 55304122368,
+ "price": 105.04,
+ "dividend_yield": 1.33,
+ "employees": 25900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 28444800000.0,
+  "2024": 33663800000.0,
+  "2023": 35127400000.0,
+  "2022": 28819700000.0
+ },
+ "gross_profit": {
+  "2025": 4737500000.0,
+  "2024": 6709600000.0,
+  "2023": 7732600000.0,
+  "2022": 5226500000.0
+ },
+ "pretax_income": {
+  "2025": 3023500000.0,
+  "2024": 5400900000.0,
+  "2023": 5718200000.0,
+  "2022": 3848700000.0
+ },
+ "net_income": {
+  "2025": 2375800000.0,
+  "2024": 4162000000.0,
+  "2023": 4600800000.0,
+  "2022": 3011600000.0
+ },
+ "operating_income": {
+  "2025": 2961700000.0,
+  "2024": 4892400000.0,
+  "2023": 5946400000.0,
+  "2022": 3678600000.0
+ },
+ "ebitda": {
+  "2025": 3443000000.0,
+  "2024": 5414600000.0,
+  "2023": 6578100000.0,
+  "2022": 4407800000.0
+ },
+ "total_debt": {
+  "2025": 15636300000.0,
+  "2024": 15895000000.0,
+  "2023": 14234500000.0,
+  "2022": 11471600000.0
+ },
+ "cash": {
+  "2025": 6307900000.0,
+  "2024": 7060800000.0,
+  "2023": 7181700000.0,
+  "2022": 4690900000.0
+ },
+ "equity": {
+  "2025": 19264000000.0,
+  "2024": 17506900000.0,
+  "2023": 15878800000.0,
+  "2022": 13167100000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 109.51,
+  "end": 105.04,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0408
+ }
+}

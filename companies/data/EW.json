@@ -1,0 +1,75 @@
+{
+ "ticker": "EW",
+ "name": "Edwards Lifesciences Corporation",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Devices",
+ "summary": "Edwards Lifesciences Corporation provides products and technologies to treat advanced cardiovascular diseases in the United States, Europe, Japan, and internationally. It offers transcatheter heart valve replacement products for minimally invasive replacement of aortic heart valves under the Edwards SAPIEN family of valves system; and transcatheter heart valve repair and replacement products to treat mitral and tricuspid valve diseases under the PASCAL and EVOQUE brands. The company also provides surgical structural heart solutions, such as aortic surgical valve under the INSPIRIS brand name; INSPIRIS RESILIA aortic valve, which offers RESILIA tissue and VFit technology; KONECT RESILIA, a pre-assembled tissue valve conduit for complex combined procedures; and MITRIS RESILIA valve. It distributes its products through a direct sales force and independent distributors. Edwards Lifesciences Corporation was founded in 1958 and is headquartered in Irvine, California.",
+ "market_cap": 59587248128,
+ "price": 103.63,
+ "dividend_yield": 0.0,
+ "employees": 16000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6067600000.0,
+  "2024": 5439500000.0,
+  "2023": 5010000000.0,
+  "2022": 4464000000.0
+ },
+ "gross_profit": {
+  "2025": 4733400000.0,
+  "2024": 4322000000.0,
+  "2023": 4031600000.0,
+  "2022": 3740300000.0
+ },
+ "pretax_income": {
+  "2025": 1272900000.0,
+  "2024": 1548100000.0,
+  "2023": 1372400000.0,
+  "2022": 1519500000.0
+ },
+ "net_income": {
+  "2025": 1073500000.0,
+  "2024": 4174600000.0,
+  "2023": 1402400000.0,
+  "2022": 1521900000.0
+ },
+ "operating_income": {
+  "2025": 1636200000.0,
+  "2024": 1480100000.0,
+  "2023": 1486200000.0,
+  "2022": 1539100000.0
+ },
+ "ebitda": {
+  "2025": 1964800000.0,
+  "2024": 1763000000.0,
+  "2023": 1702900000.0,
+  "2022": 1715300000.0
+ },
+ "total_debt": {
+  "2025": 705400000.0,
+  "2024": 700000000.0,
+  "2023": 685100000.0,
+  "2022": 691300000.0
+ },
+ "cash": {
+  "2025": 2938000000.0,
+  "2024": 3045200000.0,
+  "2023": 1132300000.0,
+  "2022": 769000000.0
+ },
+ "equity": {
+  "2025": 10337600000.0,
+  "2024": 9998400000.0,
+  "2023": 6650000000.0,
+  "2022": 5806700000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 85.25,
+  "end": 103.63,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2156
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "OXY",
+ "name": "Occidental Petroleum Corporation",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas E&P",
+ "summary": "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil and gas properties in the United States and internationally. It operates through Oil and Gas and Midstream and Marketing. The Oil and Gas segment explores for, develops, and produces oil and condensate, natural gas liquids (NGLs), and natural gas. This segment also optimizes its transportation and storage capacity and invests in entities. The Midstream and Marketing segment purchases, markets, gathers, processes, transports and stores oil, condensate, NGLs, natural gas, carbon dioxide, and power. Occidental Petroleum Corporation was founded in 1920 and is headquartered in Houston, Texas.",
+ "market_cap": 53124407296,
+ "price": 53.13,
+ "dividend_yield": 2.11,
+ "employees": 10412,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 21593000000.0,
+  "2024": 22019000000.0,
+  "2023": 23156000000.0,
+  "2022": 36634000000.0
+ },
+ "gross_profit": {
+  "2025": 7543000000.0,
+  "2024": 8291000000.0,
+  "2023": 8433000000.0,
+  "2022": 17645000000.0
+ },
+ "pretax_income": {
+  "2025": 3052000000.0,
+  "2024": 3265000000.0,
+  "2023": 4236000000.0,
+  "2022": 14117000000.0
+ },
+ "net_income": {
+  "2025": 1612000000.0,
+  "2024": 2364000000.0,
+  "2023": 3750000000.0,
+  "2022": 12421000000.0
+ },
+ "operating_income": {
+  "2025": 3722000000.0,
+  "2024": 4698000000.0,
+  "2023": 4753000000.0,
+  "2022": 13665000000.0
+ },
+ "ebitda": {
+  "2025": 11474000000.0,
+  "2024": 11841000000.0,
+  "2023": 11355000000.0,
+  "2022": 21537000000.0
+ },
+ "total_debt": {
+  "2025": 23351000000.0,
+  "2024": 26920000000.0,
+  "2023": 20911000000.0,
+  "2022": 20765000000.0
+ },
+ "cash": {
+  "2025": 1968000000.0,
+  "2024": 2125000000.0,
+  "2023": 1426000000.0,
+  "2022": 984000000.0
+ },
+ "equity": {
+  "2025": 36034000000.0,
+  "2024": 34159000000.0,
+  "2023": 30250000000.0,
+  "2022": 30085000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 41.12,
+  "end": 53.13,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2921
+ }
+}

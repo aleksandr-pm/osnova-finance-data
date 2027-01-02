@@ -1,0 +1,60 @@
+{
+ "ticker": "PGR",
+ "name": "The Progressive Corporation",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Insurance - Property & Casualty",
+ "summary": "The Progressive Corporation operates as an insurance company in the United States. It writes insurance for personal autos and special lines products, including motorcycles, RVs, and watercraft; and personal residential property insurance for homeowners and renters. The company also writes auto-related liability and physical damage insurance for comprising dump trucks, log trucks, garbage trucks, tractors, trailers, straight trucks, tow trucks and wreckers, vans, pick-up trucks, and autos; business-related general liability and commercial property insurance for small businesses; and workers' compensation insurance for the transportation industry. In addition, it offers other specialty property-casualty insurance and provides related services; personal property reinsurance products; and involved in investment activities. It sells its products through independent insurance agencies, as well as online and over the phone. The Progressive Corporation was founded in 1937 and is headquartered in Mayfield, Ohio.",
+ "market_cap": 132882898944,
+ "price": 230.18,
+ "dividend_yield": 6.04,
+ "employees": 70053,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 87671000000.0,
+  "2024": 75372000000.0,
+  "2023": 62109000000.0,
+  "2022": 49611000000.0
+ },
+ "gross_profit": {},
+ "pretax_income": {
+  "2025": 14223000000.0,
+  "2024": 10713000000.0,
+  "2023": 4904000000.0,
+  "2022": 922000000.0
+ },
+ "net_income": {
+  "2025": 11308000000.0,
+  "2024": 8463000000.0,
+  "2023": 3865000000.0,
+  "2022": 695000000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 6897000000.0,
+  "2024": 6893000000.0,
+  "2023": 6889000000.0,
+  "2022": 6388300000.0
+ },
+ "cash": {
+  "2025": 125000000.0,
+  "2024": 143000000.0,
+  "2023": 85000000.0,
+  "2022": 203500000.0
+ },
+ "equity": {
+  "2025": 30323000000.0,
+  "2024": 25591000000.0,
+  "2023": 20277000000.0,
+  "2022": 15891000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 227.72,
+  "end": 230.18,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0108
+ }
+}

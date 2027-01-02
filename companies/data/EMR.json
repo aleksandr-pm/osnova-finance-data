@@ -1,0 +1,75 @@
+{
+ "ticker": "EMR",
+ "name": "Emerson Electric Co.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Specialty Industrial Machinery",
+ "summary": "Emerson Electric Co., an automation company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe. It operates through five segments: Control Systems & Software; Test & Measurement; Sensors; Final Control; and Safety & Productivity. The Control Systems & Software segment provides automation systems, intelligent software, and industrial AI solutions for industrial organizations under the DeltaV and Ovation brands, as well as Aspentech's asset optimization software; and programmable automation controllers. The Test & Measurement segment offers intelligent test platforms, modular hardware, and software which enables customers to connect data and automation, optimize testing processes, and assist in reliable performance. The Sensors segment delivers sensing and measurement solutions that provide real-time data to monitor critical parameters, optimize operations, and support performance. This segment's portfolio includes secure, wireless, and non-intrusive instrumentation to detect, analyze and respond to changing conditions in even the harshest environments. The Final Control segment offers control, isolation and pressure relief valves, solenoid and pneumatic valves, valve position indicators, cylinders, air preparation equipment, and electric linear motion, as well as engages in the fluid and motion control business. The Safety & Productivity segment offers mechanical, electrical and diagnostic solutions to professionals that support infrastructu",
+ "market_cap": 87543939072,
+ "price": 159.45,
+ "dividend_yield": 1.49,
+ "employees": 70000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 18982000000.0,
+  "2025": 18016000000.0,
+  "2024": 17492000000.0,
+  "2023": 15165000000.0
+ },
+ "gross_profit": {
+  "2026": 10128000000.0,
+  "2025": 9519000000.0,
+  "2024": 8885000000.0,
+  "2023": 7427000000.0
+ },
+ "pretax_income": {
+  "2026": 3489000000.0,
+  "2025": 2905000000.0,
+  "2024": 2031000000.0,
+  "2023": 2903000000.0
+ },
+ "net_income": {
+  "2026": 2691000000.0,
+  "2025": 2270000000.0,
+  "2024": 1974000000.0,
+  "2023": 13219000000.0
+ },
+ "operating_income": {
+  "2026": 4016000000.0,
+  "2025": 3532000000.0,
+  "2024": 2666000000.0,
+  "2023": 2759000000.0
+ },
+ "ebitda": {
+  "2026": 5705000000.0,
+  "2025": 5252000000.0,
+  "2024": 4751000000.0,
+  "2023": 4384000000.0
+ },
+ "total_debt": {
+  "2026": 12869000000.0,
+  "2025": 13759000000.0,
+  "2024": 8356000000.0,
+  "2023": 8561000000.0
+ },
+ "cash": {
+  "2026": 1806000000.0,
+  "2025": 1544000000.0,
+  "2024": 3588000000.0,
+  "2023": 8051000000.0
+ },
+ "equity": {
+  "2026": 20740000000.0,
+  "2025": 20282000000.0,
+  "2024": 21636000000.0,
+  "2023": 20689000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 132.72,
+  "end": 159.45,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2014
+ }
+}

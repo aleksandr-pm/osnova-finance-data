@@ -1,0 +1,75 @@
+{
+ "ticker": "PLTR",
+ "name": "Palantir Technologies Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, and internationally. It provides Palantir Gotham integrates with other platforms for defense offerings which enables users to see, understand, and act in the modern battlespace; operations centers to the tactical edge; integrating data from domains and sensors in near real-time; and situational awareness and accelerating operational decision-making, as well as facilitates the hand-off between analysts and operational users, helping operators plan and execute real-world responses to threats that have been identified within the platform. It also offers Palantir Foundry, a platform that helps organizations operate by creating a central operating system for their data; and allows individual users to integrate and analyze the data they need in one place. In addition, it provides Palantir Apollo, a software that delivers software and updates across the business, as well as enables customers to deploy their software virtually in any environment; and Palantir Artificial Intelligence Platform that provides unified access to open-source, self-hosted, and commercial large language models (LLMs) that can transform structured and unstructured data into LLM-understandable objects and can turn organizations' actions and processes into tools for humans and LLM-driven agents. The company also has a",
+ "market_cap": 507295596544,
+ "price": 210.54,
+ "dividend_yield": 0.0,
+ "employees": 4634,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4475446000.0,
+  "2024": 2865507000.0,
+  "2023": 2225012000.0,
+  "2022": 1905871000.0
+ },
+ "gross_profit": {
+  "2025": 3686269000.0,
+  "2024": 2299517000.0,
+  "2023": 1793907000.0,
+  "2022": 1497322000.0
+ },
+ "pretax_income": {
+  "2025": 1657368000.0,
+  "2024": 489173000.0,
+  "2023": 237091000.0,
+  "2022": -361027000.0
+ },
+ "net_income": {
+  "2025": 1625033000.0,
+  "2024": 462190000.0,
+  "2023": 209825000.0,
+  "2022": -373705000.0
+ },
+ "operating_income": {
+  "2025": 1414015000.0,
+  "2024": 310403000.0,
+  "2023": 119966000.0,
+  "2022": -161201000.0
+ },
+ "ebitda": {
+  "2025": 1440160000.0,
+  "2024": 341990000.0,
+  "2023": 153320000.0,
+  "2022": -138679000.0
+ },
+ "total_debt": {
+  "2025": 229338000.0,
+  "2024": 239219000.0,
+  "2023": 229392000.0,
+  "2022": 249404000.0
+ },
+ "cash": {
+  "2025": 1423796000.0,
+  "2024": 2098524000.0,
+  "2023": 831047000.0,
+  "2022": 2598540000.0
+ },
+ "equity": {
+  "2025": 7387268000.0,
+  "2024": 5003275000.0,
+  "2023": 3475561000.0,
+  "2022": 2565326000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 177.75,
+  "end": 210.54,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1845
+ }
+}

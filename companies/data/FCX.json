@@ -1,0 +1,75 @@
+{
+ "ticker": "FCX",
+ "name": "Freeport-McMoRan Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Copper",
+ "summary": "Freeport-McMoRan Inc. engages in the mining of mineral properties in North America, South America, and Indonesia. The company primarily explores for copper, gold, molybdenum, silver, and other metals. Its assets include the Grasberg minerals district in Indonesia; Morenci, Bagdad, Safford, Sierrita, and Miami in Arizona; Chino and Tyrone in New Mexico; and Henderson and Climax in Colorado, North America, as well as Cerro Verde in Peru and El Abra in Chile. The company was formerly known as Freeport-McMoRan Copper & Gold Inc. and changed its name to Freeport-McMoRan Inc. in July 2014. The company was incorporated in 1987 and is headquartered in Phoenix, Arizona.",
+ "market_cap": 80786898944,
+ "price": 56.3,
+ "dividend_yield": 1.07,
+ "employees": 29000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 25915000000.0,
+  "2024": 25455000000.0,
+  "2023": 22855000000.0,
+  "2022": 22780000000.0
+ },
+ "gross_profit": {
+  "2025": 7297000000.0,
+  "2024": 7660000000.0,
+  "2023": 7160000000.0,
+  "2022": 7690000000.0
+ },
+ "pretax_income": {
+  "2025": 6372000000.0,
+  "2024": 6907000000.0,
+  "2023": 6006000000.0,
+  "2022": 6715000000.0
+ },
+ "net_income": {
+  "2025": 2204000000.0,
+  "2024": 1889000000.0,
+  "2023": 1848000000.0,
+  "2022": 3468000000.0
+ },
+ "operating_income": {
+  "2025": 6502000000.0,
+  "2024": 6864000000.0,
+  "2023": 6225000000.0,
+  "2022": 7034000000.0
+ },
+ "ebitda": {
+  "2025": 8969000000.0,
+  "2024": 9467000000.0,
+  "2023": 8579000000.0,
+  "2022": 9261000000.0
+ },
+ "total_debt": {
+  "2025": 10492000000.0,
+  "2024": 9738000000.0,
+  "2023": 9853000000.0,
+  "2022": 10952000000.0
+ },
+ "cash": {
+  "2025": 3824000000.0,
+  "2024": 3923000000.0,
+  "2023": 4758000000.0,
+  "2022": 8146000000.0
+ },
+ "equity": {
+  "2025": 18899000000.0,
+  "2024": 17581000000.0,
+  "2023": 16693000000.0,
+  "2022": 15555000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 50.79,
+  "end": 56.3,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1085
+ }
+}

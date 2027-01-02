@@ -1,0 +1,75 @@
+{
+ "ticker": "HWM",
+ "name": "Howmet Aerospace Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "Howmet Aerospace Inc. provides advanced engineered solutions for the aerospace and transportation industries in the United States, Japan, France, Germany, the United Kingdom, Mexico, Italy, Canada, Poland, China, and internationally. It operates through four segments: Engine Products, Fastening Systems, Engineered Structures, and Forged Wheels. The Engine Products segment offers airfoils and seamless rolled rings primarily for aircraft engines and industrial gas turbines; and rotating and structural parts. The Fastening Systems segment produces aerospace fastening systems, as well as commercial transportation, industrial, and other fasteners; and latches, bearings, fluid fittings, and installation tools. The Engineered Structures segment provides titanium ingots and mill products, aluminum and nickel forgings, and machined components and assemblies for aerospace and defense applications; and titanium forgings, extrusions, and forming and machining services for airframe, wing, aero-engine, and landing gear components. The Forged Wheels segment offers forged aluminum wheels and related products for heavy-duty trucks and commercial transportation markets. The company was formerly known as Arconic Inc. Howmet Aerospace Inc. was founded in 1888 and is based in Pittsburgh, Pennsylvania.",
+ "market_cap": 95215828992,
+ "price": 239.44,
+ "dividend_yield": 0.23,
+ "employees": 25430,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 8252000000.0,
+  "2024": 7430000000.0,
+  "2023": 6640000000.0,
+  "2022": 5663000000.0
+ },
+ "gross_profit": {
+  "2025": 2820000000.0,
+  "2024": 2311000000.0,
+  "2023": 1867000000.0,
+  "2022": 1560000000.0
+ },
+ "pretax_income": {
+  "2025": 1840000000.0,
+  "2024": 1383000000.0,
+  "2023": 975000000.0,
+  "2022": 606000000.0
+ },
+ "net_income": {
+  "2025": 1506000000.0,
+  "2024": 1153000000.0,
+  "2023": 763000000.0,
+  "2022": 467000000.0
+ },
+ "operating_income": {
+  "2025": 2130000000.0,
+  "2024": 1654000000.0,
+  "2023": 1226000000.0,
+  "2022": 975000000.0
+ },
+ "ebitda": {
+  "2025": 2392000000.0,
+  "2024": 1907000000.0,
+  "2023": 1485000000.0,
+  "2022": 1240000000.0
+ },
+ "total_debt": {
+  "2025": 3213000000.0,
+  "2024": 3471000000.0,
+  "2023": 3835000000.0,
+  "2022": 4277000000.0
+ },
+ "cash": {
+  "2025": 742000000.0,
+  "2024": 564000000.0,
+  "2023": 610000000.0,
+  "2022": 791000000.0
+ },
+ "equity": {
+  "2025": 5353000000.0,
+  "2024": 4554000000.0,
+  "2023": 4037000000.0,
+  "2022": 3601000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 205.02,
+  "end": 239.44,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1679
+ }
+}

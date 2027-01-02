@@ -1,0 +1,75 @@
+{
+ "ticker": "GD",
+ "name": "General Dynamics Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "General Dynamics Corporation operates as an aerospace and defense company worldwide. It operates through four segments: Aerospace, Marine Systems, Combat Systems, and Technologies. The Aerospace segment produces and sells business jets; and offers aircraft maintenance and repair, management, aircraft-on-ground support, customer support and custom completion services, modifications, upgrades, and lifecycle sustainment support services. The Marine Systems segment designs and builds nuclear-powered submarines, surface combatants, and auxiliary ships for the United States Navy and Jones Act ships for commercial customers, as well as provides maintenance, modernization, and lifecycle support services for navy ships; offers and program management, planning, engineering, and design support services for submarine construction programs. The Combat Systems segment manufactures land combat solutions, such as wheeled and tracked combat vehicles, Stryker wheeled combat vehicles, piranha vehicles, weapons systems, energetics and munitions, mobile bridge systems with payloads, tactical vehicles, main battle tanks, and armored vehicles; and offers modernization programs, support and sustainment services, and development programs. The Technologies segment provides information technology solutions and mission support services; mobile communication, computers, and command-and-control mission systems; intelligence, surveillance, and reconnaissance solutions to military, intelligence, and federal",
+ "market_cap": 102903889920,
+ "price": 380.81,
+ "dividend_yield": 1.67,
+ "employees": 117000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 52550000000.0,
+  "2024": 47716000000.0,
+  "2023": 42272000000.0,
+  "2022": 39407000000.0
+ },
+ "gross_profit": {
+  "2025": 7951000000.0,
+  "2024": 7364000000.0,
+  "2023": 6672000000.0,
+  "2022": 6622000000.0
+ },
+ "pretax_income": {
+  "2025": 5103000000.0,
+  "2024": 4540000000.0,
+  "2023": 3984000000.0,
+  "2022": 4036000000.0
+ },
+ "net_income": {
+  "2025": 4210000000.0,
+  "2024": 3782000000.0,
+  "2023": 3315000000.0,
+  "2022": 3390000000.0
+ },
+ "operating_income": {
+  "2025": 5356000000.0,
+  "2024": 4796000000.0,
+  "2023": 4245000000.0,
+  "2022": 4211000000.0
+ },
+ "ebitda": {
+  "2025": 6429000000.0,
+  "2024": 5819000000.0,
+  "2023": 5246000000.0,
+  "2022": 5311000000.0
+ },
+ "total_debt": {
+  "2025": 9789000000.0,
+  "2024": 10676000000.0,
+  "2023": 11083000000.0,
+  "2022": 12114000000.0
+ },
+ "cash": {
+  "2025": 2333000000.0,
+  "2024": 1697000000.0,
+  "2023": 1913000000.0,
+  "2022": 1242000000.0
+ },
+ "equity": {
+  "2025": 25622000000.0,
+  "2024": 22063000000.0,
+  "2023": 21299000000.0,
+  "2022": 18568000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 336.66,
+  "end": 380.81,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1311
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "PTON",
+ "name": "Peloton Interactive, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Leisure",
+ "summary": "Peloton Interactive, Inc. provides fitness and wellness products and services in North America and internationally. It offers connected fitness products, such as the Original Bike and Original Bike+; Cross Training Bike, Bike+, Tread, Tread+, and Row+; Peloton Bike+ Pro, Tread+ Pro, and Row+ Pro; and Precor Cardio, Precor Strength, Connected Fitness Solutions, and Wellness Solutions. The company also provides all-access, rental, and Peloton App memberships. In addition, the company leases Peloton Bike products. The company sells its products through e-commerce, third-party retail partners, owned micro-store showrooms, and its commercial business unit. Peloton Interactive, Inc. was founded in 2012 and is headquartered in New York, New York.",
+ "market_cap": 2443260416,
+ "price": 5.48,
+ "dividend_yield": 0.0,
+ "employees": 2199,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 2446000000.0,
+  "2025": 2490800000.0,
+  "2024": 2700500000.0,
+  "2023": 2800200000.0
+ },
+ "gross_profit": {
+  "2026": 1286700000.0,
+  "2025": 1268300000.0,
+  "2024": 1206500000.0,
+  "2023": 923500000.0
+ },
+ "pretax_income": {
+  "2026": 63100000.0,
+  "2025": -115600000.0,
+  "2024": -552100000.0,
+  "2023": -1258000000.0
+ },
+ "net_income": {
+  "2026": 63200000.0,
+  "2025": -118900000.0,
+  "2024": -551900000.0,
+  "2023": -1261700000.0
+ },
+ "operating_income": {
+  "2026": 213200000.0,
+  "2025": 61700000.0,
+  "2024": -405600000.0,
+  "2023": -863200000.0
+ },
+ "ebitda": {
+  "2026": 306700000.0,
+  "2025": 184100000.0,
+  "2024": -261000000.0,
+  "2023": -709700000.0
+ },
+ "total_debt": {
+  "2026": 1709300000.0,
+  "2025": 1976600000.0,
+  "2024": 2078700000.0,
+  "2023": 2363700000.0
+ },
+ "cash": {
+  "2026": 1206600000.0,
+  "2025": 1039500000.0,
+  "2024": 697600000.0,
+  "2023": 813900000.0
+ },
+ "equity": {
+  "2026": -139700000.0,
+  "2025": -413700000.0,
+  "2024": -519200000.0,
+  "2023": -295200000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 6.16,
+  "end": 5.48,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1104
+ }
+}

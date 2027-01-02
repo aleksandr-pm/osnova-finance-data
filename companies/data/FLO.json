@@ -1,0 +1,75 @@
+{
+ "ticker": "FLO",
+ "name": "Flowers Foods, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "Flowers Foods, Inc. produces and markets packaged bakery food products in the United States. The company's principal products include fresh breads, buns, rolls, snack items, bagels, English muffins, tortillas, baking mixes, and frozen breads and rolls as well as snack items including bars, cakes, cookies, and crackers. The company offers its products under the Nature's Own, DKB, Canyon Bakehouse, Simple Mills, Wonder, and Tastykake brand names. It distributes its products through a direct-store-delivery distribution and a warehouse delivery system, as well as operates bakeries. The company's customers include national and regional restaurants, institutions and foodservice distributors, and retail in-store bakeries; wholesale distributors; mass merchandisers, supermarkets, vending outlets, and convenience stores; quick-serve chains, food wholesalers, institutions, dollar stores, and vending companies; and public health care, military commissaries, and prisons, and other governmental institutions. The company was formerly known as Flowers Industries and changed its name to Flowers Foods, Inc. in 2001. Flowers Foods, Inc. was founded in 1919 and is headquartered in Thomasville, Georgia.",
+ "market_cap": 1087977856,
+ "price": 5.13,
+ "dividend_yield": 2.34,
+ "employees": 10300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5256479000.0,
+  "2024": 5103487000.0,
+  "2023": 5090830000.0,
+  "2022": 4805822000.0
+ },
+ "gross_profit": {
+  "2025": 2568894000.0,
+  "2024": 2526267000.0,
+  "2023": 2458694000.0,
+  "2022": 2303827000.0
+ },
+ "pretax_income": {
+  "2025": 115068000.0,
+  "2024": 328942000.0,
+  "2023": 157107000.0,
+  "2022": 298711000.0
+ },
+ "net_income": {
+  "2025": 83825000.0,
+  "2024": 248116000.0,
+  "2023": 123416000.0,
+  "2022": 228394000.0
+ },
+ "operating_income": {
+  "2025": 326099000.0,
+  "2024": 366005000.0,
+  "2023": 187267000.0,
+  "2022": 311276000.0
+ },
+ "ebitda": {
+  "2025": 508621000.0,
+  "2024": 542994000.0,
+  "2023": 359822000.0,
+  "2022": 477414000.0
+ },
+ "total_debt": {
+  "2025": 2083842000.0,
+  "2024": 1359092000.0,
+  "2023": 1350825000.0,
+  "2022": 1192664000.0
+ },
+ "cash": {
+  "2025": 12100000.0,
+  "2024": 5005000.0,
+  "2023": 22527000.0,
+  "2022": 165134000.0
+ },
+ "equity": {
+  "2025": 1303487000.0,
+  "2024": 1410114000.0,
+  "2023": 1351782000.0,
+  "2022": 1443290000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 10.88,
+  "end": 5.13,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5285
+ }
+}

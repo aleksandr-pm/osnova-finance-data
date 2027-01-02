@@ -1,0 +1,75 @@
+{
+ "ticker": "AGCO",
+ "name": "AGCO Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Farm & Heavy Construction Machinery",
+ "summary": "AGCO Corporation manufactures and distributes agricultural equipment and replacement parts worldwide. It offers horsepower tractors for row crop production, soil cultivation, planting, land leveling, seeding, and commercial hay operations; utility tractors for small- and medium-sized farms, as well as for dairy, livestock, orchards, and vineyards; and compact tractors for small farms, specialty agricultural industries, landscaping, equestrian, and residential uses. The company also provides grain storage bins and related drying and handling equipment systems; seed-processing systems; swine and poultry feed storage and delivery systems; ventilation and watering systems; and egg production systems and broiler production equipment. In addition, it offers round and rectangular balers, loader wagons, self-propelled windrowers, forage harvesters, disc mowers, spreaders, rakes, tedders, and mower conditioners for harvesting and packaging vegetative feeds used in cattle, dairy, horse, and renewable fuel industries. Further, the company provides implements, including disc harrows leveling seed beds and mixing chemicals with the soils; heavy tillage to break up soil and mix crop residue into topsoil; field cultivators that prepare smooth seed bed and destroy weeds; drills for small grain seeding; planters and other planting equipment; and loaders. Additionally, it offers combines for harvesting grain crops, such as corn, wheat, soybeans, and rice; and application equipment, including s",
+ "market_cap": 6594457600,
+ "price": 95.64,
+ "dividend_yield": 1.25,
+ "employees": 22000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 10082000000.0,
+  "2024": 11661900000.0,
+  "2023": 14412400000.0,
+  "2022": 12651400000.0
+ },
+ "gross_profit": {
+  "2025": 2566800000.0,
+  "2024": 2899100000.0,
+  "2023": 3777400000.0,
+  "2022": 3001300000.0
+ },
+ "pretax_income": {
+  "2025": 602000000.0,
+  "2024": -433600000.0,
+  "2023": 1333500000.0,
+  "2022": 1107200000.0
+ },
+ "net_income": {
+  "2025": 726500000.0,
+  "2024": -424800000.0,
+  "2023": 1171400000.0,
+  "2022": 889600000.0
+ },
+ "operating_income": {
+  "2025": 698700000.0,
+  "2024": 927400000.0,
+  "2023": 1716400000.0,
+  "2022": 1307500000.0
+ },
+ "ebitda": {
+  "2025": 1155600000.0,
+  "2024": 1107400000.0,
+  "2023": 1706400000.0,
+  "2022": 1464900000.0
+ },
+ "total_debt": {
+  "2025": 2562900000.0,
+  "2024": 2776000000.0,
+  "2023": 1526600000.0,
+  "2022": 1586200000.0
+ },
+ "cash": {
+  "2025": 861100000.0,
+  "2024": 612000000.0,
+  "2023": 595000000.0,
+  "2022": 787500000.0
+ },
+ "equity": {
+  "2025": 4273500000.0,
+  "2024": 3742800000.0,
+  "2023": 4656700000.0,
+  "2022": 3882400000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 104.32,
+  "end": 95.64,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0832
+ }
+}

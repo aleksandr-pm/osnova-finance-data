@@ -1,0 +1,75 @@
+{
+ "ticker": "MRVL",
+ "name": "Marvell Technology, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally. The company develops and scales system-on-a-chip architectures, integrating analog, mixed-signal, and digital signal processing functionality. It offers a portfolio of ethernet solutions, including spanning controllers, network adapters, physical transceivers, and switches; single or multiple core processors; and custom application specific integrated circuits, interconnects, fibre channel adapters, and processors. The company also provides interconnect products, including pulse amplitude modulation, coherent and coherent-lite digital signal processors (DSPs), laser drivers, trans-impedance amplifiers, silicon photonics, co-packaged optics, linear pluggable optics chipsets, data center interconnect, active electrical cable DSPs and peripheral component interconnect express retimer solutions; fibre channel products comprising host bus adapters and controllers for server and storage system connectivity; storage controllers for hard disk drives and solid-state-drives; host system interfaces, including serial advanced technology attachment and serial attached SCSI, peripheral component interconnect express, compute express link switches, non-volatile memory express (NVMe), and NVMe over fabrics; and ",
+ "market_cap": 139875368960,
+ "price": 155.54,
+ "dividend_yield": 0.15,
+ "employees": 7480,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 8194600000.0,
+  "2025": 5767300000.0,
+  "2024": 5507700000.0,
+  "2023": 5919600000.0
+ },
+ "gross_profit": {
+  "2026": 4180700000.0,
+  "2025": 2382200000.0,
+  "2024": 2293600000.0,
+  "2023": 2987500000.0
+ },
+ "pretax_income": {
+  "2026": 3046600000.0,
+  "2025": -894700000.0,
+  "2024": -758700000.0,
+  "2023": 85100000.0
+ },
+ "net_income": {
+  "2026": 2670100000.0,
+  "2025": -885000000.0,
+  "2024": -933400000.0,
+  "2023": -163500000.0
+ },
+ "operating_income": {
+  "2026": 1338400000.0,
+  "2025": -366400000.0,
+  "2024": -436600000.0,
+  "2023": 359600000.0
+ },
+ "ebitda": {
+  "2026": 4555300000.0,
+  "2025": 1005500000.0,
+  "2024": 981800000.0,
+  "2023": 1769600000.0
+ },
+ "total_debt": {
+  "2026": 4790300000.0,
+  "2025": 4343100000.0,
+  "2024": 4401300000.0,
+  "2023": 4737500000.0
+ },
+ "cash": {
+  "2026": 2638800000.0,
+  "2025": 948300000.0,
+  "2024": 950800000.0,
+  "2023": 911000000.0
+ },
+ "equity": {
+  "2026": 14308400000.0,
+  "2025": 13427000000.0,
+  "2024": 14831400000.0,
+  "2023": 15637200000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 84.98,
+  "end": 155.54,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.8303
+ }
+}

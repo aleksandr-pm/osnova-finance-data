@@ -1,0 +1,75 @@
+{
+ "ticker": "BBWI",
+ "name": "Bath & Body Works, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Specialty Retail",
+ "summary": "Bath & Body Works, Inc. operates as a specialty retailer of personal care and home fragrance products. The company offers body and home fragrances, including 3-wick candles, home fragrance diffusers, fine fragrance mists, eau de parfum, body wash, hand soaps, body lotions, and body creams, as well as sanitizer and other products. It sells its products under the Bath & Body Works and other brand names through retail stores and e-commerce sites in the United States and Canada, as well as through international stores operated by partners under the franchise, license, and wholesale arrangements. The company was formerly known as L Brands, Inc. and changed its name to Bath & Body Works, Inc. in August 2021. Bath & Body Works, Inc. was founded in 1963 and is headquartered in Columbus, Ohio.",
+ "market_cap": 2559852288,
+ "price": 12.94,
+ "dividend_yield": 6.18,
+ "employees": 9071,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 7291000000.0,
+  "2025": 7307000000.0,
+  "2024": 7429000000.0,
+  "2023": 7560000000.0
+ },
+ "gross_profit": {
+  "2026": 3189000000.0,
+  "2025": 3234000000.0,
+  "2024": 3236000000.0,
+  "2023": 3255000000.0
+ },
+ "pretax_income": {
+  "2026": 882000000.0,
+  "2025": 1028000000.0,
+  "2024": 1021000000.0,
+  "2023": 1045000000.0
+ },
+ "net_income": {
+  "2026": 649000000.0,
+  "2025": 798000000.0,
+  "2024": 878000000.0,
+  "2023": 800000000.0
+ },
+ "operating_income": {
+  "2026": 1126000000.0,
+  "2025": 1266000000.0,
+  "2024": 1285000000.0,
+  "2023": 1376000000.0
+ },
+ "ebitda": {
+  "2026": 1412000000.0,
+  "2025": 1622000000.0,
+  "2024": 1635000000.0,
+  "2023": 1614000000.0
+ },
+ "total_debt": {
+  "2026": 4954000000.0,
+  "2025": 4959000000.0,
+  "2024": 5573000000.0,
+  "2023": 6053000000.0
+ },
+ "cash": {
+  "2026": 953000000.0,
+  "2025": 674000000.0,
+  "2024": 1084000000.0,
+  "2023": 1232000000.0
+ },
+ "equity": {
+  "2026": -1281000000.0,
+  "2025": -1385000000.0,
+  "2024": -1627000000.0,
+  "2023": -2206000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 20.08,
+  "end": 12.94,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3556
+ }
+}

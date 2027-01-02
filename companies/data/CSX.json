@@ -1,0 +1,75 @@
+{
+ "ticker": "CSX",
+ "name": "CSX Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Railroads",
+ "summary": "CSX Corporation, together with its subsidiaries, provides rail-based freight transportation services in the United States and Canada. It operates through two segments: rail and trucking. The company offers rail services; and transportation of intermodal containers and trailers, as well as other transportation services, such as rail-to-truck transfers and bulk commodity operations. It also transports chemicals, agricultural and food products, minerals, automotive, forest products, fertilizers, and metals and equipment; and coal, coke, and iron ore to electricity-generating power plants, steel manufacturers, and industrial plants, as well as exports coal to deep-water port facilities. In addition, the company provides intermodal services through a network of approximately 30 terminals transporting manufactured consumer goods in containers; and drayage services, including the pickup and delivery of intermodal shipments. It serves the automotive industry with distribution centers and storage locations, as well as connects non-rail served customers through transferring products, such as plastics and ethanol from rail to trucks. The company operates approximately 20,000 route mile rail network, which serves various population centers in 26 states east of the Mississippi River, the District of Columbia, and the Canadian provinces of Ontario and Quebec, as well as owns 3400 locomotives. It serves production and distribution facilities through track connections. CSX Corporation was in",
+ "market_cap": 90603028480,
+ "price": 49.15,
+ "dividend_yield": 1.14,
+ "employees": 21900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 14092000000.0,
+  "2024": 14540000000.0,
+  "2023": 14657000000.0,
+  "2022": 14853000000.0
+ },
+ "gross_profit": {
+  "2025": 4685000000.0,
+  "2024": 5353000000.0,
+  "2023": 5499000000.0,
+  "2022": 5716000000.0
+ },
+ "pretax_income": {
+  "2025": 3769000000.0,
+  "2024": 4555000000.0,
+  "2023": 4829000000.0,
+  "2022": 5345000000.0
+ },
+ "net_income": {
+  "2025": 2889000000.0,
+  "2024": 3470000000.0,
+  "2023": 3668000000.0,
+  "2022": 4114000000.0
+ },
+ "operating_income": {
+  "2025": 4718000000.0,
+  "2024": 5403000000.0,
+  "2023": 5528000000.0,
+  "2022": 5795000000.0
+ },
+ "ebitda": {
+  "2025": 6457000000.0,
+  "2024": 7153000000.0,
+  "2023": 7245000000.0,
+  "2022": 7351000000.0
+ },
+ "total_debt": {
+  "2025": 19352000000.0,
+  "2024": 18989000000.0,
+  "2023": 19024000000.0,
+  "2022": 18535000000.0
+ },
+ "cash": {
+  "2025": 670000000.0,
+  "2024": 933000000.0,
+  "2023": 1353000000.0,
+  "2022": 1958000000.0
+ },
+ "equity": {
+  "2025": 13155000000.0,
+  "2024": 12502000000.0,
+  "2023": 11980000000.0,
+  "2022": 12615000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 36.25,
+  "end": 49.15,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3559
+ }
+}

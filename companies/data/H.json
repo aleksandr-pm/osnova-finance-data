@@ -1,0 +1,75 @@
+{
+ "ticker": "H",
+ "name": "Hyatt Hotels Corporation",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Lodging",
+ "summary": "Hyatt Hotels Corporation operates as a hospitality company in the United States and internationally. It operates through Management and Franchising, Owned and Leased, and Distribution segments. The company develops, owns, operates, manages, franchises, leases, and licenses a portfolio of properties, consisting of full-service hotels and resorts, select service hotels, and other properties, including timeshare, fractional, and other forms of residential and vacation units. It operates its properties under the Park Hyatt, Alila, Miraval, Impression by Secrets, The Unbound Collection by Hyatt, Andaz, Thompson Hotels, The Standard, Dream Hotels, The StandardX, Breathless Resorts & Spas, JdV by Hyatt, Bunkhouse Hotels, Me and All Hotels, Zoëtry Wellness & Spa Resorts, Hyatt Ziva, Hyatt Zilara, Secrets Resorts & Spas, Dreams Resorts & Spas, Hyatt Vivid Hotels & Resorts, Bahia Principe Hotels & Resorts, Alua Hotels & Resorts, Sunscape Resorts & Spas, Grand Hyatt, Hyatt Regency, Destination by Hyatt, Hyatt Centric, Hyatt Vacation Club, Hyatt, Caption by Hyatt, Unscripted by Hyatt, Hyatt Place, Hyatt House, Hyatt Studios, Hyatt Select, and UrCove brands. The company also offers Homes & Hideaways by World of Hyatt, a short-term vacation rental platform that features direct booking for short-term private home rentals in the United States, as well as distribution and destination management services; and World of Hyatt loyalty program, which allows rewards points to be redeemed for hotel ",
+ "market_cap": 16539384832,
+ "price": 177.1,
+ "dividend_yield": 0.34,
+ "employees": 50000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 7101000000.0,
+  "2024": 6648000000.0,
+  "2023": 6667000000.0,
+  "2022": 5891000000.0
+ },
+ "gross_profit": {
+  "2025": 1401000000.0,
+  "2024": 1297000000.0,
+  "2023": 1306000000.0,
+  "2022": 1288000000.0
+ },
+ "pretax_income": {
+  "2025": 81000000.0,
+  "2024": 1563000000.0,
+  "2023": 310000000.0,
+  "2022": 363000000.0
+ },
+ "net_income": {
+  "2025": -52000000.0,
+  "2024": 1296000000.0,
+  "2023": 220000000.0,
+  "2022": 455000000.0
+ },
+ "operating_income": {
+  "2025": 479000000.0,
+  "2024": 417000000.0,
+  "2023": 348000000.0,
+  "2022": 427000000.0
+ },
+ "ebitda": {
+  "2025": 960000000.0,
+  "2024": 978000000.0,
+  "2023": 882000000.0,
+  "2022": 934000000.0
+ },
+ "total_debt": {
+  "2025": 4556000000.0,
+  "2024": 4060000000.0,
+  "2023": 3370000000.0,
+  "2022": 3450000000.0
+ },
+ "cash": {
+  "2025": 787000000.0,
+  "2024": 1011000000.0,
+  "2023": 881000000.0,
+  "2022": 991000000.0
+ },
+ "equity": {
+  "2025": 3334000000.0,
+  "2024": 3547000000.0,
+  "2023": 3564000000.0,
+  "2022": 3699000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 160.32,
+  "end": 177.1,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1047
+ }
+}

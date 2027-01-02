@@ -1,0 +1,75 @@
+{
+ "ticker": "SNOW",
+ "name": "Snowflake Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Snowflake Inc. provides a cloud-based data platform for various organizations in the United States and internationally. The company's platform includes artificial intelligence (AI) Data Cloud, which enables customers to consolidate data into a single source of truth to drive meaningful business insights, build data applications, and share data and data products, as well as applies AI for solving business problems. It serves financial services, advertising, media and entertainment, retail and consumer goods, healthcare and life sciences, manufacturing, technology, telecom, travel and hospitality, and government and defense industries, as well as the public sector. the company has a collaboration with OpenAI, L.L.C. for the development of AI solutions for joint enterprise customers that deliver tangible return on investment. The company was formerly known as Snowflake Computing, Inc. and changed its name to Snowflake Inc. in April 2019. Snowflake Inc. was incorporated in 2012 and is based in Menlo Park, California.",
+ "market_cap": 111419359232,
+ "price": 312.8,
+ "dividend_yield": 0.0,
+ "employees": 9413,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 4683946000.0,
+  "2025": 3626396000.0,
+  "2024": 2806489000.0,
+  "2023": 2065659000.0
+ },
+ "gross_profit": {
+  "2026": 3146141000.0,
+  "2025": 2411723000.0,
+  "2024": 1907931000.0,
+  "2023": 1348119000.0
+ },
+ "pretax_income": {
+  "2026": -1311910000.0,
+  "2025": -1285099000.0,
+  "2024": -849223000.0,
+  "2023": -815993000.0
+ },
+ "net_income": {
+  "2026": -1331616000.0,
+  "2025": -1285640000.0,
+  "2024": -836097000.0,
+  "2023": -796705000.0
+ },
+ "operating_income": {
+  "2026": -1435165000.0,
+  "2025": -1456010000.0,
+  "2024": -1094773000.0,
+  "2023": -842267000.0
+ },
+ "ebitda": {
+  "2026": -1023274000.0,
+  "2025": -1068412000.0,
+  "2024": -729320000.0,
+  "2023": -752458000.0
+ },
+ "total_debt": {
+  "2026": 2741114000.0,
+  "2025": 2685270000.0,
+  "2024": 287981000.0,
+  "2023": 251658000.0
+ },
+ "cash": {
+  "2026": 2828163000.0,
+  "2025": 2628798000.0,
+  "2024": 1762749000.0,
+  "2023": 939902000.0
+ },
+ "equity": {
+  "2026": 1924102000.0,
+  "2025": 2999929000.0,
+  "2024": 5180308000.0,
+  "2023": 5456436000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 219.36,
+  "end": 312.8,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.426
+ }
+}

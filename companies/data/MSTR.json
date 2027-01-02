@@ -1,0 +1,75 @@
+{
+ "ticker": "MSTR",
+ "name": "Strategy Inc",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.",
+ "market_cap": 28236273664,
+ "price": 64.1,
+ "dividend_yield": 0.0,
+ "employees": 1513,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 477233000.0,
+  "2024": 463456000.0,
+  "2023": 496261000.0,
+  "2022": 499264000.0
+ },
+ "gross_profit": {
+  "2025": 327816000.0,
+  "2024": 333988000.0,
+  "2023": 386317000.0,
+  "2022": 396275000.0
+ },
+ "pretax_income": {
+  "2025": -5525954000.0,
+  "2024": -1934346000.0,
+  "2023": -124525000.0,
+  "2022": -1322465000.0
+ },
+ "net_income": {
+  "2025": -4229519000.0,
+  "2024": -1166661000.0,
+  "2023": 429121000.0,
+  "2022": -1469797000.0
+ },
+ "operating_income": {
+  "2025": -40909000.0,
+  "2024": -63116000.0,
+  "2023": 804000.0,
+  "2022": 10544000.0
+ },
+ "ebitda": {
+  "2025": -31993000.0,
+  "2024": -41802000.0,
+  "2023": 10127000.0,
+  "2022": 27831000.0
+ },
+ "total_debt": {
+  "2025": 8236290000.0,
+  "2024": 7248078000.0,
+  "2023": 2243677000.0,
+  "2022": 2446358000.0
+ },
+ "cash": {
+  "2025": 2301470000.0,
+  "2024": 38117000.0,
+  "2023": 46817000.0,
+  "2022": 43835000.0
+ },
+ "equity": {
+  "2025": 51042972000.0,
+  "2024": 18229984000.0,
+  "2023": 2164972000.0,
+  "2022": -383120000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 151.95,
+  "end": 64.1,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5782
+ }
+}

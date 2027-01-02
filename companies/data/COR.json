@@ -1,0 +1,75 @@
+{
+ "ticker": "COR",
+ "name": "Cencora, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Distribution",
+ "summary": "Cencora, Inc. sources and distributes pharmaceutical products in the United States and internationally. The company's U.S. Healthcare Solutions segment distributes brand-name and generic pharmaceuticals, over-the-counter healthcare products, home healthcare supplies and equipment, and related services to acute care hospitals and health systems, independent and chain retail pharmacies, mail order pharmacies, medical clinics, long-term care and alternate site pharmacies, and other customers; distributes plasma and other blood products, injectable pharmaceuticals, vaccines, and other specialty pharmaceutical products; provides pharmacy management, staffing, and other consulting services; supply management software to retail and institutional healthcare providers; packaging solutions to institutional and retail healthcare providers; clinical trial support, product post-approval, and commercialization support services; data analytics, outcomes research, and other services for biotechnology and pharmaceutical manufacturers; pharmaceuticals, vaccines, parasiticides, diagnostics, micro feed ingredients, and other products to the companion animal and production animal markets; sales force services to manufacturers; and offers other services to physicians who specialize in various disease states, such as oncology, as well as to other healthcare providers, including hospitals and dialysis clinics. Its International Healthcare Solutions segment provides international pharmaceutical whole",
+ "market_cap": 69267775488,
+ "price": 363.84,
+ "dividend_yield": 0.73,
+ "employees": 51000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 337397299000.0,
+  "2025": 321332819000.0,
+  "2024": 293958599000.0,
+  "2023": 262173411000.0
+ },
+ "gross_profit": {
+  "2025": 11478539000.0,
+  "2024": 9910029000.0,
+  "2023": 8959493000.0,
+  "2022": 8296367000.0
+ },
+ "pretax_income": {
+  "2025": 2258336000.0,
+  "2024": 2003975000.0,
+  "2023": 2160836000.0,
+  "2022": 2183057000.0
+ },
+ "net_income": {
+  "2025": 1554169000.0,
+  "2024": 1509120000.0,
+  "2023": 1745293000.0,
+  "2022": 1698820000.0
+ },
+ "operating_income": {
+  "2025": 3933622000.0,
+  "2024": 3156949000.0,
+  "2023": 2685605000.0,
+  "2022": 2753510000.0
+ },
+ "ebitda": {
+  "2025": 5051526000.0,
+  "2024": 4353199000.0,
+  "2023": 3715489000.0,
+  "2022": 3490697000.0
+ },
+ "total_debt": {
+  "2025": 7660773000.0,
+  "2024": 4388076000.0,
+  "2023": 4787457000.0,
+  "2022": 5702833000.0
+ },
+ "cash": {
+  "2025": 4356138000.0,
+  "2024": 3132648000.0,
+  "2023": 2592051000.0,
+  "2022": 3388189000.0
+ },
+ "equity": {
+  "2025": 1508019000.0,
+  "2024": 645938000.0,
+  "2023": 522003000.0,
+  "2022": -211559000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 337.75,
+  "end": 363.84,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0772
+ }
+}

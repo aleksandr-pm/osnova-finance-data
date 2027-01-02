@@ -1,0 +1,75 @@
+{
+ "ticker": "DOCS",
+ "name": "Doximity, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Health Information Services",
+ "summary": "Doximity, Inc. operates a digital platform for medical professionals in the United States. Its Doximity platform includes a personalized newsfeed that presents clinical and professional content to members, which offers medical articles, clinical trials or research results in an easy-to-consume video format, professional updates and accomplishments of their peers and colleagues, clinical discussions, Op-Med articles for publication, and sponsored content from pharmaceutical manufacturers and health systems. The company also offers workflow tools, including Ask, a HIPAA-compliant AI assistant, to access and apply evidence-based medical information within clinical workflows; Scribe, a HIPAA-compliant, AI-powered clinical documentation tool; Telehealth tools for hospitals and health systems; and AMiON, an on-call scheduling tool. The company primarily serves physicians, nurse practitioners, physician assistants, medical students, pharmaceutical manufacturers, and healthcare systems. The company was formerly known as 3MD Communications, Inc. and changed its name to Doximity, Inc. in June 2010. Doximity, Inc. was incorporated in 2010 and is headquartered in San Francisco, California.",
+ "market_cap": 5441488384,
+ "price": 30.5,
+ "dividend_yield": 0.0,
+ "employees": 880,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 644863000.0,
+  "2025": 570399000.0,
+  "2024": 475422000.0,
+  "2023": 419052000.0
+ },
+ "gross_profit": {
+  "2026": 574537000.0,
+  "2025": 514525000.0,
+  "2024": 424753000.0,
+  "2023": 365562000.0
+ },
+ "pretax_income": {
+  "2026": 250005000.0,
+  "2025": 263574000.0,
+  "2024": 185202000.0,
+  "2023": 133156000.0
+ },
+ "net_income": {
+  "2026": 196051000.0,
+  "2025": 223185000.0,
+  "2024": 147582000.0,
+  "2023": 112818000.0
+ },
+ "operating_income": {
+  "2026": 214920000.0,
+  "2025": 230104000.0,
+  "2024": 171814000.0,
+  "2023": 125108000.0
+ },
+ "ebitda": {
+  "2026": 229115000.0,
+  "2025": 242898000.0,
+  "2024": 190417000.0,
+  "2023": 136484000.0
+ },
+ "total_debt": {
+  "2026": 10185000.0,
+  "2025": 12396000.0,
+  "2024": 14546000.0,
+  "2023": 15637000.0
+ },
+ "cash": {
+  "2026": 219178000.0,
+  "2025": 209614000.0,
+  "2024": 96785000.0,
+  "2023": 158027000.0
+ },
+ "equity": {
+  "2026": 950837000.0,
+  "2025": 1082625000.0,
+  "2024": 901397000.0,
+  "2023": 966116000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 44.28,
+  "end": 30.5,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3112
+ }
+}

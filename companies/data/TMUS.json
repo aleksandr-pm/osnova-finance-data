@@ -1,0 +1,75 @@
+{
+ "ticker": "TMUS",
+ "name": "T-Mobile US, Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Telecom Services",
+ "summary": "T-Mobile US, Inc., together with its subsidiaries, provides wireless communications services in the United States, Puerto Rico, and the United States Virgin Islands. The company offers voice, messaging, and data services to postpaid, prepaid, and wholesale and other services customers. It also provides wireless devices, including smartphones, wearables, tablets, home broadband gateways, headsets, and other mobile communication devices, as well as accessories; financing through equipment installment plans; reinsurance for device insurance policies and extended warranty contracts. The company offers services under the T-Mobile, Metro by T-Mobile, and Mint Mobile brands through its owned and operated retail stores, customer care channels, national retailers, and its websites, as well as through T-Mobile, Metro by T-Mobile, and Mint Mobile apps. It also sells devices to dealers and other third-party distributors for resale through independent third-party retail outlets and various third-party websites. The company has 700 MHz wireless spectrum licenses. It has strategic partnership with Serve Robotics Inc. for the deployment and commercialization of physical AI. The company was founded in 1994 and is headquartered in Bellevue, Washington. T-Mobile US, Inc. operates as a subsidiary of Deutsche Telekom AG.",
+ "market_cap": 178821103616,
+ "price": 168.815,
+ "dividend_yield": 2.77,
+ "employees": 75000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 88309000000.0,
+  "2024": 81400000000.0,
+  "2023": 78558000000.0,
+  "2022": 79571000000.0
+ },
+ "gross_profit": {
+  "2025": 55535000000.0,
+  "2024": 51747000000.0,
+  "2023": 48370000000.0,
+  "2022": 43365000000.0
+ },
+ "pretax_income": {
+  "2025": 14281000000.0,
+  "2024": 14712000000.0,
+  "2023": 10999000000.0,
+  "2022": 3146000000.0
+ },
+ "net_income": {
+  "2025": 10992000000.0,
+  "2024": 11339000000.0,
+  "2023": 8317000000.0,
+  "2022": 2590000000.0
+ },
+ "operating_income": {
+  "2025": 18557000000.0,
+  "2024": 18010000000.0,
+  "2023": 14241000000.0,
+  "2022": 8107000000.0
+ },
+ "ebitda": {
+  "2025": 31841000000.0,
+  "2024": 31042000000.0,
+  "2023": 27127000000.0,
+  "2022": 21725000000.0
+ },
+ "total_debt": {
+  "2025": 122269000000.0,
+  "2024": 113944000000.0,
+  "2023": 113086000000.0,
+  "2022": 111792000000.0
+ },
+ "cash": {
+  "2025": 5598000000.0,
+  "2024": 5409000000.0,
+  "2023": 5135000000.0,
+  "2022": 4507000000.0
+ },
+ "equity": {
+  "2025": 59203000000.0,
+  "2024": 61741000000.0,
+  "2023": 64715000000.0,
+  "2022": 69656000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 203.04,
+  "end": 168.82,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1685
+ }
+}

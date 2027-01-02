@@ -1,0 +1,75 @@
+{
+ "ticker": "JCI",
+ "name": "Johnson Controls International plc",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Building Products & Equipment",
+ "summary": "Johnson Controls International plc, together with its subsidiaries, engages in engineering, manufacturing, commissioning, and retrofitting building products and systems in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company designs, manufactures, sells, installs, and services heating, ventilating, air conditioning, controls, building management, refrigeration, integrated electronic security, and integrated fire detection and suppression systems, as well as digital solutions. It also provides energy solutions and technical services, including inspection, scheduled maintenance, and repair and replacement of mechanical and control systems, as well as data-driven building solutions. It serves airport, commercial real estate, data centers, federal government, healthcare, higher education, hospitality, industrial and manufacturing, K-12 education, local government, marine and navy, pharmaceutical, public and affordable housing, sports and entertainment, and state government industries. Johnson Controls International plc was incorporated in 1885 and is based in Cork, Ireland.",
+ "market_cap": 83439771648,
+ "price": 139.02,
+ "dividend_yield": 1.15,
+ "employees": 84000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 25666000000.0,
+  "2025": 23596000000.0,
+  "2024": 22952000000.0,
+  "2023": 22331000000.0
+ },
+ "gross_profit": {
+  "2026": 9515000000.0,
+  "2025": 8592000000.0,
+  "2024": 8077000000.0,
+  "2023": 7804000000.0
+ },
+ "pretax_income": {
+  "2026": 3426000000.0,
+  "2025": 1969000000.0,
+  "2024": 1522000000.0,
+  "2023": 1113000000.0
+ },
+ "net_income": {
+  "2026": 2853000000.0,
+  "2025": 3291000000.0,
+  "2024": 1705000000.0,
+  "2023": 1849000000.0
+ },
+ "operating_income": {
+  "2026": 4005000000.0,
+  "2025": 2828000000.0,
+  "2024": 2416000000.0,
+  "2023": 2417000000.0
+ },
+ "ebitda": {
+  "2026": 4658000000.0,
+  "2025": 3698000000.0,
+  "2024": 3190000000.0,
+  "2023": 3165000000.0
+ },
+ "total_debt": {
+  "2026": 9277000000.0,
+  "2025": 9880000000.0,
+  "2024": 9493000000.0,
+  "2023": 8824000000.0
+ },
+ "cash": {
+  "2026": 618000000.0,
+  "2025": 379000000.0,
+  "2024": 606000000.0,
+  "2023": 828000000.0
+ },
+ "equity": {
+  "2026": 13611000000.0,
+  "2025": 12927000000.0,
+  "2024": 16098000000.0,
+  "2023": 16545000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 119.75,
+  "end": 139.02,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1609
+ }
+}

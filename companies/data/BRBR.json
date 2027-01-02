@@ -1,0 +1,75 @@
+{
+ "ticker": "BRBR",
+ "name": "BellRing Brands, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "BellRing Brands, Inc., together with its subsidiaries, provides various nutrition products in the United States and internationally. The company offers ready-to-drink (RTD) protein shakes, other RTD beverages, and protein powders under the Premier Protein and Dymatize brands. It distributes its products through club stores, food, drug and mass retailers, e-commerce, online and specialty retailers, and convenience stores channels. BellRing Brands, Inc. was incorporated in 2019 and is headquartered in Saint Louis, Missouri.",
+ "market_cap": 2059873152,
+ "price": 17.69,
+ "dividend_yield": 0.0,
+ "employees": 480,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 2398400000.0,
+  "2025": 2316600000.0,
+  "2024": 1996200000.0,
+  "2023": 1666800000.0
+ },
+ "gross_profit": {
+  "2026": 638100000.0,
+  "2025": 770400000.0,
+  "2024": 707300000.0,
+  "2023": 530200000.0
+ },
+ "pretax_income": {
+  "2026": 197700000.0,
+  "2025": 289000000.0,
+  "2024": 329400000.0,
+  "2023": 220400000.0
+ },
+ "net_income": {
+  "2026": 147400000.0,
+  "2025": 216200000.0,
+  "2024": 246500000.0,
+  "2023": 165500000.0
+ },
+ "operating_income": {
+  "2026": 277700000.0,
+  "2025": 357400000.0,
+  "2024": 387700000.0,
+  "2023": 287300000.0
+ },
+ "ebitda": {
+  "2026": 297800000.0,
+  "2025": 376000000.0,
+  "2024": 424200000.0,
+  "2023": 315600000.0
+ },
+ "total_debt": {
+  "2026": 1045600000.0,
+  "2025": 1084300000.0,
+  "2024": 833100000.0,
+  "2023": 856800000.0
+ },
+ "cash": {
+  "2026": 20100000.0,
+  "2025": 71800000.0,
+  "2024": 70800000.0,
+  "2023": 48400000.0
+ },
+ "equity": {
+  "2026": -425500000.0,
+  "2025": -453900000.0,
+  "2024": -205900000.0,
+  "2023": -323500000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 26.73,
+  "end": 17.69,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3382
+ }
+}

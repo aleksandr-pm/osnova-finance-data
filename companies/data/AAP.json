@@ -1,0 +1,75 @@
+{
+ "ticker": "AAP",
+ "name": "Advance Auto Parts, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Auto Parts",
+ "summary": "Advance Auto Parts, Inc. provides automotive aftermarket parts. The company offers batteries and battery accessories; belts and hoses; brakes and brake pads; chassis parts; climate control parts; clutches and drive shafts; engines and engine parts; exhaust systems and parts; hub assemblies; ignition components and wires; radiators and cooling parts; starters and alternators; and steering and alignment parts. It also provides air conditioning chemicals and accessories; air fresheners; antifreeze and washer fluid; electrical wire and fuses; electronics; floor mats, seat covers, and interior accessories; hand and specialty tools; lighting products; performance parts; sealants, adhesives, and compounds; tire repair accessories; vent shades, mirrors, and exterior accessories; washes, waxes, and cleaning supplies; and wiper blades. In addition, the company offers air filters; fuel and oil additives; fuel filters; grease and lubricants; motor oil; oil filters; part cleaners and treatments; and transmission fluid. Further, it provides battery and wiper installation; engine light scanning; electrical system testing, including batteries, starters, and alternators; oil and battery recycling; and loaner tool program services. The company serves professional installers and do-it-yourself customers. It operates stores and independently owned branded stores in the United States, Canada, Puerto Rico, the U.S. Virgin Islands, Mexico, and various Caribbean islands primarily under the Advance A",
+ "market_cap": 2165339904,
+ "price": 35.85,
+ "dividend_yield": 2.79,
+ "employees": 28274,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 8601000000.0,
+  "2024": 9094000000.0,
+  "2023": 9209000000.0,
+  "2022": 9148874000.0
+ },
+ "gross_profit": {
+  "2025": 3733000000.0,
+  "2024": 3409000000.0,
+  "2023": 3860000000.0,
+  "2022": 4232870000.0
+ },
+ "pretax_income": {
+  "2025": -91000000.0,
+  "2024": -768000000.0,
+  "2023": -47000000.0,
+  "2022": 460193000.0
+ },
+ "net_income": {
+  "2025": 44000000.0,
+  "2024": -336000000.0,
+  "2023": 30000000.0,
+  "2022": 464402000.0
+ },
+ "operating_income": {
+  "2025": 161000000.0,
+  "2024": -404000000.0,
+  "2023": 55000000.0,
+  "2022": 524618000.0
+ },
+ "ebitda": {
+  "2025": 524000000.0,
+  "2024": -86000000.0,
+  "2023": 326000000.0,
+  "2022": 766769000.0
+ },
+ "total_debt": {
+  "2025": 5224000000.0,
+  "2024": 3686000000.0,
+  "2023": 3826269000.0,
+  "2022": 3651601000.0
+ },
+ "cash": {
+  "2025": 3123000000.0,
+  "2024": 1869000000.0,
+  "2023": 488049000.0,
+  "2022": 270805000.0
+ },
+ "equity": {
+  "2025": 2198000000.0,
+  "2024": 2170000000.0,
+  "2023": 2519728000.0,
+  "2022": 2599192000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 39.3,
+  "end": 35.85,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0878
+ }
+}

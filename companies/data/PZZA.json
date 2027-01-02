@@ -1,0 +1,75 @@
+{
+ "ticker": "PZZA",
+ "name": "Papa John's International, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "Papa John's International, Inc. operates and franchises pizza delivery and carryout restaurants under the Papa Johns trademark in the United States, Canada, and internationally. It operates through four segments: Domestic Company-Owned Restaurants, North America Franchising, North America Commissaries, and International. The company operates dine-in and delivery restaurants. It also offers pizza and other food and beverage products. In addition, the company supplies pizza sauce, dough, food products, paper products, smallware, and cleaning supplies to restaurants. Papa John's International, Inc. was founded in 1984 and is based in Louisville, Kentucky.",
+ "market_cap": 539941376,
+ "price": 16.39,
+ "dividend_yield": 0.0,
+ "employees": 9400,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2053808000.0,
+  "2024": 2059387000.0,
+  "2023": 2135713000.0,
+  "2022": 2102103000.0
+ },
+ "gross_profit": {
+  "2025": 425674000.0,
+  "2024": 416626000.0,
+  "2023": 419315000.0,
+  "2022": 388430000.0
+ },
+ "pretax_income": {
+  "2025": 48378000.0,
+  "2024": 114126000.0,
+  "2023": 103673000.0,
+  "2022": 83769000.0
+ },
+ "net_income": {
+  "2025": 29569000.0,
+  "2024": 83320000.0,
+  "2023": 82098000.0,
+  "2022": 67362000.0
+ },
+ "operating_income": {
+  "2025": 84687000.0,
+  "2024": 142688000.0,
+  "2023": 147142000.0,
+  "2022": 121095000.0
+ },
+ "ebitda": {
+  "2025": 176932000.0,
+  "2024": 212095000.0,
+  "2023": 211232000.0,
+  "2022": 173127000.0
+ },
+ "total_debt": {
+  "2025": 936366000.0,
+  "2024": 971128000.0,
+  "2023": 965721000.0,
+  "2022": 807264000.0
+ },
+ "cash": {
+  "2025": 34591000.0,
+  "2024": 37955000.0,
+  "2023": 40587000.0,
+  "2022": 47373000.0
+ },
+ "equity": {
+  "2025": -444750000.0,
+  "2024": -429526000.0,
+  "2023": -459092000.0,
+  "2022": -286393000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 38.49,
+  "end": 16.39,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5742
+ }
+}

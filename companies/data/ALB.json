@@ -1,0 +1,75 @@
+{
+ "ticker": "ALB",
+ "name": "Albemarle Corporation",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Specialty Chemicals",
+ "summary": "Albemarle Corporation provides energy storage solutions worldwide. It operates through three segments: Energy Storage, Specialties, and Ketjen. The Energy Storage segment offers lithium compounds, including lithium carbonate, lithium hydroxide, and lithium chloride for use in lithium batteries used in consumer electronics and electric vehicles; power grids and solar panels; high-performance greases; and specialty glass used in consumer appliances and electronics. The Specialties segment provides bromine and highly specialized lithium solutions for various industries, such as energy, mobility, connectivity, and health comprising fire safety compounds; bromine-based specialty chemical products, including elemental bromine, alkyl bromides, inorganic bromides, brominated powdered activated carbon, and various bromine fine chemicals; lithium specialties, such as butyllithium and lithium aluminum hydride; cesium products for the chemical and pharmaceutical industries; and zirconium, barium, and titanium products for pyrotechnical applications, including airbag initiators. This segment also provides organic synthesis processes in the areas of steroid chemistry and vitamins, and various life science applications, as well as intermediates for the pharmaceutical industry; technical services, including handling and use of reactive lithium products; and recycling services for lithium-containing by-products. The Ketjen segment offers clean fuels technologies, including hydroprocessing cat",
+ "market_cap": 9572959232,
+ "price": 81.12,
+ "dividend_yield": 2.02,
+ "employees": 7800,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5142733000.0,
+  "2024": 5377526000.0,
+  "2023": 9617203000.0,
+  "2022": 7320104000.0
+ },
+ "gross_profit": {
+  "2025": 668719000.0,
+  "2024": 62539000.0,
+  "2023": 1185909000.0,
+  "2022": 3074587000.0
+ },
+ "pretax_income": {
+  "2025": -552073000.0,
+  "2024": -1763825000.0,
+  "2023": 246738000.0,
+  "2022": 2433444000.0
+ },
+ "net_income": {
+  "2025": -677378000.0,
+  "2024": -1316096000.0,
+  "2023": 1573476000.0,
+  "2022": 2689816000.0
+ },
+ "operating_income": {
+  "2025": 67285000.0,
+  "2024": -642229000.0,
+  "2023": 190182000.0,
+  "2022": 2478461000.0
+ },
+ "ebitda": {
+  "2025": 748625000.0,
+  "2024": 124748000.0,
+  "2023": 731055000.0,
+  "2022": 2865658000.0
+ },
+ "total_debt": {
+  "2025": 3296651000.0,
+  "2024": 3615679000.0,
+  "2023": 4280444000.0,
+  "2022": 3316369000.0
+ },
+ "cash": {
+  "2025": 1618001000.0,
+  "2024": 1192230000.0,
+  "2023": 889900000.0,
+  "2022": 1499142000.0
+ },
+ "equity": {
+  "2025": 9533365000.0,
+  "2024": 9961517000.0,
+  "2023": 9412180000.0,
+  "2022": 7982627000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 141.44,
+  "end": 81.12,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4265
+ }
+}

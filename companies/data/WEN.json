@@ -1,0 +1,75 @@
+{
+ "ticker": "WEN",
+ "name": "The Wendy's Company",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "The Wendy's Company, together with its subsidiaries, engages in the operation, development, and franchising of a system of quick-service restaurants in the United States and internationally. The company operates through the Wendy's U.S., Wendy's International, and Global Real Estate & Development segments. Its restaurants offer a menu that includes hamburger sandwiches and chicken sandwiches; chicken tenders and nuggets, chili, french fries, baked potatoes, salads, soft drinks, Frosty desserts, and kids' meals; breakfast menu, including the Breakfast Baconator sandwich and seasoned products; and a variety of promotional products on a limited time basis. The company also owns and leases real estate properties. As of December 28, 2025, there were 5,969 Wendy's restaurants in operation in the United States and 1,428 Wendy's restaurants in operation in 38 foreign countries and U.S. territories. The company was formerly known as Wendy's/Arby's Group, Inc. and changed its name to The Wendy's Company in July 2011. The Wendy's Company was founded in 1969 and is headquartered in Dublin, Ohio.",
+ "market_cap": 1950677504,
+ "price": 10.2,
+ "dividend_yield": 2.75,
+ "employees": 4967,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2176891000.0,
+  "2024": 2246492000.0,
+  "2023": 2181578000.0,
+  "2022": 2095505000.0
+ },
+ "gross_profit": {
+  "2025": 588567000.0,
+  "2024": 629311000.0,
+  "2023": 623268000.0,
+  "2022": 720757000.0
+ },
+ "pretax_income": {
+  "2025": 227246000.0,
+  "2024": 272413000.0,
+  "2023": 279418000.0,
+  "2022": 243505000.0
+ },
+ "net_income": {
+  "2025": 165075000.0,
+  "2024": 194357000.0,
+  "2023": 204440000.0,
+  "2022": 177370000.0
+ },
+ "operating_income": {
+  "2025": 354371000.0,
+  "2024": 388389000.0,
+  "2023": 391669000.0,
+  "2022": 353653000.0
+ },
+ "ebitda": {
+  "2025": 537882000.0,
+  "2024": 571240000.0,
+  "2023": 569842000.0,
+  "2022": 499864000.0
+ },
+ "total_debt": {
+  "2025": 4145016000.0,
+  "2024": 4092566000.0,
+  "2023": 4139774000.0,
+  "2022": 4281810000.0
+ },
+ "cash": {
+  "2025": 300833000.0,
+  "2024": 450512000.0,
+  "2023": 516037000.0,
+  "2022": 745889000.0
+ },
+ "equity": {
+  "2025": 117383000.0,
+  "2024": 259352000.0,
+  "2023": 309779000.0,
+  "2022": 465720000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 8.33,
+  "end": 10.2,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2245
+ }
+}

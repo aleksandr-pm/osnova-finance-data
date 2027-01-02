@@ -1,0 +1,75 @@
+{
+ "ticker": "SG",
+ "name": "Sweetgreen, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "Sweetgreen, Inc., together with its subsidiaries, operates fast food restaurants serving healthy food and beverages in the United States. It accepts orders through its online and mobile ordering platforms, as well as sells gift cards that do not have an expiration date and can be redeemed. The company was founded in 2006 and is headquartered in Los Angeles, California.",
+ "market_cap": 1536636800,
+ "price": 12.89,
+ "dividend_yield": 0.0,
+ "employees": 6486,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 679474000.0,
+  "2024": 676826000.0,
+  "2023": 584041000.0,
+  "2022": 470105000.0
+ },
+ "gross_profit": {
+  "2025": 103531000.0,
+  "2024": 132949000.0,
+  "2023": 101920000.0,
+  "2022": 69286000.0
+ },
+ "pretax_income": {
+  "2025": -134019000.0,
+  "2024": -91674000.0,
+  "2023": -113005000.0,
+  "2022": -189096000.0
+ },
+ "net_income": {
+  "2025": -134065000.0,
+  "2024": -90373000.0,
+  "2023": -113384000.0,
+  "2022": -190441000.0
+ },
+ "operating_income": {
+  "2025": -111407000.0,
+  "2024": -84339000.0,
+  "2023": -104333000.0,
+  "2022": -164552000.0
+ },
+ "ebitda": {
+  "2025": -33543000.0,
+  "2024": -11793000.0,
+  "2023": -34495000.0,
+  "2022": -113533000.0
+ },
+ "total_debt": {
+  "2025": 354494000.0,
+  "2024": 330714000.0,
+  "2023": 302865000.0,
+  "2022": 300739000.0
+ },
+ "cash": {
+  "2025": 89177000.0,
+  "2024": 214789000.0,
+  "2023": 257230000.0,
+  "2022": 331614000.0
+ },
+ "equity": {
+  "2025": 356125000.0,
+  "2024": 446145000.0,
+  "2023": 482597000.0,
+  "2022": 541226000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 6.76,
+  "end": 12.89,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.9068
+ }
+}

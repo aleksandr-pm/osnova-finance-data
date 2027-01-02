@@ -1,0 +1,75 @@
+{
+ "ticker": "HOOD",
+ "name": "Robinhood Markets, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Capital Markets",
+ "summary": "Robinhood Markets, Inc. operates financial services platform in the United States. The company's platform allows users to invest in stocks, exchange-traded funds (ETFs), and American depository receipts. It offers fractional trading, recurring investments, access to investing on margin, fully-paid securities lending, cash sweep, instant withdrawals, retirement program, around-the-clock trading, joint investing accounts, event contracts, future contract services, and short selling. The company also provides various learning and education solutions comprise Snacks, an accessible digest of business news stories for a new generation of investors; Learn, which is an online collection of guides, feature tutorials, and financial dictionary; Newsfeeds that offer access to free, premium news from sites from various sites, such as Barron's, Reuters, and Dow Jones. In addition, the company offers In-App Education, a resource that covers investing fundamentals, including why people invest, a stock market overview, and tips on how to define investing goals, as well as allows customers to understand the basics of investing before their first trade; and Crypto Learn and Earn, an educational module available to various crypto customers through Robinhood Learn to teach customers the basics related to cryptocurrency. Further, it provides Robinhood credit cards, cash card and spending accounts, and wallets. Robinhood Markets, Inc. was incorporated in 2013 and is headquartered in Menlo Park, Cal",
+ "market_cap": 62998368256,
+ "price": 69.96,
+ "dividend_yield": 0.0,
+ "employees": 2900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4473000000.0,
+  "2024": 2951000000.0,
+  "2023": 1865000000.0,
+  "2022": 1358000000.0
+ },
+ "gross_profit": {
+  "2025": 3728000000.0,
+  "2024": 2344000000.0,
+  "2023": 1719000000.0,
+  "2022": 770000000.0
+ },
+ "pretax_income": {
+  "2025": 2108000000.0,
+  "2024": 1064000000.0,
+  "2023": -533000000.0,
+  "2022": -1027000000.0
+ },
+ "net_income": {
+  "2025": 1883000000.0,
+  "2024": 1411000000.0,
+  "2023": -541000000.0,
+  "2022": -1028000000.0
+ },
+ "operating_income": {
+  "2025": 2094000000.0,
+  "2024": 1054000000.0,
+  "2023": -536000000.0,
+  "2022": -966000000.0
+ },
+ "ebitda": {
+  "2025": 2180000000.0,
+  "2024": 1131000000.0,
+  "2023": -465000000.0,
+  "2022": -860000000.0
+ },
+ "total_debt": {
+  "2025": 11626000000.0,
+  "2024": 7463000000.0,
+  "2023": 3547000000.0,
+  "2022": 1834000000.0
+ },
+ "cash": {
+  "2025": 4261000000.0,
+  "2024": 4332000000.0,
+  "2023": 4835000000.0,
+  "2022": 6339000000.0
+ },
+ "equity": {
+  "2025": 9140000000.0,
+  "2024": 7972000000.0,
+  "2023": 6696000000.0,
+  "2022": 6956000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 113.1,
+  "end": 69.96,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3814
+ }
+}

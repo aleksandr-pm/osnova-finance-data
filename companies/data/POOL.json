@@ -1,0 +1,75 @@
+{
+ "ticker": "POOL",
+ "name": "Pool Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Industrial Distribution",
+ "summary": "Pool Corporation distributes swimming pool supplies, equipment, related leisure, irrigation, and landscape maintenance products in the United States and internationally. It offers maintenance products, including chemicals, supplies, and pool accessories; repair and replacement parts for pool equipment, such as cleaners, filters, heaters, pumps, and lights; and building materials, such as concrete, plumbing and electrical components, functional and decorative pool surfaces, decking materials, tiles, hardscapes, and natural stones for pool installations and remodeling. The company also provides pool equipment and components for new pool construction and the remodeling of existing pools; irrigation and related products, such as irrigation system components, and professional turf care equipment and supplies; commercial products, including heaters, safety equipment, commercial decking equipment, and commercial pumps and filters. In addition, it offers fiberglass pools, and hot tubs and packaged pool kits comprising walls, liners, braces, and coping for in-ground and above-ground pools; and other pool construction and recreational products which consist discretionary recreational and related outdoor living products, such as grills and components for outdoor kitchens. The company serves swimming pool remodelers and builders; specialty retailers that sell swimming pool supplies; swimming pool repair and service businesses; irrigation construction and landscape maintenance contractors",
+ "market_cap": 6898651648,
+ "price": 193.12,
+ "dividend_yield": 2.69,
+ "employees": 6000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5289396000.0,
+  "2024": 5310953000.0,
+  "2023": 5541595000.0,
+  "2022": 6179727000.0
+ },
+ "gross_profit": {
+  "2025": 1572458000.0,
+  "2024": 1575347000.0,
+  "2023": 1660044000.0,
+  "2022": 1933412000.0
+ },
+ "pretax_income": {
+  "2025": 533434000.0,
+  "2024": 566954000.0,
+  "2023": 688136000.0,
+  "2022": 984872000.0
+ },
+ "net_income": {
+  "2025": 404424000.0,
+  "2024": 432075000.0,
+  "2023": 520458000.0,
+  "2022": 744311000.0
+ },
+ "operating_income": {
+  "2025": 580204000.0,
+  "2024": 617204000.0,
+  "2023": 746567000.0,
+  "2022": 1025783000.0
+ },
+ "ebitda": {
+  "2025": 631809000.0,
+  "2024": 662685000.0,
+  "2023": 786707000.0,
+  "2022": 1064808000.0
+ },
+ "total_debt": {
+  "2025": 1535031000.0,
+  "2024": 1271923000.0,
+  "2023": 1364484000.0,
+  "2022": 1660825000.0
+ },
+ "cash": {
+  "2025": 104963000.0,
+  "2024": 77862000.0,
+  "2023": 66540000.0,
+  "2022": 45591000.0
+ },
+ "equity": {
+  "2025": 1185229000.0,
+  "2024": 1273465000.0,
+  "2023": 1312787000.0,
+  "2022": 1235194000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 228.75,
+  "end": 193.12,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1558
+ }
+}

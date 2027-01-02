@@ -1,0 +1,75 @@
+{
+ "ticker": "CPB",
+ "name": "The Campbell's Company",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "The Campbell's Company, together with its subsidiaries, engages in the manufacture and marketing of food and beverage products in the United States and internationally. It operates through Meals & Beverages, and Snacks segments. The Meals & Beverages segment engages in the retail and foodservice businesses in the United States and Canada. This segment provides Campbell's condensed and ready-to-serve soups; Swanson broth and stocks; pacific foods broth, soups and non-dairy beverages; Prego pasta sauces; Pace mexican sauces; Spaghettios pasta; Campbell's gravies, beans and dinner sauces; Swanson canned poultry; V8 Juices And Beverages; Campbell's Tomato Juice; Rao's Pasta sauces, dry pasta, frozen entrées, frozen pizza and soups; Michael Angelo's Frozen Entrées And Pasta Sauces; and Noosa Yogurts. The Snacks Segment Retails Pepperidge Farm Cookies, Crackers, Fresh Bakery and Frozen Products, including Goldfish Crackers, Snyder's of Hanover Pretzels, Lance sandwich crackers, Cape Cod potato chips, Kettle brand potato chips, late july snacks, Snack factory pretzel crisps, and other snacking products. This segment is also involved in the snacking, and meals and beverage retail business in Latin America. It sells its products through retail food chains, mass discounters, mass merchandisers, club stores, convenience stores, dollar stores, e-commerce and other retail, commercial and non-commercial establishments, and independent contractor distributors. The company was formerly known",
+ "market_cap": 6227578880,
+ "price": 20.83,
+ "dividend_yield": 4.8,
+ "employees": 13500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 9744000000.0,
+  "2025": 10253000000.0,
+  "2024": 9636000000.0,
+  "2023": 9357000000.0
+ },
+ "gross_profit": {
+  "2026": 2742000000.0,
+  "2025": 3119000000.0,
+  "2024": 2971000000.0,
+  "2023": 2917000000.0
+ },
+ "pretax_income": {
+  "2026": 529000000.0,
+  "2025": 796000000.0,
+  "2024": 757000000.0,
+  "2023": 1128000000.0
+ },
+ "net_income": {
+  "2026": 403000000.0,
+  "2025": 602000000.0,
+  "2024": 567000000.0,
+  "2023": 858000000.0
+ },
+ "operating_income": {
+  "2026": 1049000000.0,
+  "2025": 1353000000.0,
+  "2024": 1226000000.0,
+  "2023": 1312000000.0
+ },
+ "ebitda": {
+  "2026": 1480000000.0,
+  "2025": 1800000000.0,
+  "2024": 1619000000.0,
+  "2023": 1737000000.0
+ },
+ "total_debt": {
+  "2026": 7450000000.0,
+  "2025": 7212000000.0,
+  "2024": 7542000000.0,
+  "2023": 4967000000.0
+ },
+ "cash": {
+  "2026": 394000000.0,
+  "2025": 132000000.0,
+  "2024": 108000000.0,
+  "2023": 189000000.0
+ },
+ "equity": {
+  "2026": 3850000000.0,
+  "2025": 3902000000.0,
+  "2024": 3794000000.0,
+  "2023": 3661000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 27.87,
+  "end": 20.83,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2526
+ }
+}

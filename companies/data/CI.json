@@ -1,0 +1,75 @@
+{
+ "ticker": "CI",
+ "name": "The Cigna Group",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Healthcare Plans",
+ "summary": "The Cigna Group, together with its subsidiaries, provides insurance and related products and services in the United States. It operates through two segments: Evernorth Health Services and Cigna Healthcare. The Evernorth Health Services segment includes Pharmacy Benefit Services and Specialty and Care Services, offering pharmacy benefit management, drug claim adjudication, retail pharmacy network administration, benefit design consultation, drug utilization review, drug formulary management, pharmacy benefits, home delivery pharmacy, specialty pharmacy, specialty pharmaceutical distribution, and clinical programs for whole-person health outcomes. The Cigna Healthcare segment comprises U.S. Healthcare and International Health, delivering comprehensive medical and coordinated solutions such as employer medical plans, individual and family plans, behavioral health, consumer health engagement, dental, pharmacy management, stop-loss insurance, global health care, and local health care solutions, as well as health care benefits for mobile individuals and employees of multinational organizations. The company offers other operations, including corporate-owned life insurance, reinsurance, and certain run-off and non-strategic businesses. The company distributes its products and services through brokers and consultants; directly to employers, unions and other groups, or individuals; and private and public exchanges. The company was formerly known as Cigna Corporation and changed its nam",
+ "market_cap": 69598928896,
+ "price": 264.13,
+ "dividend_yield": 2.36,
+ "employees": 65669,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 274900000000.0,
+  "2024": 247121000000.0,
+  "2023": 195265000000.0,
+  "2022": 180518000000.0
+ },
+ "gross_profit": {
+  "2025": 24514000000.0,
+  "2024": 24991000000.0,
+  "2023": 24011000000.0,
+  "2022": 22345000000.0
+ },
+ "pretax_income": {
+  "2025": 7781000000.0,
+  "2024": 5269000000.0,
+  "2023": 5513000000.0,
+  "2022": 8397000000.0
+ },
+ "net_income": {
+  "2025": 5957000000.0,
+  "2024": 3434000000.0,
+  "2023": 5164000000.0,
+  "2022": 6704000000.0
+ },
+ "operating_income": {
+  "2025": 8154000000.0,
+  "2024": 8444000000.0,
+  "2023": 7370000000.0,
+  "2022": 7295000000.0
+ },
+ "ebitda": {
+  "2025": 10929000000.0,
+  "2024": 11219000000.0,
+  "2023": 10405000000.0,
+  "2022": 10232000000.0
+ },
+ "total_debt": {
+  "2025": 31463000000.0,
+  "2024": 31972000000.0,
+  "2023": 30930000000.0,
+  "2022": 31093000000.0
+ },
+ "cash": {
+  "2025": 7676000000.0,
+  "2024": 7550000000.0,
+  "2023": 7822000000.0,
+  "2022": 5924000000.0
+ },
+ "equity": {
+  "2025": 41713000000.0,
+  "2024": 41033000000.0,
+  "2023": 46223000000.0,
+  "2022": 44675000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 275.23,
+  "end": 264.13,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0403
+ }
+}

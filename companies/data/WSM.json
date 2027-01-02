@@ -1,0 +1,75 @@
+{
+ "ticker": "WSM",
+ "name": "Williams-Sonoma, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Specialty Retail",
+ "summary": "Williams-Sonoma, Inc. operates as an omni-channel specialty retailer of various products for home the United States and internationally. The company provides cooking, dining, and entertaining products, such as cookware, tools, electrics, cutlery, tabletop and bar, outdoor, furniture, and a library of cookbooks. It offers home furnishings, home decor products and accessories, bedding, lighting, rugs, table essentials, kids accessories, made-to-order lighting, hardware, personalized products, custom gifts, and vintage-inspired heirloom products. It offers its products under the Williams Sonoma, Pottery Barn, Pottery Barn Kids, Pottery Barn Teen, West Elm, Williams Sonoma Home, Rejuvenation, Mark and Graham, and GreenRow brand names. The company markets its products through e-commerce websites, direct-mail catalogs, and retail stores. Williams-Sonoma, Inc. was founded in 1956 and is headquartered in San Francisco, California.",
+ "market_cap": 19833526272,
+ "price": 169.42,
+ "dividend_yield": 1.79,
+ "employees": 19800,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 7806816000.0,
+  "2025": 7711541000.0,
+  "2024": 7750652000.0,
+  "2023": 8674417000.0
+ },
+ "gross_profit": {
+  "2026": 3603051000.0,
+  "2025": 3582299000.0,
+  "2024": 3303601000.0,
+  "2023": 3677733000.0
+ },
+ "pretax_income": {
+  "2026": 1452560000.0,
+  "2025": 1485732000.0,
+  "2024": 1273355000.0,
+  "2023": 1500682000.0
+ },
+ "net_income": {
+  "2026": 1088437000.0,
+  "2025": 1125251000.0,
+  "2024": 949762000.0,
+  "2023": 1127904000.0
+ },
+ "operating_income": {
+  "2026": 1415722000.0,
+  "2025": 1430184000.0,
+  "2024": 1244193000.0,
+  "2023": 1498422000.0
+ },
+ "ebitda": {
+  "2026": 1647171000.0,
+  "2025": 1659986000.0,
+  "2024": 1476783000.0,
+  "2023": 1712575000.0
+ },
+ "total_debt": {
+  "2026": 1456905000.0,
+  "2025": 1347315000.0,
+  "2024": 1390621000.0,
+  "2023": 1443658000.0
+ },
+ "cash": {
+  "2026": 1019801000.0,
+  "2025": 1212977000.0,
+  "2024": 1262007000.0,
+  "2023": 367344000.0
+ },
+ "equity": {
+  "2026": 2082559000.0,
+  "2025": 2142419000.0,
+  "2024": 2127861000.0,
+  "2023": 1701051000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 178.59,
+  "end": 169.42,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0513
+ }
+}

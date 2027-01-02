@@ -1,0 +1,75 @@
+{
+ "ticker": "URBN",
+ "name": "Urban Outfitters, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "summary": "Urban Outfitters, Inc. offers lifestyle products and services in the United States and internationally. The company operates through three segments: Retail, Wholesale, and Subscription. It operates Urban Outfitters stores, which offer women's and men's fashion apparel, activewear, intimates, footwear, accessories, home goods, electronics, and beauty products for young adults aged 18 to 28; and Anthropologie stores that provide women's apparel, accessories, intimates, shoes, furniture, home décor, and beauty and wellness products, as well as gifts and decorative items for women aged 28 to 45. The company also operates Terrain stores that provide lifestyle home products, garden and outdoor living products, antiques, live plants, flowers, wellness products, and accessories. In addition, it operates Free People retail stores, which offer casual women's apparel, intimates, activewear, shoes, accessories, home products, gifts, and beauty and wellness products for young women aged 25 to 30; and restaurants and event venues, as well as women's apparel subscription rental service under the Nuuly brand. Further, the company designs, develops, and markets young women's contemporary casual apparel, intimates, activewear, and shoes under the Free People and FP Movement brands; and apparel collections under the Urban Outfitters brand. It serves its customers directly through retail stores, websites, mobile applications, catalogs and customer contact centers, franchisee-owned stores, and de",
+ "market_cap": 5664764928,
+ "price": 66.13,
+ "dividend_yield": 0.0,
+ "employees": 11780,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 6165376000.0,
+  "2025": 5550666000.0,
+  "2024": 5153237000.0,
+  "2023": 4795244000.0
+ },
+ "gross_profit": {
+  "2026": 2217753000.0,
+  "2025": 1926670000.0,
+  "2024": 1715404000.0,
+  "2023": 1427216000.0
+ },
+ "pretax_income": {
+  "2026": 596897000.0,
+  "2025": 500172000.0,
+  "2024": 381607000.0,
+  "2023": 221279000.0
+ },
+ "net_income": {
+  "2026": 464919000.0,
+  "2025": 402462000.0,
+  "2024": 287674000.0,
+  "2023": 159699000.0
+ },
+ "operating_income": {
+  "2026": 605634000.0,
+  "2025": 473764000.0,
+  "2024": 376199000.0,
+  "2023": 226623000.0
+ },
+ "ebitda": {
+  "2026": 730342000.0,
+  "2025": 621666000.0,
+  "2024": 498160000.0,
+  "2023": 324933000.0
+ },
+ "total_debt": {
+  "2026": 1225566000.0,
+  "2025": 1098358000.0,
+  "2024": 1078498000.0,
+  "2023": 1117368000.0
+ },
+ "cash": {
+  "2026": 369206000.0,
+  "2025": 290481000.0,
+  "2024": 178321000.0,
+  "2023": 201260000.0
+ },
+ "equity": {
+  "2026": 2815287000.0,
+  "2025": 2471504000.0,
+  "2024": 2112540000.0,
+  "2023": 1792683000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 75.26,
+  "end": 66.13,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1213
+ }
+}

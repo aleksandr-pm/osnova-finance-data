@@ -1,0 +1,75 @@
+{
+ "ticker": "DOCU",
+ "name": "DocuSign, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "DocuSign, Inc. provides electronic signature solution in the United States and internationally. The company offers AI-powered intelligent agreement management (IAM) platform to optimize the gain intelligence and automation across the entire agreement lifecycle; and provides e-signature solution that enables sending and signing of agreements on various devices; Contract Lifecycle Management (CLM), which automates workflows across the entire agreement process; and Document Generation streamlines the process of generating new, custom agreements. It also provides Identify, a signer-identification option for checking government-issued IDs; Standards-Based Signatures, which support signatures that involve digital certificates; Monitor that uses advanced analytics; Notary which enables notaries public to conduct remote online notarization transactions; and Web Forms. In addition, the company offers Real Estate for eSignature that provides a way for brokers and agents to manage the entire real estate transaction digitally. eSignature and CLM are Federal Risk and Authorization Management Program (FedRAMP), an authorized version of DocuSign eSignature for U.S. federal government agencies; and life sciences modules that support compliance with the electronic signature practices. The company sells its products through direct and partner-assisted sales, and digital self-service purchasing. DocuSign, Inc. was incorporated in 2003 and is headquartered in San Francisco, California.",
+ "market_cap": 15309035520,
+ "price": 82.63,
+ "dividend_yield": 0.0,
+ "employees": 7044,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 3219500000.0,
+  "2025": 2976739000.0,
+  "2024": 2761882000.0,
+  "2023": 2515915000.0
+ },
+ "gross_profit": {
+  "2026": 2556438000.0,
+  "2025": 2355080000.0,
+  "2024": 2189261000.0,
+  "2023": 1979827000.0
+ },
+ "pretax_income": {
+  "2026": 347328000.0,
+  "2025": 247941000.0,
+  "2024": 93679000.0,
+  "2023": -89881000.0
+ },
+ "net_income": {
+  "2026": 309085000.0,
+  "2025": 1067885000.0,
+  "2024": 73980000.0,
+  "2023": -97454000.0
+ },
+ "operating_income": {
+  "2026": 298579000.0,
+  "2025": 229649000.0,
+  "2024": 62015000.0,
+  "2023": -59696000.0
+ },
+ "ebitda": {
+  "2026": 465955000.0,
+  "2025": 387016000.0,
+  "2024": 225966000.0,
+  "2023": 31098000.0
+ },
+ "total_debt": {
+  "2026": 185119000.0,
+  "2025": 124427000.0,
+  "2024": 143053000.0,
+  "2023": 888290000.0
+ },
+ "cash": {
+  "2026": 602442000.0,
+  "2025": 648623000.0,
+  "2024": 797060000.0,
+  "2023": 721895000.0
+ },
+ "equity": {
+  "2026": 1917820000.0,
+  "2025": 2002692000.0,
+  "2024": 1129739000.0,
+  "2023": 617287000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 68.4,
+  "end": 82.63,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.208
+ }
+}

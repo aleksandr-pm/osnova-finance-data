@@ -1,0 +1,75 @@
+{
+ "ticker": "ON",
+ "name": "ON Semiconductor Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally. It operates through three segments: Power Solutions Group, Analog and Mixed-Signal Group, and Intelligent Sensing Group. The Power Solutions Group segment offers discrete, module, and integrated semiconductor devices designed to enable power conversion, including power switching, signal conditioning, and circuit protection technologies. Its Analog and Mixed-Signal Group segment designs and develops analog and mixed-signal solutions, including power management, sensor interface, connectivity, and standard products for automotive, industrial automation, AI data centers, computing, and mobile end markets. The Intelligent Sensing Group segment develops complementary metal-oxide-semiconductor image sensors, image signal processors, short-wave infrared sensors, and other products, as well as photon-counting technologies, including single-photon avalanche diode arrays and silicon photomultiplier devices for depth sensing, factory automation, safety systems, and robotics industries. ON Semiconductor Corporation was incorporated in 1992 and is headquartered in Scottsdale, Arizona.",
+ "market_cap": 25482561536,
+ "price": 65.46,
+ "dividend_yield": 0.0,
+ "employees": 22600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5995400000.0,
+  "2024": 7082300000.0,
+  "2023": 8253000000.0,
+  "2022": 8326200000.0
+ },
+ "gross_profit": {
+  "2025": 1983900000.0,
+  "2024": 3216100000.0,
+  "2023": 3883500000.0,
+  "2022": 4077200000.0
+ },
+ "pretax_income": {
+  "2025": 131300000.0,
+  "2024": 1837400000.0,
+  "2023": 2535800000.0,
+  "2022": 2362200000.0
+ },
+ "net_income": {
+  "2025": 121000000.0,
+  "2024": 1572800000.0,
+  "2023": 2183700000.0,
+  "2022": 1902200000.0
+ },
+ "operating_income": {
+  "2025": 751100000.0,
+  "2024": 1901600000.0,
+  "2023": 2613600000.0,
+  "2022": 2764700000.0
+ },
+ "ebitda": {
+  "2025": 1555100000.0,
+  "2024": 2676500000.0,
+  "2023": 3309000000.0,
+  "2022": 3353700000.0
+ },
+ "total_debt": {
+  "2025": 3004800000.0,
+  "2024": 3366900000.0,
+  "2023": 3359800000.0,
+  "2022": 3230700000.0
+ },
+ "cash": {
+  "2025": 2147600000.0,
+  "2024": 2691300000.0,
+  "2023": 2483000000.0,
+  "2022": 2919000000.0
+ },
+ "equity": {
+  "2025": 7673300000.0,
+  "2024": 8796400000.0,
+  "2023": 7782600000.0,
+  "2022": 6188500000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 54.15,
+  "end": 65.46,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2089
+ }
+}

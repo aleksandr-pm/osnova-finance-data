@@ -1,0 +1,75 @@
+{
+ "ticker": "GME",
+ "name": "GameStop Corp.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Specialty Retail",
+ "summary": "GameStop Corp., a specialty retailer, provides games, collectibles, and entertainment products through its stores and e-commerce platforms in United States, Australia and Europe. The company sells new and pre-owned gaming platforms; accessories, such as controllers, gaming headsets, and other peripheral devices; new and pre-owned gaming software; and in-game digital currency, digital downloadable content, and full-game downloads. It also sells collectibles comprising apparel, toys, trading cards, gadgets, and other retail products for pop culture and technology enthusiasts. The company operates stores and e-commerce sites under the GameStop, EB Games, and Micromania brands; and pop culture themed stores that sell collectibles, apparel, gadgets, electronics, toys, and other retail products under the Zing Pop Culture brand. The company was formerly known as GSC Holdings Corp. GameStop Corp. was founded in 1996 and is based in Grapevine, Texas.",
+ "market_cap": 10542001152,
+ "price": 20.88,
+ "dividend_yield": 0.0,
+ "employees": 4000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 3629900000.0,
+  "2025": 3823000000.0,
+  "2024": 5272800000.0,
+  "2023": 5927200000.0
+ },
+ "gross_profit": {
+  "2026": 1196100000.0,
+  "2025": 1113900000.0,
+  "2024": 1294200000.0,
+  "2023": 1372100000.0
+ },
+ "pretax_income": {
+  "2026": 384000000.0,
+  "2025": 137200000.0,
+  "2024": 13100000.0,
+  "2023": -302100000.0
+ },
+ "net_income": {
+  "2026": 418400000.0,
+  "2025": 131300000.0,
+  "2024": 6700000.0,
+  "2023": -313100000.0
+ },
+ "operating_income": {
+  "2026": 285900000.0,
+  "2025": -16500000.0,
+  "2024": -29700000.0,
+  "2023": -308900000.0
+ },
+ "ebitda": {
+  "2026": 485900000.0,
+  "2025": 32100000.0,
+  "2024": 31300000.0,
+  "2023": -244500000.0
+ },
+ "total_debt": {
+  "2026": 4361900000.0,
+  "2025": 410700000.0,
+  "2024": 602800000.0,
+  "2023": 616600000.0
+ },
+ "cash": {
+  "2026": 6304700000.0,
+  "2025": 4756900000.0,
+  "2024": 921700000.0,
+  "2023": 1139000000.0
+ },
+ "equity": {
+  "2026": 5444400000.0,
+  "2025": 4929800000.0,
+  "2024": 1338600000.0,
+  "2023": 1322300000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 20.08,
+  "end": 20.88,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0398
+ }
+}

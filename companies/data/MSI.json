@@ -1,0 +1,75 @@
+{
+ "ticker": "MSI",
+ "name": "Motorola Solutions, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Communication Equipment",
+ "summary": "Motorola Solutions, Inc. provides public safety, government, defense, and enterprise security solutions in the United States, the United Kingdom, Canada, and internationally. It operates in two segments, Products and Systems Integration, and Software and Services. The Products and Systems Integration segment offers a portfolio of infrastructure, devices, accessories, and the implementation and integration of systems, devices, software, and applications for government, including defense, public safety, and enterprise customers who operate private communications systems and video security solutions, as well as manage a mobile workforce. This segment also provides mission critical networks, and video security and access control technologies, including two-way portable and vehicle-mounted radios, video cameras, and accessories; communications network core and central processing software, base stations, consoles, and repeaters; and video analytics, network video management hardware and software, and access control solutions. The Software and Services segment offers public safety and enterprise command center, unified communications applications, mobile video equipment, and video software solutions; repair, technical support, and maintenance services; and monitoring, software updates, and cybersecurity services to government, public safety, and commercial communications networks. It serves hospitality; manufacturing; military and defence; police; air transportation; fire and rescue",
+ "market_cap": 93511221248,
+ "price": 565.59,
+ "dividend_yield": 0.95,
+ "employees": 23000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 11682000000.0,
+  "2024": 10817000000.0,
+  "2023": 9978000000.0,
+  "2022": 9112000000.0
+ },
+ "gross_profit": {
+  "2025": 6035000000.0,
+  "2024": 5512000000.0,
+  "2023": 4970000000.0,
+  "2022": 4229000000.0
+ },
+ "pretax_income": {
+  "2025": 2812000000.0,
+  "2024": 1972000000.0,
+  "2023": 2146000000.0,
+  "2022": 1515000000.0
+ },
+ "net_income": {
+  "2025": 2154000000.0,
+  "2024": 1577000000.0,
+  "2023": 1709000000.0,
+  "2022": 1363000000.0
+ },
+ "operating_income": {
+  "2025": 2959000000.0,
+  "2024": 2689000000.0,
+  "2023": 2359000000.0,
+  "2022": 1743000000.0
+ },
+ "ebitda": {
+  "2025": 3565000000.0,
+  "2024": 3213000000.0,
+  "2023": 2853000000.0,
+  "2022": 2338000000.0
+ },
+ "total_debt": {
+  "2025": 9766000000.0,
+  "2024": 6551000000.0,
+  "2023": 6550000000.0,
+  "2022": 6551000000.0
+ },
+ "cash": {
+  "2025": 1163000000.0,
+  "2024": 2099000000.0,
+  "2023": 1705000000.0,
+  "2022": 1325000000.0
+ },
+ "equity": {
+  "2025": 2410000000.0,
+  "2024": 1703000000.0,
+  "2023": 724000000.0,
+  "2022": 116000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 383.32,
+  "end": 565.59,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4755
+ }
+}

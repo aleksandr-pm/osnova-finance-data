@@ -1,0 +1,75 @@
+{
+ "ticker": "WHR",
+ "name": "Whirlpool Corporation",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Furnishings, Fixtures & Appliances",
+ "summary": "Whirlpool Corporation manufactures and markets home appliances and related products and services in the North America, Latin America, and internationally. The company's principal products include refrigerators, freezers, ice makers, and refrigerator water filters; laundry appliances, and commercial laundry products and related laundry accessories; cooking and other small domestic appliances; and dishwasher appliances and related accessories, as well as mixers. It markets and distributes its products primarily under the Whirlpool, Maytag, KitchenAid, JennAir, Consul, Brastemp, Amana, InSinkErator, affresh, Gladiator, Swash, everydrop, Eslabon de Lujo, and Acros brands. The company sells its products to retailers, distributors, builders, and other manufacturers, as well as directly to consumers. Whirlpool Corporation was founded in 1911 and is headquartered in Benton Harbor, Michigan.",
+ "market_cap": 1292383744,
+ "price": 19.66,
+ "dividend_yield": 0.0,
+ "employees": 41000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 15524000000.0,
+  "2024": 16607000000.0,
+  "2023": 19455000000.0,
+  "2022": 19724000000.0
+ },
+ "gross_profit": {
+  "2025": 2386000000.0,
+  "2024": 2581000000.0,
+  "2023": 3170000000.0,
+  "2022": 3073000000.0
+ },
+ "pretax_income": {
+  "2025": 516000000.0,
+  "2024": -188000000.0,
+  "2023": 593000000.0,
+  "2022": -1227000000.0
+ },
+ "net_income": {
+  "2025": 318000000.0,
+  "2024": -323000000.0,
+  "2023": 481000000.0,
+  "2022": -1519000000.0
+ },
+ "operating_income": {
+  "2025": 727000000.0,
+  "2024": 866000000.0,
+  "2023": 1137000000.0,
+  "2022": 1218000000.0
+ },
+ "ebitda": {
+  "2025": 1084000000.0,
+  "2024": 1227000000.0,
+  "2023": 1498000000.0,
+  "2022": 1712000000.0
+ },
+ "total_debt": {
+  "2025": 7189000000.0,
+  "2024": 7337000000.0,
+  "2023": 7843000000.0,
+  "2022": 8199000000.0
+ },
+ "cash": {
+  "2025": 669000000.0,
+  "2024": 1275000000.0,
+  "2023": 1570000000.0,
+  "2022": 1958000000.0
+ },
+ "equity": {
+  "2025": 2726000000.0,
+  "2024": 2683000000.0,
+  "2023": 2362000000.0,
+  "2022": 2336000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 72.14,
+  "end": 19.66,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.7275
+ }
+}

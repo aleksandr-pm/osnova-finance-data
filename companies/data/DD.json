@@ -1,0 +1,75 @@
+{
+ "ticker": "DD",
+ "name": "DuPont de Nemours, Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Specialty Chemicals",
+ "summary": "DuPont de Nemours, Inc. provides technology-based materials and solutions in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through two segments, Healthcare & Water Technologies and Diversified Industrials. The company offers specialty components for medical devices, packaging and garments, and protective suits under the brand TYVEK; provides water filtration and separation solutions, including elements, modules, and systems serving primarily industrial wastewater and energy markets, municipal and desalination applications, and life sciences and specialty sectors. It also offers AMBERLITE ion exchange resins, FILMTEC reverse osmosis and nanofiltration elements, and INGE and ITEGRATEC ultrafiltration modules. In addition, the company offers engineered products and integrated solutions for the non-residential, residential, and repair-and-remodel construction markets, includes TYVEK house wrap, STYROFOAM insulation, and CORIAN solid surface. Further, it engages in the design and production of engineered components, systems, and process solutions used in OEM and operational applications, such as automotive, aerospace, printing, and packaging. Additionally, the company offers Vespel shapes and parts, MOLYKOTE specialty lubricants, BETAFORCE and BETASEAL structural adhesives, and Cyrel flexographic printing plates. The company has a collaboration with Microsoft and NobleAI to expand access to advanced AI tools and resour",
+ "market_cap": 19916959744,
+ "price": 150.28,
+ "dividend_yield": 1.6,
+ "employees": 15000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6849000000.0,
+  "2024": 6719000000.0,
+  "2023": 6614000000.0,
+  "2022": 13017000000.0
+ },
+ "gross_profit": {
+  "2025": 2363000000.0,
+  "2024": 2220000000.0,
+  "2023": 2172000000.0,
+  "2022": 4615000000.0
+ },
+ "pretax_income": {
+  "2025": 200000000.0,
+  "2024": 117000000.0,
+  "2023": -279000000.0,
+  "2022": 1448000000.0
+ },
+ "net_income": {
+  "2025": -779000000.0,
+  "2024": 703000000.0,
+  "2023": 423000000.0,
+  "2022": 5868000000.0
+ },
+ "operating_income": {
+  "2025": 860000000.0,
+  "2024": 747000000.0,
+  "2023": 822000000.0,
+  "2022": 2022000000.0
+ },
+ "ebitda": {
+  "2025": 1628000000.0,
+  "2024": 1476000000.0,
+  "2023": 1549000000.0,
+  "2022": 3330000000.0
+ },
+ "total_debt": {
+  "2025": 3194000000.0,
+  "2024": 7171000000.0,
+  "2023": 7800000000.0,
+  "2022": 8074000000.0
+ },
+ "cash": {
+  "2025": 715000000.0,
+  "2024": 1792000000.0,
+  "2023": 2392000000.0,
+  "2022": 3662000000.0
+ },
+ "equity": {
+  "2025": 13919000000.0,
+  "2024": 23350000000.0,
+  "2023": 24279000000.0,
+  "2022": 26569000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 120.6,
+  "end": 150.28,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2461
+ }
+}

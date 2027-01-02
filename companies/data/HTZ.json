@@ -1,0 +1,75 @@
+{
+ "ticker": "HTZ",
+ "name": "Hertz Global Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Rental & Leasing Services",
+ "summary": "Hertz Global Holdings, Inc. operates as a vehicle rental company. It operates through two segments: Americas RAC and International RAC. The company offers vehicle rental services under the Hertz, Dollar, and Thrifty brands from company-operated, licensee, and franchisee locations in the United States, Africa, Asia, Australia, Canada, the Caribbean, Europe, Latin America, the Middle East, and New Zealand. It also sells vehicles and value-added services. The company was founded in 1918 and is headquartered in Estero, Florida.",
+ "market_cap": 297483040,
+ "price": 0.8322,
+ "dividend_yield": 0.0,
+ "employees": 26000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 8504000000.0,
+  "2024": 9049000000.0,
+  "2023": 9371000000.0,
+  "2022": 8685000000.0
+ },
+ "gross_profit": {
+  "2025": 971000000.0,
+  "2024": -390000000.0,
+  "2023": 1728000000.0,
+  "2022": 3034000000.0
+ },
+ "pretax_income": {
+  "2025": -830000000.0,
+  "2024": -3237000000.0,
+  "2023": 286000000.0,
+  "2022": 2449000000.0
+ },
+ "net_income": {
+  "2025": -747000000.0,
+  "2024": -2862000000.0,
+  "2023": 616000000.0,
+  "2022": 2059000000.0
+ },
+ "operating_income": {
+  "2025": 14000000.0,
+  "2024": -1209000000.0,
+  "2023": 766000000.0,
+  "2022": 2075000000.0
+ },
+ "ebitda": {
+  "2025": 2282000000.0,
+  "2024": 2909000000.0,
+  "2023": 3325000000.0,
+  "2022": 3024000000.0
+ },
+ "total_debt": {
+  "2025": 19329000000.0,
+  "2024": 18408000000.0,
+  "2023": 17833000000.0,
+  "2022": 15665000000.0
+ },
+ "cash": {
+  "2025": 565000000.0,
+  "2024": 592000000.0,
+  "2023": 764000000.0,
+  "2022": 943000000.0
+ },
+ "equity": {
+  "2025": -459000000.0,
+  "2024": 153000000.0,
+  "2023": 3092000000.0,
+  "2022": 2645000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 5.14,
+  "end": 0.832,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.8381
+ }
+}

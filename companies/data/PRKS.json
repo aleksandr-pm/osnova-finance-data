@@ -1,0 +1,75 @@
+{
+ "ticker": "PRKS",
+ "name": "United Parks & Resorts Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Leisure",
+ "summary": "United Parks & Resorts Inc., together with its subsidiaries, operates as a theme park and entertainment company in the United States. The company owns and licenses a portfolio of theme parks, such as a marine-life theme park in San Diego, Orlando, and San Antonio under the SeaWorld brand; family-oriented destination theme parks in Tampa Bay and Williamsburg under the Busch Gardens brand; and South Seas-themed tropical setting water parks in Orlando and San Antonio under the Aquatica brand. It also engages in the operation of reservations only and all-inclusive marine life theme park under the Discovery Cove brand; Sesame Street theme parks in Philadelphia and San Diego under the Sesame Place brand; Water Country USA, a family water park; and Adventure Island, a park which features water rides, dining, and other attractions. The company was formerly known as SeaWorld Entertainment, Inc. and changed its name to United Parks & Resorts Inc. in February 2024. United Parks & Resorts Inc. was founded in 1959 and is headquartered in Orlando, Florida.",
+ "market_cap": 1396739840,
+ "price": 30.74,
+ "dividend_yield": 0.0,
+ "employees": 3300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1662559000.0,
+  "2024": 1725301000.0,
+  "2023": 1726587000.0,
+  "2022": 1731237000.0
+ },
+ "gross_profit": {
+  "2025": 1534996000.0,
+  "2024": 1593894000.0,
+  "2023": 1594890000.0,
+  "2022": 1596020000.0
+ },
+ "pretax_income": {
+  "2025": 226537000.0,
+  "2024": 291526000.0,
+  "2023": 313107000.0,
+  "2022": 390073000.0
+ },
+ "net_income": {
+  "2025": 168353000.0,
+  "2024": 227497000.0,
+  "2023": 234196000.0,
+  "2022": 291190000.0
+ },
+ "operating_income": {
+  "2025": 366899000.0,
+  "2024": 463868000.0,
+  "2023": 460571000.0,
+  "2022": 507639000.0
+ },
+ "ebitda": {
+  "2025": 536614000.0,
+  "2024": 627242000.0,
+  "2023": 614797000.0,
+  "2022": 660302000.0
+ },
+ "total_debt": {
+  "2025": 2348273000.0,
+  "2024": 2363365000.0,
+  "2023": 2221294000.0,
+  "2022": 2229842000.0
+ },
+ "cash": {
+  "2025": 99762000.0,
+  "2024": 115893000.0,
+  "2023": 246922000.0,
+  "2022": 79196000.0
+ },
+ "equity": {
+  "2025": -435806000.0,
+  "2024": -461540000.0,
+  "2023": -208216000.0,
+  "2022": -437664000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 36.3,
+  "end": 30.74,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1532
+ }
+}

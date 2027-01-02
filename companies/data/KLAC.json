@@ -1,0 +1,75 @@
+{
+ "ticker": "KLAC",
+ "name": "KLA Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductor Equipment & Materials",
+ "summary": "KLA Corporation, together with its subsidiaries, provides process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (ICs), packaged ICs, and printed circuit boards. It operates through three segments: Semiconductor Process Control; Specialty Semiconductor Process; and PCB and Component Inspection. The company offers inspection and review tools to identify, locate, characterize, review, and analyze defects on various surfaces of patterned and unpatterned wafers; chemical process control equipment; wired and wireless sensor wafers and reticles; wafer defect inspection, review, and metrology systems; reticle inspection and metrology systems; wafer inspection and metrology systems; semiconductor software solutions; KLA Pro systems; and specialty semiconductor manufacturing, benchtop metrology, surface characterization, material strength characterization, and electrical property measurement products. It also provides etch, plasma dicing, deposition and other wafer processing technologies and solutions; direct imaging, inspection, optical shaping, inkjet, and additive printing, as well as computer-aided manufacturing and engineering solutions; and components. In addition, the company offers service programs. It serves semiconductor, and semiconductor-related and electronic device manufacturers. The company operates in China, Taiwan, Korea, North America, Japan, Europe, Israel, and rest of Asia. The company was ",
+ "market_cap": 174909685760,
+ "price": 134.24,
+ "dividend_yield": 0.69,
+ "employees": 17000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 13579476000.0,
+  "2025": 12156162000.0,
+  "2024": 9812247000.0,
+  "2023": 10496056000.0
+ },
+ "gross_profit": {
+  "2026": 8324416000.0,
+  "2025": 7404295000.0,
+  "2024": 5884174000.0,
+  "2023": 6277749000.0
+ },
+ "pretax_income": {
+  "2026": 5605925000.0,
+  "2025": 4644448000.0,
+  "2024": 3190032000.0,
+  "2023": 3789190000.0
+ },
+ "net_income": {
+  "2026": 4830771000.0,
+  "2025": 4061643000.0,
+  "2024": 2761896000.0,
+  "2023": 3387277000.0
+ },
+ "operating_income": {
+  "2026": 5660780000.0,
+  "2025": 5014227000.0,
+  "2024": 3635684000.0,
+  "2023": 3994696000.0
+ },
+ "ebitda": {
+  "2026": 6267508000.0,
+  "2025": 5582707000.0,
+  "2024": 4185324000.0,
+  "2023": 4515748000.0
+ },
+ "total_debt": {
+  "2026": 6151713000.0,
+  "2025": 6088282000.0,
+  "2024": 6819643000.0,
+  "2023": 6063132000.0
+ },
+ "cash": {
+  "2026": 1649842000.0,
+  "2025": 2078908000.0,
+  "2024": 1977129000.0,
+  "2023": 1927865000.0
+ },
+ "equity": {
+  "2026": 6349820000.0,
+  "2025": 4692453000.0,
+  "2024": 3368328000.0,
+  "2023": 2919753000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 121.508,
+  "end": 134.24,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1048
+ }
+}

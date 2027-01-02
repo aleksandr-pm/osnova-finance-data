@@ -1,0 +1,75 @@
+{
+ "ticker": "GPN",
+ "name": "Global Payments Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Specialty Business Services",
+ "summary": "Global Payments Inc. provides payment technology and software solutions for card, check, and digital-based payments in the Americas, Europe, and the Asia-Pacific. It offers authorization, settlement and funding, customer support, chargeback resolution, reconciliation and dispute management, terminal rental, sales and deployment, payment security, and consolidated billing and reporting services. The company also provides an array of enterprise software solutions that streamline business operations of its customers in various vertical markets; and value-added solutions and services, such as point-of-sale software, analytics and customer engagement, payroll and reporting, and human capital management. It markets its products and services through direct sales force, trade associations, agent and enterprise software providers, referral arrangements with value-added resellers, independent sales organizations, payment facilitators, and financial institutions. The company was founded in 1967 and is headquartered in Atlanta, Georgia.",
+ "market_cap": 22890997760,
+ "price": 86.5,
+ "dividend_yield": 1.16,
+ "employees": 26000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 7705878000.0,
+  "2024": 7735970000.0,
+  "2023": 7379784000.0,
+  "2022": 8975515000.0
+ },
+ "gross_profit": {
+  "2025": 5592497000.0,
+  "2024": 5702499000.0,
+  "2023": 5311489000.0,
+  "2022": 5196898000.0
+ },
+ "pretax_income": {
+  "2025": 1260119000.0,
+  "2024": 1530316000.0,
+  "2023": 781662000.0,
+  "2022": 224322000.0
+ },
+ "net_income": {
+  "2025": 1400107000.0,
+  "2024": 1570365000.0,
+  "2023": 986233000.0,
+  "2022": 111493000.0
+ },
+ "operating_income": {
+  "2025": 1471866000.0,
+  "2024": 1701366000.0,
+  "2023": 1452358000.0,
+  "2022": 1672320000.0
+ },
+ "ebitda": {
+  "2025": 3042381000.0,
+  "2024": 3722389000.0,
+  "2023": 3340016000.0,
+  "2022": 3368379000.0
+ },
+ "total_debt": {
+  "2025": 21865376000.0,
+  "2024": 16661007000.0,
+  "2023": 17375822000.0,
+  "2022": 14285897000.0
+ },
+ "cash": {
+  "2025": 8336402000.0,
+  "2024": 2356470000.0,
+  "2023": 2088887000.0,
+  "2022": 1997566000.0
+ },
+ "equity": {
+  "2025": 22888767000.0,
+  "2024": 22280686000.0,
+  "2023": 22999210000.0,
+  "2022": 22303506000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 77.4,
+  "end": 86.5,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1176
+ }
+}

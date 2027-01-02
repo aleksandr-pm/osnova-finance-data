@@ -1,0 +1,75 @@
+{
+ "ticker": "BURL",
+ "name": "Burlington Stores, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "summary": "Burlington Stores, Inc. operates as a retailer of branded merchandise in the United States and Puerto Rico. The company offers fashion-focused merchandise, including women's ready-to-wear apparel, menswear, youth apparel, footwear, accessories, home furnishings, toys, gifts, and coats, as well as baby and beauty merchandise products. It operates stores under the Burlington Stores, and Cohoes Fashions brands in Washington D.C. and Puerto Rico. The company was founded in 1972 and is headquartered in Burlington, New Jersey.",
+ "market_cap": 13466003456,
+ "price": 215.35,
+ "dividend_yield": 0.0,
+ "employees": 17495,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 11566910000.0,
+  "2025": 10634823000.0,
+  "2024": 9727467000.0,
+  "2023": 8702604000.0
+ },
+ "gross_profit": {
+  "2026": 5079988000.0,
+  "2025": 4609551000.0,
+  "2024": 4143407000.0,
+  "2023": 3530889000.0
+ },
+ "pretax_income": {
+  "2026": 816118000.0,
+  "2025": 674814000.0,
+  "2024": 465773000.0,
+  "2023": 307509000.0
+ },
+ "net_income": {
+  "2026": 610153000.0,
+  "2025": 503639000.0,
+  "2024": 339649000.0,
+  "2023": 230123000.0
+ },
+ "operating_income": {
+  "2026": 844937000.0,
+  "2025": 715009000.0,
+  "2024": 548028000.0,
+  "2023": 383135000.0
+ },
+ "ebitda": {
+  "2026": 1314999000.0,
+  "2025": 1110797000.0,
+  "2024": 895974000.0,
+  "2023": 680440000.0
+ },
+ "total_debt": {
+  "2026": 6005137000.0,
+  "2025": 5371525000.0,
+  "2024": 4804834000.0,
+  "2023": 4702109000.0
+ },
+ "cash": {
+  "2026": 1232525000.0,
+  "2025": 994698000.0,
+  "2024": 925359000.0,
+  "2023": 872623000.0
+ },
+ "equity": {
+  "2026": 1807259000.0,
+  "2025": 1370496000.0,
+  "2024": 996932000.0,
+  "2023": 794905000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 288.85,
+  "end": 215.35,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2545
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "DKNG",
+ "name": "DraftKings Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Gambling",
+ "summary": "DraftKings Inc. operates as a digital sports entertainment and gaming company in the United States and internationally. The company offers online and retail sports betting, daily fantasy sports, digital lottery couriers, prediction markets, and other products, as well as retails sportsbooks. It also provides iGaming, or online casino products, which includes blackjack, roulette, baccarat and slot machines. In addition, the company engages in the design and development of sports betting and casino gaming software for online and retail sportsbooks, and iGaming operators. DraftKings Inc. was founded in 2011 and is headquartered in Boston, Massachusetts.",
+ "market_cap": 8680230912,
+ "price": 17.42,
+ "dividend_yield": 0.0,
+ "employees": 5500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6054525000.0,
+  "2024": 4767699000.0,
+  "2023": 3665393000.0,
+  "2022": 2240461000.0
+ },
+ "gross_profit": {
+  "2025": 2497578000.0,
+  "2024": 1817138000.0,
+  "2023": 1373218000.0,
+  "2022": 756188000.0
+ },
+ "pretax_income": {
+  "2025": 7013000.0,
+  "2024": -593158000.0,
+  "2023": -791253000.0,
+  "2022": -1442958000.0
+ },
+ "net_income": {
+  "2025": -4033000.0,
+  "2024": -507285000.0,
+  "2023": -802142000.0,
+  "2022": -1377987000.0
+ },
+ "operating_income": {
+  "2025": -15817000.0,
+  "2024": -608999000.0,
+  "2023": -789225000.0,
+  "2022": -1511756000.0
+ },
+ "ebitda": {
+  "2025": 254924000.0,
+  "2024": -333200000.0,
+  "2023": -529762000.0,
+  "2022": -1300451000.0
+ },
+ "total_debt": {
+  "2025": 1889826000.0,
+  "2024": 1335082000.0,
+  "2023": 1346086000.0,
+  "2022": 1324688000.0
+ },
+ "cash": {
+  "2025": 1127545000.0,
+  "2024": 788287000.0,
+  "2023": 1270503000.0,
+  "2022": 1309172000.0
+ },
+ "equity": {
+  "2025": 631461000.0,
+  "2024": 1010626000.0,
+  "2023": 840306000.0,
+  "2022": 1322693000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 34.46,
+  "end": 17.42,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4945
+ }
+}

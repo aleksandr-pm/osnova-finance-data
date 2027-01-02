@@ -1,0 +1,75 @@
+{
+ "ticker": "NET",
+ "name": "Cloudflare, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide. The company provides a cloud-based security solution to secure a range of combination of platforms, including public and private cloud, on-premises, software-as-a-service applications, and Internet of things (IoT) devices; and application security products comprising web application firewall, bot management, distributed denial of service mitigation, API security, SSL/TLS encryption, client-side security, and security center products. It also offers application performance solutions, such as content delivery, load balancing, DNS, smart shield, video stream delivery, web optimization, cloudfare waiting room, and cloudfare data localization suite; SASE platform that combines network services and Zero Trust and workplace security products that provides a cloud-based network and security-as-a-service; network services, including magic WAN, magic transit, magic firewall, cloudflare network interconnect, and spectrum. In addition, the company provides zero trust security services which include cloudflare zero trust network access, secure web gateway, and one client; and remote browser isolation, cloud access security broker, cloud email security, digital experience monitoring, and data loss prevention products. Further, it provides developer-based solutions comprising workers AI, vectorize, AI gateway, cloudflare workers, cloudflare pages, R2 object storage, workers KV, ",
+ "market_cap": 147087769600,
+ "price": 410.41,
+ "dividend_yield": 0.0,
+ "employees": 5156,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2167937000.0,
+  "2024": 1669626000.0,
+  "2023": 1296745000.0,
+  "2022": 975241000.0
+ },
+ "gross_profit": {
+  "2025": 1615412000.0,
+  "2024": 1290924000.0,
+  "2023": 989740000.0,
+  "2022": 742631000.0
+ },
+ "pretax_income": {
+  "2025": -92706000.0,
+  "2024": -70871000.0,
+  "2023": -177862000.0,
+  "2022": -190733000.0
+ },
+ "net_income": {
+  "2025": -102267000.0,
+  "2024": -78800000.0,
+  "2023": -183949000.0,
+  "2022": -193381000.0
+ },
+ "operating_income": {
+  "2025": -207205000.0,
+  "2024": -154761000.0,
+  "2023": -185485000.0,
+  "2022": -201203000.0
+ },
+ "ebitda": {
+  "2025": 105802000.0,
+  "2024": 62047000.0,
+  "2023": 14130000.0,
+  "2022": -83414000.0
+ },
+ "total_debt": {
+  "2025": 3518327000.0,
+  "2024": 1463213000.0,
+  "2023": 1435203000.0,
+  "2022": 1577091000.0
+ },
+ "cash": {
+  "2025": 943536000.0,
+  "2024": 147691000.0,
+  "2023": 86864000.0,
+  "2022": 204178000.0
+ },
+ "equity": {
+  "2025": 1459123000.0,
+  "2024": 1046201000.0,
+  "2023": 763047000.0,
+  "2022": 623964000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 197.15,
+  "end": 410.41,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.0817
+ }
+}

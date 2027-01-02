@@ -1,0 +1,75 @@
+{
+ "ticker": "JBLU",
+ "name": "JetBlue Airways Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Airlines",
+ "summary": "JetBlue Airways Corporation provides air transportation services. The company operates a fleet of Airbus A220, Airbus A320, Airbus A320 Restyled, Airbus A321, Airbus A321 with Mint, Airbus A321neo, Airbus A321neo with Mint, and Airbus A321neoLR with Mint aircraft. It also serves 100 destinations across the United States, the Caribbean, Latin America, Canada, and Europe. In addition, it operates airport lounges, as well as provides vacation services. JetBlue Airways Corporation was incorporated in 1998 and is based in Long Island City, New York.",
+ "market_cap": 1098093824,
+ "price": 2.91,
+ "dividend_yield": 0.0,
+ "employees": 19725,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 9062000000.0,
+  "2024": 9279000000.0,
+  "2023": 9615000000.0,
+  "2022": 9158000000.0
+ },
+ "gross_profit": {
+  "2025": 1341000000.0,
+  "2024": 1639000000.0,
+  "2023": 1695000000.0,
+  "2022": 1387000000.0
+ },
+ "pretax_income": {
+  "2025": -774000000.0,
+  "2024": -897000000.0,
+  "2023": -334000000.0,
+  "2022": -437000000.0
+ },
+ "net_income": {
+  "2025": -602000000.0,
+  "2024": -795000000.0,
+  "2023": -310000000.0,
+  "2022": -362000000.0
+ },
+ "operating_income": {
+  "2025": -338000000.0,
+  "2024": -93000000.0,
+  "2023": -33000000.0,
+  "2022": -185000000.0
+ },
+ "ebitda": {
+  "2025": 505000000.0,
+  "2024": 704000000.0,
+  "2023": 666000000.0,
+  "2022": 418000000.0
+ },
+ "total_debt": {
+  "2025": 9416000000.0,
+  "2024": 9142000000.0,
+  "2023": 5380000000.0,
+  "2022": 4383000000.0
+ },
+ "cash": {
+  "2025": 1946000000.0,
+  "2024": 1921000000.0,
+  "2023": 1166000000.0,
+  "2022": 1042000000.0
+ },
+ "equity": {
+  "2025": 2120000000.0,
+  "2024": 2641000000.0,
+  "2023": 3337000000.0,
+  "2022": 3563000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 4.55,
+  "end": 2.91,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3604
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "AZO",
+ "name": "AutoZone, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Auto Parts",
+ "summary": "AutoZone, Inc. operates as a retailer and distributor of automotive replacement parts and accessories in the Americas. The company offers a product line for cars, sport utility vehicles, vans, and light duty trucks, including new and remanufactured automotive hard parts, maintenance items, accessories, and non-automotive products. It also provides failure products, such as A/C compressors, batteries and accessories, bearings, belts and hoses, calipers, chassis, clutches, CV axles, engines, fuel pumps, fuses, ignition, lighting, mufflers, radiators, starters and alternators, thermostats, tire repair, and water pumps. In addition, the company offers maintenance products, including antifreeze and windshield washer fluid; brake drums, rotors, shoes, and pads; chemicals, including brake and power steering fluid, and oil and fuel additives; oil and transmission fluid; oil, cabin, air, fuel, and transmission filters; oxygen sensors; paint and accessories; refrigerant and accessories; shock absorbers and struts; spark plugs and wires; and windshield wipers. Further, it provides air fresheners, cell phone accessories, drinks and snacks, floor mats and seat covers, interior and exterior accessories, mirrors, performance products protectants and cleaners, sealants and adhesives, steering wheel covers, tools, towing, vehicle entertainment systems, and wash and wax. It offers its products under the AutoZone, AutoZone Rewards, Get in the Zone, Zone, Duralast, Econocraft, ProElite, ProVanta",
+ "market_cap": 48033107968,
+ "price": 3022.56,
+ "dividend_yield": 0.0,
+ "employees": 79200,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 20338555000.0,
+  "2025": 18938717000.0,
+  "2024": 18490268000.0,
+  "2023": 17457209000.0
+ },
+ "gross_profit": {
+  "2026": 10644974000.0,
+  "2025": 9966474000.0,
+  "2024": 9817052000.0,
+  "2023": 9070422000.0
+ },
+ "pretax_income": {
+  "2026": 3250700000.0,
+  "2025": 3134332000.0,
+  "2024": 3337130000.0,
+  "2023": 3167614000.0
+ },
+ "net_income": {
+  "2026": 2572777000.0,
+  "2025": 2498247000.0,
+  "2024": 2662427000.0,
+  "2023": 2528426000.0
+ },
+ "operating_income": {
+  "2026": 3723314000.0,
+  "2025": 3610156000.0,
+  "2024": 3788708000.0,
+  "2023": 3473986000.0
+ },
+ "ebitda": {
+  "2026": 4420259000.0,
+  "2025": 4234327000.0,
+  "2024": 4349775000.0,
+  "2023": 3983617000.0
+ },
+ "total_debt": {
+  "2026": 12862414000.0,
+  "2025": 12288796000.0,
+  "2024": 12366969000.0,
+  "2023": 10929767000.0
+ },
+ "cash": {
+  "2026": 326115000.0,
+  "2025": 271803000.0,
+  "2024": 298172000.0,
+  "2023": 277054000.0
+ },
+ "equity": {
+  "2026": -2502470000.0,
+  "2025": -3414313000.0,
+  "2024": -4749614000.0,
+  "2023": -4349894000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 3391.5,
+  "end": 3022.5601,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1088
+ }
+}

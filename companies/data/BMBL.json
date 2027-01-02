@@ -1,0 +1,75 @@
+{
+ "ticker": "BMBL",
+ "name": "Bumble Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "summary": "Bumble Inc. provides online dating and social networking applications in North America, Europe, internationally. It owns and operates websites and applications that offers subscription and in-app purchases of products. The company operates apps, including Bumble, a dating app built with women at the center; Badoo, the web and mobile free-to-use dating app; Bumble BFF, a friendship and community app that combines one-to-one matching with group discovery and participation. The company was incorporated in 2020 in and is headquartered in Austin, Texas.",
+ "market_cap": 932245184,
+ "price": 6.02,
+ "dividend_yield": 0.0,
+ "employees": 580,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 965658000.0,
+  "2024": 1071643000.0,
+  "2023": 1051830000.0,
+  "2022": 903503000.0
+ },
+ "gross_profit": {
+  "2025": 684143000.0,
+  "2024": 752808000.0,
+  "2023": 743995000.0,
+  "2022": 654013000.0
+ },
+ "pretax_income": {
+  "2025": -860976000.0,
+  "2024": -745246000.0,
+  "2023": 5302000.0,
+  "2022": -110718000.0
+ },
+ "net_income": {
+  "2025": -655511000.0,
+  "2024": -557267000.0,
+  "2023": -4286000.0,
+  "2022": -79691000.0
+ },
+ "operating_income": {
+  "2025": 240477000.0,
+  "2024": 201112000.0,
+  "2023": 53373000.0,
+  "2022": 42544000.0
+ },
+ "ebitda": {
+  "2025": 253583000.0,
+  "2024": 266901000.0,
+  "2023": 94864000.0,
+  "2022": 148446000.0
+ },
+ "total_debt": {
+  "2025": 599406000.0,
+  "2024": 629516000.0,
+  "2023": 635370000.0,
+  "2022": 641858000.0
+ },
+ "cash": {
+  "2025": 175760000.0,
+  "2024": 204319000.0,
+  "2023": 355642000.0,
+  "2022": 402559000.0
+ },
+ "equity": {
+  "2025": 569993000.0,
+  "2024": 824535000.0,
+  "2023": 1635015000.0,
+  "2022": 1627815000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 3.57,
+  "end": 6.02,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.6863
+ }
+}

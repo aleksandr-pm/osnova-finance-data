@@ -1,0 +1,75 @@
+{
+ "ticker": "TJX",
+ "name": "The TJX Companies, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "summary": "The TJX Companies, Inc., together with its subsidiaries, operates as an off-price apparel and home fashions retailer worldwide. It operates through four segments: Marmaxx, HomeGoods, TJX Canada, and TJX International. The company provides family apparel comprising footwear; accessories, such as beauty and jewelry; home fashion products, including home basics, decorative accessories and giftware, as well as furniture, rugs, lighting, soft home, decorative accessories, tabletop, and cookware; pet and gourmet food; and other merchandise. It also offers home decor, furniture, and seasonal home merchandise. The company sells its products through stores and e-commerce sites. The TJX Companies, Inc. was incorporated in 1962 and is headquartered in Framingham, Massachusetts.",
+ "market_cap": 151451287552,
+ "price": 138.42,
+ "dividend_yield": 1.39,
+ "employees": 377000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 60372000000.0,
+  "2025": 56360000000.0,
+  "2024": 54217000000.0,
+  "2023": 49936000000.0
+ },
+ "gross_profit": {
+  "2026": 18693000000.0,
+  "2025": 17248000000.0,
+  "2024": 16266000000.0,
+  "2023": 13787000000.0
+ },
+ "pretax_income": {
+  "2026": 7299000000.0,
+  "2025": 6483000000.0,
+  "2024": 5967000000.0,
+  "2023": 4636000000.0
+ },
+ "net_income": {
+  "2026": 5494000000.0,
+  "2025": 4864000000.0,
+  "2024": 4474000000.0,
+  "2023": 3498000000.0
+ },
+ "operating_income": {
+  "2026": 7178000000.0,
+  "2025": 6302000000.0,
+  "2024": 5797000000.0,
+  "2023": 4860000000.0
+ },
+ "ebitda": {
+  "2026": 8620000000.0,
+  "2025": 7663000000.0,
+  "2024": 7010000000.0,
+  "2023": 5825000000.0
+ },
+ "total_debt": {
+  "2026": 13489000000.0,
+  "2025": 12778000000.0,
+  "2024": 12542000000.0,
+  "2023": 12744000000.0
+ },
+ "cash": {
+  "2026": 6230000000.0,
+  "2025": 5335000000.0,
+  "2024": 5600000000.0,
+  "2023": 5477000000.0
+ },
+ "equity": {
+  "2026": 10190000000.0,
+  "2025": 8393000000.0,
+  "2024": 7302000000.0,
+  "2023": 6364000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 153.61,
+  "end": 138.42,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0989
+ }
+}

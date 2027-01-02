@@ -1,0 +1,75 @@
+{
+ "ticker": "STX",
+ "name": "Seagate Technology Holdings plc",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Computer Hardware",
+ "summary": "Seagate Technology Holdings plc engages in providing data storage solutions in Singapore, the United States, the Netherlands, and internationally. The company offers External and internal hard drives; external and internal solid-state drives (SSDs); enterprise hard drives and SSDs; data storage systems; network attached storage (NAS) hard drives; video and analytics hard drives; and hyperscale and cloud solution. It offers its products for Healthcare, Media & Entertainment, Surveillance & Security, and telecommunication industry. The company sells its products primarily to original equipment manufacturers, distributors, and retailers. The company was founded in 1978 and is based in Singapore.",
+ "market_cap": 137720594432,
+ "price": 599.93,
+ "dividend_yield": 0.51,
+ "employees": 30000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 12195000000.0,
+  "2025": 9097000000.0,
+  "2024": 6551000000.0,
+  "2023": 7384000000.0
+ },
+ "gross_profit": {
+  "2026": 5558000000.0,
+  "2025": 3200000000.0,
+  "2024": 1536000000.0,
+  "2023": 1351000000.0
+ },
+ "pretax_income": {
+  "2026": 3690000000.0,
+  "2025": 1513000000.0,
+  "2024": 445000000.0,
+  "2023": -496000000.0
+ },
+ "net_income": {
+  "2026": 3184000000.0,
+  "2025": 1469000000.0,
+  "2024": 335000000.0,
+  "2023": -529000000.0
+ },
+ "operating_income": {
+  "2026": 4226000000.0,
+  "2025": 1915000000.0,
+  "2024": 422000000.0,
+  "2023": 60000000.0
+ },
+ "ebitda": {
+  "2026": 4533000000.0,
+  "2025": 2109000000.0,
+  "2024": 623000000.0,
+  "2023": 542000000.0
+ },
+ "total_debt": {
+  "2026": 3858000000.0,
+  "2025": 5312000000.0,
+  "2024": 5674000000.0,
+  "2023": 5451000000.0
+ },
+ "cash": {
+  "2026": 1704000000.0,
+  "2025": 891000000.0,
+  "2024": 1358000000.0,
+  "2023": 786000000.0
+ },
+ "equity": {
+  "2026": 2167000000.0,
+  "2025": -453000000.0,
+  "2024": -1491000000.0,
+  "2023": -1199000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 275.39,
+  "end": 599.93,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.1785
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "COTY",
+ "name": "Coty Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "Coty Inc., together with its subsidiaries, manufactures, markets, distributes, and sells branded beauty products in the United States and internationally. It operates through two segments: Prestige and Consumer Beauty. The company provides fragrances, color cosmetics, and skin and body care products. It offers prestige products through prestige retailers, including perfumeries, department stores, e-retailers, direct-to-consumer websites, and duty-free shops under Burberry, Calvin Klein, Chloe, Davidoff, Escada, Etro, Gucci, Hugo Boss, Infiniment Coty Paris, Jil Sander, Joop!, Kylie Cosmetics by Kylie Jenner, Lancaster, Marc Jacobs, Orveda, philosophy, and Tiffany & Co. brands. The company provides beauty products through hypermarkets, supermarkets, drug stores, pharmacies, mid-tier department stores, traditional food and drug retailers, and e-commerce retailers under the Adidas, David Beckham, Bozzano, Bourjois, Bruno Banani, CoverGirl, Jovan, LeGer by Lena Gercke, Max Factor, Mexx, Monange, Nautica, Paixao, Rimmel, Risque, Vera Wang, and Sally Hansen brands. It also sells its products through third-party distributors. Coty Inc. was founded in 1904 and is headquartered in New York, New York. Coty Inc. operates as a subsidiary of JAB Beauty B.V.",
+ "market_cap": 2970126080,
+ "price": 3.37,
+ "dividend_yield": 0.0,
+ "employees": 11335,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 5806600000.0,
+  "2025": 5892900000.0,
+  "2024": 6118000000.0,
+  "2023": 5554100000.0
+ },
+ "gross_profit": {
+  "2026": 3652000000.0,
+  "2025": 3820900000.0,
+  "2024": 3939200000.0,
+  "2023": 3547300000.0
+ },
+ "pretax_income": {
+  "2026": -610200000.0,
+  "2025": -344800000.0,
+  "2024": 204500000.0,
+  "2023": 704800000.0
+ },
+ "net_income": {
+  "2026": -618000000.0,
+  "2025": -381100000.0,
+  "2024": 76200000.0,
+  "2023": 495000000.0
+ },
+ "operating_income": {
+  "2026": 282100000.0,
+  "2025": 530600000.0,
+  "2024": 583400000.0,
+  "2023": 537200000.0
+ },
+ "ebitda": {
+  "2026": 409200000.0,
+  "2025": 595500000.0,
+  "2024": 930400000.0,
+  "2023": 1398300000.0
+ },
+ "total_debt": {
+  "2026": 3295900000.0,
+  "2025": 4245200000.0,
+  "2024": 4121300000.0,
+  "2023": 4549200000.0
+ },
+ "cash": {
+  "2026": 176100000.0,
+  "2025": 257100000.0,
+  "2024": 300800000.0,
+  "2023": 246900000.0
+ },
+ "equity": {
+  "2026": 3132100000.0,
+  "2025": 3685100000.0,
+  "2024": 3969500000.0,
+  "2023": 3953500000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 3.08,
+  "end": 3.37,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0942
+ }
+}

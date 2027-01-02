@@ -1,0 +1,75 @@
+{
+ "ticker": "TRIP",
+ "name": "Tripadvisor, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Travel Services",
+ "summary": "Tripadvisor, Inc., an online travel company, engages in the provision of travel guidance products and services worldwide. The company operates through three segments: Experiences, Hotels and Other, and TheFork. The Experiences segment operates an online travel agency for tours, activities, and attractions, and acts as travel guidance platforms for travelers to discover, generate, and share authentic user-generated content in the form of ratings and reviews and opinions for destinations, points-of-interest, experiences, accommodations, restaurants, and cruises. The Hotels and Other segment primarily consist of the Tripadvisor hotel and restaurant guidance platform, which include hotel metasearch, and related advertising offerings primarily for hotels and restaurants. TheFork segment provides an online marketplace, which enables diners to discover and book online reservations at restaurants. Tripadvisor, Inc. was founded in 2000 and is headquartered in Needham, Massachusetts.",
+ "market_cap": 822793408,
+ "price": 7.07,
+ "dividend_yield": 0.0,
+ "employees": 2455,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1891000000.0,
+  "2024": 1835000000.0,
+  "2023": 1788000000.0,
+  "2022": 1492000000.0
+ },
+ "gross_profit": {
+  "2025": 1746000000.0,
+  "2024": 1704000000.0,
+  "2023": 1669000000.0,
+  "2022": 1414000000.0
+ },
+ "pretax_income": {
+  "2025": 45000000.0,
+  "2024": 87000000.0,
+  "2023": 125000000.0,
+  "2022": 67000000.0
+ },
+ "net_income": {
+  "2025": 40000000.0,
+  "2024": 5000000.0,
+  "2023": 10000000.0,
+  "2022": 20000000.0
+ },
+ "operating_income": {
+  "2025": 122600000.0,
+  "2024": 112900000.0,
+  "2023": 148000000.0,
+  "2022": 101000000.0
+ },
+ "ebitda": {
+  "2025": 252400000.0,
+  "2024": 243100000.0,
+  "2023": 283000000.0,
+  "2022": 213000000.0
+ },
+ "total_debt": {
+  "2025": 1251000000.0,
+  "2024": 903000000.0,
+  "2023": 912000000.0,
+  "2022": 929000000.0
+ },
+ "cash": {
+  "2025": 1035000000.0,
+  "2024": 1064000000.0,
+  "2023": 1067000000.0,
+  "2022": 1021000000.0
+ },
+ "equity": {
+  "2025": 645000000.0,
+  "2024": 943000000.0,
+  "2023": 871000000.0,
+  "2022": 861000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 14.56,
+  "end": 7.07,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5144
+ }
+}

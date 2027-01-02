@@ -1,0 +1,75 @@
+{
+ "ticker": "ICE",
+ "name": "Intercontinental Exchange, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Financial Data & Stock Exchanges",
+ "summary": "Intercontinental Exchange, Inc., together with its subsidiaries, provides technology and data to financial institutions, corporations, and government entities in the United States, the United Kingdom, the European Union, Canada, Asia Pacific, and the Middle East. It operates through three segments: Exchanges, Fixed Income and Data Services, and Mortgage Technology. The Exchanges segment operates regulated marketplace technology for the listing, trading, and clearing of an array of derivatives contracts and financial securities, such as commodities, interest rates, foreign exchange and equities, and corporate and exchange-traded funds, as well as data and connectivity services related to its exchanges and clearing houses. The Fixed Income and Data Services segment provides fixed income pricing, reference data, indices, analytics, and execution services, as well as global CDS clearing and multi-asset class data delivery technology. The Mortgage Technology segment offers a technology platform that provides customers comprehensive and digital workflow tools to address inefficiencies and mitigate risks that exist in the U.S. residential mortgage market life cycle from application through closing, servicing, and the secondary market. The company was founded in 2000 and is headquartered in Atlanta, Georgia.",
+ "market_cap": 100438040576,
+ "price": 179.72,
+ "dividend_yield": 1.16,
+ "employees": 12842,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12640000000.0,
+  "2024": 11761000000.0,
+  "2023": 9903000000.0,
+  "2022": 9636000000.0
+ },
+ "gross_profit": {
+  "2025": 7098000000.0,
+  "2024": 6522000000.0,
+  "2023": 5659000000.0,
+  "2022": 5202000000.0
+ },
+ "pretax_income": {
+  "2025": 4346000000.0,
+  "2024": 3628000000.0,
+  "2023": 2894000000.0,
+  "2022": 1808000000.0
+ },
+ "net_income": {
+  "2025": 3315000000.0,
+  "2024": 2754000000.0,
+  "2023": 2368000000.0,
+  "2022": 1446000000.0
+ },
+ "operating_income": {
+  "2025": 4999000000.0,
+  "2024": 4413000000.0,
+  "2023": 3963000000.0,
+  "2022": 3731000000.0
+ },
+ "ebitda": {
+  "2025": 6779000000.0,
+  "2024": 6179000000.0,
+  "2023": 5186000000.0,
+  "2022": 3548000000.0
+ },
+ "total_debt": {
+  "2025": 20279000000.0,
+  "2024": 20703000000.0,
+  "2023": 22912000000.0,
+  "2022": 18376000000.0
+ },
+ "cash": {
+  "2025": 837000000.0,
+  "2024": 844000000.0,
+  "2023": 899000000.0,
+  "2022": 1799000000.0
+ },
+ "equity": {
+  "2025": 28915000000.0,
+  "2024": 27647000000.0,
+  "2023": 25717000000.0,
+  "2022": 22706000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 161.96,
+  "end": 179.72,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1097
+ }
+}

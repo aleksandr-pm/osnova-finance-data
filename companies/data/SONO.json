@@ -1,0 +1,75 @@
+{
+ "ticker": "SONO",
+ "name": "Sonos, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Consumer Electronics",
+ "summary": "Sonos, Inc., together with its subsidiaries, designs, develops, manufactures, and sells audio products and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. The company offers wireless, portable, plug-in, and home theater speakers; headphones, soundbars, audio components, and accessories. It offers its products through physical stores, websites, online retailers, and custom installers. The company was formerly known as Rincon Audio, Inc. and changed its name to Sonos, Inc. in May 2004. Sonos, Inc. was incorporated in 2002 and is headquartered in Santa Barbara, California.",
+ "market_cap": 2271638016,
+ "price": 19.31,
+ "dividend_yield": 0.0,
+ "employees": 1338,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 1546890000.0,
+  "2025": 1443276000.0,
+  "2024": 1518056000.0,
+  "2023": 1655255000.0
+ },
+ "gross_profit": {
+  "2026": 726145000.0,
+  "2025": 630530000.0,
+  "2024": 689373000.0,
+  "2023": 716490000.0
+ },
+ "pretax_income": {
+  "2026": 95271000.0,
+  "2025": -50497000.0,
+  "2024": -27151000.0,
+  "2023": 4394000.0
+ },
+ "net_income": {
+  "2026": 89600000.0,
+  "2025": -61144000.0,
+  "2024": -38146000.0,
+  "2023": -10274000.0
+ },
+ "operating_income": {
+  "2026": 91431000.0,
+  "2025": -32953000.0,
+  "2024": -48046000.0,
+  "2023": -20547000.0
+ },
+ "ebitda": {
+  "2026": 144881000.0,
+  "2025": 29804000.0,
+  "2024": 25668000.0,
+  "2023": 54096000.0
+ },
+ "total_debt": {
+  "2026": 57652000.0,
+  "2025": 59623000.0,
+  "2024": 64139000.0,
+  "2023": 56109000.0
+ },
+ "cash": {
+  "2026": 178075000.0,
+  "2025": 174668000.0,
+  "2024": 169732000.0,
+  "2023": 220231000.0
+ },
+ "equity": {
+  "2026": 387582000.0,
+  "2025": 355225000.0,
+  "2024": 428620000.0,
+  "2023": 518657000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 17.56,
+  "end": 19.31,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0997
+ }
+}

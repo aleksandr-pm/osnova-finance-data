@@ -1,0 +1,75 @@
+{
+ "ticker": "ALK",
+ "name": "Alaska Air Group, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Airlines",
+ "summary": "Alaska Air Group, Inc., through its subsidiaries, operates airlines. It operates through three segments: Alaska Airlines, Hawaiian Airlines, and Regional. The company offers scheduled air transportation services on Boeing jet aircraft for passengers and cargo; and Horizon's and other third-party carriers scheduled air transportation services. It operates in the United States, Canada, Mexico, Costa Rica, Guatemala, Belize, the Bahamas, the South Pacific, Australia, New Zealand, and Asia. Alaska Air Group, Inc. was founded in 1932 and is based in Seattle, Washington.",
+ "market_cap": 3862591744,
+ "price": 34.25,
+ "dividend_yield": 0.0,
+ "employees": 31787,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 14239000000.0,
+  "2024": 11735000000.0,
+  "2023": 10426000000.0,
+  "2022": 9646000000.0
+ },
+ "gross_profit": {
+  "2025": 2018000000.0,
+  "2024": 2118000000.0,
+  "2023": 1869000000.0,
+  "2022": 1662000000.0
+ },
+ "pretax_income": {
+  "2025": 146000000.0,
+  "2024": 545000000.0,
+  "2023": 323000000.0,
+  "2022": 79000000.0
+ },
+ "net_income": {
+  "2025": 100000000.0,
+  "2024": 395000000.0,
+  "2023": 235000000.0,
+  "2022": 58000000.0
+ },
+ "operating_income": {
+  "2025": 553000000.0,
+  "2024": 915000000.0,
+  "2023": 837000000.0,
+  "2022": 650000000.0
+ },
+ "ebitda": {
+  "2025": 1426000000.0,
+  "2024": 1599000000.0,
+  "2023": 1329000000.0,
+  "2022": 1168000000.0
+ },
+ "total_debt": {
+  "2025": 6893000000.0,
+  "2024": 6393000000.0,
+  "2023": 3818000000.0,
+  "2022": 3780000000.0
+ },
+ "cash": {
+  "2025": 627000000.0,
+  "2024": 1201000000.0,
+  "2023": 281000000.0,
+  "2022": 338000000.0
+ },
+ "equity": {
+  "2025": 4118000000.0,
+  "2024": 4372000000.0,
+  "2023": 4113000000.0,
+  "2022": 3816000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 50.3,
+  "end": 34.25,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3191
+ }
+}

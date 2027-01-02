@@ -1,0 +1,75 @@
+{
+ "ticker": "JBHT",
+ "name": "J.B. Hunt Transport Services, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Integrated Freight & Logistics",
+ "summary": "J.B. Hunt Transport Services, Inc. provides surface transportation, delivery, and logistic services in the United States. It operates through five segments: Intermodal, Dedicated Contract Services, Integrated Capacity Solutions, Final Mile Services, and Truckload. The JBI segment offers intermodal freight solutions. It operates 124,838 pieces of company-owned trailing equipment; owns and maintains its chassis fleet of 104,474 units; and manages a fleet of 5,880 company-owned tractors, 308 independent contractor trucks, and 8,704 company drivers. The DCS segment designs, develops, and executes supply chain solutions that support various transportation networks. As of December 31, 2025, it operated 11,878 company-owned trucks, 761 customer-owned trucks, and a contractor trucks. It operates 26,767 owned pieces of trailing equipment and 5,218 customer-owned trailers. The ICS segment provides freight brokerage and transportation logistics solutions; flatbed, refrigerated, expedited, and less-than-truckload, as well as dry-van and intermodal solutions; online multimodal marketplace; and logistics management services for customers to outsource their transportation functions. The FMS segment delivers services through 1,085 company-owned trucks, 169 customer-owned trucks, and 39 independent contractor trucks; and 1,091 owned pieces of trailing equipment and 98 customer-owned trailers. The JBT segment provides dry-van freight services by utilizing tractors and trailers operating over r",
+ "market_cap": 20833452032,
+ "price": 223.49,
+ "dividend_yield": 0.81,
+ "employees": 31750,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 11999096000.0,
+  "2024": 12087204000.0,
+  "2023": 12829665000.0,
+  "2022": 14813999000.0
+ },
+ "gross_profit": {
+  "2025": 1596624000.0,
+  "2024": 1567783000.0,
+  "2023": 1700785000.0,
+  "2022": 1969974000.0
+ },
+ "pretax_income": {
+  "2025": 794112000.0,
+  "2024": 759516000.0,
+  "2023": 934887000.0,
+  "2022": 1281373000.0
+ },
+ "net_income": {
+  "2025": 598282000.0,
+  "2024": 570886000.0,
+  "2023": 728287000.0,
+  "2022": 969351000.0
+ },
+ "operating_income": {
+  "2025": 865069000.0,
+  "2024": 831225000.0,
+  "2023": 993196000.0,
+  "2022": 1331553000.0
+ },
+ "ebitda": {
+  "2025": 1584103000.0,
+  "2024": 1599677000.0,
+  "2023": 1738774000.0,
+  "2022": 1977142000.0
+ },
+ "total_debt": {
+  "2025": 1466797000.0,
+  "2024": 1477702000.0,
+  "2023": 1576068000.0,
+  "2022": 1261738000.0
+ },
+ "cash": {
+  "2025": 17284000.0,
+  "2024": 46983000.0,
+  "2023": 53344000.0,
+  "2022": 51927000.0
+ },
+ "equity": {
+  "2025": 3565085000.0,
+  "2024": 4014505000.0,
+  "2023": 4103758000.0,
+  "2022": 3666768000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 194.34,
+  "end": 223.49,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.15
+ }
+}

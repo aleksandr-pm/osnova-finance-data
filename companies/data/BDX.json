@@ -1,0 +1,75 @@
+{
+ "ticker": "BDX",
+ "name": "Becton, Dickinson and Company",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Instruments & Supplies",
+ "summary": "Becton, Dickinson and Company develops, manufactures, and sells medical supplies, devices, laboratory equipment, and diagnostic products for healthcare institutions, physicians, clinical laboratories, reference laboratories, pharmaceutical industry, and the general public worldwide. It operates through Medical Essentials, Connected Care, BioPharma Systems, and Interventional segments. The company provides peripheral intravenous (IV) and advanced peripheral catheters, central lines, acute dialysis catheters, vascular access technology, vascular care and preparation products, needle-free IV connectors and extensions sets, closed-system drug transfer devices, hazardous drug detections, hypodermic syringes and needles, anesthesia needles and trays, enteral syringes, and sharps disposal systems; IV medication safety and infusion therapy delivery systems, medication compounding workflow system, automated medication dispensing and supply management systems, informatics and analytics and pharmacy automation system, and medication inventory optimization and tracking system; hemodynamic monitoring system; and prefillable drug delivery systems. It also provides hernia and soft tissue repair, synthetic mesh, biological and bioresorbable graft, biosurgery, and other surgical products; surgical infection prevention, peripheral intervention, and urology and critical care products; as well as peripheral vascular and endovascular technologies, including angioplasty balloons, stents and stent ",
+ "market_cap": 57363263488,
+ "price": 211.2,
+ "dividend_yield": 2.01,
+ "employees": 62000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 19457000000.0,
+  "2025": 18544000000.0,
+  "2024": 16820000000.0,
+  "2023": 19372000000.0
+ },
+ "gross_profit": {
+  "2025": 9925000000.0,
+  "2024": 9125000000.0,
+  "2023": 8170000000.0,
+  "2022": 8477000000.0
+ },
+ "pretax_income": {
+  "2025": 1881000000.0,
+  "2024": 2005000000.0,
+  "2023": 1662000000.0,
+  "2022": 1783000000.0
+ },
+ "net_income": {
+  "2025": 1678000000.0,
+  "2024": 1705000000.0,
+  "2023": 1424000000.0,
+  "2022": 1689000000.0
+ },
+ "operating_income": {
+  "2025": 2986000000.0,
+  "2024": 2856000000.0,
+  "2023": 2424000000.0,
+  "2022": 2475000000.0
+ },
+ "ebitda": {
+  "2025": 5416000000.0,
+  "2024": 5319000000.0,
+  "2023": 4754000000.0,
+  "2022": 4689000000.0
+ },
+ "total_debt": {
+  "2025": 19181000000.0,
+  "2024": 20110000000.0,
+  "2023": 15879000000.0,
+  "2022": 16065000000.0
+ },
+ "cash": {
+  "2025": 641000000.0,
+  "2024": 1717000000.0,
+  "2023": 1416000000.0,
+  "2022": 1006000000.0
+ },
+ "equity": {
+  "2025": 25390000000.0,
+  "2024": 25889000000.0,
+  "2023": 25797000000.0,
+  "2022": 25282000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 152.5708,
+  "end": 211.2,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3843
+ }
+}

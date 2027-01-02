@@ -1,0 +1,75 @@
+{
+ "ticker": "WM",
+ "name": "Waste Management, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Waste Management",
+ "summary": "Waste Management, Inc., through its subsidiaries, provides environmental solutions to residential, commercial, industrial, and municipal customers in the United States, Canada, Western Europe, and internationally. It offers collection services, including picking up and transporting waste and recyclable materials from where it was generated to a transfer station, recovery facility, or disposal site; owns and operates transfer stations; and owns, develops, and operates landfill gas-to-energy facilities that produce renewable electricity and renewable natural gas. It also operates materials processing and commodities recycling services, including cardboard, paper, glass, metals, plastics, construction and demolition materials, and other recycling commodities are recovered for resale or redirected for other purposes; markets and resells recycling commodities; recycling brokerage services, such as managing the marketing of recyclable materials for third parties; and other strategic business solutions. In addition, the company collects recyclable food and yard waste, as well as markets and sells mulch, compost, soil amendments, and renewable energy; offers remediation and construction, and industrial waste services; and manages and markets fly ash. Further, it provides Regulated Waste and Compliance Services (RWCS), which offers compliance programs, as well as collection, processing, and disposal of regulated and specialized waste, including medical, pharmaceutical, and hazardous w",
+ "market_cap": 95515885568,
+ "price": 240.21,
+ "dividend_yield": 1.57,
+ "employees": 60500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 25204000000.0,
+  "2024": 22063000000.0,
+  "2023": 20426000000.0,
+  "2022": 19698000000.0
+ },
+ "gross_profit": {
+  "2025": 10192000000.0,
+  "2024": 8680000000.0,
+  "2023": 7820000000.0,
+  "2022": 7404000000.0
+ },
+ "pretax_income": {
+  "2025": 3426000000.0,
+  "2024": 3458000000.0,
+  "2023": 3021000000.0,
+  "2022": 2918000000.0
+ },
+ "net_income": {
+  "2025": 2708000000.0,
+  "2024": 2746000000.0,
+  "2023": 2304000000.0,
+  "2022": 2238000000.0
+ },
+ "operating_income": {
+  "2025": 4607000000.0,
+  "2024": 4149000000.0,
+  "2023": 3823000000.0,
+  "2022": 3428000000.0
+ },
+ "ebitda": {
+  "2025": 7500000000.0,
+  "2024": 6409000000.0,
+  "2023": 5840000000.0,
+  "2022": 5397000000.0
+ },
+ "total_debt": {
+  "2025": 22907000000.0,
+  "2024": 23900000000.0,
+  "2023": 16229000000.0,
+  "2022": 14984000000.0
+ },
+ "cash": {
+  "2025": 201000000.0,
+  "2024": 414000000.0,
+  "2023": 458000000.0,
+  "2022": 351000000.0
+ },
+ "equity": {
+  "2025": 9990000000.0,
+  "2024": 8252000000.0,
+  "2023": 6903000000.0,
+  "2022": 6849000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 219.71,
+  "end": 240.21,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0933
+ }
+}

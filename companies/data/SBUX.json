@@ -5,16 +5,16 @@
  "sector": "Consumer Cyclical",
  "industry": "Restaurants",
  "summary": "Starbucks Corporation, together with its subsidiaries, operates as a roaster, marketer, and retailer of coffee internationally. The company operates through three segments: North America, International, and Channel Development. Its stores offer coffee, tea, and other beverages, roasted whole beans and ground coffees, complementary food, packaged coffees, single-serve products, and ready-to-drink beverages; and various food products, such as pastries, breakfast sandwiches, and lunch items. The company also licenses its trademarks through licensed stores, and grocery and foodservice accounts. The company offers its products under the Starbucks Coffee, Teavana, Ethos, and Starbucks Reserve brands. Starbucks Corporation was founded in 1971 and is based in Seattle, Washington.",
- "market_cap": 117156675584,
- "price": 102.76,
- "dividend_yield": 2.45,
+ "market_cap": 120519966720,
+ "price": 105.71,
+ "dividend_yield": 2.38,
  "employees": 306000,
  "source": "Yahoo Finance",
  "revenue": {
-  "2026": 35556000000.0,
-  "2025": 35095200000.0,
-  "2024": 34271000000.0,
-  "2023": 33975000000.0
+  "2026": 37910600000.0,
+  "2025": 37184400000.0,
+  "2024": 36176200000.0,
+  "2023": 35975600000.0
  },
  "gross_profit": {
   "2026": 8485600000.0,
@@ -63,5 +63,13 @@
   "2025": -8096600000.0,
   "2024": -7448900000.0,
   "2023": -7994800000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 84.21,
+  "end": 105.71,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2553
  }
 }

@@ -1,0 +1,75 @@
+{
+ "ticker": "AMC",
+ "name": "AMC Entertainment Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Entertainment",
+ "summary": "AMC Entertainment Holdings, Inc. engages in the theatrical exhibition business in the United States and internationally. It owns, operates, or has interests in theatres. The company was founded in 1920 and is headquartered in Leawood, Kansas.",
+ "market_cap": 3240154880,
+ "price": 3.63,
+ "dividend_yield": 0.0,
+ "employees": 2931,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4848900000.0,
+  "2024": 4637200000.0,
+  "2023": 4812600000.0,
+  "2022": 3911400000.0
+ },
+ "gross_profit": {
+  "2025": 3246700000.0,
+  "2024": 3092400000.0,
+  "2023": 3206200000.0,
+  "2022": 2631100000.0
+ },
+ "pretax_income": {
+  "2025": -627900000.0,
+  "2024": -350500000.0,
+  "2023": -393200000.0,
+  "2022": -971100000.0
+ },
+ "net_income": {
+  "2025": -632400000.0,
+  "2024": -352600000.0,
+  "2023": -396600000.0,
+  "2022": -973600000.0
+ },
+ "operating_income": {
+  "2025": 40500000.0,
+  "2024": -6800000.0,
+  "2023": 39100000.0,
+  "2022": -361100000.0
+ },
+ "ebitda": {
+  "2025": 359500000.0,
+  "2024": 323300000.0,
+  "2023": 410400000.0,
+  "2022": -2600000.0
+ },
+ "total_debt": {
+  "2025": 8136000000.0,
+  "2024": 8276900000.0,
+  "2023": 9142300000.0,
+  "2022": 10019600000.0
+ },
+ "cash": {
+  "2025": 428500000.0,
+  "2024": 632300000.0,
+  "2023": 884300000.0,
+  "2022": 631500000.0
+ },
+ "equity": {
+  "2025": -1894800000.0,
+  "2024": -1760500000.0,
+  "2023": -1847900000.0,
+  "2022": -2624500000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 1.56,
+  "end": 3.63,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.3269
+ }
+}

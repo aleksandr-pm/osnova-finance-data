@@ -1,0 +1,75 @@
+{
+ "ticker": "NCLH",
+ "name": "Norwegian Cruise Line Holdings Ltd.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Travel Services",
+ "summary": "Norwegian Cruise Line Holdings Ltd., together with its subsidiaries, operates as a cruise company in North America, Europe, the Asia-Pacific, and internationally. It offers itineraries to destinations, such as Europe, Asia, Australia, New Zealand, South America, Africa, Canada, Bermuda, the Caribbean, and Alaska; and inter-island itinerary in Hawaii. The company also provides features, amenities, and activities, including various accommodations, dining venues, bars and lounges, spas, casino and retail shopping areas, and entertainment choices; shore excursions at each port of call, and air transportation and hotel packages for stays before or after a voyage. It offers its products and services under the Norwegian Cruise Line, Oceania Cruises, and Regent Seven Seas Cruises brands. The company was founded in 1966 and is based in Miami, Florida.",
+ "market_cap": 7835238912,
+ "price": 17.06,
+ "dividend_yield": 0.0,
+ "employees": 44500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 9827592000.0,
+  "2024": 9479651000.0,
+  "2023": 8549924000.0,
+  "2022": 4843760000.0
+ },
+ "gross_profit": {
+  "2025": 4188429000.0,
+  "2024": 3790955000.0,
+  "2023": 3081337000.0,
+  "2022": 576674000.0
+ },
+ "pretax_income": {
+  "2025": 428721000.0,
+  "2024": 772907000.0,
+  "2023": 163176000.0,
+  "2022": -2276703000.0
+ },
+ "net_income": {
+  "2025": 423246000.0,
+  "2024": 910257000.0,
+  "2023": 166178000.0,
+  "2022": -2269909000.0
+ },
+ "operating_income": {
+  "2025": 1560868000.0,
+  "2024": 1465906000.0,
+  "2023": 930911000.0,
+  "2022": -1551757000.0
+ },
+ "ebitda": {
+  "2025": 2544335000.0,
+  "2024": 2493642000.0,
+  "2023": 1773943000.0,
+  "2022": -665138000.0
+ },
+ "total_debt": {
+  "2025": 14606176000.0,
+  "2024": 13100490000.0,
+  "2023": 14058925000.0,
+  "2022": 13621530000.0
+ },
+ "cash": {
+  "2025": 209893000.0,
+  "2024": 190765000.0,
+  "2023": 402415000.0,
+  "2022": 946987000.0
+ },
+ "equity": {
+  "2025": 2209888000.0,
+  "2024": 1425439000.0,
+  "2023": 300807000.0,
+  "2022": 68591000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 22.32,
+  "end": 17.06,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2357
+ }
+}

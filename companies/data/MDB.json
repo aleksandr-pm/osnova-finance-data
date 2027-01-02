@@ -1,0 +1,75 @@
+{
+ "ticker": "MDB",
+ "name": "MongoDB, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "MongoDB, Inc., together with its subsidiaries, provides general purpose database platform worldwide. The company offers MongoDB Atlas, a hosted multi-cloud database-as-a-service solution; MongoDB Enterprise Advanced, a commercial database server for enterprise customers to run in the cloud, on-premises, or in a hybrid environment; and Community Server, a free-to-download version of its database, which includes the functionality that developers need to get started with MongoDB. It offers professional services comprising consulting and training. The company was formerly known as 10gen, Inc. and changed its name to MongoDB, Inc. in August 2013. MongoDB, Inc. was incorporated in 2007 and is headquartered in New York, New York.",
+ "market_cap": 22680981504,
+ "price": 281.72,
+ "dividend_yield": 0.0,
+ "employees": 5870,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 2463797000.0,
+  "2025": 2006443000.0,
+  "2024": 1683011000.0,
+  "2023": 1284040000.0
+ },
+ "gross_profit": {
+  "2026": 1767739000.0,
+  "2025": 1471147000.0,
+  "2024": 1258526000.0,
+  "2023": 934736000.0
+ },
+ "pretax_income": {
+  "2026": -55691000.0,
+  "2025": -131599000.0,
+  "2024": -163516000.0,
+  "2023": -333254000.0
+ },
+ "net_income": {
+  "2026": -71151000.0,
+  "2025": -129072000.0,
+  "2024": -176600000.0,
+  "2023": -345398000.0
+ },
+ "operating_income": {
+  "2026": -136968000.0,
+  "2025": -216064000.0,
+  "2024": -233732000.0,
+  "2023": -346655000.0
+ },
+ "ebitda": {
+  "2026": -15151000.0,
+  "2025": -96534000.0,
+  "2024": -122004000.0,
+  "2023": -294275000.0
+ },
+ "total_debt": {
+  "2026": 32859000.0,
+  "2025": 36500000.0,
+  "2024": 1183988000.0,
+  "2023": 1184830000.0
+ },
+ "cash": {
+  "2026": 1083540000.0,
+  "2025": 490133000.0,
+  "2024": 802959000.0,
+  "2023": 455826000.0
+ },
+ "equity": {
+  "2026": 2952358000.0,
+  "2025": 2782224000.0,
+  "2024": 1068989000.0,
+  "2023": 739508000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 419.69,
+  "end": 281.72,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3287
+ }
+}

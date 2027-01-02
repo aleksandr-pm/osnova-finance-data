@@ -1,0 +1,75 @@
+{
+ "ticker": "WMB",
+ "name": "The Williams Companies, Inc.",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Midstream",
+ "summary": "The Williams Companies, Inc., together with its subsidiaries, operates as an energy infrastructure company primarily in the United States. It operates through Transmission, Power & Gulf, Northeast G&P, West, and Gas & NGL Marketing Services segments. The Transmission, Power & Gulf segment comprises Transco, NWP, and Mountain West interstate natural gas pipelines, and their related natural gas storage facilities, as well as natural gas gathering and processing; and crude oil production handling and transportation assets in the Gulf Coast region. The Northeast G&P segment engages in the midstream gathering, processing, and fractionation activities in the Marcellus Shale region primarily in Pennsylvania and New York, and the Utica Shale region of eastern Ohio. The West segment consists of gas gathering, processing, and treating operations in the Rocky Mountain region of Colorado and Wyoming, the Barnett Shale region of north-central Texas, the Eagle Ford Shale region of South Texas, the Haynesville Shale region of northwest Louisiana, the Mid-Continent region that includes the Anadarko and Permian basins, and the DJ Basin of Colorado; and operates natural gas liquid (NGL) fractionation and storage assets in central Kansas near Conway. The Gas & NGL Marketing Services segment provides wholesale marketing, trading, storage, and transportation of natural gas for natural gas utilities, municipalities, power generators, and producers; asset management services; and transports and mar",
+ "market_cap": 90827210752,
+ "price": 72.65,
+ "dividend_yield": 2.89,
+ "employees": 5987,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 11950000000.0,
+  "2024": 10503000000.0,
+  "2023": 10907000000.0,
+  "2022": 10965000000.0
+ },
+ "gross_profit": {
+  "2025": 7404000000.0,
+  "2024": 6166000000.0,
+  "2023": 6801000000.0,
+  "2022": 5499000000.0
+ },
+ "pretax_income": {
+  "2025": 3625000000.0,
+  "2024": 2986000000.0,
+  "2023": 4405000000.0,
+  "2022": 2542000000.0
+ },
+ "net_income": {
+  "2025": 2615000000.0,
+  "2024": 2222000000.0,
+  "2023": 3176000000.0,
+  "2022": 2046000000.0
+ },
+ "operating_income": {
+  "2025": 4408000000.0,
+  "2024": 3339000000.0,
+  "2023": 4192000000.0,
+  "2022": 3018000000.0
+ },
+ "ebitda": {
+  "2025": 7624000000.0,
+  "2024": 6293000000.0,
+  "2023": 7030000000.0,
+  "2022": 5697000000.0
+ },
+ "total_debt": {
+  "2025": 29393000000.0,
+  "2024": 26937000000.0,
+  "2023": 26462000000.0,
+  "2022": 22929000000.0
+ },
+ "cash": {
+  "2025": 63000000.0,
+  "2024": 60000000.0,
+  "2023": 2150000000.0,
+  "2022": 152000000.0
+ },
+ "equity": {
+  "2025": 12807000000.0,
+  "2024": 12436000000.0,
+  "2023": 12402000000.0,
+  "2022": 11485000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 60.11,
+  "end": 72.65,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2086
+ }
+}

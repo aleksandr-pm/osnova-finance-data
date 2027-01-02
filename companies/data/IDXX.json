@@ -1,0 +1,75 @@
+{
+ "ticker": "IDXX",
+ "name": "IDEXX Laboratories, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Diagnostics & Research",
+ "summary": "IDEXX Laboratories, Inc. develops, manufactures, and distributes products for the companion animal veterinary, livestock and poultry, dairy, and water testing industries in the United States and internationally. It operates through three segments: Companion Animal Group; Water Quality Products; and Livestock, Poultry and Dairy. The company offers point-of-care diagnostic solutions, blood and urine chemistry, hematology, immunoassay, urinalysis, cytology/morphology, and coagulation analyzers; and SNAP rapid assays test kits. It also provides commercial reference laboratory diagnostic and consulting services to veterinarians; veterinary consultation, telemedicine, and advisory services, including radiology, dental radiography, cardiology, internal medicine, and ultrasound consulting; Colilert, Colilert-18, and Colisure tests, which detect the presence of total coliforms and E. coli in water; Enterolert, Pseudalert, Filta-Max and Filta-Max xpress, Legiolert, Quanti-Tray products, and Tecta system instruments; UV Viewer Plus, a UV light cabinet which aids in the visual interpretation of fluorescent-based water tests; and veterinary software and services for independent veterinary clinics and corporate groups. In addition, the company offers diagnostic tests, services, and related instrumentation to manage the health status of livestock and poultry; human medical diagnostic products and services; and VetConnect PLUS, a cloud-based technology that enables veterinarians to access an",
+ "market_cap": 56869502976,
+ "price": 721.82,
+ "dividend_yield": 0.0,
+ "employees": 11000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4303702000.0,
+  "2024": 3897504000.0,
+  "2023": 3660953000.0,
+  "2022": 3367324000.0
+ },
+ "gross_profit": {
+  "2025": 2659579000.0,
+  "2024": 2378927000.0,
+  "2023": 2189970000.0,
+  "2022": 2004338000.0
+ },
+ "pretax_income": {
+  "2025": 1324189000.0,
+  "2024": 1109831000.0,
+  "2023": 1061176000.0,
+  "2022": 859972000.0
+ },
+ "net_income": {
+  "2025": 1059464000.0,
+  "2024": 887867000.0,
+  "2023": 845042000.0,
+  "2022": 679089000.0
+ },
+ "operating_income": {
+  "2025": 1360031000.0,
+  "2024": 1128337000.0,
+  "2023": 1097128000.0,
+  "2022": 898765000.0
+ },
+ "ebitda": {
+  "2025": 1508224000.0,
+  "2024": 1270972000.0,
+  "2023": 1217665000.0,
+  "2022": 1011730000.0
+ },
+ "total_debt": {
+  "2025": 976062000.0,
+  "2024": 986948000.0,
+  "2023": 1067353000.0,
+  "2022": 1470033000.0
+ },
+ "cash": {
+  "2025": 180070000.0,
+  "2024": 288266000.0,
+  "2023": 453932000.0,
+  "2022": 112546000.0
+ },
+ "equity": {
+  "2025": 1605383000.0,
+  "2024": 1595313000.0,
+  "2023": 1484530000.0,
+  "2022": 608737000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 676.53,
+  "end": 721.82,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0669
+ }
+}

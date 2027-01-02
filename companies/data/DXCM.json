@@ -1,0 +1,75 @@
+{
+ "ticker": "DXCM",
+ "name": "DexCom, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Devices",
+ "summary": "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally. The company offers Dexcom G7 and G7 15 Day, an integrated continuous glucose monitoring system; Dexcom G6, a CGM system; Dexcom ONE+ to replace fingerstick blood glucose testing for diabetes treatment decisions; Stelo, a biosensor designed for adults with prediabetes and Type 2 diabetes who do not use insulin; Dexcom Share, a remote monitoring system; and Dexcom Follow application. It markets its products directly to endocrinologists, physicians, and diabetes educators. The company was incorporated in 1999 and is headquartered in San Diego, California.",
+ "market_cap": 30544680960,
+ "price": 81.9,
+ "dividend_yield": 0.0,
+ "employees": 11000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4662000000.0,
+  "2024": 4033000000.0,
+  "2023": 3622300000.0,
+  "2022": 2909800000.0
+ },
+ "gross_profit": {
+  "2025": 2801900000.0,
+  "2024": 2438200000.0,
+  "2023": 2288900000.0,
+  "2022": 1883100000.0
+ },
+ "pretax_income": {
+  "2025": 1088400000.0,
+  "2024": 709000000.0,
+  "2023": 710400000.0,
+  "2022": 390800000.0
+ },
+ "net_income": {
+  "2025": 836300000.0,
+  "2024": 576200000.0,
+  "2023": 541500000.0,
+  "2022": 341200000.0
+ },
+ "operating_income": {
+  "2025": 911800000.0,
+  "2024": 600000000.0,
+  "2023": 597700000.0,
+  "2022": 391200000.0
+ },
+ "ebitda": {
+  "2025": 1358500000.0,
+  "2024": 945700000.0,
+  "2023": 916700000.0,
+  "2022": 565300000.0
+ },
+ "total_debt": {
+  "2025": 1389700000.0,
+  "2024": 2587400000.0,
+  "2023": 2594000000.0,
+  "2022": 2145000000.0
+ },
+ "cash": {
+  "2025": 917700000.0,
+  "2024": 606100000.0,
+  "2023": 566300000.0,
+  "2022": 642300000.0
+ },
+ "equity": {
+  "2025": 2746000000.0,
+  "2024": 2102600000.0,
+  "2023": 2068600000.0,
+  "2022": 2131800000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 66.37,
+  "end": 81.9,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.234
+ }
+}

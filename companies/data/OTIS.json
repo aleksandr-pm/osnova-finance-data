@@ -1,0 +1,75 @@
+{
+ "ticker": "OTIS",
+ "name": "Otis Worldwide Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Specialty Industrial Machinery",
+ "summary": "Otis Worldwide Corporation engages in manufacturing, installation, and servicing of elevators and escalators in the United States, China, and internationally. The company operates in two segments, New Equipment and Service. The New Equipment segment designs, manufactures, sells, and installs a range of passenger and freight elevators, as well as escalators and moving walkways for residential and commercial buildings, and infrastructure projects. This segment serves real-estate and building developers, and general contractors. It sells its products directly to customers, as well as through agents and distributors. The Service segment performs maintenance and repair services, as well as modernization services to upgrade elevators and escalators. Otis Worldwide Corporation was founded in 1853 and is headquartered in Farmington, Connecticut.",
+ "market_cap": 26170040320,
+ "price": 68.74,
+ "dividend_yield": 2.56,
+ "employees": 72000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 14431000000.0,
+  "2024": 14261000000.0,
+  "2023": 14209000000.0,
+  "2022": 13685000000.0
+ },
+ "gross_profit": {
+  "2025": 4370000000.0,
+  "2024": 4257000000.0,
+  "2023": 4193000000.0,
+  "2022": 3920000000.0
+ },
+ "pretax_income": {
+  "2025": 1934000000.0,
+  "2024": 2039000000.0,
+  "2023": 2031000000.0,
+  "2022": 1888000000.0
+ },
+ "net_income": {
+  "2025": 1384000000.0,
+  "2024": 1645000000.0,
+  "2023": 1406000000.0,
+  "2022": 1253000000.0
+ },
+ "operating_income": {
+  "2025": 2219000000.0,
+  "2024": 2051000000.0,
+  "2023": 2247000000.0,
+  "2022": 2071000000.0
+ },
+ "ebitda": {
+  "2025": 2480000000.0,
+  "2024": 2275000000.0,
+  "2023": 2501000000.0,
+  "2022": 2300000000.0
+ },
+ "total_debt": {
+  "2025": 8511000000.0,
+  "2024": 8742000000.0,
+  "2023": 7307000000.0,
+  "2022": 7210000000.0
+ },
+ "cash": {
+  "2025": 1096000000.0,
+  "2024": 2300000000.0,
+  "2023": 1274000000.0,
+  "2022": 1189000000.0
+ },
+ "equity": {
+  "2025": -5392000000.0,
+  "2024": -4848000000.0,
+  "2023": -4924000000.0,
+  "2022": -4870000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 87.35,
+  "end": 68.74,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2131
+ }
+}

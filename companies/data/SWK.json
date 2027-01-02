@@ -1,0 +1,75 @@
+{
+ "ticker": "SWK",
+ "name": "Stanley Black & Decker, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Tools & Accessories",
+ "summary": "Stanley Black & Decker, Inc. provides hand tools, power tools, outdoor products, and related accessories in the United States, Canada, Other Americas, Europe, and Asia. Its Tools & Outdoor segment offers professional grade corded and cordless electric power tools and equipment, including drills, impact wrenches and drivers, grinders, saws, routers, concrete prep and placement tools, and sanders; pneumatic tools and fasteners; corded and cordless electric power tools; household power tools, hand-held vacuums, and small appliances; leveling and layout tools, planes, hammers, demolition tools, clamps, vises, knives, saws, chisels, and industrial and automotive tools; drill, screwdriver, router bits, abrasives, saw blades, and threading products; tool boxes, sawhorses, medical cabinets, and engineered storage solutions; and electric and gas-powered lawn and garden products. This segment sells its products under the DEWALT, CRAFTSMAN, CUB CADET, STANLEY, BLACK+DECKER, and HUSTLER brands through retailers, third-party distributors, independent dealers, and a direct sales force. Its Industrial segment provides threaded fasteners, blind rivets and tools, blind inserts and tools, drawn arc weld studs and systems, engineered plastic and mechanical fasteners, self-piercing riveting systems, precision nut running systems, micro fasteners, high-strength structural fasteners, axel swage, latches, heat shields, pins, couplings, fitting, and other engineered products. This segment sells its ",
+ "market_cap": 14408664064,
+ "price": 96.9,
+ "dividend_yield": 3.47,
+ "employees": 43500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 15130400000.0,
+  "2024": 15365700000.0,
+  "2023": 15781100000.0,
+  "2022": 16947400000.0
+ },
+ "gross_profit": {
+  "2025": 4588300000.0,
+  "2024": 4514400000.0,
+  "2023": 3932600000.0,
+  "2022": 4284100000.0
+ },
+ "pretax_income": {
+  "2025": 417900000.0,
+  "2024": 241100000.0,
+  "2023": -375700000.0,
+  "2022": 37900000.0
+ },
+ "net_income": {
+  "2025": 401900000.0,
+  "2024": 294300000.0,
+  "2023": -310500000.0,
+  "2022": 1062500000.0
+ },
+ "operating_income": {
+  "2025": 1255400000.0,
+  "2024": 1181700000.0,
+  "2023": 641900000.0,
+  "2022": 914100000.0
+ },
+ "ebitda": {
+  "2025": 1725500000.0,
+  "2024": 1501500000.0,
+  "2023": 1133800000.0,
+  "2022": 1266200000.0
+ },
+ "total_debt": {
+  "2025": 5996800000.0,
+  "2024": 6229600000.0,
+  "2023": 7304600000.0,
+  "2022": 7571100000.0
+ },
+ "cash": {
+  "2025": 280100000.0,
+  "2024": 290500000.0,
+  "2023": 449400000.0,
+  "2022": 395600000.0
+ },
+ "equity": {
+  "2025": 9054600000.0,
+  "2024": 8719900000.0,
+  "2023": 9056100000.0,
+  "2022": 9712100000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 74.28,
+  "end": 96.9,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3045
+ }
+}

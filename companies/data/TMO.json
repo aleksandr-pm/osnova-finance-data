@@ -1,0 +1,75 @@
+{
+ "ticker": "TMO",
+ "name": "Thermo Fisher Scientific Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Diagnostics & Research",
+ "summary": "Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services. The Life Sciences Solutions segment includes reagents, instruments, and consumables for biological and medical research; discovery and production of drugs and vaccines; and diagnosis of infections and diseases. Its Analytical Instruments segment provides instruments, consumables, software, and services for pharmaceutical, biotechnology, academic, government, environmental, and other research and industrial markets, as well as clinical laboratories. The Specialty Diagnostics segment offers clinical diagnostics products, such as liquid ready-to-use and lyophilized immunodiagnostic reagent kits, calibrators, controls, protein detection assays, and instruments; immunodiagnostic offerings comprising developing, manufacturing, and marketing of complete blood-test systems for the clinical diagnosis and monitoring of allergy, asthma and autoimmune diseases; microbiology offerings, such as dehydrated and prepared culture media, collection and transport systems, instrumentation and consumables to detect pathogens in blood, diagnostic and rapid direct specimen tests, quality-control products, and associated products; transplant diagnostics products, including hum",
+ "market_cap": 266904813568,
+ "price": 720.36,
+ "dividend_yield": 0.26,
+ "employees": 125000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 44556000000.0,
+  "2024": 42879000000.0,
+  "2023": 42857000000.0,
+  "2022": 44915000000.0
+ },
+ "gross_profit": {
+  "2025": 18239000000.0,
+  "2024": 17702000000.0,
+  "2023": 17100000000.0,
+  "2022": 18971000000.0
+ },
+ "pretax_income": {
+  "2025": 7308000000.0,
+  "2024": 7037000000.0,
+  "2023": 6298000000.0,
+  "2022": 7835000000.0
+ },
+ "net_income": {
+  "2025": 6704000000.0,
+  "2024": 6335000000.0,
+  "2023": 5995000000.0,
+  "2022": 6950000000.0
+ },
+ "operating_income": {
+  "2025": 8110000000.0,
+  "2024": 7717000000.0,
+  "2023": 7318000000.0,
+  "2022": 8507000000.0
+ },
+ "ebitda": {
+  "2025": 11856000000.0,
+  "2024": 11893000000.0,
+  "2023": 11584000000.0,
+  "2022": 12217000000.0
+ },
+ "total_debt": {
+  "2025": 39385000000.0,
+  "2024": 31275000000.0,
+  "2023": 34917000000.0,
+  "2022": 34488000000.0
+ },
+ "cash": {
+  "2025": 9852000000.0,
+  "2024": 4009000000.0,
+  "2023": 8077000000.0,
+  "2022": 8524000000.0
+ },
+ "equity": {
+  "2025": 53407000000.0,
+  "2024": 49585000000.0,
+  "2023": 46735000000.0,
+  "2022": 43978000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 579.45,
+  "end": 720.36,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2432
+ }
+}

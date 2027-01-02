@@ -1,0 +1,75 @@
+{
+ "ticker": "YELP",
+ "name": "Yelp Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "summary": "Yelp Inc. operates a platform that connects consumers with local businesses in the United States and internationally. Its platform covers various categories, including restaurants, shopping, beauty and fitness, health, and other categories, as well as home, local, auto, professional, pets, events, real estate, and financial services. It provides free and paid advertising products to businesses, which include cost-per-click advertising and multi-location Ad products, RepairPal network, and business listing pages. The company also offers Yelp Connect that provides advertisers with a channel to market new offerings, such as new menu items and specials, and communicate business updates to customers; Yelp Guaranteed that provides limited coverage to consumers who hire a yelp guaranteed business through request-a-quote in the event; Nearby Jobs solutions; Yelp Guest Manager, a subscription-based suite of front-of-house management tools for restaurants, nightlife, and certain other venues, which include online reservations, a waitlist management solution, as well as through hostless kiosks, and seating and server rotation management tools; Yelp Fusion Insights program that offers business owners local analytics and insights; and Yelp Fusion, which offers free access to basic information through publicly available APIs and paid access to content and data for consumer-facing enterprise use. In addition, it provides content licensing and consumer-interactive tools. Further, the company",
+ "market_cap": 957440192,
+ "price": 17.57,
+ "dividend_yield": 0.0,
+ "employees": 5168,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1464955000.0,
+  "2024": 1412064000.0,
+  "2023": 1337062000.0,
+  "2022": 1193506000.0
+ },
+ "gross_profit": {
+  "2025": 1322359000.0,
+  "2024": 1288380000.0,
+  "2023": 1222833000.0,
+  "2022": 1087801000.0
+ },
+ "pretax_income": {
+  "2025": 204029000.0,
+  "2024": 182960000.0,
+  "2023": 105082000.0,
+  "2022": 66778000.0
+ },
+ "net_income": {
+  "2025": 145600000.0,
+  "2024": 132850000.0,
+  "2023": 99173000.0,
+  "2022": 36347000.0
+ },
+ "operating_income": {
+  "2025": 184521000.0,
+  "2024": 151045000.0,
+  "2023": 79043000.0,
+  "2022": 58353000.0
+ },
+ "ebitda": {
+  "2025": 245011000.0,
+  "2024": 203444000.0,
+  "2023": 149311000.0,
+  "2022": 136145000.0
+ },
+ "total_debt": {
+  "2025": 24877000.0,
+  "2024": 43149000.0,
+  "2023": 87299000.0,
+  "2022": 126335000.0
+ },
+ "cash": {
+  "2025": 216062000.0,
+  "2024": 217325000.0,
+  "2023": 313911000.0,
+  "2022": 306379000.0
+ },
+ "equity": {
+  "2025": 710852000.0,
+  "2024": 743969000.0,
+  "2023": 749534000.0,
+  "2022": 710324000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 30.39,
+  "end": 17.57,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4218
+ }
+}

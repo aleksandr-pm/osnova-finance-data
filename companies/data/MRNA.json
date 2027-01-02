@@ -1,0 +1,75 @@
+{
+ "ticker": "MRNA",
+ "name": "Moderna, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Biotechnology",
+ "summary": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseases vaccines, such as lyme vaccines. It also provides oncology therapeutics, such as intismeran autogene, cancer antigen therapy, t-cell engager, and cell therapy enhancer; and rare disease products, including propionic and methylmalonic acidemia, and cystic fibrosis. It has strategic alliances and collaborations with Merck & Co., Inc; Vertex Pharmaceuticals Incorporated; Vertex Pharmaceuticals (Europe) Limited; immatics N.V.; Defense Advanced Research Projects Agency; Biomedical Advanced Research and Development Authority; Institute for Life Changing Medicines; The Bill & Melinda Gates Foundation; and OpenAI. The company was formerly known as Moderna Therapeutics, Inc. and changed its name to Moderna, Inc. in August 2018. Moderna, Inc. was founded in 2010 and is headquartered in Cambridge, Massachusetts.",
+ "market_cap": 103182385152,
+ "price": 255.01,
+ "dividend_yield": 0.0,
+ "employees": 4700,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1944000000.0,
+  "2024": 3236000000.0,
+  "2023": 6848000000.0,
+  "2022": 19263000000.0
+ },
+ "gross_profit": {
+  "2025": 1054000000.0,
+  "2024": 1735000000.0,
+  "2023": 2061000000.0,
+  "2022": 13459000000.0
+ },
+ "pretax_income": {
+  "2025": -2768000000.0,
+  "2024": -3607000000.0,
+  "2023": -3942000000.0,
+  "2022": 9575000000.0
+ },
+ "net_income": {
+  "2025": -2822000000.0,
+  "2024": -3561000000.0,
+  "2023": -4714000000.0,
+  "2022": 8362000000.0
+ },
+ "operating_income": {
+  "2025": -3074000000.0,
+  "2024": -3945000000.0,
+  "2023": -4239000000.0,
+  "2022": 9420000000.0
+ },
+ "ebitda": {
+  "2025": -2538000000.0,
+  "2024": -3338000000.0,
+  "2023": -3618000000.0,
+  "2022": 9768000000.0
+ },
+ "total_debt": {
+  "2025": 1305000000.0,
+  "2024": 747000000.0,
+  "2023": 1243000000.0,
+  "2022": 1200000000.0
+ },
+ "cash": {
+  "2025": 2595000000.0,
+  "2024": 1927000000.0,
+  "2023": 2907000000.0,
+  "2022": 3205000000.0
+ },
+ "equity": {
+  "2025": 8650000000.0,
+  "2024": 10901000000.0,
+  "2023": 13854000000.0,
+  "2022": 19123000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 29.49,
+  "end": 255.01,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 7.6473
+ }
+}

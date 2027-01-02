@@ -1,0 +1,70 @@
+{
+ "ticker": "NWSA",
+ "name": "News Corporation",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Entertainment",
+ "summary": "News Corporation, a media and information services company, creates and distributes authoritative and engaging content, and other products and services for consumers and businesses in the United States, Canada, Europe, Australasia, and internationally. It operates through five segments: Dow Jones, Digital Real Estate Services, Book Publishing, News Media, and Other. The company distributes news, data, and business information under The Wall Street Journal, Barron's, MarketWatch, Investor's Business Daily, Dow Jones Risk & Compliance, Dow Jones Energy, Factiva, and Dow Jones Newswires brands through various media channels, including websites, mobile apps, newspapers, newswires, newsletters, magazines, proprietary databases, live journalism, video, and podcasts. It also provides property and property-related services on its websites and mobile apps, such as realestate.com.au, realcommercial.com.au, Flatmates.com.au, and property portals, as well as residential, commercial, and share property websites; mortgage broking offering and property-related data services to the financial sector; and Realtor.com, RealPRO Select, Connections Plus, Listing Toolkit products, RealChoice Selling, and Realtor.com +. In addition, the company publishes and distributes consumer books comprising general fiction, nonfiction, and children and religious publishing through print and digital formats under the Harper, William Morrow, Mariner, HarperCollins Children's Books, Avon, Harlequin and Christian ",
+ "market_cap": 13984933888,
+ "price": 26.12,
+ "dividend_yield": 0.77,
+ "employees": 21700,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 9028000000.0,
+  "2025": 8452000000.0,
+  "2024": 8252000000.0,
+  "2023": 8012000000.0
+ },
+ "gross_profit": {},
+ "pretax_income": {
+  "2026": 1046000000.0,
+  "2025": 923000000.0,
+  "2024": 585000000.0,
+  "2023": 380000000.0
+ },
+ "net_income": {
+  "2026": 573000000.0,
+  "2025": 1180000000.0,
+  "2024": 266000000.0,
+  "2023": 149000000.0
+ },
+ "operating_income": {
+  "2026": 1142000000.0,
+  "2025": 956000000.0,
+  "2024": 801000000.0,
+  "2023": 674000000.0
+ },
+ "ebitda": {
+  "2026": 1760000000.0,
+  "2025": 1439000000.0,
+  "2024": 1387000000.0,
+  "2023": 1219000000.0
+ },
+ "total_debt": {
+  "2026": 2915000000.0,
+  "2025": 2940000000.0,
+  "2024": 3103000000.0,
+  "2023": 4207000000.0
+ },
+ "cash": {
+  "2026": 2095000000.0,
+  "2025": 2403000000.0,
+  "2024": 1872000000.0,
+  "2023": 1833000000.0
+ },
+ "equity": {
+  "2026": 8526000000.0,
+  "2025": 8774000000.0,
+  "2024": 8120000000.0,
+  "2023": 8064000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 26.12,
+  "end": 26.12,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0
+ }
+}

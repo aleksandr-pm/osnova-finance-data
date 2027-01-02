@@ -1,0 +1,75 @@
+{
+ "ticker": "RMD",
+ "name": "ResMed Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Instruments & Supplies",
+ "summary": "ResMed Inc. engages in the digital health and cloud-connected medical devices business in the United States and internationally. It operates in two segments, Sleep and Breathing Health, and Residential Care Software. The company offers sleep recorders for the diagnosis and titration of sleep apnea in sleep clinics, hospitals, and at home, including ApneaLink Air, a portable diagnostic device that measures oximetry, respiratory effort, pulse, nasal flow, and snoring; NightOwl, a portable, cloud-connected, and disposable diagnostic device that measures AHI based on derived peripheral arterial tone, actigraphy, and oximetry; and EasyCare Tx, a sleep lab solution. It also provides AirView, a cloud-based system that enables remote monitoring and changing of patients' device settings; myAir, a personalized therapy management application for patients with sleep apnea that provides support, education, and troubleshooting tools for increased patient engagement and improved compliance; and connectivity module which provides a cellular connection between compatible ventilation devices and AirView system. In addition, the company offers Brightree solutions which are solutions and services for organizations in home medical equipment and pharmacy, orthotic and prosthetic, and home infusion; HEALTHCAREfirst solutions that offers electronic health record, software, billing and coding services, and advanced analytics that enables home health and hospice agencies to optimize clinical, financia",
+ "market_cap": 33397614592,
+ "price": 237.44,
+ "dividend_yield": 1.11,
+ "employees": 11370,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 5653443000.0,
+  "2025": 5146327000.0,
+  "2024": 4685297000.0,
+  "2023": 4222993000.0
+ },
+ "gross_profit": {
+  "2026": 3451739000.0,
+  "2025": 3054970000.0,
+  "2024": 2655303000.0,
+  "2023": 2355662000.0
+ },
+ "pretax_income": {
+  "2026": 1919416000.0,
+  "2025": 1677566000.0,
+  "2024": 1264798000.0,
+  "2023": 1101664000.0
+ },
+ "net_income": {
+  "2026": 1523293000.0,
+  "2025": 1400723000.0,
+  "2024": 1020951000.0,
+  "2023": 897556000.0
+ },
+ "operating_income": {
+  "2026": 1908460000.0,
+  "2025": 1685363000.0,
+  "2024": 1384121000.0,
+  "2023": 1151997000.0
+ },
+ "ebitda": {
+  "2026": 2174357000.0,
+  "2025": 1921174000.0,
+  "2024": 1664558000.0,
+  "2023": 1349458000.0
+ },
+ "total_debt": {
+  "2026": 825919000.0,
+  "2025": 851813000.0,
+  "2024": 873935000.0,
+  "2023": 1579908000.0
+ },
+ "cash": {
+  "2026": 1469234000.0,
+  "2025": 1209450000.0,
+  "2024": 238361000.0,
+  "2023": 227891000.0
+ },
+ "equity": {
+  "2026": 6585393000.0,
+  "2025": 5967859000.0,
+  "2024": 4864043000.0,
+  "2023": 4129903000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 240.87,
+  "end": 237.44,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0142
+ }
+}

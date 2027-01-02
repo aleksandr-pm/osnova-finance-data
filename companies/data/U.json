@@ -1,0 +1,75 @@
+{
+ "ticker": "U",
+ "name": "Unity Software Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Unity Software Inc. operates a platform to develop, deploy, and grow games and interactive experiences for mobile phones, PCs, consoles, and extended reality devices in the United States, China, Hong Kong, Taiwan, Europe, the Middle East, Africa, the Asia Pacific, Canada, and Latin America. The company's platform offers artificial intelligence solutions that support developers through the entire development lifecycle, which includes prototyping, live service operation, user acquisition, and monetization. It also provides Create Solutions, a set of tools and services used to build, ship, and run real-time 2D and 3D content; and Grow Solutions, which allows customers to grow and engage their user base and monetize their content. In addition, the company offers enterprise support and consumption services; professional services, including consulting, platform integration, training, and custom application and workflow development services; and advertising and game publishing services. It provides its solutions directly through its online store, field sales operations, independent distributors, and resellers. The company serves enterprises, mid-market companies, government, and non-profit institutions; mid-sized, small, and independent businesses; and individuals from various industries. Unity Software Inc. was founded in 2004 and is headquartered in San Francisco, California.",
+ "market_cap": 23411963904,
+ "price": 52.75,
+ "dividend_yield": 0.0,
+ "employees": 4412,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1849648000.0,
+  "2024": 1813255000.0,
+  "2023": 2187317000.0,
+  "2022": 1391024000.0
+ },
+ "gross_profit": {
+  "2025": 1371909000.0,
+  "2024": 1332402000.0,
+  "2023": 1453595000.0,
+  "2022": 948524000.0
+ },
+ "pretax_income": {
+  "2025": -395198000.0,
+  "2024": -667133000.0,
+  "2023": -797845000.0,
+  "2022": -882425000.0
+ },
+ "net_income": {
+  "2025": -402765000.0,
+  "2024": -664114000.0,
+  "2023": -822011000.0,
+  "2022": -921062000.0
+ },
+ "operating_income": {
+  "2025": -479053000.0,
+  "2024": -755149000.0,
+  "2023": -832794000.0,
+  "2022": -882213000.0
+ },
+ "ebitda": {
+  "2025": 89753000.0,
+  "2024": -234611000.0,
+  "2023": -209349000.0,
+  "2022": -663445000.0
+ },
+ "total_debt": {
+  "2025": 2235350000.0,
+  "2024": 2238922000.0,
+  "2023": 2711750000.0,
+  "2022": 2707171000.0
+ },
+ "cash": {
+  "2025": 2055840000.0,
+  "2024": 1517672000.0,
+  "2023": 1590325000.0,
+  "2022": 1485084000.0
+ },
+ "equity": {
+  "2025": 3237432000.0,
+  "2024": 3190671000.0,
+  "2023": 3182642000.0,
+  "2022": 3528268000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 44.17,
+  "end": 52.75,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1942
+ }
+}

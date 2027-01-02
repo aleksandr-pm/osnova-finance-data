@@ -1,0 +1,74 @@
+{
+ "ticker": "COUR",
+ "name": "Coursera, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Education & Training Services",
+ "summary": "Coursera, Inc. operates an online learning platform that provides education and skills training in the United States, Europe, the Middle East, Africa, the Asia Pacific, and internationally. It operates through Consumer and Enterprise segments. The company offers guided projects, courses, and specializations; online bachelor's and master's degrees; postgraduate diplomas; and certificates for entry-level professional, non-entry level professional, university, and MasterTrack programs in the domains of business, computer science, technology, and data science through Coursera.org for Individuals, Coursera Plus, Coursera for Enterprise, Coursera for Business, Coursera for Campus, and Coursera for Government; Helix, AI-native platform connecting skills discovery and personalized learning to verified capability and business outcomes. It offers its products to individuals, businesses, institutions, employers, colleges and universities, organizations, and governments. The company was formerly known as Dkandu, Inc. and changed its name to Coursera, Inc. in April 2012. Coursera, Inc. was incorporated in 2011 and is headquartered in Mountain View, California.",
+ "market_cap": 982804032,
+ "price": 3.88,
+ "dividend_yield": 0.0,
+ "employees": 1307,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 757500000.0,
+  "2024": 694700000.0,
+  "2023": 635800000.0,
+  "2022": 523756000.0
+ },
+ "gross_profit": {
+  "2025": 413400000.0,
+  "2024": 371400000.0,
+  "2023": 329800000.0,
+  "2022": 331479000.0
+ },
+ "pretax_income": {
+  "2025": -45900000.0,
+  "2024": -78500000.0,
+  "2023": -111200000.0,
+  "2022": -170637000.0
+ },
+ "net_income": {
+  "2025": -51000000.0,
+  "2024": -79500000.0,
+  "2023": -116600000.0,
+  "2022": -175357000.0
+ },
+ "operating_income": {
+  "2025": -78300000.0,
+  "2024": -104300000.0,
+  "2023": -151400000.0,
+  "2022": -167231000.0
+ },
+ "ebitda": {
+  "2025": -50400000.0,
+  "2024": -70300000.0,
+  "2023": -134900000.0,
+  "2022": -138579000.0
+ },
+ "total_debt": {
+  "2024": 3064000.0,
+  "2023": 6596000.0,
+  "2022": 14449000.0
+ },
+ "cash": {
+  "2025": 792600000.0,
+  "2024": 726100000.0,
+  "2023": 656321000.0,
+  "2022": 320817000.0
+ },
+ "equity": {
+  "2025": 635700000.0,
+  "2024": 597400000.0,
+  "2023": 616194000.0,
+  "2022": 694575000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 7.36,
+  "end": 3.88,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4728
+ }
+}

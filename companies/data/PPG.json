@@ -1,0 +1,75 @@
+{
+ "ticker": "PPG",
+ "name": "PPG Industries, Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Specialty Chemicals",
+ "summary": "PPG Industries, Inc. manufactures and distributes paints, coatings, and specialty materials in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through three segments: Global Architectural Coatings, Performance Coatings, and Industrial Coatings. The Global Architectural Coatings segment supplies a variety of decorative coatings, adhesives, sealants, and finishes, as well as paint strippers, stains, and related chemicals. Its Performance Coatings segment offers aerospace coatings, automotive refinishing coatings, protective and marine coatings, and traffic solutions comprising paints, thermoplastics, raised pavement markers, and other technologies for pavement marking. The Industrial Coatings segment provides automotive OEM coatings, industrial coatings, and packaging coatings, as well as specialty products, such as optical monomers and coatings, low-friction coatings, and other specialty products. The company delivers its products to company-owned stores, home centers and other consumer retail outlets, paint dealers, concessionaires and independent distributors, company-owned distribution networks, and directly to manufacturing companies and retail customers. PPG Industries, Inc. was incorporated in 1883 and is headquartered in Pittsburgh, Pennsylvania.",
+ "market_cap": 25125165056,
+ "price": 113.74,
+ "dividend_yield": 2.6,
+ "employees": 43500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 15875000000.0,
+  "2024": 15845000000.0,
+  "2023": 16242000000.0,
+  "2022": 15614000000.0
+ },
+ "gross_profit": {
+  "2025": 6559000000.0,
+  "2024": 6593000000.0,
+  "2023": 6564000000.0,
+  "2022": 5639000000.0
+ },
+ "pretax_income": {
+  "2025": 2045000000.0,
+  "2024": 1852000000.0,
+  "2023": 1690000000.0,
+  "2022": 1355000000.0
+ },
+ "net_income": {
+  "2025": 1576000000.0,
+  "2024": 1116000000.0,
+  "2023": 1270000000.0,
+  "2022": 1026000000.0
+ },
+ "operating_income": {
+  "2025": 2169000000.0,
+  "2024": 2287000000.0,
+  "2023": 2225000000.0,
+  "2022": 1666000000.0
+ },
+ "ebitda": {
+  "2025": 2849000000.0,
+  "2024": 2941000000.0,
+  "2023": 2616000000.0,
+  "2022": 2284000000.0
+ },
+ "total_debt": {
+  "2025": 7896000000.0,
+  "2024": 6395000000.0,
+  "2023": 6599000000.0,
+  "2022": 7635000000.0
+ },
+ "cash": {
+  "2025": 2163000000.0,
+  "2024": 1270000000.0,
+  "2023": 1493000000.0,
+  "2022": 1099000000.0
+ },
+ "equity": {
+  "2025": 7941000000.0,
+  "2024": 6785000000.0,
+  "2023": 7832000000.0,
+  "2022": 6592000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 102.46,
+  "end": 113.74,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1101
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "MCHP",
+ "name": "Microchip Technology Incorporated",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Microchip Technology Incorporated develops, manufactures, and sells smart, connected, and secure embedded control solutions in the Americas, Europe, and Asia. It operates in two segments, Semiconductor Products and Technology Licensing. The company offers general-purpose 8-bit, 16-bit, 32-bit, and 64-bit mixed-signal microcontrollers; 32-bit and 64-bit embedded mixed-signal microprocessors; and specialized mixed-signal microcontrollers for automotive, industrial, computing, communications, lighting, power supplies, motor control, human-machine interface, security, wired connectivity, and wireless connectivity applications. It also provides analog products, including power management, linear, mixed-signal, high voltage, thermal management, discrete diodes and MOSFETs, radio frequency (RF), gate drivers, safety, security, timing, application-specific standard products, USB, Ethernet, wireless, and other interface products; field-programmable gate array (FPGA) products; and application development tools that enable system designers to program mixed-signal microcontroller, FPGA, and microprocessor products. In addition, the company offers memory products consisting of serial electrically erasable programmable read-only memory, serial flash memories, parallel flash memories, serial static random-access memory, and electrically erasable random-access memory for footprint devices. Further, it licenses its SuperFlash embedded flash and non-volatile memory technologies to foundries, i",
+ "market_cap": 35396304896,
+ "price": 65.04,
+ "dividend_yield": 2.8,
+ "employees": 17900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 4713100000.0,
+  "2025": 4401600000.0,
+  "2024": 7634400000.0,
+  "2023": 8438700000.0
+ },
+ "gross_profit": {
+  "2026": 2721100000.0,
+  "2025": 2467900000.0,
+  "2024": 4995700000.0,
+  "2023": 5697900000.0
+ },
+ "pretax_income": {
+  "2026": 273500000.0,
+  "2025": 38900000.0,
+  "2024": 2365900000.0,
+  "2023": 2909700000.0
+ },
+ "net_income": {
+  "2026": 118800000.0,
+  "2025": -2700000.0,
+  "2024": 1906900000.0,
+  "2023": 2237700000.0
+ },
+ "operating_income": {
+  "2026": 529800000.0,
+  "2025": 375500000.0,
+  "2024": 2558700000.0,
+  "2023": 3112000000.0
+ },
+ "ebitda": {
+  "2026": 1217900000.0,
+  "2025": 1121300000.0,
+  "2024": 3436300000.0,
+  "2023": 4106800000.0
+ },
+ "total_debt": {
+  "2026": 5535200000.0,
+  "2025": 5666100000.0,
+  "2024": 6032400000.0,
+  "2023": 6471400000.0
+ },
+ "cash": {
+  "2026": 240300000.0,
+  "2025": 771700000.0,
+  "2024": 319700000.0,
+  "2023": 234000000.0
+ },
+ "equity": {
+  "2026": 6432400000.0,
+  "2025": 7078300000.0,
+  "2024": 6657800000.0,
+  "2023": 6513600000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 63.72,
+  "end": 65.04,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0207
+ }
+}

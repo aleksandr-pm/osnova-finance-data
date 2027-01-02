@@ -1,0 +1,75 @@
+{
+ "ticker": "EL",
+ "name": "The Estée Lauder Companies Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "The Estée Lauder Companies Inc. manufactures, markets, and sells skin care, makeup, fragrance, and hair care products worldwide. The company provides skin care products, including moisturizers, serums, cleansers, toners, eye care, body care, exfoliators, acne care and oil correctors, facial masks, and sun care products; and makeup products, such as foundations, powders, concealers and setting sprays, lipsticks, lip liners and lip glosses, mascaras, and eyeshadows and eyeliners, as well as compacts, brushes, and other makeup tools. It also offers fragrance products in various forms comprising parfum, eau de parfum, eau de toilette, eau de cologne, and body spray, as well as lotions, creams, powders, candles and soaps; and hair care products, including shampoos, conditioners, styling products, treatment, finishing sprays, and hair color products, as well as sells ancillary products and services. The company provides its products under the La Mer, Jo Malone London, TOM FORD, AERIN Beauty, Le Labo, Editions de Parfums Frédéric Malle, KILIAN PARIS, BALMAIN Beauty, Estée Lauder, Clinique, M·A·C, The Ordinary, Aveda, Bobbi Brown Cosmetics, Too Faced, Dr.Jart+, Bumble and bumble, Smashbox, Darphin Paris, Lab Series, Avestan, Loopha, Origins, NIOD, Aramis, and GLAMGLOW brands. It sells its products through department stores, duty-free retailers, specialty multi retailers, online pure players, upscale perfumeries and pharmacies, and top-tier salons and spas, as well as direct-to-consum",
+ "market_cap": 36519288832,
+ "price": 100.79,
+ "dividend_yield": 1.39,
+ "employees": 37950,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 15049000000.0,
+  "2025": 14326000000.0,
+  "2024": 15608000000.0,
+  "2023": 15910000000.0
+ },
+ "gross_profit": {
+  "2026": 11362000000.0,
+  "2025": 10597000000.0,
+  "2024": 11184000000.0,
+  "2023": 11346000000.0
+ },
+ "pretax_income": {
+  "2026": 517000000.0,
+  "2025": -1040000000.0,
+  "2024": 772000000.0,
+  "2023": 1397000000.0
+ },
+ "net_income": {
+  "2026": 182000000.0,
+  "2025": -1133000000.0,
+  "2024": 390000000.0,
+  "2023": 1006000000.0
+ },
+ "operating_income": {
+  "2026": 1677000000.0,
+  "2025": 1141000000.0,
+  "2024": 1563000000.0,
+  "2023": 1771000000.0
+ },
+ "ebitda": {
+  "2026": 2544000000.0,
+  "2025": 2072000000.0,
+  "2024": 2568000000.0,
+  "2023": 2658000000.0
+ },
+ "total_debt": {
+  "2026": 9246000000.0,
+  "2025": 9467000000.0,
+  "2024": 9826000000.0,
+  "2023": 10169000000.0
+ },
+ "cash": {
+  "2026": 3498000000.0,
+  "2025": 2921000000.0,
+  "2024": 3395000000.0,
+  "2023": 4029000000.0
+ },
+ "equity": {
+  "2026": 3806000000.0,
+  "2025": 3865000000.0,
+  "2024": 5314000000.0,
+  "2023": 5585000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 104.72,
+  "end": 100.79,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0375
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "DKS",
+ "name": "DICK'S Sporting Goods, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Specialty Retail",
+ "summary": "DICK'S Sporting Goods, Inc., together with its subsidiaries, operates as an omni-channel sporting goods retailer primarily in the United States. It provides hardlines, including sporting goods equipment, fitness equipment, golf equipment, and fishing gear products; and apparel. The company also offers footwear and accessories, such as athletic shoes for running, walking, tennis, fitness and cross training, basketball, and hiking; and specialty footwear comprising casual footwear and a complete line of cleats for team sports. In addition, it owns and operates Sporting Goods, Golf Galaxy, Public Lands, Moosejaw, and Going Going Gone! specialty concept stores; and DICK'S House of Sport and Golf Galaxy Performance Center, as well as GameChanger, a youth sports mobile app for live streaming, scheduling, communications, and scorekeeping. Further, the company owns and operates Foot Locker, which includes Foot Locker, Kids Foot Locker, Champs Sports, WSS and atmos banners. It offers its products online, as well as through its mobile apps. The company was formerly known as Dick'S Clothing and Sporting Goods, Inc. and changed its name to DICK'S Sporting Goods, Inc. in April 1999. DICK'S Sporting Goods, Inc. was incorporated in 1948 and is headquartered in Coraopolis, Pennsylvania.",
+ "market_cap": 10155102208,
+ "price": 121.95,
+ "dividend_yield": 4.1,
+ "employees": 31600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 17215120000.0,
+  "2025": 13442849000.0,
+  "2024": 12984399000.0,
+  "2023": 12368198000.0
+ },
+ "gross_profit": {
+  "2026": 5667262000.0,
+  "2025": 4825696000.0,
+  "2024": 4533735000.0,
+  "2023": 4284558000.0
+ },
+ "pretax_income": {
+  "2026": 1141973000.0,
+  "2025": 1519033000.0,
+  "2024": 1318151000.0,
+  "2023": 1383748000.0
+ },
+ "net_income": {
+  "2026": 849239000.0,
+  "2025": 1165308000.0,
+  "2024": 1046519000.0,
+  "2023": 1043138000.0
+ },
+ "operating_income": {
+  "2026": 1329100000.0,
+  "2025": 1531424000.0,
+  "2024": 1350205000.0,
+  "2023": 1484705000.0
+ },
+ "ebitda": {
+  "2026": 1928057000.0,
+  "2025": 2029921000.0,
+  "2024": 1837947000.0,
+  "2023": 1866129000.0
+ },
+ "total_debt": {
+  "2026": 7746643000.0,
+  "2025": 4487760000.0,
+  "2024": 4263830000.0,
+  "2023": 4205135000.0
+ },
+ "cash": {
+  "2026": 1353226000.0,
+  "2025": 1689940000.0,
+  "2024": 1801220000.0,
+  "2023": 1924386000.0
+ },
+ "equity": {
+  "2026": 5540120000.0,
+  "2025": 3198264000.0,
+  "2024": 2617281000.0,
+  "2023": 2524623000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 197.97,
+  "end": 121.95,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.384
+ }
+}

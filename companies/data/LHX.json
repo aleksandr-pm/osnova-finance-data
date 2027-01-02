@@ -1,0 +1,75 @@
+{
+ "ticker": "LHX",
+ "name": "L3Harris Technologies, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "L3Harris Technologies, Inc. provides mission-critical solutions for government and commercial customers worldwide. It operates through three segments: Space & Mission Systems (SMS), Communications & Spectrum Dominance (CSD), and Missile Solutions (MSL). The SMS segment integrates satellite and payload capabilities, including missile warning and defense, with maritime, air special missions, and other global defense and civil government programs. Its MSL segment unites propulsion, hypersonic, and other advanced missile technologies. The CSD segment provides tactical radios, software, waveforms, satellite terminals, and end-to-end battlefield systems for the U.S. Department of Defense, international, federal, and state agency customers; broadband communications; integrated vision solutions, such as helmet-mounted integrated night vision goggles with image intensifier tubes and weapon-mounted sights, aiming lasers, and range finders; and public safety radios and system applications and equipment. The company was formerly known as Harris Corporation and changed its name to L3Harris Technologies, Inc. in June 2019. L3Harris Technologies, Inc. was founded in 1895 and is headquartered in Melbourne, Florida.",
+ "market_cap": 50925899776,
+ "price": 273.5,
+ "dividend_yield": 1.83,
+ "employees": 45000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 21865000000.0,
+  "2024": 21325000000.0,
+  "2023": 19419000000.0,
+  "2022": 17062000000.0
+ },
+ "gross_profit": {
+  "2025": 5625000000.0,
+  "2024": 5524000000.0,
+  "2023": 5113000000.0,
+  "2022": 4927000000.0
+ },
+ "pretax_income": {
+  "2025": 1932000000.0,
+  "2024": 1597000000.0,
+  "2023": 1221000000.0,
+  "2022": 1273000000.0
+ },
+ "net_income": {
+  "2025": 1606000000.0,
+  "2024": 1502000000.0,
+  "2023": 1227000000.0,
+  "2022": 1062000000.0
+ },
+ "operating_income": {
+  "2025": 2150000000.0,
+  "2024": 2015000000.0,
+  "2023": 1800000000.0,
+  "2022": 1929000000.0
+ },
+ "ebitda": {
+  "2025": 3793000000.0,
+  "2024": 3658000000.0,
+  "2023": 3304000000.0,
+  "2022": 3292000000.0
+ },
+ "total_debt": {
+  "2025": 11116000000.0,
+  "2024": 12236000000.0,
+  "2023": 13125000000.0,
+  "2022": 7045000000.0
+ },
+ "cash": {
+  "2025": 1069000000.0,
+  "2024": 615000000.0,
+  "2023": 560000000.0,
+  "2022": 880000000.0
+ },
+ "equity": {
+  "2025": 19635000000.0,
+  "2024": 19514000000.0,
+  "2023": 18765000000.0,
+  "2022": 18523000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 293.57,
+  "end": 273.5,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0684
+ }
+}

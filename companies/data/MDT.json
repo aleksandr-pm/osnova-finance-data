@@ -1,0 +1,75 @@
+{
+ "ticker": "MDT",
+ "name": "Medtronic plc",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Devices",
+ "summary": "Medtronic plc develops, manufactures, and sells device-based medical therapies to healthcare systems, physicians, clinicians, and patients in the United States, Ireland, and internationally. It operates through three segments: The Cardiovascular Portfolio, Neuroscience Portfolio, and Medical Surgical Portfolio. The Cardiovascular Portfolio segment offers implantable cardiac pacemakers, cardioverter defibrillators, and cardiac resynchronization therapy devices; cardiac ablation products; insertable cardiac monitor systems; TYRX products; and remote monitoring and patient-centered software. It also provides aortic valves, surgical valve replacement and repair products, endovascular stent grafts and accessories, and transcatheter pulmonary valves, left atrial appendage exclusion systems, extracorporeal membrane oxygenation (ECMO) systems and percutaneous coronary intervention products, percutaneous angioplasty balloons, and endovenous products. The Neuroscience Portfolio segment offers medical devices and implants, biologic solutions, spinal cord stimulation and brain modulation systems, implantable drug infusion systems, and interventional products, as well as nerve ablation system under the Accurian name. This segment offers its products for spinal surgeons, neurosurgeons, neurologists, pain management specialists, anesthesiologists, orthopedic surgeons, urologists, urogynecologists, and interventional radiologists, as well as ear, nose, and throat specialists, and energy surg",
+ "market_cap": 113564213248,
+ "price": 92.6,
+ "dividend_yield": 3.11,
+ "employees": 90000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 36364000000.0,
+  "2025": 33537000000.0,
+  "2024": 32364000000.0,
+  "2023": 31227000000.0
+ },
+ "gross_profit": {
+  "2026": 23643000000.0,
+  "2025": 21905000000.0,
+  "2024": 21148000000.0,
+  "2023": 20508000000.0
+ },
+ "pretax_income": {
+  "2026": 6136000000.0,
+  "2025": 5628000000.0,
+  "2024": 4837000000.0,
+  "2023": 5364000000.0
+ },
+ "net_income": {
+  "2026": 4801000000.0,
+  "2025": 4662000000.0,
+  "2024": 3676000000.0,
+  "2023": 3758000000.0
+ },
+ "operating_income": {
+  "2026": 6828000000.0,
+  "2025": 6540000000.0,
+  "2024": 5520000000.0,
+  "2023": 5830000000.0
+ },
+ "ebitda": {
+  "2026": 10171000000.0,
+  "2025": 9802000000.0,
+  "2024": 8578000000.0,
+  "2023": 9042000000.0
+ },
+ "total_debt": {
+  "2026": 27961000000.0,
+  "2025": 28516000000.0,
+  "2024": 25024000000.0,
+  "2023": 24364000000.0
+ },
+ "cash": {
+  "2026": 1949000000.0,
+  "2025": 2218000000.0,
+  "2024": 1284000000.0,
+  "2023": 1543000000.0
+ },
+ "equity": {
+  "2026": 49463000000.0,
+  "2025": 48024000000.0,
+  "2024": 50214000000.0,
+  "2023": 51483000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 96.06,
+  "end": 92.6,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.036
+ }
+}

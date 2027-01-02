@@ -1,0 +1,75 @@
+{
+ "ticker": "BALL",
+ "name": "Ball Corporation",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Packaging & Containers",
+ "summary": "Ball Corporation supplies aluminum packaging products for the beverage, personal care, and household products industries in the United States, Brazil, and internationally. The company manufactures and sells aluminum beverage containers to fillers of carbonated soft drinks, beer, energy drinks, and other beverages. It manufactures and sells extruded aluminum aerosol containers, recloseable aluminum bottles, aluminum cups, and aluminum slugs. The company was founded in 1880 and is headquartered in Westminster, Colorado.",
+ "market_cap": 16663863296,
+ "price": 64.02,
+ "dividend_yield": 1.25,
+ "employees": 16000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 13161000000.0,
+  "2024": 11795000000.0,
+  "2023": 12062000000.0,
+  "2022": 13372000000.0
+ },
+ "gross_profit": {
+  "2025": 2578000000.0,
+  "2024": 2441000000.0,
+  "2023": 2308000000.0,
+  "2022": 2250000000.0
+ },
+ "pretax_income": {
+  "2025": 1128000000.0,
+  "2024": 535000000.0,
+  "2023": 614000000.0,
+  "2022": 713000000.0
+ },
+ "net_income": {
+  "2025": 912000000.0,
+  "2024": 4008000000.0,
+  "2023": 707000000.0,
+  "2022": 719000000.0
+ },
+ "operating_income": {
+  "2025": 1390000000.0,
+  "2024": 1183000000.0,
+  "2023": 1171000000.0,
+  "2022": 1101000000.0
+ },
+ "ebitda": {
+  "2025": 2042000000.0,
+  "2024": 1871000000.0,
+  "2023": 1893000000.0,
+  "2022": 1787000000.0
+ },
+ "total_debt": {
+  "2025": 7012000000.0,
+  "2024": 5673000000.0,
+  "2023": 8569000000.0,
+  "2022": 8948000000.0
+ },
+ "cash": {
+  "2025": 1212000000.0,
+  "2024": 885000000.0,
+  "2023": 695000000.0,
+  "2022": 548000000.0
+ },
+ "equity": {
+  "2025": 5421000000.0,
+  "2024": 5862000000.0,
+  "2023": 3769000000.0,
+  "2022": 3461000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 52.97,
+  "end": 64.02,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2086
+ }
+}

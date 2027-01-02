@@ -1,0 +1,75 @@
+{
+ "ticker": "MARA",
+ "name": "MARA Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Capital Markets",
+ "summary": "MARA Holdings, Inc. operates as an energy and digital infrastructure company in North America, the Middle East, Europe, and Latin America. The company leverages Bitcoin Mining and Artificial Intelligence compute to monetize excess energy and underutilized power, optimize power management across operations and support AI inference applications. The company was formerly known as Marathon Digital Holdings, Inc. and changed its name to MARA Holdings, Inc. in August 2024. MARA Holdings, Inc. was incorporated in 2010 and is based in Hallandale Beach, Florida.",
+ "market_cap": 1727832576,
+ "price": 4.46,
+ "dividend_yield": 0.0,
+ "employees": 266,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 907093000.0,
+  "2024": 656378000.0,
+  "2023": 387508000.0,
+  "2022": 117753000.0
+ },
+ "gross_profit": {
+  "2025": 728052000.0,
+  "2024": 558218000.0,
+  "2023": 387508000.0,
+  "2022": -33671000.0
+ },
+ "pretax_income": {
+  "2025": -1368268000.0,
+  "2024": 616503000.0,
+  "2023": 277599000.0,
+  "2022": -718254000.0
+ },
+ "net_income": {
+  "2025": -1311480000.0,
+  "2024": 541253000.0,
+  "2023": 259052000.0,
+  "2022": -694022000.0
+ },
+ "operating_income": {
+  "2025": -822169000.0,
+  "2024": -467599000.0,
+  "2023": -110573000.0,
+  "2022": -116541000.0
+ },
+ "ebitda": {
+  "2025": -25025000.0,
+  "2024": -27943000.0,
+  "2023": 59737000.0,
+  "2022": -36549000.0
+ },
+ "total_debt": {
+  "2025": 3645353000.0,
+  "2024": 2473671000.0,
+  "2023": 326132000.0,
+  "2022": 783514000.0
+ },
+ "cash": {
+  "2025": 547132000.0,
+  "2024": 391771000.0,
+  "2023": 357313000.0,
+  "2022": 103705000.0
+ },
+ "equity": {
+  "2025": 3471720000.0,
+  "2024": 4129033000.0,
+  "2023": 1615921000.0,
+  "2022": 385941000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 8.98,
+  "end": 4.46,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5033
+ }
+}

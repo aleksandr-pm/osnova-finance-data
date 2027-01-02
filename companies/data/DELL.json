@@ -1,0 +1,75 @@
+{
+ "ticker": "DELL",
+ "name": "Dell Technologies Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Computer Hardware",
+ "summary": "Dell Technologies Inc. designs, develops, manufactures, markets, sells, and supports various comprehensive and integrated solutions, products, and services in the Americas, Europe, the Middle East, Asia, and internationally. The company operates through Infrastructure Solutions Group (ISG) and Client Solutions Group (CSG) segments. The ISG segment provides modern and traditional storage solutions, including all-flash, purpose-built, hyper-converged infrastructure, software-defined storage, and general-purpose and AI-optimized servers. This segment also offers networking products and services comprising wide area network infrastructure, data center and edge networking switches, and cables and optics that help its business customers to transform and modernize their infrastructure and complementing its server and storage solutions; and software, peripherals, and services, including consulting and support, and deployment. The CSG segment provides notebooks, desktops, and workstations and branded peripherals that include displays, docking stations, keyboards, mice, webcam and audio devices, and third-party software and peripherals; and configuration, and extended warranties services. The company is involved in originating, collecting, and servicing customer financing arrangements and offers payment and consumption solutions and services, such utility, subscription, as-a-service, leases, and loans, as well as fixed-term leases and loans. It serves enterprises, governmental agencies",
+ "market_cap": 222975098880,
+ "price": 357.6,
+ "dividend_yield": 0.7,
+ "employees": 97000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 113538000000.0,
+  "2025": 95567000000.0,
+  "2024": 88425000000.0,
+  "2023": 102301000000.0
+ },
+ "gross_profit": {
+  "2026": 22707000000.0,
+  "2025": 21250000000.0,
+  "2024": 21069000000.0,
+  "2023": 22686000000.0
+ },
+ "pretax_income": {
+  "2026": 7263000000.0,
+  "2025": 5048000000.0,
+  "2024": 4087000000.0,
+  "2023": 3225000000.0
+ },
+ "net_income": {
+  "2026": 5936000000.0,
+  "2025": 4592000000.0,
+  "2024": 3388000000.0,
+  "2023": 2442000000.0
+ },
+ "operating_income": {
+  "2026": 8446000000.0,
+  "2025": 6656000000.0,
+  "2024": 5933000000.0,
+  "2023": 5771000000.0
+ },
+ "ebitda": {
+  "2026": 11754000000.0,
+  "2025": 9939000000.0,
+  "2024": 9565000000.0,
+  "2023": 9027000000.0
+ },
+ "total_debt": {
+  "2026": 31503000000.0,
+  "2025": 24567000000.0,
+  "2024": 25994000000.0,
+  "2023": 29588000000.0
+ },
+ "cash": {
+  "2026": 11528000000.0,
+  "2025": 3633000000.0,
+  "2024": 7366000000.0,
+  "2023": 8607000000.0
+ },
+ "equity": {
+  "2026": -2470000000.0,
+  "2025": -1482000000.0,
+  "2024": -2227000000.0,
+  "2023": -3122000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 125.88,
+  "end": 357.6,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.8408
+ }
+}

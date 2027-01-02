@@ -1,0 +1,75 @@
+{
+ "ticker": "SMCI",
+ "name": "Super Micro Computer, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Computer Hardware",
+ "summary": "Super Micro Computer, Inc., together with its subsidiaries, develops and sells server and storage solutions based on modular and open-standard architecture in the United States, Asia, Europe, and internationally. The company offers liquid and air-cooled AI servers for training and inferencing with integrated graphics processing units (GPUs) or PCIe based architectures; SuperBlade, MicroBlade, FlexTwin, GrandTwin, and BigTwin blade and multi-node systems; SuperStorage systems; Hyper, CloudDC, and WIO and rackmount systems; embedded (5G/IoT/Edge) systems; and MicroCloud server systems. It also provides workstations and networking devices; and modular server subsystems and accessories, including server boards, chassis, power supplies, and other accessories. In addition, the company offers remote system management solutions, such as Server Management suite comprising Supermicro Server Manager, Supermicro Power Management software, Supermicro Update Manager, SuperCloud Composer, SuperCloud Director, and SuperDoctor 5. Further, the company identifies service requirements; creates and executes project plans; conducts verification testing; offers training; and provides technical documentation. Additionally, it provides rack level services from design to deployment for full rack and cluster level deployments of AI and HPC datacenters; help desk services and on-site product support; and warranties, maintenance, and technical support services. The company serves enterprise data centers,",
+ "market_cap": 16909181952,
+ "price": 25.65,
+ "dividend_yield": 0.0,
+ "employees": 7000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 39063072000.0,
+  "2025": 21972042000.0,
+  "2024": 14989251000.0,
+  "2023": 7123482000.0
+ },
+ "gross_profit": {
+  "2026": 4227251000.0,
+  "2025": 2429922000.0,
+  "2024": 2061410000.0,
+  "2023": 1283012000.0
+ },
+ "pretax_income": {
+  "2026": 2789264000.0,
+  "2025": 1211916000.0,
+  "2024": 1214139000.0,
+  "2023": 754297000.0
+ },
+ "net_income": {
+  "2026": 2195842000.0,
+  "2025": 1048854000.0,
+  "2024": 1152666000.0,
+  "2023": 639998000.0
+ },
+ "operating_income": {
+  "2026": 2770486000.0,
+  "2025": 1252994000.0,
+  "2024": 1210774000.0,
+  "2023": 761142000.0
+ },
+ "ebitda": {
+  "2026": 3074105000.0,
+  "2025": 1329833000.0,
+  "2024": 1272184000.0,
+  "2023": 799692000.0
+ },
+ "total_debt": {
+  "2026": 8760913000.0,
+  "2025": 4778842000.0,
+  "2024": 2183393000.0,
+  "2023": 290302000.0
+ },
+ "cash": {
+  "2026": 7521474000.0,
+  "2025": 5169911000.0,
+  "2024": 1669766000.0,
+  "2023": 440459000.0
+ },
+ "equity": {
+  "2026": 14479452000.0,
+  "2025": 6301693000.0,
+  "2024": 5417206000.0,
+  "2023": 1972005000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 29.27,
+  "end": 25.65,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1237
+ }
+}

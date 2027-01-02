@@ -5,16 +5,16 @@
  "sector": "Consumer Cyclical",
  "industry": "Restaurants",
  "summary": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois.",
- "market_cap": 200287600640,
- "price": 283.78,
- "dividend_yield": 2.72,
+ "market_cap": 203654184960,
+ "price": 288.55,
+ "dividend_yield": 2.68,
  "employees": 150000,
  "source": "Yahoo Finance",
  "revenue": {
-  "2025": 26238000000.0,
-  "2024": 25497000000.0,
-  "2023": 25179000000.0,
-  "2022": 22854000000.0
+  "2025": 26885000000.0,
+  "2024": 25920000000.0,
+  "2023": 25494000000.0,
+  "2022": 23183000000.0
  },
  "gross_profit": {
   "2025": 15434000000.0,
@@ -63,5 +63,13 @@
   "2024": -3796000000.0,
   "2023": -4706000000.0,
   "2022": -6003400000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 305.63,
+  "end": 288.55,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0559
  }
 }

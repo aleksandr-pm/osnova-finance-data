@@ -1,0 +1,60 @@
+{
+ "ticker": "ELV",
+ "name": "Elevance Health, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Healthcare Plans",
+ "summary": "Elevance Health, Inc., together with its subsidiaries, operates as a health benefits company in the United States. The company operates in four segments: Health Benefits, CarelonRx, Carelon Services, and Corporate & Other. It offers a variety of health plans and services to individual, employer group risk-based and fee-based, BlueCard, Medicare, Medicaid, and FEP members; health products; a broad array of fee-based administrative managed care services; and specialty and other insurance products and services, such as stop loss, dental, vision, and supplemental health insurance benefits. The company also operates in the pharmacy services business; and markets and offers pharmacy services, including home delivery and specialty pharmacies, claims adjudication, formulary management, pharmacy networks, rebate administration, a prescription drug database, and member services, as well as infusion services and injectable therapies through ambulatory infusion centers. In addition, it provides healthcare related services and capabilities, including specialty care enablement and utilization management support for specialized clinical domains; behavioral health and comprehensive care management services; palliative care services and management; virtual care; and payment integrity, subrogation, clinical data exchange through its HealthOS platform, research and data, reporting and clinical analytics, information technology, and business process support services, as well as manages home heal",
+ "market_cap": 84492976128,
+ "price": 391.07,
+ "dividend_yield": 1.76,
+ "employees": 96129,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 199125000000.0,
+  "2024": 177011000000.0,
+  "2023": 171340000000.0,
+  "2022": 156595000000.0
+ },
+ "gross_profit": {},
+ "pretax_income": {
+  "2025": 6710000000.0,
+  "2024": 7904000000.0,
+  "2023": 7715000000.0,
+  "2022": 7600000000.0
+ },
+ "net_income": {
+  "2025": 5662000000.0,
+  "2024": 5980000000.0,
+  "2023": 5987000000.0,
+  "2022": 5894000000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 32046000000.0,
+  "2024": 31232000000.0,
+  "2023": 25120000000.0,
+  "2022": 24114000000.0
+ },
+ "cash": {
+  "2025": 9491000000.0,
+  "2024": 8288000000.0,
+  "2023": 6526000000.0,
+  "2022": 7387000000.0
+ },
+ "equity": {
+  "2025": 43882000000.0,
+  "2024": 41315000000.0,
+  "2023": 39306000000.0,
+  "2022": 36243000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 350.55,
+  "end": 391.07,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1156
+ }
+}

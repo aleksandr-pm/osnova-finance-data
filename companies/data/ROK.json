@@ -1,0 +1,75 @@
+{
+ "ticker": "ROK",
+ "name": "Rockwell Automation, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Specialty Industrial Machinery",
+ "summary": "Rockwell Automation, Inc., together with its subsidiaries, provides industrial automation and digital transformation solutions in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. It operates in three segments: Intelligent Devices, Software & Control, and Lifecycle Services. The company offers drives, motion, material handling, safety, sensing, industrial components, hardware, software, and configured-to-order products; and control and visualization software and hardware, digital twin, simulation and information software, network and security infrastructure, and custom-engineered systems and software. It also provides digital consulting services; professional services, including engineered-to-order solutions; recurring services, such as cybersecurity, safety, asset management, and remote monitoring; customer technical support and repair services; optimization consulting services; and training services, as well as spare parts. The company sells its products through independent distributors in relation to its direct sales force. It serves discrete end markets, including automotive, semiconductor, e-commerce, and warehouse automation; hybrid end markets, such as food and beverage, household and personal care, and life sciences; and process end markets, including energy, mining, and chemicals. The company was formerly known as Rockwell International Corporation and changed its name to Rockwell Automation, Inc. in February 2002. Rockwell Automati",
+ "market_cap": 42884907008,
+ "price": 390.72,
+ "dividend_yield": 1.48,
+ "employees": 27000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 8989000000.0,
+  "2025": 8342000000.0,
+  "2024": 8264000000.0,
+  "2023": 9058000000.0
+ },
+ "gross_profit": {
+  "2026": 4495000000.0,
+  "2025": 4016000000.0,
+  "2024": 3851000000.0,
+  "2023": 4423000000.0
+ },
+ "pretax_income": {
+  "2026": 1685000000.0,
+  "2025": 917000000.0,
+  "2024": 1100000000.0,
+  "2023": 1608000000.0
+ },
+ "net_income": {
+  "2026": 1405000000.0,
+  "2025": 867000000.0,
+  "2024": 948000000.0,
+  "2023": 1381000000.0
+ },
+ "operating_income": {
+  "2026": 1769000000.0,
+  "2025": 1423000000.0,
+  "2024": 1192000000.0,
+  "2023": 1693000000.0
+ },
+ "ebitda": {
+  "2026": 2125000000.0,
+  "2025": 1618000000.0,
+  "2024": 1540000000.0,
+  "2023": 1872000000.0
+ },
+ "total_debt": {
+  "2026": 3639000000.0,
+  "2025": 3647000000.0,
+  "2024": 4085000000.0,
+  "2023": 3334900000.0
+ },
+ "cash": {
+  "2026": 433000000.0,
+  "2025": 468000000.0,
+  "2024": 471000000.0,
+  "2023": 1071800000.0
+ },
+ "equity": {
+  "2026": 3552000000.0,
+  "2025": 3654000000.0,
+  "2024": 3498000000.0,
+  "2023": 3561600000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 389.07,
+  "end": 390.72,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0042
+ }
+}

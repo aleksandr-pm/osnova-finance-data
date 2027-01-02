@@ -1,0 +1,75 @@
+{
+ "ticker": "CF",
+ "name": "CF Industries Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Agricultural Inputs",
+ "summary": "CF Industries Holdings, Inc., together with its subsidiaries, engages in the production of ammonia in North America, Europe, and internationally. It operates through Ammonia, Granular Urea, UAN, AN, and Other segments. The company offers ammonia products; nitrogen products, such as granular urea, urea ammonium nitrate solution, and ammonium nitrate; diesel exhaust fluid, urea liquor, and nitric acid products. It serves cooperatives, retailers, independent fertilizer distributors, traders, wholesalers, and industrial users. The company was founded in 1946 and is headquartered in Northbrook, Illinois.",
+ "market_cap": 16095728640,
+ "price": 110.03,
+ "dividend_yield": 2.18,
+ "employees": 2900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 7084000000.0,
+  "2024": 5936000000.0,
+  "2023": 6631000000.0,
+  "2022": 11186000000.0
+ },
+ "gross_profit": {
+  "2025": 2724000000.0,
+  "2024": 2056000000.0,
+  "2023": 2545000000.0,
+  "2022": 5861000000.0
+ },
+ "pretax_income": {
+  "2025": 2239000000.0,
+  "2024": 1762000000.0,
+  "2023": 2248000000.0,
+  "2022": 5095000000.0
+ },
+ "net_income": {
+  "2025": 1455000000.0,
+  "2024": 1218000000.0,
+  "2023": 1525000000.0,
+  "2022": 3346000000.0
+ },
+ "operating_income": {
+  "2025": 2375000000.0,
+  "2024": 1711000000.0,
+  "2023": 2252000000.0,
+  "2022": 5571000000.0
+ },
+ "ebitda": {
+  "2025": 3377000000.0,
+  "2024": 2795000000.0,
+  "2023": 3275000000.0,
+  "2022": 6557000000.0
+ },
+ "total_debt": {
+  "2025": 3636000000.0,
+  "2024": 3246000000.0,
+  "2023": 3232000000.0,
+  "2022": 3225000000.0
+ },
+ "cash": {
+  "2025": 1982000000.0,
+  "2024": 1614000000.0,
+  "2023": 2032000000.0,
+  "2022": 2323000000.0
+ },
+ "equity": {
+  "2025": 4838000000.0,
+  "2024": 4985000000.0,
+  "2023": 5717000000.0,
+  "2022": 5051000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 77.34,
+  "end": 110.03,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4227
+ }
+}

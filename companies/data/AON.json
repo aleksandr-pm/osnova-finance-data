@@ -1,0 +1,75 @@
+{
+ "ticker": "AON",
+ "name": "Aon plc",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Insurance Brokers",
+ "summary": "Aon plc operates as a professional services company in the United States, rest of the Americas, the United Kingdom, Ireland, rest of Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Risk Capital and Human Capital. The company offers commercial risk solutions comprising retail and insurance brokerage, specialty solutions, global risk consulting, captives management, and affinity programs; health solutions, such as consulting and brokerage, consumer benefits, and talent advisory services; and wealth solutions, including retirement consulting and investments. It also provides treaty and facultative reinsurance; strategy and technology group solutions; insurance-linked securities, capital raising, strategic advice, restructuring, and merger and acquisition services; and risk management products and solutions, capital market solutions, and corporate finance advisory services. In addition, the company offers strategic design advice and actuarial services; pension risk transfer and integrated pension administration; and investment advisory services on developing and maintaining investment programs across various plan types, including defined benefit plans, defined contribution plans, master trusts, and pooled employer plans for corporations, public pensions, endowments, and foundations. Aon plc was incorporated in 1979 and is headquartered in Dublin, Ireland.",
+ "market_cap": 68902289408,
+ "price": 324.77,
+ "dividend_yield": 1.01,
+ "employees": 60000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 17181000000.0,
+  "2024": 15698000000.0,
+  "2023": 13376000000.0,
+  "2022": 12479000000.0
+ },
+ "gross_profit": {
+  "2025": 8196000000.0,
+  "2024": 7415000000.0,
+  "2023": 6474000000.0,
+  "2022": 6002000000.0
+ },
+ "pretax_income": {
+  "2025": 4759000000.0,
+  "2024": 3462000000.0,
+  "2023": 3169000000.0,
+  "2022": 3156000000.0
+ },
+ "net_income": {
+  "2025": 3695000000.0,
+  "2024": 2654000000.0,
+  "2023": 2564000000.0,
+  "2022": 2589000000.0
+ },
+ "operating_income": {
+  "2025": 4709000000.0,
+  "2024": 4224000000.0,
+  "2023": 3920000000.0,
+  "2022": 3669000000.0
+ },
+ "ebitda": {
+  "2025": 5617000000.0,
+  "2024": 4939000000.0,
+  "2023": 4114000000.0,
+  "2022": 3782000000.0
+ },
+ "total_debt": {
+  "2025": 16071000000.0,
+  "2024": 17892000000.0,
+  "2023": 12032000000.0,
+  "2022": 11677000000.0
+ },
+ "cash": {
+  "2025": 1195000000.0,
+  "2024": 1085000000.0,
+  "2023": 778000000.0,
+  "2022": 690000000.0
+ },
+ "equity": {
+  "2025": 9352000000.0,
+  "2024": 6121000000.0,
+  "2023": -826000000.0,
+  "2022": -529000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 352.88,
+  "end": 324.77,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0797
+ }
+}

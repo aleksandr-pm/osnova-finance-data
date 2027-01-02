@@ -1,0 +1,75 @@
+{
+ "ticker": "ECL",
+ "name": "Ecolab Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Specialty Chemicals",
+ "summary": "Ecolab Inc. provides water, hygiene, and infection prevention solutions and services in the United States and internationally. The company operates through four segments: Global Water, Global Institutional & Specialty, Global Pest Elimination, and Global Life Sciences. The Global Water segment offers water treatment and process applications, and cleaning and sanitizing solutions to manufacturing, food and beverage processing, transportation, chemical, primary metals and mining, power generation, global refining, petrochemical, pulp and paper industries. The Global Institutional & Specialty segment provides cleaning and sanitizing products to the foodservice, healthcare, hospitality, lodging, government, education and retail industries. The Global Pest Elimination segment provides pest elimination services to detect, prevent, and eliminate pests comprising rodents and insects in full-service and quick-service restaurants, food and beverage processors, hotels, grocery operations, and other commercial segments, including education, life sciences, and healthcare. The Global Life Sciences segment provides cleaning and contamination control solutions to pharmaceutical and personal care manufacturers. It offers its products under the Ecolab, Kay, Purolite, and Bioquell brand names. The company sells its products through field sales and corporate account personnel, distributors, and dealers. Ecolab Inc. was founded in 1923 and is headquartered in Saint Paul, Minnesota.",
+ "market_cap": 84016922624,
+ "price": 299.56,
+ "dividend_yield": 1.11,
+ "employees": 48000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 16081200000.0,
+  "2024": 15741400000.0,
+  "2023": 15320200000.0,
+  "2022": 14187800000.0
+ },
+ "gross_profit": {
+  "2025": 7150400000.0,
+  "2024": 6841700000.0,
+  "2023": 6165300000.0,
+  "2022": 5356800000.0
+ },
+ "pretax_income": {
+  "2025": 2547900000.0,
+  "2024": 2571200000.0,
+  "2023": 1755500000.0,
+  "2022": 1343400000.0
+ },
+ "net_income": {
+  "2025": 2075600000.0,
+  "2024": 2112400000.0,
+  "2023": 1372300000.0,
+  "2022": 1091700000.0
+ },
+ "operating_income": {
+  "2025": 2892500000.0,
+  "2024": 2613500000.0,
+  "2023": 2103700000.0,
+  "2022": 1703000000.0
+ },
+ "ebitda": {
+  "2025": 3985400000.0,
+  "2024": 3658000000.0,
+  "2023": 3139400000.0,
+  "2022": 2674700000.0
+ },
+ "total_debt": {
+  "2025": 8997500000.0,
+  "2024": 8282700000.0,
+  "2023": 8733400000.0,
+  "2022": 9026500000.0
+ },
+ "cash": {
+  "2025": 646200000.0,
+  "2024": 1256800000.0,
+  "2023": 919500000.0,
+  "2022": 598600000.0
+ },
+ "equity": {
+  "2025": 9770800000.0,
+  "2024": 8757300000.0,
+  "2023": 8044700000.0,
+  "2022": 7236100000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 262.52,
+  "end": 299.56,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1411
+ }
+}

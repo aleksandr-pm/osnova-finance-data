@@ -1,0 +1,75 @@
+{
+ "ticker": "QSR",
+ "name": "Restaurant Brands International Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "Restaurant Brands International Inc. operates as a quick service restaurant company in Canada, the United States, and internationally. It operates through six segments: Tim Hortons, Burger King, Popeyes Louisiana Kitchen, Firehouse Subs, International, and Restaurant Holdings. The company owns and franchises Tim Hortons, a coffee and baked good restaurant chain that offers beverages, sandwiches, wraps, flatbread pizzas, and others; Burger King, a quick service hamburger restaurant chain that offers flame-grilled hamburgers, chicken, and other sandwiches; Popeyes, a quick service chicken concept that offers a Louisiana style menu, including fried bone-in chicken, chicken sandwiches, chicken tenders, wings, fried shrimp, and regional items; and Firehouse Subs, which offers subs with meats and cheese, as well as chili, soups, soft drinks, and other sides. Restaurant Brands International Inc. was founded in 1954 and is headquartered in Miami, Florida.",
+ "market_cap": 36469825536,
+ "price": 79.68,
+ "dividend_yield": 3.26,
+ "employees": 53500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 9434000000.0,
+  "2024": 8406000000.0,
+  "2023": 7022000000.0,
+  "2022": 6505000000.0
+ },
+ "gross_profit": {
+  "2025": 3193000000.0,
+  "2024": 3024000000.0,
+  "2023": 2802000000.0,
+  "2022": 2598000000.0
+ },
+ "pretax_income": {
+  "2025": 1684000000.0,
+  "2024": 1809000000.0,
+  "2023": 1453000000.0,
+  "2022": 1365000000.0
+ },
+ "net_income": {
+  "2025": 776000000.0,
+  "2024": 1021000000.0,
+  "2023": 1190000000.0,
+  "2022": 1008000000.0
+ },
+ "operating_income": {
+  "2025": 2493000000.0,
+  "2024": 2324000000.0,
+  "2023": 2080000000.0,
+  "2022": 2023000000.0
+ },
+ "ebitda": {
+  "2025": 2811000000.0,
+  "2024": 2671000000.0,
+  "2023": 2292000000.0,
+  "2022": 2148000000.0
+ },
+ "total_debt": {
+  "2025": 15704000000.0,
+  "2024": 15956000000.0,
+  "2023": 14515000000.0,
+  "2022": 14491000000.0
+ },
+ "cash": {
+  "2025": 1163000000.0,
+  "2024": 1334000000.0,
+  "2023": 1139000000.0,
+  "2022": 1178000000.0
+ },
+ "equity": {
+  "2025": 3634000000.0,
+  "2024": 3110000000.0,
+  "2023": 2866000000.0,
+  "2022": 2499000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 68.23,
+  "end": 79.68,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1678
+ }
+}

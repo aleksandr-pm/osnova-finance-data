@@ -1,0 +1,60 @@
+{
+ "ticker": "HUM",
+ "name": "Humana Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Healthcare Plans",
+ "summary": "Humana Inc. provides medical and specialty insurance products in the United States. It operates in two segments, Insurance and CenterWell. The Insurance segment offers individual Medicare Advantage products, including health insurance benefits, including wellness programs, chronic care management, and care coordination; individual Medicare stand-alone prescription drug products (PDP); group Medicare advantage and Medicare stand-alone PDP; Medicare supplements; specialty and ancillary insurance comprising dental, vision, life and disability; and administrative services to arrange health care services for active-duty and retired military personnel and dependents, as well as pharmacy benefit managers. Its CenterWell segment operates full-service, value-based senior focused primary care centers under the Conviva Senior Primary Care and CenterWell Senior Primary Care brands; a management services organization; CenterWell Home Health, a home health provider; and OneHome, which manages post-acute patient needs, as well as provides pharmacy and hospice solutions. The company was formerly known as Extendicare Inc. and changed its name to Humana Inc. in April 1974. Humana Inc. was founded in 1961 and is headquartered in Louisville, Kentucky.",
+ "market_cap": 52797386752,
+ "price": 439.6,
+ "dividend_yield": 0.81,
+ "employees": 67060,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 129664000000.0,
+  "2024": 117761000000.0,
+  "2023": 106374000000.0,
+  "2022": 92870000000.0
+ },
+ "gross_profit": {},
+ "pretax_income": {
+  "2025": 1555000000.0,
+  "2024": 1721000000.0,
+  "2023": 3383000000.0,
+  "2022": 3568000000.0
+ },
+ "net_income": {
+  "2025": 1188000000.0,
+  "2024": 1207000000.0,
+  "2023": 2489000000.0,
+  "2022": 2806000000.0
+ },
+ "operating_income": {},
+ "ebitda": {},
+ "total_debt": {
+  "2025": 12369000000.0,
+  "2024": 11721000000.0,
+  "2023": 11656000000.0,
+  "2022": 11126000000.0
+ },
+ "cash": {
+  "2025": 4200000000.0,
+  "2024": 2221000000.0,
+  "2023": 4694000000.0,
+  "2022": 5061000000.0
+ },
+ "equity": {
+  "2025": 17657000000.0,
+  "2024": 16375000000.0,
+  "2023": 16262000000.0,
+  "2022": 15311000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 256.13,
+  "end": 439.6,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.7163
+ }
+}

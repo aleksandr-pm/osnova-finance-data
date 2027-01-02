@@ -1,0 +1,75 @@
+{
+ "ticker": "ETN",
+ "name": "Eaton Corporation plc",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Specialty Industrial Machinery",
+ "summary": "Eaton Corporation plc operates as a power management company in the United States, Canada, Latin America, Europe, and the Asia Pacific. It operates through Electrical Americas, Electrical Global, Aerospace, Vehicle, and eMobility segments. The company offers electrical and industrial components, power distribution and assemblies, residential products, single- and three-phase power quality and connectivity products, wiring devices, circuit protection products, utility power distribution products, and power reliability equipment; and hazardous duty electrical equipment, emergency lighting, fire detection, intrinsically safe explosion-proof instrumentation, and structural support systems. It also provides pumps, motors, hydraulic power units, hoses and fittings, and electro-hydraulic pumps; valves, cylinders, electronic controls, electromechanical actuators, sensors, aircraft flap and slat systems, and nose wheel steering systems; hose and thermoplastic tubing products, fittings, adapters, couplings, and sealing and ducting products; air-to-air refueling systems, fuel pumps, fuel inerting products, sensors, and adapters and regulators; oxygen generation systems, payload carriages, and thermal management products; wiring connectors and cables; and hydraulic and bag filters, strainers and cartridges, and golf grips for manufacturers of commercial and military aircraft, related aftermarket customers, and industrial applications. In addition, the company offers transmissions, clutch",
+ "market_cap": 126064361472,
+ "price": 324.49,
+ "dividend_yield": 1.36,
+ "employees": 97303,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 27448000000.0,
+  "2024": 24878000000.0,
+  "2023": 23196000000.0,
+  "2022": 20752000000.0
+ },
+ "gross_profit": {
+  "2025": 10317000000.0,
+  "2024": 9503000000.0,
+  "2023": 8434000000.0,
+  "2022": 6887000000.0
+ },
+ "pretax_income": {
+  "2025": 4932000000.0,
+  "2024": 4566000000.0,
+  "2023": 3827000000.0,
+  "2022": 2911000000.0
+ },
+ "net_income": {
+  "2025": 4087000000.0,
+  "2024": 3794000000.0,
+  "2023": 3218000000.0,
+  "2022": 2462000000.0
+ },
+ "operating_income": {
+  "2025": 5209000000.0,
+  "2024": 4632000000.0,
+  "2023": 3885000000.0,
+  "2022": 2995000000.0
+ },
+ "ebitda": {
+  "2025": 6179000000.0,
+  "2024": 5617000000.0,
+  "2023": 4904000000.0,
+  "2022": 3985000000.0
+ },
+ "total_debt": {
+  "2025": 10532000000.0,
+  "2024": 9821000000.0,
+  "2023": 9802000000.0,
+  "2022": 9114000000.0
+ },
+ "cash": {
+  "2025": 622000000.0,
+  "2024": 555000000.0,
+  "2023": 488000000.0,
+  "2022": 294000000.0
+ },
+ "equity": {
+  "2025": 19425000000.0,
+  "2024": 18488000000.0,
+  "2023": 19036000000.0,
+  "2022": 17038000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 318.51,
+  "end": 324.49,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0188
+ }
+}

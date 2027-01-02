@@ -1,0 +1,75 @@
+{
+ "ticker": "PENN",
+ "name": "PENN Entertainment, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Resorts & Casinos",
+ "summary": "PENN Entertainment, Inc., together with its subsidiaries, provides integrated entertainment, sports content, and casino gaming experiences in the United States and internationally. The company operates through five segments: Northeast, South, West, Midwest, and Interactive. It operates a portfolio of casinos, racetracks, and online sports betting; online gaming portfolio, such as theScore Bet, an online sportsbook; theScore Casino, a stand-alone iCasino website and app; Hollywood Casino, an iCasino and theScore Bet website and app; PENN Game Studios, its in-house iCasino and social gaming content studio; and PENN Play, a customer loyalty program. The company also engages in gaming operations, including slot machines and table games; food and beverage offerings; and hotel visitation. It offers its products under the Ameristar, Argosy, Boomtown, Hollywood Casino, Hollywood Gaming, L'Auberge, M Resort, PENN Entertainment, and PENN Play, as well as theScore, theScore Bet, and theScore esports brands. The company was formerly known as Penn National Gaming, Inc. and changed its name to PENN Entertainment, Inc. in August 2022. PENN Entertainment, Inc. was founded in 1972 and is based in Wyomissing, Pennsylvania.",
+ "market_cap": 2294397440,
+ "price": 17.09,
+ "dividend_yield": 0.0,
+ "employees": 23441,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6961000000.0,
+  "2024": 6578100000.0,
+  "2023": 6362900000.0,
+  "2022": 6401700000.0
+ },
+ "gross_profit": {
+  "2025": 2352400000.0,
+  "2024": 2163600000.0,
+  "2023": 2362100000.0,
+  "2022": 2770100000.0
+ },
+ "pretax_income": {
+  "2025": -820700000.0,
+  "2024": -341300000.0,
+  "2023": -499600000.0,
+  "2022": 175300000.0
+ },
+ "net_income": {
+  "2025": -843100000.0,
+  "2024": -311500000.0,
+  "2023": -490000000.0,
+  "2022": 221200000.0
+ },
+ "operating_income": {
+  "2025": 271700000.0,
+  "2024": 161600000.0,
+  "2023": 363600000.0,
+  "2022": 1092200000.0
+ },
+ "ebitda": {
+  "2025": 985800000.0,
+  "2024": 652200000.0,
+  "2023": 869800000.0,
+  "2022": 1629600000.0
+ },
+ "total_debt": {
+  "2025": 11272200000.0,
+  "2024": 11249200000.0,
+  "2023": 11542200000.0,
+  "2022": 12908900000.0
+ },
+ "cash": {
+  "2025": 686600000.0,
+  "2024": 706600000.0,
+  "2023": 1071800000.0,
+  "2022": 1624000000.0
+ },
+ "equity": {
+  "2025": 1834000000.0,
+  "2024": 2862700000.0,
+  "2023": 3202100000.0,
+  "2022": 3597700000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 14.75,
+  "end": 17.09,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1586
+ }
+}

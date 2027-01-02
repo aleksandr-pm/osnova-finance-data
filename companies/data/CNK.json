@@ -1,0 +1,75 @@
+{
+ "ticker": "CNK",
+ "name": "Cinemark Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Entertainment",
+ "summary": "Cinemark Holdings, Inc., together with its subsidiaries, engages in the theatrical exhibition business. It operates theatres in the United States and Latin America. Cinemark Holdings, Inc. was founded in 1984 and is headquartered in Plano, Texas.",
+ "market_cap": 4445537280,
+ "price": 38.36,
+ "dividend_yield": 0.94,
+ "employees": 8451,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 3115000000.0,
+  "2024": 3049500000.0,
+  "2023": 3066700000.0,
+  "2022": 2454700000.0
+ },
+ "gross_profit": {
+  "2025": 1997500000.0,
+  "2024": 1964500000.0,
+  "2023": 1979700000.0,
+  "2022": 1581000000.0
+ },
+ "pretax_income": {
+  "2025": 153900000.0,
+  "2024": 252800000.0,
+  "2023": 221400000.0,
+  "2022": -265000000.0
+ },
+ "net_income": {
+  "2025": 136600000.0,
+  "2024": 304200000.0,
+  "2023": 184900000.0,
+  "2022": -267400000.0
+ },
+ "operating_income": {
+  "2025": 341800000.0,
+  "2024": 362400000.0,
+  "2023": 371800000.0,
+  "2022": 77000000.0
+ },
+ "ebitda": {
+  "2025": 590700000.0,
+  "2024": 625000000.0,
+  "2023": 639900000.0,
+  "2022": 330000000.0
+ },
+ "total_debt": {
+  "2025": 2991800000.0,
+  "2024": 3456100000.0,
+  "2023": 3552700000.0,
+  "2022": 3777000000.0
+ },
+ "cash": {
+  "2025": 344300000.0,
+  "2024": 1057300000.0,
+  "2023": 849100000.0,
+  "2022": 674500000.0
+ },
+ "equity": {
+  "2025": 405200000.0,
+  "2024": 594400000.0,
+  "2023": 309800000.0,
+  "2022": 110200000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 23.24,
+  "end": 38.36,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.6506
+ }
+}

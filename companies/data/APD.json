@@ -1,0 +1,75 @@
+{
+ "ticker": "APD",
+ "name": "Air Products and Chemicals, Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Specialty Chemicals",
+ "summary": "Air Products and Chemicals, Inc., an industrial gases company, provides industrial gases, related equipment, and applications to the energy, environmental, and other markets in the Americas, Asia, Europe, the Middle East, India, and internationally. The company produces and sells atmospheric gases, including oxygen, nitrogen, and argon; process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, and syngas; and specialty gases through on-site gases supply mode or merchant gases supply mode. It also designs, manufactures, and sells equipment for air separation, hydrocarbon recovery and purification, and liquid helium and liquid hydrogen transport and storage; manufactures turboexpanders and other precision rotating equipment; and fabricates helium and hydrogen transport and storage containers. In addition, the company provides cryogenic nitrogen plant, on-site gas generation, cryogenic oxygen plant, PSA hydrogen purification, and membrane separators and systems; and develops, engineers, builds, owns, and operates some of the hydrogen projects, as well as provides air products express services, industrial gas plant services, syngas solutions, and air products smart technology. It serves materials processing, aerospace, analytical labs and research/science, automotive, beverages, bioenergy, biotechnology, cement and lime, chemicals, electronics, food, glass and frit, hydrogen fuelling, industrial decarbonization, lifting, medical, metals production, oil and gas pro",
+ "market_cap": 64376434688,
+ "price": 289.08,
+ "dividend_yield": 2.5,
+ "employees": 19404,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12037300000.0,
+  "2024": 12100600000.0,
+  "2023": 12600000000.0,
+  "2022": 12698600000.0
+ },
+ "gross_profit": {
+  "2026": 4103100000.0,
+  "2025": 3781300000.0,
+  "2024": 3931900000.0,
+  "2023": 3767000000.0
+ },
+ "pretax_income": {
+  "2026": 552000000.0,
+  "2025": -440700000.0,
+  "2024": 4821200000.0,
+  "2023": 2882400000.0
+ },
+ "net_income": {
+  "2026": 532100000.0,
+  "2025": -394500000.0,
+  "2024": 3828200000.0,
+  "2023": 2300200000.0
+ },
+ "operating_income": {
+  "2026": 3175200000.0,
+  "2025": 2889000000.0,
+  "2024": 2947500000.0,
+  "2023": 2739200000.0
+ },
+ "ebitda": {
+  "2026": 5446200000.0,
+  "2025": 5103500000.0,
+  "2024": 4972500000.0,
+  "2023": 4662800000.0
+ },
+ "total_debt": {
+  "2026": 18295200000.0,
+  "2025": 18406200000.0,
+  "2024": 15006100000.0,
+  "2023": 11031600000.0
+ },
+ "cash": {
+  "2026": 1331700000.0,
+  "2025": 1856000000.0,
+  "2024": 2979700000.0,
+  "2023": 1617000000.0
+ },
+ "equity": {
+  "2026": 14280800000.0,
+  "2025": 15024900000.0,
+  "2024": 17036500000.0,
+  "2023": 14312900000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 247.02,
+  "end": 289.08,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1703
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "CRI",
+ "name": "Carter's, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "summary": "Carter's, Inc., together with its subsidiaries, designs, sources, and markets branded childrenswear in the United States and internationally. It operates through three segments: U.S. Retail, U.S. Wholesale, and International. The company's products include babies and young children's products, such as bodysuits, layette essentials, sleep and play, pants, tops and t-shirts, multipiece sets, dresses, and sleepwear; and playclothes, such as denim jeans, overalls, core bottoms, knit tops, t-shirts, and layering pieces. It also provides products for playtime, travel, mealtime, bath time, and home gear, as well as kid's and diaper bags, as well as range of licensed sports and character t-shirts. In addition, the company offers sleepwear, swimwear, outerwear, bedding, accessories, and toys; and toddler apparel and accessories. It sells its products through its retail stores, websites, and mobile app, as well as its wholesale distribution; and distributes its products to wholesale customers, including department stores, national chains, and specialty retailers. The company markets its products under the Carter's, OshKosh B'gosh, Skip Hop, Child of Mine, Just One You, Simple Joys, Little Planet, Otter Avenue, and other brands. Carter's, Inc. was founded in 1865 and is headquartered in Atlanta, Georgia.",
+ "market_cap": 1243141888,
+ "price": 33.88,
+ "dividend_yield": 2.95,
+ "employees": 15400,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2898426000.0,
+  "2024": 2844102000.0,
+  "2023": 2945594000.0,
+  "2022": 3212733000.0
+ },
+ "gross_profit": {
+  "2025": 1314636000.0,
+  "2024": 1365166000.0,
+  "2023": 1395935000.0,
+  "2022": 1472358000.0
+ },
+ "pretax_income": {
+  "2025": 113834000.0,
+  "2024": 230809000.0,
+  "2023": 302242000.0,
+  "2022": 316736000.0
+ },
+ "net_income": {
+  "2025": 89490000.0,
+  "2024": 181830000.0,
+  "2023": 228215000.0,
+  "2022": 246324000.0
+ },
+ "operating_income": {
+  "2025": 143933000.0,
+  "2024": 284728000.0,
+  "2023": 323405000.0,
+  "2022": 388171000.0
+ },
+ "ebitda": {
+  "2025": 204979000.0,
+  "2024": 350066000.0,
+  "2023": 400354000.0,
+  "2022": 453733000.0
+ },
+ "total_debt": {
+  "2025": 1212122000.0,
+  "2024": 1130194000.0,
+  "2023": 1081533000.0,
+  "2022": 1180797000.0
+ },
+ "cash": {
+  "2025": 487075000.0,
+  "2024": 412926000.0,
+  "2023": 351213000.0,
+  "2022": 211748000.0
+ },
+ "equity": {
+  "2025": 925048000.0,
+  "2024": 854562000.0,
+  "2023": 845250000.0,
+  "2022": 796409000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 32.43,
+  "end": 33.88,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0447
+ }
+}

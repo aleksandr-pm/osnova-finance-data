@@ -1,0 +1,75 @@
+{
+ "ticker": "BROS",
+ "name": "Dutch Bros Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "Dutch Bros Inc., together with its subsidiaries, operates and franchises drive-thru shops in the United States. The company sells and distributes coffee, coffee-related products, and accessories. It operates through Company-Operated Shops and Franchising and Other segments. The company sells its products under various brands such as Dutch Bros, Dutch Bros Coffee, Dutch Bros Rebel, Dutch Bros, and Blue Rebel. Dutch Bros Inc. was founded in 1992 and is based in Tempe, Arizona.",
+ "market_cap": 4356481024,
+ "price": 31.58,
+ "dividend_yield": 0.0,
+ "employees": 28000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1638159000.0,
+  "2024": 1281015000.0,
+  "2023": 965776000.0,
+  "2022": 739012000.0
+ },
+ "gross_profit": {
+  "2025": 423946000.0,
+  "2024": 340129000.0,
+  "2023": 251296000.0,
+  "2022": 180916000.0
+ },
+ "pretax_income": {
+  "2025": 135623000.0,
+  "2024": 84885000.0,
+  "2023": 16919000.0,
+  "2022": -16654000.0
+ },
+ "net_income": {
+  "2025": 79842000.0,
+  "2024": 35258000.0,
+  "2023": 1718000.0,
+  "2022": -4753000.0
+ },
+ "operating_income": {
+  "2025": 161180000.0,
+  "2024": 106093000.0,
+  "2023": 46222000.0,
+  "2022": -2612000.0
+ },
+ "ebitda": {
+  "2025": 279061000.0,
+  "2024": 204910000.0,
+  "2023": 118375000.0,
+  "2022": 46092000.0
+ },
+ "total_debt": {
+  "2025": 1089022000.0,
+  "2024": 942909000.0,
+  "2023": 676581000.0,
+  "2022": 625417000.0
+ },
+ "cash": {
+  "2025": 269404000.0,
+  "2024": 293354000.0,
+  "2023": 133545000.0,
+  "2022": 20178000.0
+ },
+ "equity": {
+  "2025": 680818000.0,
+  "2024": 537369000.0,
+  "2023": 364345000.0,
+  "2022": 129118000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 61.22,
+  "end": 31.58,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4842
+ }
+}

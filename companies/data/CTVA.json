@@ -1,0 +1,75 @@
+{
+ "ticker": "CTVA",
+ "name": "Corteva, Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Agricultural Inputs",
+ "summary": "Corteva, Inc. operates as a pure-play agriculture company in the United States, Canada, the Middle East, Africa, Europe, Latin America, and Asia. The company provides products that protect against weeds, insects, diseases, nematodes, and other pests, as well as supports crop health via nitrogen management and seed-applied technologies. Its crop protection solutions and digital solutions provide farmers tools to improve productivity and help keep fields free of weeds, insects, and diseases. The company offers herbicides, soybeans, cereals, fruits and vegetables, insecticides, nitrogen stabilizers, pasture, and a range management herbicides and biologicals and other nature-based products. The company was incorporated in 2018 and is headquartered in Indianapolis, Indiana.",
+ "market_cap": 5004922368,
+ "price": 7.5,
+ "dividend_yield": 7.87,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 17401000000.0,
+  "2024": 16908000000.0,
+  "2023": 17226000000.0,
+  "2022": 17455000000.0
+ },
+ "gross_profit": {
+  "2025": 8229000000.0,
+  "2024": 7379000000.0,
+  "2023": 7306000000.0,
+  "2022": 7019000000.0
+ },
+ "pretax_income": {
+  "2025": 1688000000.0,
+  "2024": 1275000000.0,
+  "2023": 1093000000.0,
+  "2022": 1426000000.0
+ },
+ "net_income": {
+  "2025": 1094000000.0,
+  "2024": 907000000.0,
+  "2023": 735000000.0,
+  "2022": 1147000000.0
+ },
+ "operating_income": {
+  "2025": 2619000000.0,
+  "2024": 2096000000.0,
+  "2023": 2110000000.0,
+  "2022": 1928000000.0
+ },
+ "ebitda": {
+  "2025": 3392000000.0,
+  "2024": 3290000000.0,
+  "2023": 3248000000.0,
+  "2022": 3302000000.0
+ },
+ "total_debt": {
+  "2025": 2580000000.0,
+  "2024": 2703000000.0,
+  "2023": 2489000000.0,
+  "2022": 1307000000.0
+ },
+ "cash": {
+  "2025": 4521000000.0,
+  "2024": 3106000000.0,
+  "2023": 2644000000.0,
+  "2022": 3191000000.0
+ },
+ "equity": {
+  "2025": 24144000000.0,
+  "2024": 23789000000.0,
+  "2023": 25037000000.0,
+  "2022": 25302000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 10.057,
+  "end": 7.5,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2543
+ }
+}

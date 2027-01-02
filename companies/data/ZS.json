@@ -1,0 +1,75 @@
+{
+ "ticker": "ZS",
+ "name": "Zscaler, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "Zscaler, Inc. operates as a cloud security company worldwide. The company offers cyberthreat protection products, including Zero Trust SASE, a solution that securely connects workforces, AI agents, workloads, and IoT/OT devices to cloud apps and AI services; Zscaler Internet Access, which provides advanced threat protection, sandbox, and zero trust firewall; Zscaler Private Access solution that includes cyberthreat and data protection, application discovery, secure application access, application segmentation, application protection, and reduced attack surface; Zero Trust Browser, a solution that secures browser-based access to business applications for the extended workforce, including third parties and partners; Zscaler Digital Experience, a solution that monitors end-user experience and helps organizations identify and resolve performance issues across their digital environment; Zero Trust Branch; and Zero Trust Cloud solutions. It also provides Security for AI solution to secure AI adoption across the full AI ecosystem; data security services, including AI-powered data classification and contextual insights, data loss prevention, Saas security, and data security posture management solution. In addition, the company offers Agentic Security Operations solution that enables enterprises to reduce cyber risk by using AI-powered automation; exposure management platform; deception; managed detection and response; agentic security operations center; and threat hunting solutions. ",
+ "market_cap": 49422434304,
+ "price": 301.12,
+ "dividend_yield": 0.0,
+ "employees": 8700,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 3352523000.0,
+  "2025": 2673115000.0,
+  "2024": 2167771000.0,
+  "2023": 1616952000.0
+ },
+ "gross_profit": {
+  "2026": 2574894000.0,
+  "2025": 2054937000.0,
+  "2024": 1690642000.0,
+  "2023": 1254120000.0
+ },
+ "pretax_income": {
+  "2026": -17139000.0,
+  "2025": -18291000.0,
+  "2024": -29229000.0,
+  "2023": -182564000.0
+ },
+ "net_income": {
+  "2026": -63179000.0,
+  "2025": -41478000.0,
+  "2024": -57706000.0,
+  "2023": -202335000.0
+ },
+ "operating_income": {
+  "2026": -121139000.0,
+  "2025": -127144000.0,
+  "2024": -121477000.0,
+  "2023": -234623000.0
+ },
+ "ebitda": {
+  "2026": 190629000.0,
+  "2025": 109435000.0,
+  "2024": 60921000.0,
+  "2023": -109207000.0
+ },
+ "total_debt": {
+  "2026": 1855824000.0,
+  "2025": 1796576000.0,
+  "2024": 1237965000.0,
+  "2023": 1210545000.0
+ },
+ "cash": {
+  "2026": 928354000.0,
+  "2025": 2389023000.0,
+  "2024": 1423080000.0,
+  "2023": 1262206000.0
+ },
+ "equity": {
+  "2026": 2598261000.0,
+  "2025": 1799273000.0,
+  "2024": 1274102000.0,
+  "2023": 725112000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 224.92,
+  "end": 301.12,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3388
+ }
+}

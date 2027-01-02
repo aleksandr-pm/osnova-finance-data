@@ -1,0 +1,75 @@
+{
+ "ticker": "RIOT",
+ "name": "Riot Platforms, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Capital Markets",
+ "summary": "Riot Platforms, Inc., together with its subsidiaries, operates as a Bitcoin mining company in the United States. It operates in two segments, Bitcoin Mining and Engineering. The company offers comprehensive and critical infrastructure for bitcoin mining and data center services at its facilities. The company also designs and manufactures power distribution equipment and engineered-to-order electrical products; and electricity distribution product design, manufacturing, and installation services for large-scale industrial and governmental customers, as well as data center, power generation, utility, water, industrial, and alternative energy markets. The company was founded in 2000 and is based in Castle Rock, Colorado.",
+ "market_cap": 6378127360,
+ "price": 17.0,
+ "dividend_yield": 0.0,
+ "employees": 816,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 647435000.0,
+  "2024": 376658000.0,
+  "2023": 280678000.0,
+  "2022": 259171000.0
+ },
+ "gross_profit": {
+  "2025": 245560000.0,
+  "2024": 113903000.0,
+  "2023": 26345000.0,
+  "2022": 65475000.0
+ },
+ "pretax_income": {
+  "2025": -663331000.0,
+  "2024": 110145000.0,
+  "2023": -54565000.0,
+  "2022": -521302000.0
+ },
+ "net_income": {
+  "2025": -663181000.0,
+  "2024": 109401000.0,
+  "2023": -49472000.0,
+  "2022": -509553000.0
+ },
+ "operating_income": {
+  "2025": -343298000.0,
+  "2024": -331380000.0,
+  "2023": -255140000.0,
+  "2022": -82582000.0
+ },
+ "ebitda": {
+  "2025": -13508000.0,
+  "2024": -91298000.0,
+  "2023": 8550000.0,
+  "2022": 18076000.0
+ },
+ "total_debt": {
+  "2025": 866758000.0,
+  "2024": 613161000.0,
+  "2023": 22128000.0,
+  "2022": 22251000.0
+ },
+ "cash": {
+  "2025": 233517000.0,
+  "2024": 277860000.0,
+  "2023": 597169000.0,
+  "2022": 230328000.0
+ },
+ "equity": {
+  "2025": 2858406000.0,
+  "2024": 3143685000.0,
+  "2023": 1888022000.0,
+  "2022": 1151442000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 12.67,
+  "end": 17.0,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3418
+ }
+}

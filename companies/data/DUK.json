@@ -1,0 +1,75 @@
+{
+ "ticker": "DUK",
+ "name": "Duke Energy Corporation",
+ "currency": "USD",
+ "sector": "Utilities",
+ "industry": "Utilities - Regulated Electric",
+ "summary": "Duke Energy Corporation, through its subsidiaries, operates as an energy company in the United States. The company operates through two segments: Electric Utilities and Infrastructure (EU&I); and Gas Utilities and Infrastructure (GU&I). The EU&I segment generates, transmits, distributes, and sells electricity to customers in the Southeast and Midwest regions. It generates electricity through coal, hydroelectric, natural gas, oil, renewables, and nuclear fuel. This segment also engages in the wholesale of electricity to municipalities, electric cooperative utilities, and other load-serving entities. The GU&I segment distributes natural gas to customers in the residential, commercial, industrial, and power generation natural gas sectors; and invests in pipeline transmission projects, renewable natural gas projects, and natural gas storage facilities. The company was formerly known as Duke Energy Holding Corp. and changed its name to Duke Energy Corporation in April 2006. Duke Energy Corporation was founded in 1904 and is headquartered in Charlotte, North Carolina.",
+ "market_cap": 99085328384,
+ "price": 127.08,
+ "dividend_yield": 3.42,
+ "employees": 26441,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 32237000000.0,
+  "2024": 30357000000.0,
+  "2023": 29060000000.0,
+  "2022": 28768000000.0
+ },
+ "gross_profit": {
+  "2025": 16498000000.0,
+  "2024": 15197000000.0,
+  "2023": 13756000000.0,
+  "2022": 12976000000.0
+ },
+ "pretax_income": {
+  "2025": 5712000000.0,
+  "2024": 5194000000.0,
+  "2023": 4767000000.0,
+  "2022": 4078000000.0
+ },
+ "net_income": {
+  "2025": 4912000000.0,
+  "2024": 4402000000.0,
+  "2023": 2735000000.0,
+  "2022": 2444000000.0
+ },
+ "operating_income": {
+  "2025": 8577000000.0,
+  "2024": 7938000000.0,
+  "2023": 7103000000.0,
+  "2022": 6424000000.0
+ },
+ "ebitda": {
+  "2025": 16673000000.0,
+  "2024": 14776000000.0,
+  "2023": 13700000000.0,
+  "2022": 12575000000.0
+ },
+ "total_debt": {
+  "2025": 90869000000.0,
+  "2024": 85230000000.0,
+  "2023": 80457000000.0,
+  "2022": 74579000000.0
+ },
+ "cash": {
+  "2025": 245000000.0,
+  "2024": 314000000.0,
+  "2023": 253000000.0,
+  "2022": 409000000.0
+ },
+ "equity": {
+  "2025": 51842000000.0,
+  "2024": 50127000000.0,
+  "2023": 49111000000.0,
+  "2022": 49322000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 117.21,
+  "end": 127.08,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0842
+ }
+}

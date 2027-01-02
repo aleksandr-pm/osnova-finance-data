@@ -1,0 +1,75 @@
+{
+ "ticker": "LRCX",
+ "name": "Lam Research Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductor Equipment & Materials",
+ "summary": "Lam Research Corporation designs, manufactures, markets, refurbishes, and services semiconductor processing equipment used in the fabrication of integrated circuits in the United States, China, Korea, Taiwan, Japan, Southeast Asia, and Europe. The company offers ALTUS systems to deposit conformal or selective films for tungsten or molybdenum metallization applications; SABRE electrochemical deposition products for copper interconnect transition, which support copper damascene manufacturing; Striker single-wafer atomic layer deposition products for dielectric film solutions; and VECTOR plasma-enhanced chemical vapor deposition (CVD) products. It also provides Akara, a conductor etch system designed to enhance etch precision, selectivity, and defect control; Argos, Prevos, and Selis, which are selective etch systems used in the fabrication of advanced logic and memory devices that require precise control at nanoscale dimensions; Flex for dielectric etch applications; Vantex, a dielectric etch system that provides RF technology and repeatable wafer-to-wafer performance enabled by Equipment Intelligence solutions; Kiyo for conductor etch applications; Syndion for deep silicon etch; and Versys metal products for metal etch processes. In addition, the company offers Coronus bevel clean products to enhance die yield and Da Vinci, DV-Prime, EOS, and SP series products to address various wafer cleaning applications. Further, it provides Reliant deposition, etch, and clean products; Se",
+ "market_cap": 215219650560,
+ "price": 172.29,
+ "dividend_yield": 0.77,
+ "employees": 24300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 23232690000.0,
+  "2025": 18435591000.0,
+  "2024": 14905386000.0,
+  "2023": 17428516000.0
+ },
+ "gross_profit": {
+  "2026": 11725308000.0,
+  "2025": 8979059000.0,
+  "2024": 7052791000.0,
+  "2023": 7776925000.0
+ },
+ "pretax_income": {
+  "2026": 8262473000.0,
+  "2025": 5958129000.0,
+  "2024": 4360222000.0,
+  "2023": 5109210000.0
+ },
+ "net_income": {
+  "2026": 7265396000.0,
+  "2025": 5358217000.0,
+  "2024": 3827772000.0,
+  "2023": 4510931000.0
+ },
+ "operating_income": {
+  "2026": 8199795000.0,
+  "2025": 5900968000.0,
+  "2024": 4282100000.0,
+  "2023": 5217010000.0
+ },
+ "ebitda": {
+  "2026": 8890972000.0,
+  "2025": 6549021000.0,
+  "2024": 4928181000.0,
+  "2023": 5687332000.0
+ },
+ "total_debt": {
+  "2026": 3734563000.0,
+  "2025": 4484505000.0,
+  "2024": 4983334000.0,
+  "2023": 5011541000.0
+ },
+ "cash": {
+  "2026": 5579171000.0,
+  "2025": 6390659000.0,
+  "2024": 5847856000.0,
+  "2023": 5337056000.0
+ },
+ "equity": {
+  "2026": 12470921000.0,
+  "2025": 9861619000.0,
+  "2024": 8539454000.0,
+  "2023": 8210172000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 171.18,
+  "end": 172.29,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0065
+ }
+}

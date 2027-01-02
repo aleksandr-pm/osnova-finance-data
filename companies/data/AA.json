@@ -1,0 +1,75 @@
+{
+ "ticker": "AA",
+ "name": "Alcoa Corporation",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Aluminum",
+ "summary": "Alcoa Corporation, together with its subsidiaries, engages in the bauxite mining, alumina refining, aluminum production, and energy generation business in Australia, Brazil, Canada, Iceland, Norway, Spain, the United States, and internationally. The company operates through two segments: Alumina and Aluminum. It operates bauxite and other aluminous ores mining and processes bauxite into alumina for sale to aluminum smelter customers and customers who process it into industrial chemical products through supply contracts to third parties, as well as aluminum smelting and casting businesses. The company also offers aluminium powder and scrap and primary aluminum in the form of commodity grade ingot and value-add ingot to customers that produce products for transportation, building and construction, packaging, wire, and other industrial markets. In addition, it provides energy that generates and sells electricity in the wholesale market to traders, large industrial consumers, distribution companies, and other generation companies. The company was formerly known as Alcoa Upstream Corporation and changed its name to Alcoa Corporation in May 2016. The company was founded in 1886 and is headquartered in Pittsburgh, Pennsylvania.",
+ "market_cap": 9260063744,
+ "price": 35.08,
+ "dividend_yield": 1.14,
+ "employees": 14900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12831000000.0,
+  "2024": 11895000000.0,
+  "2023": 10551000000.0,
+  "2022": 12451000000.0
+ },
+ "gross_profit": {
+  "2025": 2173000000.0,
+  "2024": 1851000000.0,
+  "2023": 738000000.0,
+  "2022": 2239000000.0
+ },
+ "pretax_income": {
+  "2025": 1064000000.0,
+  "2024": 289000000.0,
+  "2023": -584000000.0,
+  "2022": 702000000.0
+ },
+ "net_income": {
+  "2025": 1157000000.0,
+  "2024": 60000000.0,
+  "2023": -651000000.0,
+  "2022": -123000000.0
+ },
+ "operating_income": {
+  "2025": 758000000.0,
+  "2024": 828000000.0,
+  "2023": -227000000.0,
+  "2022": 1331000000.0
+ },
+ "ebitda": {
+  "2025": 1376000000.0,
+  "2024": 1484000000.0,
+  "2023": 226000000.0,
+  "2022": 1911000000.0
+ },
+ "total_debt": {
+  "2025": 2707000000.0,
+  "2024": 2818000000.0,
+  "2023": 1971000000.0,
+  "2022": 1866000000.0
+ },
+ "cash": {
+  "2025": 1597000000.0,
+  "2024": 1138000000.0,
+  "2023": 944000000.0,
+  "2022": 1363000000.0
+ },
+ "equity": {
+  "2025": 6118000000.0,
+  "2024": 5157000000.0,
+  "2023": 4251000000.0,
+  "2022": 5076000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 53.14,
+  "end": 35.08,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3399
+ }
+}

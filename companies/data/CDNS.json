@@ -1,0 +1,75 @@
+{
+ "ticker": "CDNS",
+ "name": "Cadence Design Systems, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platform; Xcelium, a parallel logic simulation platform; Verisium, a generative AI solution; Palladium, an enterprise emulation platform; and Protium, a prototyping platform for chip verification, as well as digital IC design and sign off products, including Innovus platform; and custom IC design and simulation product include Virtuoso, a platform to design and verify analog. It also provides Xcelium logic simulator and other front-end verification and virtual prototyping technologies; controllers and physical interfaces; PCI Express, universal accelerator and compute express links, and multiple memory interfaces; and Tensilica, a digital signal processor. In addition, the company's design IP portfolio includes serializer/deserializer, peripheral component interconnect, USB, and other standard protocols; and Secure-IC, a solution for embedded security IP. Additionally, it provides System Design and Analysis (SD&A) platform, a solution that enables end-to-end system-level design and verification across chips, packages, PCBs, and electronic systems; Allegro X and Orca X platforms for PCB and advanced packaging; Sigrity X for signal and power integrity; AIR for RF design; Fidelity for computational fluid dynamics; Celsius for thermal and airflow analy",
+ "market_cap": 73585704960,
+ "price": 268.19,
+ "dividend_yield": 0.0,
+ "employees": 13800,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5296759000.0,
+  "2024": 4641264000.0,
+  "2023": 4089986000.0,
+  "2022": 3561718000.0
+ },
+ "gross_profit": {
+  "2025": 4574510000.0,
+  "2024": 3993762000.0,
+  "2023": 3654945000.0,
+  "2022": 3190095000.0
+ },
+ "pretax_income": {
+  "2025": 1522043000.0,
+  "2024": 1395819000.0,
+  "2023": 1281926000.0,
+  "2022": 1045363000.0
+ },
+ "net_income": {
+  "2025": 1108888000.0,
+  "2024": 1055484000.0,
+  "2023": 1041144000.0,
+  "2022": 848952000.0
+ },
+ "operating_income": {
+  "2025": 1649781000.0,
+  "2024": 1382850000.0,
+  "2023": 1262238000.0,
+  "2022": 1073741000.0
+ },
+ "ebitda": {
+  "2025": 1983139000.0,
+  "2024": 1639147000.0,
+  "2023": 1434904000.0,
+  "2022": 1218410000.0
+ },
+ "total_debt": {
+  "2025": 2616439000.0,
+  "2024": 2585076000.0,
+  "2023": 764414000.0,
+  "2022": 887415000.0
+ },
+ "cash": {
+  "2025": 3001317000.0,
+  "2024": 2644030000.0,
+  "2023": 1008152000.0,
+  "2022": 882325000.0
+ },
+ "equity": {
+  "2025": 5474181000.0,
+  "2024": 4673578000.0,
+  "2023": 3404271000.0,
+  "2022": 2745113000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 312.58,
+  "end": 268.19,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.142
+ }
+}

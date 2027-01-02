@@ -1,0 +1,75 @@
+{
+ "ticker": "HPQ",
+ "name": "HP Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Computer Hardware",
+ "summary": "HP Inc. provides personal computing, printing, 3D printing, hybrid work, gaming, and other related technologies in the United States and internationally. The company operates through three segments: Personal Systems, Printing, and Corporate Investments. The Personal Systems segment offers commercial and consumer desktops and notebooks, workstations, thin clients, retail point-of-sale systems, displays, software, hybrid systems, and endpoint security and services, as well as lifecycle services, including support and deployment, configurations, and extended warranty services. The Printing segment provides consumer and commercial printer hardware, supplies, and solutions, as well as office and home printing solutions; and focuses on graphics, 3D printing, and personalization solutions for the commercial and industrial markets. The Corporate Investments segment is involved in the business incubation and investment projects. It serves small- and medium-sized businesses, public sector, and enterprises. The company was formerly known as Hewlett-Packard Company and changed its name to HP Inc. in October 2015. HP Inc. was founded in 1939 and is headquartered in Palo Alto, California.",
+ "market_cap": 28195446784,
+ "price": 31.83,
+ "dividend_yield": 3.9,
+ "employees": 50000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 60527000000.0,
+  "2025": 55295000000.0,
+  "2024": 53559000000.0,
+  "2023": 53718000000.0
+ },
+ "gross_profit": {
+  "2025": 11392000000.0,
+  "2024": 11818000000.0,
+  "2023": 11508000000.0,
+  "2022": 12263000000.0
+ },
+ "pretax_income": {
+  "2025": 2668000000.0,
+  "2024": 3279000000.0,
+  "2023": 2937000000.0,
+  "2022": 4324000000.0
+ },
+ "net_income": {
+  "2025": 2529000000.0,
+  "2024": 2775000000.0,
+  "2023": 3263000000.0,
+  "2022": 3132000000.0
+ },
+ "operating_income": {
+  "2025": 3624000000.0,
+  "2024": 4202000000.0,
+  "2023": 4223000000.0,
+  "2022": 5117000000.0
+ },
+ "ebitda": {
+  "2025": 4537000000.0,
+  "2024": 5103000000.0,
+  "2023": 5131000000.0,
+  "2022": 6022000000.0
+ },
+ "total_debt": {
+  "2025": 10882000000.0,
+  "2024": 10899000000.0,
+  "2023": 10739000000.0,
+  "2022": 12294000000.0
+ },
+ "cash": {
+  "2025": 3690000000.0,
+  "2024": 3238000000.0,
+  "2023": 3107000000.0,
+  "2022": 3145000000.0
+ },
+ "equity": {
+  "2025": -346000000.0,
+  "2024": -1323000000.0,
+  "2023": -1069000000.0,
+  "2022": -3025000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 22.28,
+  "end": 31.83,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4286
+ }
+}

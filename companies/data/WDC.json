@@ -1,0 +1,75 @@
+{
+ "ticker": "WDC",
+ "name": "Western Digital Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Computer Hardware",
+ "summary": "Western Digital Corporation engages in the development, manufacture, and sale of data storage devices and solutions based on hard disk drive (HDD) technology in the United States, Asia, Europe, the Middle East, and Africa. The company offers internal HDDs, data center drives, data center platforms, external drives, portable drives, NAS for home and office, and accessories. It sells its data storage devices and solutions through its computer sales personnel, dealers, distributors, retailers, and subsidiaries. The company has a collaboration with Open Quantum Design for the development of quantum error correction technology and related systems to advance reliable quantum computing. Western Digital Corporation was founded in 1970 and is headquartered in San Jose, California.",
+ "market_cap": 129534558208,
+ "price": 346.05,
+ "dividend_yield": 0.2,
+ "employees": 40000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 12919000000.0,
+  "2025": 9520000000.0,
+  "2024": 6317000000.0,
+  "2023": 6255000000.0
+ },
+ "gross_profit": {
+  "2026": 6311000000.0,
+  "2025": 3692000000.0,
+  "2024": 1773000000.0,
+  "2023": 1391000000.0
+ },
+ "pretax_income": {
+  "2026": 9905000000.0,
+  "2025": 1130000000.0,
+  "2024": -739000000.0,
+  "2023": -849000000.0
+ },
+ "net_income": {
+  "2026": 9286000000.0,
+  "2025": 1840000000.0,
+  "2024": -852000000.0,
+  "2023": -1708000000.0
+ },
+ "operating_income": {
+  "2026": 4599000000.0,
+  "2025": 2130000000.0,
+  "2024": 97000000.0,
+  "2023": -402000000.0
+ },
+ "ebitda": {
+  "2026": 4638000000.0,
+  "2025": 2606000000.0,
+  "2024": 743000000.0,
+  "2023": 435000000.0
+ },
+ "total_debt": {
+  "2026": 1052000000.0,
+  "2025": 4711000000.0,
+  "2024": 7434000000.0,
+  "2023": 7070000000.0
+ },
+ "cash": {
+  "2026": 1579000000.0,
+  "2025": 2114000000.0,
+  "2024": 1551000000.0,
+  "2023": 2023000000.0
+ },
+ "equity": {
+  "2026": 8864000000.0,
+  "2025": 5540000000.0,
+  "2024": 11047000000.0,
+  "2023": 11840000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 172.27,
+  "end": 346.05,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.0088
+ }
+}

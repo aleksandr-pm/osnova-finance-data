@@ -1,0 +1,75 @@
+{
+ "ticker": "ORLY",
+ "name": "O'Reilly Automotive, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Auto Parts",
+ "summary": "O'Reilly Automotive, Inc., together with its subsidiaries, operates as a retailer and supplier of automotive aftermarket parts, tools, supplies, equipment, and accessories in the United States, Puerto Rico, Mexico, and Canada. The company offers new and remanufactured automotive hard parts and maintenance items, such as alternators, batteries, brake system components, belts, chassis parts, driveline parts, engine parts, fuel pumps, hoses, starters, temperature control, water pumps, antifreeze, appearance products, engine additives, filters, fluids, lighting products, and oil and wiper blades; and accessories, including floor mats, seat covers, and truck accessories. It also provides auto body paint and related materials, automotive tools, and professional service provider service equipment. In addition, the company offers enhanced services and programs consisting of used oil, oil filter, and battery recycling; battery, wiper, and bulb replacement; battery diagnostic testing; electrical and module testing; check engine light code extraction; loaner tool program; referrals to trusted local repair shops; drum and rotor resurfacing; custom hydraulic hoses; and professional paint shop mixing and related materials. It offers its products to do-it-yourself and professional service providers for domestic and imported automobiles, vans, and trucks. It offers its products under the BesTest, BrakeBest, Cartek, Import Direct, MasterPro, MicroGard, Murray, Omnispark, O'Reilly Auto Parts, ",
+ "market_cap": 71117660160,
+ "price": 88.67,
+ "dividend_yield": 0.0,
+ "employees": 96820,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 17781992000.0,
+  "2024": 16708479000.0,
+  "2023": 15812250000.0,
+  "2022": 14409860000.0
+ },
+ "gross_profit": {
+  "2025": 9174141000.0,
+  "2024": 8554489000.0,
+  "2023": 8104803000.0,
+  "2022": 7381706000.0
+ },
+ "pretax_income": {
+  "2025": 3240171000.0,
+  "2024": 3045064000.0,
+  "2023": 3004750000.0,
+  "2022": 2798655000.0
+ },
+ "net_income": {
+  "2025": 2538209000.0,
+  "2024": 2386680000.0,
+  "2023": 2346581000.0,
+  "2022": 2172650000.0
+ },
+ "operating_income": {
+  "2025": 3460612000.0,
+  "2024": 3251157000.0,
+  "2023": 3186376000.0,
+  "2022": 2954491000.0
+ },
+ "ebitda": {
+  "2025": 3986465000.0,
+  "2024": 3729504000.0,
+  "2023": 3615479000.0,
+  "2022": 3314308000.0
+ },
+ "total_debt": {
+  "2025": 8491499000.0,
+  "2024": 7920850000.0,
+  "2023": 7841005000.0,
+  "2022": 6545030000.0
+ },
+ "cash": {
+  "2025": 193793000.0,
+  "2024": 130245000.0,
+  "2023": 279132000.0,
+  "2022": 108583000.0
+ },
+ "equity": {
+  "2025": -763352000.0,
+  "2024": -1370961000.0,
+  "2023": -1739278000.0,
+  "2022": -1060752000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 91.21,
+  "end": 88.67,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0278
+ }
+}

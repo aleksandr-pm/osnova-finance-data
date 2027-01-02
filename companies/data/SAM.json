@@ -1,0 +1,75 @@
+{
+ "ticker": "SAM",
+ "name": "The Boston Beer Company, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Beverages - Brewers",
+ "summary": "The Boston Beer Company, Inc. produces and sells alcohol beverages primarily in the United States. Its flagship beer is Samuel Adams Boston Lager. The company offers various beers, hard ciders, spirits based ready to drink beverages, distilled spirits, flavored malt beverages, and hard seltzers under the Samuel Adams, Twisted Tea, Truly, Angry Orchard, Dogfish Head, and Sun Cruiser brand names. It markets and sells its products to a network wholesaler in the United States, as well as wholesalers, importers, or other agencies that in turn sell to retailers, such as grocery stores, club stores, convenience stores, liquor stores, bars, restaurants, stadiums, and other traditional and e-commerce retail outlets. It sells its products in Canada, Mexico, and internationally. The Boston Beer Company, Inc. was founded in 1984 and is based in Boston, Massachusetts.",
+ "market_cap": 2084821888,
+ "price": 205.4,
+ "dividend_yield": 0.0,
+ "employees": 2736,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1964994000.0,
+  "2024": 2012926000.0,
+  "2023": 2008625000.0,
+  "2022": 2090334000.0
+ },
+ "gross_profit": {
+  "2025": 952580000.0,
+  "2024": 893732000.0,
+  "2023": 852369000.0,
+  "2022": 861986000.0
+ },
+ "pretax_income": {
+  "2025": 153460000.0,
+  "2024": 87602000.0,
+  "2023": 109588000.0,
+  "2022": 91436000.0
+ },
+ "net_income": {
+  "2025": 108469000.0,
+  "2024": 59695000.0,
+  "2023": 76250000.0,
+  "2022": 67263000.0
+ },
+ "operating_income": {
+  "2025": 151837000.0,
+  "2024": 151793000.0,
+  "2023": 121823000.0,
+  "2022": 126052000.0
+ },
+ "ebitda": {
+  "2025": 249230000.0,
+  "2024": 321605000.0,
+  "2023": 231786000.0,
+  "2022": 242669000.0
+ },
+ "total_debt": {
+  "2025": 37873000.0,
+  "2024": 35940000.0,
+  "2023": 45274000.0,
+  "2022": 54140000.0
+ },
+ "cash": {
+  "2025": 223378000.0,
+  "2024": 211819000.0,
+  "2023": 298491000.0,
+  "2022": 180560000.0
+ },
+ "equity": {
+  "2025": 846280000.0,
+  "2024": 916187000.0,
+  "2023": 1077929000.0,
+  "2022": 1068549000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 195.13,
+  "end": 205.4,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0526
+ }
+}

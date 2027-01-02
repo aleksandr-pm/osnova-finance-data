@@ -1,0 +1,75 @@
+{
+ "ticker": "VLO",
+ "name": "Valero Energy Corporation",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Refining & Marketing",
+ "summary": "Valero Energy Corporation manufactures, markets, and sells petroleum-based and low-carbon liquid transportation fuels and petrochemical products in the United States, Canada, the United Kingdom, Ireland, Latin America, Mexico, Peru, and internationally. It operates through three segments: Refining, Renewable Diesel, and Ethanol. The company produces California Reformulated Gasoline Blendstock for Oxygenate Blending (CARBOB) and Conventional Blendstock for Oxygenate Blending (CBOB) gasolines, CARB diesel, diesel, jet fuel, heating oil, and asphalt; feedstocks; aromatics; sulfur and residual fuel oil; intermediate oils; and sulfur, sweet, and sour crude oils. It sells its refined products through wholesale rack and bulk markets; and through outlets under the Valero, Beacon, Diamond Shamrock, Shamrock, Ultramar, and Texaco brands. The company also owns and operates renewable diesel and ethanol plants, as well as produces and sells renewable diesel, renewable naphtha, and neat sustainable aviation fuel under the Diamond Green Diesel brand name. In addition, it offers ethanol and various co-products, including dry distillers grains, syrup, and inedible distillers corn oil to animal feed customers. The company was formerly known as Valero Refining and Marketing Company and changed its name to Valero Energy Corporation in August 1997. Valero Energy Corporation was founded in 1980 and is headquartered in San Antonio, Texas.",
+ "market_cap": 105571688448,
+ "price": 378.55,
+ "dividend_yield": 1.27,
+ "employees": 9785,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 122687000000.0,
+  "2024": 129881000000.0,
+  "2023": 144766000000.0,
+  "2022": 176383000000.0
+ },
+ "gross_profit": {
+  "2025": 5369000000.0,
+  "2024": 4760000000.0,
+  "2023": 12889000000.0,
+  "2022": 16751000000.0
+ },
+ "pretax_income": {
+  "2025": 3005000000.0,
+  "2024": 3698000000.0,
+  "2023": 11768000000.0,
+  "2022": 15307000000.0
+ },
+ "net_income": {
+  "2025": 2341000000.0,
+  "2024": 2762000000.0,
+  "2023": 8808000000.0,
+  "2022": 11485000000.0
+ },
+ "operating_income": {
+  "2025": 4312000000.0,
+  "2024": 3755000000.0,
+  "2023": 11858000000.0,
+  "2022": 15751000000.0
+ },
+ "ebitda": {
+  "2025": 7850000000.0,
+  "2024": 7028000000.0,
+  "2023": 15061000000.0,
+  "2022": 18403000000.0
+ },
+ "total_debt": {
+  "2025": 11703000000.0,
+  "2024": 11540000000.0,
+  "2023": 12637000000.0,
+  "2022": 12722000000.0
+ },
+ "cash": {
+  "2025": 4688000000.0,
+  "2024": 4657000000.0,
+  "2023": 5424000000.0,
+  "2022": 4862000000.0
+ },
+ "equity": {
+  "2025": 23725000000.0,
+  "2024": 24512000000.0,
+  "2023": 26346000000.0,
+  "2022": 23561000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 162.79,
+  "end": 378.55,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.3254
+ }
+}

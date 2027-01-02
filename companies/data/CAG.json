@@ -1,0 +1,75 @@
+{
+ "ticker": "CAG",
+ "name": "Conagra Brands, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "Conagra Brands, Inc., together with its subsidiaries, operates as a branded consumer packaged goods food company primarily in the United States. The company operates in four segments: Grocery & Snacks, Refrigerated & Frozen, International, and Foodservice. The Grocery & Snacks segment primarily offers shelf stable food products through various retail channels. The Refrigerated & Frozen segment provides temperature-controlled food products through various retail channels. The International segment offers food products in various temperature states through retail and foodservice channels outside of the United States. The Foodservice segment offers branded and customized food products, including meals, entrees, sauces, and various custom-manufactured culinary products packaged for restaurants and other foodservice establishments. The company sells its products under the Birds Eye, Duncan Hines, Healthy Choice, Marie Callender's, Reddi-wip, Slim Jim, and Angie's BOOMCHICKAPOP brands. Conagra Brands, Inc. was incorporated in 1919 and is headquartered in Chicago, Illinois.",
+ "market_cap": 6421185024,
+ "price": 13.45,
+ "dividend_yield": 5.2,
+ "employees": 17400,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 11281600000.0,
+  "2025": 11612800000.0,
+  "2024": 12050900000.0,
+  "2023": 12277000000.0
+ },
+ "gross_profit": {
+  "2026": 2698400000.0,
+  "2025": 3003500000.0,
+  "2024": 3333400000.0,
+  "2023": 3264800000.0
+ },
+ "pretax_income": {
+  "2026": -1824400000.0,
+  "2025": 1156200000.0,
+  "2024": 610200000.0,
+  "2023": 901900000.0
+ },
+ "net_income": {
+  "2026": -1916200000.0,
+  "2025": 1152400000.0,
+  "2024": 347200000.0,
+  "2023": 683600000.0
+ },
+ "operating_income": {
+  "2026": 1259000000.0,
+  "2025": 1466200000.0,
+  "2024": 1845900000.0,
+  "2023": 1832900000.0
+ },
+ "ebitda": {
+  "2026": 1849100000.0,
+  "2025": 2067200000.0,
+  "2024": 2440400000.0,
+  "2023": 2442900000.0
+ },
+ "total_debt": {
+  "2026": 7268400000.0,
+  "2025": 8067600000.0,
+  "2024": 8441300000.0,
+  "2023": 9419200000.0
+ },
+ "cash": {
+  "2026": 218000000.0,
+  "2025": 68000000.0,
+  "2024": 77700000.0,
+  "2023": 93300000.0
+ },
+ "equity": {
+  "2026": 6357600000.0,
+  "2025": 8932700000.0,
+  "2024": 8440400000.0,
+  "2023": 8736800000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 17.31,
+  "end": 13.45,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.223
+ }
+}

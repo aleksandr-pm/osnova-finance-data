@@ -1,0 +1,75 @@
+{
+ "ticker": "CCL",
+ "name": "Carnival Corporation Ltd.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Travel Services",
+ "summary": "Carnival Corporation Ltd., a cruise company, provides leisure travel services. The company operates through four segments: North America Cruise Operations, Europe Cruise Operations, Cruise Support, and Tour and Other. It operates port destinations and islands, as well as owns and operates hotels, lodges, glass-domed railcars, and motorcoaches. The company offers its services under the AIDA Cruises, Carnival Cruise Line, Costa Cruises, Cunard, Holland America Line, P&O Cruises (Australia), P&O Cruises (UK), Princess Cruises, and Seabourn brands. It sells its cruises through travel agents, tour operators, vacation planners, websites, and onboard future cruise consultants. Carnival Corporation Ltd. was founded in 1972 and is headquartered in Miami, Florida.",
+ "market_cap": 38741700608,
+ "price": 29.02,
+ "dividend_yield": 2.76,
+ "employees": null,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 26622000000.0,
+  "2024": 25021000000.0,
+  "2023": 21593000000.0,
+  "2022": 12168000000.0
+ },
+ "gross_profit": {
+  "2025": 10674000000.0,
+  "2024": 9383000000.0,
+  "2023": 7276000000.0,
+  "2022": 412000000.0
+ },
+ "pretax_income": {
+  "2025": 2772000000.0,
+  "2024": 1915000000.0,
+  "2023": -62000000.0,
+  "2022": -6080000000.0
+ },
+ "net_income": {
+  "2025": 2760000000.0,
+  "2024": 1916000000.0,
+  "2023": -74000000.0,
+  "2022": -6093000000.0
+ },
+ "operating_income": {
+  "2025": 4482000000.0,
+  "2024": 3574000000.0,
+  "2023": 1956000000.0,
+  "2022": -4378000000.0
+ },
+ "ebitda": {
+  "2025": 7320000000.0,
+  "2024": 6306000000.0,
+  "2023": 4485000000.0,
+  "2022": -2195000000.0
+ },
+ "total_debt": {
+  "2025": 27993000000.0,
+  "2024": 28876000000.0,
+  "2023": 31891000000.0,
+  "2022": 35881000000.0
+ },
+ "cash": {
+  "2025": 1928000000.0,
+  "2024": 1210000000.0,
+  "2023": 2415000000.0,
+  "2022": 4029000000.0
+ },
+ "equity": {
+  "2025": 12284000000.0,
+  "2024": 9252000000.0,
+  "2023": 6883000000.0,
+  "2022": 7064000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 30.54,
+  "end": 29.02,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0498
+ }
+}

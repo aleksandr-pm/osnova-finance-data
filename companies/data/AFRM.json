@@ -1,0 +1,75 @@
+{
+ "ticker": "AFRM",
+ "name": "Affirm Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Credit Services",
+ "summary": "Affirm Holdings, Inc. operates payment network in the United States, Canada, and internationally. Its platform offers pay-over-time solutions at checkout for both consumers and merchants. The company's commerce platform, agreements with originating banks, and capital markets partners enables consumers to pay for a purchase over time. It has active merchants covering small businesses, large enterprises, direct-to-consumer brands, brick-and-mortar stores, and companies with an omni-channel presence. The company's merchants represent a range of industries, including electronics; equipment and auto; fashion and beauty; general merchandise; home and lifestyle services; sporting goods and outdoors; and travel and ticketing. Affirm Holdings, Inc. was founded in 2012 and is headquartered in San Francisco, California.",
+ "market_cap": 22144391168,
+ "price": 65.32,
+ "dividend_yield": 0.0,
+ "employees": 2358,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 4261082000.0,
+  "2025": 3224412000.0,
+  "2024": 2322999000.0,
+  "2023": 1587985000.0
+ },
+ "gross_profit": {
+  "2026": 2900351000.0,
+  "2025": 2176840000.0,
+  "2024": 1477893000.0,
+  "2023": 714824000.0
+ },
+ "pretax_income": {
+  "2026": 492727000.0,
+  "2025": 61464000.0,
+  "2024": -515527000.0,
+  "2023": -989245000.0
+ },
+ "net_income": {
+  "2026": 1929793000.0,
+  "2025": 52186000.0,
+  "2024": -517757000.0,
+  "2023": -985345000.0
+ },
+ "operating_income": {
+  "2026": 870994000.0,
+  "2025": 337993000.0,
+  "2024": -264826000.0,
+  "2023": -981979000.0
+ },
+ "ebitda": {
+  "2026": 1250076000.0,
+  "2025": 711807000.0,
+  "2024": 4538000.0,
+  "2023": -635728000.0
+ },
+ "total_debt": {
+  "2026": 10022802000.0,
+  "2025": 7853306000.0,
+  "2024": 6614348000.0,
+  "2023": 5451006000.0
+ },
+ "cash": {
+  "2026": 1630038000.0,
+  "2025": 1354455000.0,
+  "2024": 1013106000.0,
+  "2023": 892027000.0
+ },
+ "equity": {
+  "2026": 5483824000.0,
+  "2025": 3069009000.0,
+  "2024": 2731989000.0,
+  "2023": 2534183000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 74.43,
+  "end": 65.32,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1224
+ }
+}

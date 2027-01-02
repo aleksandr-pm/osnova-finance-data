@@ -1,0 +1,72 @@
+{
+ "ticker": "ANET",
+ "name": "Arista Networks, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Computer Hardware",
+ "summary": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. Its cloud networking solutions consist of Extensible Operating System (EOS), a publish-subscribe state-sharing networking operating system offered in combination with a set of network applications. The company offers data center, cloud and AI networking, cognitive adjacencies, and cognitive network software and services. It also provides post contract customer support services, such as technical support, hardware repair and replacement parts beyond standard warranty, bug fixes, patches, and upgrade services. The company serves a range of industries comprising internet companies, cloud service providers, financial services organizations, government agencies, media and entertainment, healthcare, oil and gas, education, manufacturing, industrial, and others. It markets and sells its products through distributors, system integrators, value-added resellers, and original equipment manufacturer partners, as well as through its direct sales force. Arista Networks, Inc. was formerly known as Arastra, Inc. and changed its name to Arista Networks, Inc. in October 2008. The company was incorporated in 2004 and is headquartered in Santa Clara, California.",
+ "market_cap": 288081018880,
+ "price": 228.02,
+ "dividend_yield": 0.0,
+ "employees": 5115,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 9005700000.0,
+  "2024": 7003100000.0,
+  "2023": 5860200000.0,
+  "2022": 4381310000.0
+ },
+ "gross_profit": {
+  "2025": 5768700000.0,
+  "2024": 4491300000.0,
+  "2023": 3630300000.0,
+  "2022": 2675696000.0
+ },
+ "pretax_income": {
+  "2025": 4249700000.0,
+  "2024": 3265100000.0,
+  "2023": 2422000000.0,
+  "2022": 1581796000.0
+ },
+ "net_income": {
+  "2025": 3511400000.0,
+  "2024": 2852100000.0,
+  "2023": 2087300000.0,
+  "2022": 1352446000.0
+ },
+ "operating_income": {
+  "2025": 3856100000.0,
+  "2024": 2944600000.0,
+  "2023": 2257300000.0,
+  "2022": 1527106000.0
+ },
+ "ebitda": {
+  "2025": 3928700000.0,
+  "2024": 3006600000.0,
+  "2023": 2327900000.0,
+  "2022": 1589806000.0
+ },
+ "total_debt": {
+  "2022": 43964000.0
+ },
+ "cash": {
+  "2025": 1963900000.0,
+  "2024": 2762400000.0,
+  "2023": 1938606000.0,
+  "2022": 671707000.0
+ },
+ "equity": {
+  "2025": 12370500000.0,
+  "2024": 9994800000.0,
+  "2023": 7219059000.0,
+  "2022": 4885820000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 131.03,
+  "end": 228.02,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.7402
+ }
+}

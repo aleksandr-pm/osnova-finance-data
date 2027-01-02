@@ -1,0 +1,75 @@
+{
+ "ticker": "MOS",
+ "name": "The Mosaic Company",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Agricultural Inputs",
+ "summary": "The Mosaic Company, through its subsidiaries, produces and markets concentrated phosphate and potash crop nutrients. It operates in three segments: Phosphates, Potash, and Mosaic Fertilizantes. The company owns and operates mines and production facilities, which produce concentrated phosphate crop nutrients and phosphate-based animal feed ingredients, as well as concentrated phosphate crop nutrients, such as diammonium phosphate, monoammonium phosphate, and MicroEssentials, a value-added ammoniated phosphate product. It also mines, processes, and sells potash to crop nutrient manufacturers, distributors, retailers, and to customers for industrial use; and owns and operates mines, chemical plants, crop nutrient blending and bagging facilities, port terminals and warehouses, which produce and sell concentrated phosphate and potash-based crop nutrients, and phosphate-based animal feed ingredients. In addition, the company produces a double sulfate of potash magnesia product under the K-Mag brand; and purchases phosphate, potash, and nitrogen products to produce blended crop nutrients. Further, it offers triple superphosphate, single superphosphate, and dicalcium phosphate; feed phosphate under the Biofos and Nexfos brands; potash for de-icing and as a water softener regenerant; and phosphogypsum. The company sells its products to wholesale distributors, retail chains, cooperatives, independent retailers, and national accounts through its sales force. It also exports its products",
+ "market_cap": 6863539712,
+ "price": 21.59,
+ "dividend_yield": 4.08,
+ "employees": 13249,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12052400000.0,
+  "2024": 11122800000.0,
+  "2023": 13696100000.0,
+  "2022": 19125200000.0
+ },
+ "gross_profit": {
+  "2025": 1901900000.0,
+  "2024": 1511900000.0,
+  "2023": 2210600000.0,
+  "2022": 5755800000.0
+ },
+ "pretax_income": {
+  "2025": 1212900000.0,
+  "2024": 315400000.0,
+  "2023": 1325900000.0,
+  "2022": 4642500000.0
+ },
+ "net_income": {
+  "2025": 540700000.0,
+  "2024": 174900000.0,
+  "2023": 1164900000.0,
+  "2022": 3582800000.0
+ },
+ "operating_income": {
+  "2025": 1078700000.0,
+  "2024": 621500000.0,
+  "2023": 1281600000.0,
+  "2022": 4785300000.0
+ },
+ "ebitda": {
+  "2025": 2489800000.0,
+  "2024": 2256700000.0,
+  "2023": 2225000000.0,
+  "2022": 5647700000.0
+ },
+ "total_debt": {
+  "2025": 5279500000.0,
+  "2024": 4449800000.0,
+  "2023": 3994800000.0,
+  "2022": 3808000000.0
+ },
+ "cash": {
+  "2025": 276600000.0,
+  "2024": 272800000.0,
+  "2023": 348800000.0,
+  "2022": 735400000.0
+ },
+ "equity": {
+  "2025": 12084900000.0,
+  "2024": 11482400000.0,
+  "2023": 12290200000.0,
+  "2022": 12054600000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 24.09,
+  "end": 21.59,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1038
+ }
+}

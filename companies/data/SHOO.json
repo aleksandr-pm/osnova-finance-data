@@ -1,0 +1,75 @@
+{
+ "ticker": "SHOO",
+ "name": "Steven Madden, Ltd.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Footwear & Accessories",
+ "summary": "Steven Madden, Ltd. designs, sources, and markets fashion-forward branded and private label footwear, accessories, and apparel in the United States and internationally. It operates through Wholesale Footwear, Wholesale Accessories/Apparel, Direct-to- Consumer, and Licensing segments. The company designs, sources, and markets various products, including dress shoes, boots, booties, fashion sneakers, sandals, and casual shoes; and handbags, apparel, small leather goods, belts, soft accessories, fashion scarves, wraps, gifting, and other accessories. It also engages in the sale of footwear, handbags, apparel, and other accessories. In addition, the company is involved in the licensing of the Steve Madden, Kurt Geiger, and Betsey Johnson trademarks for the sale of select apparel, accessory, home categories, and other non-core products. It sells its products under the Steve Madden, Kurt Geiger London, Dolce Vita, Betsey Johnson, Blondo, Carvela, Anthony Thomas Melillo (ATM), and Anne Klein brands. The company distributes its products in the wholesale channel through department stores, mass merchants, off-price retailers, shoe chains, online retailers, national chains, specialty retailers, independent stores, and clubs, as well as through direct-to-consumer channel, which includes company-operated retail stores and e-commerce websites. It markets its products through email, social media, influencer partnerships, print, experiential events, and public relations. The company was inco",
+ "market_cap": 2079213440,
+ "price": 28.4,
+ "dividend_yield": 2.96,
+ "employees": 4200,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2534109000.0,
+  "2024": 2282927000.0,
+  "2023": 1981582000.0,
+  "2022": 2122009000.0
+ },
+ "gross_profit": {
+  "2025": 1049469000.0,
+  "2024": 936932000.0,
+  "2023": 832414000.0,
+  "2022": 873836000.0
+ },
+ "pretax_income": {
+  "2025": 77680000.0,
+  "2024": 230477000.0,
+  "2023": 220614000.0,
+  "2022": 282320000.0
+ },
+ "net_income": {
+  "2025": 44661000.0,
+  "2024": 169390000.0,
+  "2023": 171554000.0,
+  "2022": 216061000.0
+ },
+ "operating_income": {
+  "2025": 81491000.0,
+  "2024": 237996000.0,
+  "2023": 219742000.0,
+  "2022": 287451000.0
+ },
+ "ebitda": {
+  "2025": 114928000.0,
+  "2024": 271063000.0,
+  "2023": 241763000.0,
+  "2022": 313834000.0
+ },
+ "total_debt": {
+  "2025": 486138000.0,
+  "2024": 152988000.0,
+  "2023": 138878000.0,
+  "2022": 108627000.0
+ },
+ "cash": {
+  "2025": 112423000.0,
+  "2024": 189924000.0,
+  "2023": 204640000.0,
+  "2022": 274713000.0
+ },
+ "equity": {
+  "2025": 866388000.0,
+  "2024": 847719000.0,
+  "2023": 829598000.0,
+  "2022": 831553000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 41.64,
+  "end": 28.4,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.318
+ }
+}

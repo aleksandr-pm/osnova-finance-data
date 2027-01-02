@@ -1,0 +1,75 @@
+{
+ "ticker": "KDP",
+ "name": "Keurig Dr Pepper Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Beverages - Non-Alcoholic",
+ "summary": "Keurig Dr Pepper Inc. owns, manufactures, and distributors beverages and single serve brewing systems in the United States and internationally. The company operates through three segments: U.S. Refreshment Beverages, U.S. Coffee, and International. It manufactures and distributes branded concentrates, syrup, and finished beverages, as well as sales of owned brands and third-party brands; tea, cocoa, and other products; and offers finished goods relating to K-Cup pods, single serve brewers, specialty coffee, and ready to drink coffee products. The company offers its products under the Dr Pepper, Canada Dry, Mott's, A&W, Peñafiel, GHOST, Snapple, 7UP, Green Mountain Coffee Roasters, Clamato, Core Hydration, The Original Donut Shop, Sunkist soda, Squirt, C4 Energy, Hawaiian Punch, Electrolit, Bloom, Bai, Evian, Yoo-Hoo, Vita Coco, Big Red, RC Cola, Crush, McCafé, Tim Hortons, Van Houtte, Celestial Seasonings, Bigelow, Starbucks, Dunkin', Folgers, Peet's, and Swiss Miss brands, as well as other partner and private label brands. It markets and sells its products to supermarkets, mass merchandisers, club stores, e-commerce retailers, office superstores, vending machines, fountains, grocery and drug stores, convenience stores, and other small outlets; and directly to consumers through Keurig.com website. Keurig Dr Pepper Inc. was founded in 1981 and is headquartered in Frisco, Texas.",
+ "market_cap": 47125569536,
+ "price": 33.01,
+ "dividend_yield": 2.79,
+ "employees": 50000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 16603000000.0,
+  "2024": 15351000000.0,
+  "2023": 14814000000.0,
+  "2022": 14057000000.0
+ },
+ "gross_profit": {
+  "2025": 8999000000.0,
+  "2024": 8529000000.0,
+  "2023": 8080000000.0,
+  "2022": 7323000000.0
+ },
+ "pretax_income": {
+  "2025": 2687000000.0,
+  "2024": 1914000000.0,
+  "2023": 2757000000.0,
+  "2022": 1719000000.0
+ },
+ "net_income": {
+  "2025": 2079000000.0,
+  "2024": 1441000000.0,
+  "2023": 2181000000.0,
+  "2022": 1436000000.0
+ },
+ "operating_income": {
+  "2025": 3653000000.0,
+  "2024": 3309000000.0,
+  "2023": 3194000000.0,
+  "2022": 2783000000.0
+ },
+ "ebitda": {
+  "2025": 4272000000.0,
+  "2024": 4100000000.0,
+  "2023": 3975000000.0,
+  "2022": 3478000000.0
+ },
+ "total_debt": {
+  "2025": 16141000000.0,
+  "2024": 15554000000.0,
+  "2023": 14824000000.0,
+  "2022": 13583000000.0
+ },
+ "cash": {
+  "2025": 1026000000.0,
+  "2024": 510000000.0,
+  "2023": 267000000.0,
+  "2022": 535000000.0
+ },
+ "equity": {
+  "2025": 25516000000.0,
+  "2024": 24243000000.0,
+  "2023": 25676000000.0,
+  "2022": 25126000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 28.01,
+  "end": 33.01,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1785
+ }
+}

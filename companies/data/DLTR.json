@@ -1,0 +1,75 @@
+{
+ "ticker": "DLTR",
+ "name": "Dollar Tree, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Discount Stores",
+ "summary": "Dollar Tree, Inc. operates retail discount stores under the Dollar Tree and Dollar Tree Canada brands in the United States and Canada. The company offers consumable merchandise comprising everyday consumables, such as household paper and chemicals, food, candy, health, personal care products, and frozen and refrigerated food; variety merchandise consisting of toys, durable housewares, gifts, stationery, party goods, greeting cards, softlines, arts and crafts supplies, and other items; and seasonal goods, including Christmas, Easter, Halloween, and Valentine's Day merchandise. The company was founded in 1986 and is based in Chesapeake, Virginia.",
+ "market_cap": 27411974144,
+ "price": 147.44,
+ "dividend_yield": 0.0,
+ "employees": 150000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 19411800000.0,
+  "2025": 17578500000.0,
+  "2024": 16781100000.0,
+  "2023": 15411500000.0
+ },
+ "gross_profit": {
+  "2026": 7066800000.0,
+  "2025": 6294400000.0,
+  "2024": 6019700000.0,
+  "2023": 5781300000.0
+ },
+ "pretax_income": {
+  "2026": 1629500000.0,
+  "2025": 1383600000.0,
+  "2024": 1661900000.0,
+  "2023": 1971700000.0
+ },
+ "net_income": {
+  "2026": 1282500000.0,
+  "2025": -3030100000.0,
+  "2024": -998400000.0,
+  "2023": 1615400000.0
+ },
+ "operating_income": {
+  "2026": 1653100000.0,
+  "2025": 1462000000.0,
+  "2024": 1774500000.0,
+  "2023": 2099300000.0
+ },
+ "ebitda": {
+  "2026": 2363100000.0,
+  "2025": 2018000000.0,
+  "2024": 2174900000.0,
+  "2023": 2464200000.0
+ },
+ "total_debt": {
+  "2026": 7055600000.0,
+  "2025": 7830600000.0,
+  "2024": 7368400000.0,
+  "2023": 10126500000.0
+ },
+ "cash": {
+  "2026": 717800000.0,
+  "2025": 1256500000.0,
+  "2024": 425200000.0,
+  "2023": 642800000.0
+ },
+ "equity": {
+  "2026": 3754900000.0,
+  "2025": 3977400000.0,
+  "2024": 7313100000.0,
+  "2023": 8751500000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 123.01,
+  "end": 147.44,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1986
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "NSC",
+ "name": "Norfolk Southern Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Railroads",
+ "summary": "Norfolk Southern Corporation, together with its subsidiaries, engages in the rail transportation of raw materials, intermediate products, and finished goods in the United States. The company transports agriculture, forest, and consumer products comprising soybeans, wheat, corn, fertilizers, livestock and poultry feed, food products, food oils, flour, sweeteners, ethanol, lumber and wood products, pulp board and paper products, wood fibers, wood pulp, beverages, and canned goods; chemicals, including sulfur and related chemicals, petroleum products comprising crude oil, chlorine and bleaching compounds, plastics, rubber, industrial chemicals, chemical wastes, sand, and natural gas liquids; metals and construction materials, such as steel, aluminum products, machinery, scrap metals, cement, aggregates, minerals, clay, transportation equipment, and military-related products; and automotive, including finished motor vehicles and automotive parts, as well as coal. It also transports overseas freight through various Atlantic and Gulf Coast ports; and operates an intermodal network. Norfolk Southern Corporation was incorporated in 1980 and is headquartered in Atlanta, Georgia.",
+ "market_cap": 73970769920,
+ "price": 329.32,
+ "dividend_yield": 1.64,
+ "employees": 19300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12180000000.0,
+  "2024": 12123000000.0,
+  "2023": 12156000000.0,
+  "2022": 12745000000.0
+ },
+ "gross_profit": {
+  "2025": 4427000000.0,
+  "2024": 4543000000.0,
+  "2023": 4435000000.0,
+  "2022": 5239000000.0
+ },
+ "pretax_income": {
+  "2025": 3665000000.0,
+  "2024": 3329000000.0,
+  "2023": 2320000000.0,
+  "2022": 4130000000.0
+ },
+ "net_income": {
+  "2025": 2870000000.0,
+  "2024": 2619000000.0,
+  "2023": 1824000000.0,
+  "2022": 3267000000.0
+ },
+ "operating_income": {
+  "2025": 4571000000.0,
+  "2024": 4877000000.0,
+  "2023": 4326000000.0,
+  "2022": 5205000000.0
+ },
+ "ebitda": {
+  "2025": 5959000000.0,
+  "2024": 6217000000.0,
+  "2023": 5633000000.0,
+  "2022": 6390000000.0
+ },
+ "total_debt": {
+  "2025": 17305000000.0,
+  "2024": 17478000000.0,
+  "2023": 17571000000.0,
+  "2022": 15592000000.0
+ },
+ "cash": {
+  "2025": 1530000000.0,
+  "2024": 1641000000.0,
+  "2023": 1568000000.0,
+  "2022": 456000000.0
+ },
+ "equity": {
+  "2025": 15547000000.0,
+  "2024": 14306000000.0,
+  "2023": 12781000000.0,
+  "2022": 12733000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 288.72,
+  "end": 329.32,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1406
+ }
+}

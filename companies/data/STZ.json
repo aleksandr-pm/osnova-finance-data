@@ -1,0 +1,75 @@
+{
+ "ticker": "STZ",
+ "name": "Constellation Brands, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Beverages - Brewers",
+ "summary": "Constellation Brands, Inc., together with its subsidiaries, produces, imports, markets, and sells beer, wine, and spirits in the United States, Canada, Mexico, New Zealand, and Italy. It offers beer under the Corona Extra, Corona Familiar, Corona Sunbrew, Corona Light, Corona Non-Alcoholic, Corona Premier, Modelo Especial, Modelo Chelada, Modelo Negra, Modelo Spiked Aguas Frescas, Modelo Oro, Modelo Noche Especial, Victoria, Vicky Chamoy, and Pacifico brand names. The company also offers wine under the Sea Smoke, Schrader Cellars, Kim Crawford, Mount Veeder, Ruffino, My Favorite Neighbor, Robert Mondavi Winery, and The Prisoner Wine Company brand names; and spirits under the Casa Noble, High West, Mi CAMPO, and Nelson's Green Brier brand names. Additionally, it offers a spirit-based, ready-to-drink alcoholic beverage under the SpikedAde brand. It provides its products to wholesale distributors, retailers, and state alcohol beverage control agencies. Constellation Brands, Inc. was founded in 1945 and is headquartered in Rochester, New York.",
+ "market_cap": 21545627648,
+ "price": 127.32,
+ "dividend_yield": 3.24,
+ "employees": 9400,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 9139000000.0,
+  "2025": 10208700000.0,
+  "2024": 9961800000.0,
+  "2023": 9452600000.0
+ },
+ "gross_profit": {
+  "2026": 4711500000.0,
+  "2025": 5314600000.0,
+  "2024": 5017500000.0,
+  "2023": 4769000000.0
+ },
+ "pretax_income": {
+  "2026": 2377800000.0,
+  "2025": -82800000.0,
+  "2024": 2221800000.0,
+  "2023": 383600000.0
+ },
+ "net_income": {
+  "2026": 1686700000.0,
+  "2025": -81400000.0,
+  "2024": 1727400000.0,
+  "2023": -71000000.0
+ },
+ "operating_income": {
+  "2026": 2863100000.0,
+  "2025": 3364600000.0,
+  "2024": 3184800000.0,
+  "2023": 2840900000.0
+ },
+ "ebitda": {
+  "2026": 3307700000.0,
+  "2025": 3840400000.0,
+  "2024": 3330600000.0,
+  "2023": 2294500000.0
+ },
+ "total_debt": {
+  "2026": 11202600000.0,
+  "2025": 12113500000.0,
+  "2024": 12557600000.0,
+  "2023": 12960100000.0
+ },
+ "cash": {
+  "2026": 102400000.0,
+  "2025": 68100000.0,
+  "2024": 152400000.0,
+  "2023": 133500000.0
+ },
+ "equity": {
+  "2026": 8082400000.0,
+  "2025": 6882000000.0,
+  "2024": 9743100000.0,
+  "2023": 8413600000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 137.96,
+  "end": 127.32,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0771
+ }
+}

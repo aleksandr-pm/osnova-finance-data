@@ -1,0 +1,75 @@
+{
+ "ticker": "IT",
+ "name": "Gartner, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Information Technology Services",
+ "summary": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle East, Africa, and internationally. It operates through three segments: Insights, Conferences, and Consulting. The Insights segment delivers insights through subscription services, such as access to published content, data and benchmarks, and direct access to a network of business and technology experts. The Conferences segment enables executives and teams to learn, share, and network through its Symposium/Xpo series and peer-driven sessions, as well as through its conferences focused on specific business roles and topics. The Consulting segment provides technology-driven strategic initiatives, including custom analysis and on-the-ground support to senior executives. This segment also offers actionable solutions for IT-related priorities, including IT cost optimization, digital transformation, and IT sourcing optimization. The company was formerly known as Gartner Group, Inc. and changed its name to Gartner, Inc. in November 2001. Gartner, Inc. was founded in 1979 and is headquartered in Stamford, Connecticut.",
+ "market_cap": 11091594240,
+ "price": 175.83,
+ "dividend_yield": 0.0,
+ "employees": 19460,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6497226000.0,
+  "2024": 6267411000.0,
+  "2023": 5906956000.0,
+  "2022": 5475846000.0
+ },
+ "gross_profit": {
+  "2025": 4443651000.0,
+  "2024": 4244389000.0,
+  "2023": 4003716000.0,
+  "2022": 3782075000.0
+ },
+ "pretax_income": {
+  "2025": 968118000.0,
+  "2024": 1387374000.0,
+  "2023": 1147129000.0,
+  "2022": 1027195000.0
+ },
+ "net_income": {
+  "2025": 729231000.0,
+  "2024": 1253715000.0,
+  "2023": 882466000.0,
+  "2022": 807799000.0
+ },
+ "operating_income": {
+  "2025": 1175711000.0,
+  "2024": 1157260000.0,
+  "2023": 1111071000.0,
+  "2022": 1109185000.0
+ },
+ "ebitda": {
+  "2025": 1443704000.0,
+  "2024": 1421708000.0,
+  "2023": 1342104000.0,
+  "2022": 1354423000.0
+ },
+ "total_debt": {
+  "2025": 3347950000.0,
+  "2024": 2900006000.0,
+  "2023": 3070195000.0,
+  "2022": 3158391000.0
+ },
+ "cash": {
+  "2025": 1722521000.0,
+  "2024": 1933147000.0,
+  "2023": 1318999000.0,
+  "2022": 697999000.0
+ },
+ "equity": {
+  "2025": 319908000.0,
+  "2024": 1359169000.0,
+  "2023": 680634000.0,
+  "2022": 227798000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 252.28,
+  "end": 175.83,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.303
+ }
+}

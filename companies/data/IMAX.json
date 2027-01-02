@@ -1,0 +1,75 @@
+{
+ "ticker": "IMAX",
+ "name": "IMAX Corporation",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Entertainment",
+ "summary": "IMAX Corporation, together with its subsidiaries, operates as a technology platform for entertainment and events in the United States, Canada, Greater China, rest of Asia, Western Europe, Latin America, and internationally. It operates through Content Solutions; and Technology Products and Services segments. The company offers IMAX film remastering, a proprietary technology that digitally remasters films and other content into IMAX formats for distribution to the IMAX network; IMAX Enhanced, which provides end-to-end technology across streaming content and entertainment devices at home; AI-driven video quality solutions for media and entertainment companies; and streaming technology software products. It also provides preventative and emergency maintenance services, and quality monitoring to the IMAX network; film post-production services; and IMAX film and digital cameras for content creators. In addition, the company engages in the distribution of format documentary films to institutional theaters, as well as live performances and interactive events with artists and creators; after-market sales of IMAX System parts and 3D glasses; sale or lease of IMAX theater systems; provision of management services to theaters; and rental of company's proprietary 2D and 3D large-format film cameras. The company markets its theater systems through a direct sales force and marketing staff to science and natural history museums, zoos, aquariums, and other educational and cultural centers, a",
+ "market_cap": 2664091904,
+ "price": 48.26,
+ "dividend_yield": 0.0,
+ "employees": 679,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 410212000.0,
+  "2024": 352208000.0,
+  "2023": 374839000.0,
+  "2022": 300805000.0
+ },
+ "gross_profit": {
+  "2025": 246190000.0,
+  "2024": 190200000.0,
+  "2023": 214341000.0,
+  "2022": 156355000.0
+ },
+ "pretax_income": {
+  "2025": 63293000.0,
+  "2024": 37698000.0,
+  "2023": 46117000.0,
+  "2022": -9769000.0
+ },
+ "net_income": {
+  "2025": 34876000.0,
+  "2024": 26059000.0,
+  "2023": 25335000.0,
+  "2022": -22800000.0
+ },
+ "operating_income": {
+  "2025": 94403000.0,
+  "2024": 46638000.0,
+  "2023": 55247000.0,
+  "2022": 8183000.0
+ },
+ "ebitda": {
+  "2025": 159406000.0,
+  "2024": 113934000.0,
+  "2023": 117344000.0,
+  "2022": 65716000.0
+ },
+ "total_debt": {
+  "2025": 278611000.0,
+  "2024": 266257000.0,
+  "2023": 252055000.0,
+  "2022": 263023000.0
+ },
+ "cash": {
+  "2025": 151168000.0,
+  "2024": 100592000.0,
+  "2023": 76200000.0,
+  "2022": 97401000.0
+ },
+ "equity": {
+  "2025": 337891000.0,
+  "2024": 299466000.0,
+  "2023": 273141000.0,
+  "2022": 263355000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 36.96,
+  "end": 48.26,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3057
+ }
+}

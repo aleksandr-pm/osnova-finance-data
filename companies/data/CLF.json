@@ -1,0 +1,75 @@
+{
+ "ticker": "CLF",
+ "name": "Cleveland-Cliffs Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Steel",
+ "summary": "Cleveland-Cliffs Inc. operates as a steel producer in the United States and Canada. It offers hot-rolled, cold-rolled, and coated products, such as aluminized, electrogalvanized, and galvalume products, as well as galvanneal and hot-dipped galvanized products; stainless and electrical products, including GOES, NOES, and auto chrome; plate products; and slab and other steel products. The company also provides non- steelmaking products comprising stamped components, tool and die, and tubing; and scrap, iron ore, HBI, coal, and coke products. It also provides tubular components, including carbon steel, stainless steel, and electric resistance welded tubing products. In addition, the company is involved in the mining of iron ore; production of pellets and direct reduced iron; and processing of ferrous scrap through primary steelmaking and downstream finishing, stamping, tooling, and tubing. It serves direct automotive, infrastructure and manufacturing, distributors and converters, and steel producers. The company was formerly known as Cliffs Natural Resources Inc. and changed its name to Cleveland-Cliffs Inc. in August 2017. Cleveland-Cliffs Inc. was founded in 1847 and is headquartered in Cleveland, Ohio.",
+ "market_cap": 7537427456,
+ "price": 13.21,
+ "dividend_yield": 0.0,
+ "employees": 25000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 18610000000.0,
+  "2024": 19185000000.0,
+  "2023": 21996000000.0,
+  "2022": 22989000000.0
+ },
+ "gross_profit": {
+  "2025": -860000000.0,
+  "2024": 63000000.0,
+  "2023": 1373000000.0,
+  "2022": 2518000000.0
+ },
+ "pretax_income": {
+  "2025": -2004000000.0,
+  "2024": -950000000.0,
+  "2023": 579000000.0,
+  "2022": 1796000000.0
+ },
+ "net_income": {
+  "2025": -1478000000.0,
+  "2024": -760000000.0,
+  "2023": 385000000.0,
+  "2022": 1335000000.0
+ },
+ "operating_income": {
+  "2025": -1453000000.0,
+  "2024": -511000000.0,
+  "2023": 796000000.0,
+  "2022": 1972000000.0
+ },
+ "ebitda": {
+  "2025": 6000000.0,
+  "2024": 691000000.0,
+  "2023": 1978000000.0,
+  "2022": 3214000000.0
+ },
+ "total_debt": {
+  "2025": 7253000000.0,
+  "2024": 7065000000.0,
+  "2023": 3137000000.0,
+  "2022": 4249000000.0
+ },
+ "cash": {
+  "2025": 57000000.0,
+  "2024": 54000000.0,
+  "2023": 198000000.0,
+  "2022": 26000000.0
+ },
+ "equity": {
+  "2025": 6116000000.0,
+  "2024": 6634000000.0,
+  "2023": 7887000000.0,
+  "2022": 7791000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 13.28,
+  "end": 13.21,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0053
+ }
+}

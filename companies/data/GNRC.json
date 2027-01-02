@@ -1,0 +1,75 @@
+{
+ "ticker": "GNRC",
+ "name": "Generac Holdings Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Specialty Industrial Machinery",
+ "summary": "Generac Holdings Inc. designs, manufactures, and distributes energy technology products and solutions worldwide. The company offers residential automatic standby generators, automatic transfer switch, air-cooled engine home standby generators, and liquid-cooled engine generators; Mobile Link, a remote monitoring system for home standby generators; propane tank monitoring solution; and smart home solutions, such as smart thermostats and a suite of home monitoring products. It also provides smart home energy management devices and sensors for heating and cooling system; smart doorbell cameras; and portable and inverter generators; multiple portable battery solutions; manual transfer switches; outdoor power equipment, including trimmers, field and brush mowers, log splitters, stump grinders, chipper shredders, lawn and leaf vacuums, and pressure washers and water pumps; and home energy storage systems. In addition, the company offers commercial and industrial products comprising cleaner-burning natural gas fueled generators; mega-watt diesel generators; light-commercial standby generators and related transfer switches; stationary generators; single-engine industrial generators; industrial standby generators; industrial transfer switches; light towers, mobile generators, commercial mobile pumps, heaters, and dust-suppression equipment; mobile energy storage systems; battery energy storage system and related inverter products; and aftermarket service parts and product accessories.",
+ "market_cap": 13897214976,
+ "price": 235.59,
+ "dividend_yield": 0.0,
+ "employees": 9400,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4209147000.0,
+  "2024": 4295834000.0,
+  "2023": 4022667000.0,
+  "2022": 4564737000.0
+ },
+ "gross_profit": {
+  "2025": 1611737000.0,
+  "2024": 1665626000.0,
+  "2023": 1365431000.0,
+  "2022": 1522004000.0
+ },
+ "pretax_income": {
+  "2025": 199060000.0,
+  "2024": 409438000.0,
+  "2023": 290300000.0,
+  "2022": 508466000.0
+ },
+ "net_income": {
+  "2025": 159554000.0,
+  "2024": 325256000.0,
+  "2023": 203089000.0,
+  "2022": 350267000.0
+ },
+ "operating_income": {
+  "2025": 289191000.0,
+  "2024": 536742000.0,
+  "2023": 386199000.0,
+  "2022": 566330000.0
+ },
+ "ebitda": {
+  "2025": 478754000.0,
+  "2024": 706181000.0,
+  "2023": 550257000.0,
+  "2022": 722047000.0
+ },
+ "total_debt": {
+  "2025": 1498263000.0,
+  "2024": 1475737000.0,
+  "2023": 1733566000.0,
+  "2022": 1599998000.0
+ },
+ "cash": {
+  "2025": 341413000.0,
+  "2024": 281277000.0,
+  "2023": 200994000.0,
+  "2022": 132723000.0
+ },
+ "equity": {
+  "2025": 2632422000.0,
+  "2024": 2494278000.0,
+  "2023": 2340252000.0,
+  "2022": 2257381000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 136.37,
+  "end": 235.59,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.7276
+ }
+}

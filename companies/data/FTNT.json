@@ -1,0 +1,75 @@
+{
+ "ticker": "FTNT",
+ "name": "Fortinet, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "Fortinet, Inc. provides cybersecurity and convergence of networking and security solutions worldwide. The company offers FortiOS, a unified operating system designed to address cybersecurity threats; FortiASIC application-specific integrated circuit (ASIC)-based security processing units; FortiCloud, a private cloud software as a service platform; FortiAI, which provides a dual-layered defense across the Fortinet Security Fabric; FortiEndpoint, which converges secure connectivity, endpoint protection, and capabilities into a single agent; and OT Security, which protect the engineered systems that underpin infrastructure and supply chains. It also provides secure networking solutions that focus on the convergence of networking and security; network firewall solutions comprising FortiGate data centers, hyperscale, and distributed firewalls; wireless local area network solutions; and secure connectivity solutions. In addition, the company offers the Fortinet Unified Secure Access Service Edge solutions that include firewall, software-defined wide-area network, secure web gateway, cloud access services broker, data loss prevention, and zero trust network access; and web application firewalls, cloud network security with virtualized firewalls, cloud-native firewalls, cloud-native application protection, and code security. Further, it provides AI-driven security operation solutions, which include a suite of cybersecurity solutions, as well as FortiEDR, FortiXDR, FortiNDR, FortiSand",
+ "market_cap": 156985425920,
+ "price": 213.67,
+ "dividend_yield": 0.0,
+ "employees": 15540,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6799600000.0,
+  "2024": 5955800000.0,
+  "2023": 5304800000.0,
+  "2022": 4417400000.0
+ },
+ "gross_profit": {
+  "2025": 5470700000.0,
+  "2024": 4798200000.0,
+  "2023": 4067600000.0,
+  "2022": 3332500000.0
+ },
+ "pretax_income": {
+  "2025": 2282200000.0,
+  "2024": 2058500000.0,
+  "2023": 1333700000.0,
+  "2022": 955500000.0
+ },
+ "net_income": {
+  "2025": 1853400000.0,
+  "2024": 1745200000.0,
+  "2023": 1147800000.0,
+  "2022": 856600000.0
+ },
+ "operating_income": {
+  "2025": 2084700000.0,
+  "2024": 1803400000.0,
+  "2023": 1241100000.0,
+  "2022": 969600000.0
+ },
+ "ebitda": {
+  "2025": 2454300000.0,
+  "2024": 2201300000.0,
+  "2023": 1468100000.0,
+  "2022": 1077800000.0
+ },
+ "total_debt": {
+  "2025": 996300000.0,
+  "2024": 994300000.0,
+  "2023": 992300000.0,
+  "2022": 990400000.0
+ },
+ "cash": {
+  "2025": 2495300000.0,
+  "2024": 2875900000.0,
+  "2023": 1397900000.0,
+  "2022": 1682900000.0
+ },
+ "equity": {
+  "2025": 1237500000.0,
+  "2024": 1493800000.0,
+  "2023": -463400000.0,
+  "2022": -281600000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 79.41,
+  "end": 213.67,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.6907
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "ACI",
+ "name": "Albertsons Companies, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Grocery Stores",
+ "summary": "Albertsons Companies, Inc., through its subsidiaries, operates in the food and drug retail industry in the United States. The company's food and drug retail stores offer grocery products, general merchandise, health and beauty care products, pharmacy, vaccines, fuel, and other items and services. It also operates stores under various banners, including Albertsons, Safeway, Vons, Pavilions, Randalls, Tom Thumb, Carrs, Jewel-Osco, ACME, Shaw's, Star Market, United Supermarkets, Market Street, Haggen, Kings Food Markets, and Balducci's Food Lovers Market; and in-store pharmacies and branded coffee shops, fuel centers, distribution centers, and manufacturing facilities, as well as various digital platforms. Albertsons Companies, Inc. was founded in 1860 and is headquartered in Boise, Idaho.",
+ "market_cap": 5038866944,
+ "price": 10.71,
+ "dividend_yield": 6.35,
+ "employees": 270000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 83172500000.0,
+  "2025": 80390900000.0,
+  "2024": 79237700000.0,
+  "2023": 77649700000.0
+ },
+ "gross_profit": {
+  "2026": 22606700000.0,
+  "2025": 22255600000.0,
+  "2024": 22045700000.0,
+  "2023": 21755600000.0
+ },
+ "pretax_income": {
+  "2026": 267800000.0,
+  "2025": 1129700000.0,
+  "2024": 1589000000.0,
+  "2023": 1935500000.0
+ },
+ "net_income": {
+  "2026": 217400000.0,
+  "2025": 958600000.0,
+  "2024": 1295000000.0,
+  "2023": 1210300000.0
+ },
+ "operating_income": {
+  "2026": 715400000.0,
+  "2025": 1641900000.0,
+  "2024": 2112800000.0,
+  "2023": 2159600000.0
+ },
+ "ebitda": {
+  "2026": 3385500000.0,
+  "2025": 4178200000.0,
+  "2024": 4569500000.0,
+  "2023": 4704100000.0
+ },
+ "total_debt": {
+  "2026": 15296900000.0,
+  "2025": 14182800000.0,
+  "2024": 14239400000.0,
+  "2023": 14961100000.0
+ },
+ "cash": {
+  "2026": 198600000.0,
+  "2025": 293600000.0,
+  "2024": 188700000.0,
+  "2023": 455800000.0
+ },
+ "equity": {
+  "2026": 1836200000.0,
+  "2025": 3385900000.0,
+  "2024": 2747500000.0,
+  "2023": 1656400000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 17.17,
+  "end": 10.71,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3762
+ }
+}

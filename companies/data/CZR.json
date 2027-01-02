@@ -1,0 +1,75 @@
+{
+ "ticker": "CZR",
+ "name": "Caesars Entertainment, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Resorts & Casinos",
+ "summary": "Caesars Entertainment, Inc. operates as a gaming and hospitality company. It owns, leases, brands, or manages domestic properties in 18 states with slot machines, video lottery terminals and e-tables, and hotel rooms, as well as table games, including poker. The company also operates and conducts online gaming, retail and online sports wagering across 42 jurisdictions in North America, and iGaming in five jurisdictions in North America; sports betting from retail and online sportsbooks; and other games, such as keno. In addition, it operates casinos, dining venues, bars, nightclubs, lounges, hotels, and entertainment venues; and provides staffing and management services. In addition, the company operates as a real estate leasing company, that constructs and develops the Grand Bazaar. The company was founded in 1937 and is based in Reno, Nevada.",
+ "market_cap": 6065299456,
+ "price": 29.76,
+ "dividend_yield": 0.0,
+ "employees": 50000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 11486000000.0,
+  "2024": 11245000000.0,
+  "2023": 11528000000.0,
+  "2022": 10821000000.0
+ },
+ "gross_profit": {
+  "2025": 5743000000.0,
+  "2024": 5826000000.0,
+  "2023": 6133000000.0,
+  "2022": 5420000000.0
+ },
+ "pretax_income": {
+  "2025": -448000000.0,
+  "2024": -124000000.0,
+  "2023": -60000000.0,
+  "2022": -565000000.0
+ },
+ "net_income": {
+  "2025": -502000000.0,
+  "2024": -278000000.0,
+  "2023": 786000000.0,
+  "2022": -899000000.0
+ },
+ "operating_income": {
+  "2025": 2078000000.0,
+  "2024": 2275000000.0,
+  "2023": 2554000000.0,
+  "2022": 1861000000.0
+ },
+ "ebitda": {
+  "2025": 3517000000.0,
+  "2024": 3637000000.0,
+  "2023": 3837000000.0,
+  "2022": 3124000000.0
+ },
+ "total_debt": {
+  "2025": 24900000000.0,
+  "2024": 25062000000.0,
+  "2023": 25071000000.0,
+  "2022": 25427000000.0
+ },
+ "cash": {
+  "2025": 887000000.0,
+  "2024": 866000000.0,
+  "2023": 1005000000.0,
+  "2022": 1038000000.0
+ },
+ "equity": {
+  "2025": 3504000000.0,
+  "2024": 4157000000.0,
+  "2023": 4552000000.0,
+  "2022": 3713000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 23.39,
+  "end": 29.76,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2723
+ }
+}

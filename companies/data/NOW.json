@@ -1,0 +1,75 @@
+{
+ "ticker": "NOW",
+ "name": "ServiceNow, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "ServiceNow, Inc. provides cloud-based solution for digital workflows in the North America, Brazil, Europe, the Middle East and Africa, Asia Pacific, and internationally. The company provides asset management, integrated risk management, IT service management, Operational Technology management, Security Operations, strategic portfolio management, IT operations management products; customer service management product; field service management applications; and sales and order management services. It also offers human resources delivery; legal and contract operations; workplace service delivery products; app engine product; automation engine; platform privacy and security product; and source-to-pay operations. In addition, the company provides RaptorDB, a database built to manage workloads at scale; ServiceNow Impact that provides customers with software tools, guided plans, and AI-driven recommendations; customer support; and workflow data fabric. It serves government, financial services, healthcare and life science, manufacturing, Public Sector, retail, technology, and Telecom sectors through service providers and resale partners. The company has a strategic collaboration with Cohesity, Inc. to develop, operate, and safeguard autonomous AI agents and data with enterprise-grade reliability; and with ServiceNow to Advance Ai-Powered Solution for Mission-Critical Infrastructure Monitoring. The company was formerly known as Service-now.com and changed its name to ServiceNow, Inc. ",
+ "market_cap": 84725161984,
+ "price": 81.63,
+ "dividend_yield": 0.0,
+ "employees": 29187,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 13278000000.0,
+  "2024": 10984000000.0,
+  "2023": 8971000000.0,
+  "2022": 7245000000.0
+ },
+ "gross_profit": {
+  "2025": 10295000000.0,
+  "2024": 8697000000.0,
+  "2023": 7050000000.0,
+  "2022": 5672000000.0
+ },
+ "pretax_income": {
+  "2025": 2261000000.0,
+  "2024": 1738000000.0,
+  "2023": 1008000000.0,
+  "2022": 399000000.0
+ },
+ "net_income": {
+  "2025": 1748000000.0,
+  "2024": 1425000000.0,
+  "2023": 1731000000.0,
+  "2022": 325000000.0
+ },
+ "operating_income": {
+  "2025": 1824000000.0,
+  "2024": 1364000000.0,
+  "2023": 762000000.0,
+  "2022": 355000000.0
+ },
+ "ebitda": {
+  "2025": 3022000000.0,
+  "2024": 2325000000.0,
+  "2023": 1324000000.0,
+  "2022": 788000000.0
+ },
+ "total_debt": {
+  "2025": 2403000000.0,
+  "2024": 2278000000.0,
+  "2023": 2284000000.0,
+  "2022": 2232000000.0
+ },
+ "cash": {
+  "2025": 3726000000.0,
+  "2024": 2304000000.0,
+  "2023": 1897000000.0,
+  "2022": 1470000000.0
+ },
+ "equity": {
+  "2025": 12964000000.0,
+  "2024": 9609000000.0,
+  "2023": 7628000000.0,
+  "2022": 5032000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 153.19,
+  "end": 81.63,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4671
+ }
+}

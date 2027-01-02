@@ -1,0 +1,75 @@
+{
+ "ticker": "HUBS",
+ "name": "HubSpot, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "HubSpot, Inc., together with its subsidiaries, provides a cloud-based customer relationship management (CRM) platform for businesses in the Americas, Europe, and the Asia Pacific. The company's CRM platform includes Marketing Hub, a toolset for marketing automation and email, social media, SEO, AEO, and reporting and analytics; Sales Hub offers email templates and tracking, conversations and live chat, meeting and call scheduling, lead and website visit alerts, lead scoring, sales automation, pipeline management, quoting, forecasting, and reporting; Service Hub, a service software designed to help businesses manage, respond, and connect with customers; and Content Hub that helps business with website pages, business blogging, video and podcast hosting, smart content, landing pages and forms, SEO recommendations, forms and lead flow, web analytics reporting, calls-to-action, and file manager. It offers Operations Hub, which provides programmable automation, data sync, data curation, and data quality tools; and Commerce Hub, a B2B commerce suite that provides payment links, invoices, quotes, subscription management, and automation and revenue reporting; and breeze, an AI that powers the customer platform that provides AI-powered insights, automation, content generation, and data enrichment, as well as Breeze Assistant, a go-to-market assistant to boost productivity and make work easier; and Breeze Agents, which helps teams automate work end-to-end from strategy to execution. In",
+ "market_cap": 7780625408,
+ "price": 159.32,
+ "dividend_yield": 0.0,
+ "employees": 8882,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 3131266000.0,
+  "2024": 2627543000.0,
+  "2023": 2170230000.0,
+  "2022": 1730969000.0
+ },
+ "gross_profit": {
+  "2025": 2622779000.0,
+  "2024": 2234278000.0,
+  "2023": 1831868000.0,
+  "2022": 1422949000.0
+ },
+ "pretax_income": {
+  "2025": 69463000.0,
+  "2024": 28677000.0,
+  "2023": -150575000.0,
+  "2022": -98453000.0
+ },
+ "net_income": {
+  "2025": 45911000.0,
+  "2024": 4628000.0,
+  "2023": -164510000.0,
+  "2022": -107347000.0
+ },
+ "operating_income": {
+  "2025": 11415000.0,
+  "2024": -63612000.0,
+  "2023": -104086000.0,
+  "2022": -102862000.0
+ },
+ "ebitda": {
+  "2025": 210670000.0,
+  "2024": 133216000.0,
+  "2023": 22742000.0,
+  "2022": -36541000.0
+ },
+ "total_debt": {
+  "2025": 262305000.0,
+  "2024": 745416000.0,
+  "2023": 787814000.0,
+  "2022": 806339000.0
+ },
+ "cash": {
+  "2025": 882242000.0,
+  "2024": 512667000.0,
+  "2023": 387987000.0,
+  "2022": 331022000.0
+ },
+ "equity": {
+  "2025": 2066244000.0,
+  "2024": 1908286000.0,
+  "2023": 1334348000.0,
+  "2022": 992224000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 401.3,
+  "end": 159.32,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.603
+ }
+}

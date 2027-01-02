@@ -1,0 +1,72 @@
+{
+ "ticker": "CRWV",
+ "name": "CoreWeave, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such as Local Object Transport Accelerator; infrastructure control solutions, including CoreWeave Kubernetes service; mission control services, including node, rack, and fleet lifecycle management; model and agent development tools comprising Weights & Biases, an AI developer platform; and runtime acceleration. In addition, the company offers graphics processing unit compute, CPU compute, networking services, managed services, and virtual and bare metal servers. Its services also include visual effects rendering, machine learning, pixel streaming, and batch processing. It has a collaboration with AdaniConneX to operate a data center in India. The company was formerly known as Atlantic Crypto Corporation and changed its name to CoreWeave, Inc. in December 2019. CoreWeave, Inc. was incorporated in 2017 and is based in Livingston, New Jersey.",
+ "market_cap": 29040392192,
+ "price": 51.57,
+ "dividend_yield": 0.0,
+ "employees": 2189,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5131000000.0,
+  "2024": 1915000000.0,
+  "2023": 229000000.0,
+  "2022": 15830000.0
+ },
+ "gross_profit": {
+  "2025": 749000000.0,
+  "2024": 461000000.0,
+  "2023": 29000000.0,
+  "2022": -14398000.0
+ },
+ "pretax_income": {
+  "2025": -1215000000.0,
+  "2024": -744000000.0,
+  "2023": -558000000.0,
+  "2022": -35016000.0
+ },
+ "net_income": {
+  "2025": -1196000000.0,
+  "2024": -937000000.0,
+  "2023": -594000000.0,
+  "2022": -31055000.0
+ },
+ "operating_income": {
+  "2025": -46000000.0,
+  "2024": 324000000.0,
+  "2023": -14000000.0,
+  "2022": -22880000.0
+ },
+ "ebitda": {
+  "2025": 2441000000.0,
+  "2024": 1236000000.0,
+  "2023": 107000000.0,
+  "2022": -10993000.0
+ },
+ "total_debt": {
+  "2025": 29822000000.0,
+  "2024": 10620000000.0,
+  "2023": 1999740000.0
+ },
+ "cash": {
+  "2025": 3127000000.0,
+  "2024": 1361000000.0,
+  "2023": 217147000.0
+ },
+ "equity": {
+  "2025": 3335000000.0,
+  "2024": -414000000.0,
+  "2023": -596591000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 71.61,
+  "end": 51.57,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2798
+ }
+}

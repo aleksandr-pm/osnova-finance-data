@@ -1,0 +1,75 @@
+{
+ "ticker": "YUM",
+ "name": "Yum! Brands, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "Yum! Brands, Inc., together with its subsidiaries, develops, operates, and franchises traditional and non-traditional quick service restaurants in the United States, China, and internationally. The company operates in four segments: KFC Division, Taco Bell Division, Pizza Hut Division, and Habit Burger & Grill Division. It also operates restaurants under the KFC, Pizza Hut, Taco Bell, and Habit Burger & Grill brands, which specialize in chicken, Mexican-style food and pizza categories, made-to-order chargrilled burgers, sandwiches, and other products. The company was formerly known as TRICON Global Restaurants, Inc. and changed its name to Yum! Brands, Inc. in May 2002. Yum! Brands, Inc. was incorporated in 1997 and is headquartered in Louisville, Kentucky.",
+ "market_cap": 43935404032,
+ "price": 163.78,
+ "dividend_yield": 1.83,
+ "employees": 49000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 8214000000.0,
+  "2024": 7549000000.0,
+  "2023": 7076000000.0,
+  "2022": 6842000000.0
+ },
+ "gross_profit": {
+  "2025": 3792000000.0,
+  "2024": 3584000000.0,
+  "2023": 3496000000.0,
+  "2022": 3307000000.0
+ },
+ "pretax_income": {
+  "2025": 2077000000.0,
+  "2024": 1900000000.0,
+  "2023": 1818000000.0,
+  "2022": 1662000000.0
+ },
+ "net_income": {
+  "2025": 1559000000.0,
+  "2024": 1486000000.0,
+  "2023": 1597000000.0,
+  "2022": 1325000000.0
+ },
+ "operating_income": {
+  "2025": 2530000000.0,
+  "2024": 2403000000.0,
+  "2023": 2303000000.0,
+  "2022": 2167000000.0
+ },
+ "ebitda": {
+  "2025": 2746000000.0,
+  "2024": 2570000000.0,
+  "2023": 2465000000.0,
+  "2022": 2296000000.0
+ },
+ "total_debt": {
+  "2025": 13189000000.0,
+  "2024": 12286000000.0,
+  "2023": 12031000000.0,
+  "2022": 12661000000.0
+ },
+ "cash": {
+  "2025": 709000000.0,
+  "2024": 616000000.0,
+  "2023": 512000000.0,
+  "2022": 367000000.0
+ },
+ "equity": {
+  "2025": -7325000000.0,
+  "2024": -7648000000.0,
+  "2023": -7858000000.0,
+  "2022": -8876000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 151.28,
+  "end": 163.78,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0826
+ }
+}

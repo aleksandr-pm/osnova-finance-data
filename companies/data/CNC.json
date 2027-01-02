@@ -1,0 +1,75 @@
+{
+ "ticker": "CNC",
+ "name": "Centene Corporation",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Healthcare Plans",
+ "summary": "Centene Corporation operates as a managed care company that provides programs and services to under-insured families, and commercial organizations in the United States. It operates through four segments: Medicaid, Medicare, Commercial, and Other. The Medicaid segment offers the temporary assistance for needy families; medicaid expansion; aged, blind, or disabled; and children's health insurance programs, as well as long-term services and supports; foster care; and medicare-medicaid plans. This segment also provides healthcare products and services. The Medicare segment offers special needs and medicare supplement, and prescription drug plans. The Commercial segment provides health insurance marketplace product for individual and commercial group. The Other segment operates clinical healthcare and pharmacies, as well as offers vision and dental, behavioral health, and centralized services. It provides services through primary and specialty care physicians, hospitals, behavioral health practitioners, and ancillary providers. The company was founded in 1984 and is headquartered in Saint Louis, Missouri.",
+ "market_cap": 31852673024,
+ "price": 64.34,
+ "dividend_yield": 0.0,
+ "employees": 61100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 194777000000.0,
+  "2024": 163071000000.0,
+  "2023": 153999000000.0,
+  "2022": 144547000000.0
+ },
+ "gross_profit": {
+  "2025": 13867000000.0,
+  "2024": 16829000000.0,
+  "2023": 17315000000.0,
+  "2022": 16656000000.0
+ },
+ "pretax_income": {
+  "2025": -6728000000.0,
+  "2024": 4257000000.0,
+  "2023": 3598000000.0,
+  "2022": 1962000000.0
+ },
+ "net_income": {
+  "2025": -6674000000.0,
+  "2024": 3305000000.0,
+  "2023": 2702000000.0,
+  "2022": 1202000000.0
+ },
+ "operating_income": {
+  "2025": -312000000.0,
+  "2024": 3188000000.0,
+  "2023": 3459000000.0,
+  "2022": 3636000000.0
+ },
+ "ebitda": {
+  "2025": 963000000.0,
+  "2024": 4429000000.0,
+  "2023": 4752000000.0,
+  "2022": 5067000000.0
+ },
+ "total_debt": {
+  "2025": 18162000000.0,
+  "2024": 19429000000.0,
+  "2023": 18877000000.0,
+  "2022": 21333000000.0
+ },
+ "cash": {
+  "2025": 17888000000.0,
+  "2024": 14063000000.0,
+  "2023": 17193000000.0,
+  "2022": 12074000000.0
+ },
+ "equity": {
+  "2025": 19953000000.0,
+  "2024": 26410000000.0,
+  "2023": 25840000000.0,
+  "2022": 24057000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 41.15,
+  "end": 64.34,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.5635
+ }
+}

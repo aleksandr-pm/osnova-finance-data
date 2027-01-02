@@ -1,0 +1,75 @@
+{
+ "ticker": "JJSF",
+ "name": "J&J Snack Foods Corp.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Packaged Foods",
+ "summary": "J&J Snack Foods Corp. manufactures, markets, and distributes nutritional snack food and beverages to the food service and retail supermarket industries in the United States, Mexico, and Canada. The company operates through three segments: Food Service, Retail Supermarkets, and Frozen Beverages. It offers soft pretzels under the SUPERPRETZEL, SUPERPRETZEL BAVARIAN, NEW YORK PRETZEL, BAVARIAN BAKERY, FEDERAL PRETZEL, and BRAUHAUS brands, as well as under the private labels; frozen novelty under the DIPPIN'DOTS, LUIGI'S, WHOLE FRUIT, DOGSTERS, PHILLY SWIRL, ICEE, and MINUTE MAID brands; churros under the HOLA! and CALIFORNIA CHURROS brands; and handheld products under the private labels. The company also provides bakery products, such as fig and fruit bars, cookies, breads, rolls, crumbs, muffins, and donuts under the MRS. GOODCOOKIE, READI-BAKE, COUNTRY HOME, CAMDEN CREEK, MARY B'S, DADDY RAY'S and HILL & VALLEY brands, as well as under private labels; and frozen beverages under the ICEE, ARCTIC BLAST, SLUSH PUPPIE and PARROT ICE brands. In addition, it offers funnel cakes under the FUNNEL CAKE FACTORY brand, as well as various other food products; and sells machines and machine parts to other food and beverage companies. The company sells its products through a network of food brokers, independent sales distributors, and a direct sales force. It serves snack bars and food stand locations in chain, department and mass merchandising stores, malls and shopping centers, fast food ",
+ "market_cap": 1654123904,
+ "price": 88.65,
+ "dividend_yield": 3.61,
+ "employees": 4500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 1520571000.0,
+  "2025": 1583233000.0,
+  "2024": 1574755000.0,
+  "2023": 1558829000.0
+ },
+ "gross_profit": {
+  "2025": 469882000.0,
+  "2024": 486125000.0,
+  "2023": 469865000.0,
+  "2022": 369642000.0
+ },
+ "pretax_income": {
+  "2025": 86429000.0,
+  "2024": 118947000.0,
+  "2023": 107514000.0,
+  "2022": 61754000.0
+ },
+ "net_income": {
+  "2025": 65595000.0,
+  "2024": 86551000.0,
+  "2023": 78906000.0,
+  "2022": 47235000.0
+ },
+ "operating_income": {
+  "2025": 100034000.0,
+  "2024": 117545000.0,
+  "2023": 111196000.0,
+  "2022": 62809000.0
+ },
+ "ebitda": {
+  "2025": 173366000.0,
+  "2024": 188146000.0,
+  "2023": 174337000.0,
+  "2022": 115932000.0
+ },
+ "total_debt": {
+  "2025": 163563000.0,
+  "2024": 160502000.0,
+  "2023": 121910000.0,
+  "2022": 111562000.0
+ },
+ "cash": {
+  "2025": 105893000.0,
+  "2024": 73394000.0,
+  "2023": 49581000.0,
+  "2022": 35181000.0
+ },
+ "equity": {
+  "2025": 966695000.0,
+  "2024": 956970000.0,
+  "2023": 911518000.0,
+  "2022": 863169000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 90.37,
+  "end": 88.65,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.019
+ }
+}

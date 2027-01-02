@@ -1,0 +1,75 @@
+{
+ "ticker": "KMB",
+ "name": "Kimberly-Clark Corporation",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "Kimberly-Clark Corporation, together with its subsidiaries, manufactures and markets personal care products in the United States. It operates in two segments, North America and International Personal Care. The North America segment offers disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, facial and bathroom tissue, paper towels, napkins, wipers, tissue, towels, soaps and sanitizers, and other related products under the Huggies, Pull-Ups, Goodnites, Kotex, Poise, Depend, Kleenex, Scott, Cottonelle, Viva, Wypall, and other brand names. Its International Personal Care segment provides baby and child care, adult care and feminine care, including disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, and other related products under the Huggies, Kotex, Goodfeel, Intimus, Depend, and other brand names. The company sells its household use products directly to supermarkets, mass merchandisers, drugstores, warehouse clubs, variety and department stores, and other retail outlets, as well as through other distributors and e-commerce. It also sells its professional use products through distributors directly to manufacturing, lodging, office building, food service, and high-volume public facilities, as well as through e-commerce. Kimberly-Clark Corporation was founded in 1872 and is headquartered in Dallas, Texas.",
+ "market_cap": 60864319488,
+ "price": 99.18,
+ "dividend_yield": 5.16,
+ "employees": 36000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 16447000000.0,
+  "2024": 16805000000.0,
+  "2023": 17146000000.0,
+  "2022": 20175000000.0
+ },
+ "gross_profit": {
+  "2025": 5923000000.0,
+  "2024": 6289000000.0,
+  "2023": 6269000000.0,
+  "2022": 6219000000.0
+ },
+ "pretax_income": {
+  "2025": 2052000000.0,
+  "2024": 2418000000.0,
+  "2023": 1606000000.0,
+  "2022": 2340000000.0
+ },
+ "net_income": {
+  "2025": 2021000000.0,
+  "2024": 2545000000.0,
+  "2023": 1764000000.0,
+  "2022": 1934000000.0
+ },
+ "operating_income": {
+  "2025": 2351000000.0,
+  "2024": 2797000000.0,
+  "2023": 2586000000.0,
+  "2022": 2681000000.0
+ },
+ "ebitda": {
+  "2025": 3113000000.0,
+  "2024": 3566000000.0,
+  "2023": 3310000000.0,
+  "2022": 3376000000.0
+ },
+ "total_debt": {
+  "2025": 7296000000.0,
+  "2024": 7534000000.0,
+  "2023": 8114000000.0,
+  "2022": 8549000000.0
+ },
+ "cash": {
+  "2025": 688000000.0,
+  "2024": 1010000000.0,
+  "2023": 1093000000.0,
+  "2022": 427000000.0
+ },
+ "equity": {
+  "2025": 1502000000.0,
+  "2024": 840000000.0,
+  "2023": 915000000.0,
+  "2022": 547000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 100.89,
+  "end": 99.18,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0169
+ }
+}

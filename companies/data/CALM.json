@@ -1,0 +1,72 @@
+{
+ "ticker": "CALM",
+ "name": "Cal-Maine Foods, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Farm Products",
+ "summary": "Cal-Maine Foods, Inc., together with its subsidiaries, engages in the production, grading, packaging, marketing, and distribution of shell eggs, egg products, and prepared foods in the United Sates. It operates through Conventional Shell Eggs, Specialty Shell Eggs, and Prepared Foods segments. The company offers specialty shell eggs, including cage-free, organic, brown, free-range, and pasture-raised and nutritionally enhanced eggs, as well as conventional and co-pack shell eggs. It also provides prepared food products, such as pre-cooked egg patties, omelets, folded and scrambled egg formats, hard-cooked eggs, pancakes, waffles, and specialty wraps. The company offers its products under the Egg-Land's Best, Land O' Lakes, Farmhouse Eggs, Sunups, 4Grain, Van's, MeadowCreek Foods, and Crepini brand names. It sells its products to various customers, including national and regional grocery store chains, club stores, independent supermarkets, foodservice distributors, and egg product consumers. Cal-Maine Foods, Inc. was founded in 1957 and is headquartered in Ridgeland, Mississippi.",
+ "market_cap": 3002090752,
+ "price": 64.27,
+ "dividend_yield": 1.68,
+ "employees": 4762,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 2911632000.0,
+  "2025": 4261885000.0,
+  "2024": 2326443000.0,
+  "2023": 3146217000.0
+ },
+ "gross_profit": {
+  "2026": 672049000.0,
+  "2025": 1850885000.0,
+  "2024": 541571000.0,
+  "2023": 1196457000.0
+ },
+ "pretax_income": {
+  "2026": 411004000.0,
+  "2025": 1603142000.0,
+  "2024": 359971000.0,
+  "2023": 998550000.0
+ },
+ "net_income": {
+  "2026": 316682000.0,
+  "2025": 1220048000.0,
+  "2024": 277888000.0,
+  "2023": 758024000.0
+ },
+ "operating_income": {
+  "2026": 342758000.0,
+  "2025": 1536436000.0,
+  "2024": 288946000.0,
+  "2023": 964250000.0
+ },
+ "ebitda": {
+  "2026": 448002000.0,
+  "2025": 1619157000.0,
+  "2024": 334350000.0,
+  "2023": 1057652000.0
+ },
+ "total_debt": {
+  "2022": 1443000.0
+ },
+ "cash": {
+  "2026": 107217000.0,
+  "2025": 499392000.0,
+  "2024": 237878000.0,
+  "2023": 292824000.0
+ },
+ "equity": {
+  "2026": 2632732000.0,
+  "2025": 2560624000.0,
+  "2024": 1800147000.0,
+  "2023": 1611081000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 79.57,
+  "end": 64.27,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1923
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "BBY",
+ "name": "Best Buy Co., Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Specialty Retail",
+ "summary": "Best Buy Co., Inc. offers technology products and solutions in the United States, Canada, and internationally. The company provides computing and mobile phone products, such as desktops, notebooks, and peripherals; mobile phones comprising related mobile network carrier commissions; networking products; tablets covering e-readers; smartwatches; and consumer electronics consisting of digital imaging, health and fitness products, portable audio comprising headphones and portable speakers, and smart home products, as well as home theaters that includes home theater accessories, soundbars, and televisions. It also offers appliances, such as dishwashers, laundry, ovens, refrigerators, blenders, coffee makers, vacuums, and personal care; entertainment products consisting of drones, peripherals, gaming, toys, and virtual reality, as well as hardware and software, and augmented reality glasses and other software products; and other products, such as baby, food and beverage, luggage, and outdoor living products. In addition, the company provides delivery, installation, marketplace commissions, memberships, repair, set-up, technical support, health-related, and warranty-related services. It offers its products through stores and websites under the Best Buy, Best Buy Ads, Best Buy Business, Best Buy Essentials, Best Buy Health, Best Buy Marketplace, Geek Squad, Imagine That, Insignia, Lively, Jitterbug, My Best Buy, My Best Buy Memberships, Pacific Kitchen, Home, TechLiquidators, and Ya",
+ "market_cap": 19498344448,
+ "price": 93.44,
+ "dividend_yield": 4.11,
+ "employees": 82000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 41691000000.0,
+  "2025": 41528000000.0,
+  "2024": 43452000000.0,
+  "2023": 46298000000.0
+ },
+ "gross_profit": {
+  "2026": 9373000000.0,
+  "2025": 9385000000.0,
+  "2024": 9603000000.0,
+  "2023": 9912000000.0
+ },
+ "pretax_income": {
+  "2026": 1404000000.0,
+  "2025": 1295000000.0,
+  "2024": 1621000000.0,
+  "2023": 1788000000.0
+ },
+ "net_income": {
+  "2026": 1069000000.0,
+  "2025": 927000000.0,
+  "2024": 1241000000.0,
+  "2023": 1419000000.0
+ },
+ "operating_income": {
+  "2026": 1750000000.0,
+  "2025": 1734000000.0,
+  "2024": 1727000000.0,
+  "2023": 1942000000.0
+ },
+ "ebitda": {
+  "2026": 2581000000.0,
+  "2025": 2600000000.0,
+  "2024": 2650000000.0,
+  "2023": 2860000000.0
+ },
+ "total_debt": {
+  "2026": 4133000000.0,
+  "2025": 4053000000.0,
+  "2024": 3982000000.0,
+  "2023": 3978000000.0
+ },
+ "cash": {
+  "2026": 1738000000.0,
+  "2025": 1578000000.0,
+  "2024": 1447000000.0,
+  "2023": 1874000000.0
+ },
+ "equity": {
+  "2026": 2964000000.0,
+  "2025": 2808000000.0,
+  "2024": 3053000000.0,
+  "2023": 2795000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 66.93,
+  "end": 93.44,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3961
+ }
+}

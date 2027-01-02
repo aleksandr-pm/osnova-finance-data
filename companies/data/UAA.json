@@ -1,0 +1,75 @@
+{
+ "ticker": "UAA",
+ "name": "Under Armour, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Manufacturing",
+ "summary": "Under Armour, Inc., together with its subsidiaries, engages in designing, developing, marketing, and distributing performance apparel, footwear, and accessories for men, women, and youth. The company provides its apparel in compression, fitted, and loose fit types. It also offers footwear products for running, training, basketball, cleated sports, recovery, and outdoor applications, as well as for casual use. In addition, the company provides accessories, which include gloves, bags, headwear, and socks. It primarily offers its products under the UNDER ARMOUR, ARMOUR, HEATGEAR, COLDGEAR, HOVR, UA, PROTECT THIS HOUSE, I WILL, ARMOUR FLEECE, and ARMOUR BRA brands. The company sells its products through wholesale channels, including national and regional sporting goods chains, independent and specialty retailers, department store chains, mono-branded Under Armour retail stores, institutional athletic departments, and leagues and teams, as well as independent distributors; and directly to consumers through its own brand and factory house retail stores and e-commerce websites. It operates in the United States, Canada, Europe, the Middle East, Africa, the Asia-Pacific, and Latin America. The company was incorporated in 1996 and is headquartered in Baltimore, Maryland.",
+ "market_cap": 1804091136,
+ "price": 4.2,
+ "dividend_yield": 0.0,
+ "employees": 6200,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 4966370000.0,
+  "2025": 5164310000.0,
+  "2024": 5701879000.0,
+  "2023": 5903165000.0
+ },
+ "gross_profit": {
+  "2026": 2258858000.0,
+  "2025": 2474744000.0,
+  "2024": 2630253000.0,
+  "2023": 2643831000.0
+ },
+ "pretax_income": {
+  "2026": -200676000.0,
+  "2025": -204762000.0,
+  "2024": 262074000.0,
+  "2023": 267856000.0
+ },
+ "net_income": {
+  "2026": -495643000.0,
+  "2025": -201267000.0,
+  "2024": 232042000.0,
+  "2023": 374459000.0
+ },
+ "operating_income": {
+  "2026": -35393000.0,
+  "2025": -127247000.0,
+  "2024": 229751000.0,
+  "2023": 263586000.0
+ },
+ "ebitda": {
+  "2026": 201949000.0,
+  "2025": 66526000.0,
+  "2024": 372341000.0,
+  "2023": 399042000.0
+ },
+ "total_debt": {
+  "2026": 1939633000.0,
+  "2025": 1299452000.0,
+  "2024": 1442788000.0,
+  "2023": 1521181000.0
+ },
+ "cash": {
+  "2026": 309168000.0,
+  "2025": 501361000.0,
+  "2024": 858691000.0,
+  "2023": 710929000.0
+ },
+ "equity": {
+  "2026": 1414360000.0,
+  "2025": 1890278000.0,
+  "2024": 2153286000.0,
+  "2023": 1966147000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 4.97,
+  "end": 4.2,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1549
+ }
+}

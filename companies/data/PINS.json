@@ -1,0 +1,75 @@
+{
+ "ticker": "PINS",
+ "name": "Pinterest, Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "summary": "Pinterest, Inc. operates as a visual search and discovery platform in the United States, Canada, Europe, and internationally. The company's platform allows people to find ideas, such as recipes, home and style inspiration, and others; and to search, save, and shop the ideas. It also provides various advertising products to help advertisers meet users; and ad auction that allows to serve ads to users at relevant moments while optimizing business outcomes for advertisers. The company was formerly known as Cold Brew Labs Inc. and changed its name to Pinterest, Inc. in April 2012. Pinterest, Inc. was incorporated in 2008 and is headquartered in San Francisco, California.",
+ "market_cap": 11229283328,
+ "price": 19.58,
+ "dividend_yield": 0.0,
+ "employees": 5192,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4221767000.0,
+  "2024": 3646166000.0,
+  "2023": 3055071000.0,
+  "2022": 2802574000.0
+ },
+ "gross_profit": {
+  "2025": 3380246000.0,
+  "2024": 2895811000.0,
+  "2023": 2366311000.0,
+  "2022": 2123977000.0
+ },
+ "pretax_income": {
+  "2025": 445890000.0,
+  "2024": 287605000.0,
+  "2023": -16440000.0,
+  "2022": -85944000.0
+ },
+ "net_income": {
+  "2025": 416855000.0,
+  "2024": 1862106000.0,
+  "2023": -35610000.0,
+  "2022": -96047000.0
+ },
+ "operating_income": {
+  "2025": 319883000.0,
+  "2024": 179817000.0,
+  "2023": -125678000.0,
+  "2022": -101677000.0
+ },
+ "ebitda": {
+  "2025": 345034000.0,
+  "2024": 201083000.0,
+  "2023": -104169000.0,
+  "2022": -55188000.0
+ },
+ "total_debt": {
+  "2025": 262018000.0,
+  "2024": 185789000.0,
+  "2023": 196282000.0,
+  "2022": 228968000.0
+ },
+ "cash": {
+  "2025": 969342000.0,
+  "2024": 1136460000.0,
+  "2023": 1361936000.0,
+  "2022": 1611063000.0
+ },
+ "equity": {
+  "2025": 4745238000.0,
+  "2024": 4751154000.0,
+  "2023": 3090680000.0,
+  "2022": 3281654000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 25.89,
+  "end": 19.58,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2437
+ }
+}

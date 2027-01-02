@@ -1,0 +1,75 @@
+{
+ "ticker": "FIS",
+ "name": "Fidelity National Information Services, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Information Technology Services",
+ "summary": "Fidelity National Information Services, Inc. provides solutions to financial institutions, businesses, and developers worldwide. The company operates through Banking Solutions, Capital Market Solutions, and Corporate and Other segments. It provides core processing and ancillary applications; mobile and online banking; fraud, risk management, and compliance; card and retail payment; electronic funds transfer and network; wealth and retirement; and item processing and output solutions. The company also offers trading and assets, lending, leveraged and syndicated loan markets, and treasury and risk solutions. Fidelity National Information Services, Inc. was founded in 1968 and is headquartered in Jacksonville, Florida.",
+ "market_cap": 12360976384,
+ "price": 23.98,
+ "dividend_yield": 7.34,
+ "employees": 44000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 10677000000.0,
+  "2024": 10127000000.0,
+  "2023": 9831000000.0,
+  "2022": 9720000000.0
+ },
+ "gross_profit": {
+  "2025": 3936000000.0,
+  "2024": 3804000000.0,
+  "2023": 3656000000.0,
+  "2022": 3461000000.0
+ },
+ "pretax_income": {
+  "2025": 1176000000.0,
+  "2024": 1297000000.0,
+  "2023": 662000000.0,
+  "2022": 898000000.0
+ },
+ "net_income": {
+  "2025": 382000000.0,
+  "2024": 1450000000.0,
+  "2023": -6655000000.0,
+  "2022": -16752000000.0
+ },
+ "operating_income": {
+  "2025": 1759000000.0,
+  "2024": 1761000000.0,
+  "2023": 1560000000.0,
+  "2022": 1279000000.0
+ },
+ "ebitda": {
+  "2025": 3468000000.0,
+  "2024": 3437000000.0,
+  "2023": 3232000000.0,
+  "2022": 3177000000.0
+ },
+ "total_debt": {
+  "2025": 13331000000.0,
+  "2024": 11541000000.0,
+  "2023": 19341000000.0,
+  "2022": 20409000000.0
+ },
+ "cash": {
+  "2025": 599000000.0,
+  "2024": 834000000.0,
+  "2023": 440000000.0,
+  "2022": 456000000.0
+ },
+ "equity": {
+  "2025": 13899000000.0,
+  "2024": 15698000000.0,
+  "2023": 19050000000.0,
+  "2022": 27218000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 66.46,
+  "end": 23.98,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.6392
+ }
+}

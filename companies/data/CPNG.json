@@ -1,0 +1,75 @@
+{
+ "ticker": "CPNG",
+ "name": "Coupang, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Internet Retail",
+ "summary": "Coupang, Inc., together with its subsidiaries, owns and operates retail business through its mobile applications and internet websites in South Korea and internationally. It operates through Product Commerce and Developing Offerings segments. The Product Commerce segment includes Korean retail and marketplace offerings; Rocket Fresh, a fresh grocery offering; and advertising products. The Developing Offerings segment offers Eats, a restaurant ordering and delivery service; Play, an online content streaming service; fintech activities; and Farfetch, a luxury fashion marketplace. It also performs operations and support services in the United States, South Korea, Taiwan, Singapore, China, Japan, Europe, the United Kingdom, and India. Coupang, Inc. was incorporated in 2010 and is headquartered in Seattle, Washington.",
+ "market_cap": 32781125632,
+ "price": 18.29,
+ "dividend_yield": 0.0,
+ "employees": 108000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 34534000000.0,
+  "2024": 30268000000.0,
+  "2023": 24383000000.0,
+  "2022": 20583000000.0
+ },
+ "gross_profit": {
+  "2025": 10141000000.0,
+  "2024": 8831000000.0,
+  "2023": 6190000000.0,
+  "2022": 4710000000.0
+ },
+ "pretax_income": {
+  "2025": 597000000.0,
+  "2024": 473000000.0,
+  "2023": 584000000.0,
+  "2022": -93000000.0
+ },
+ "net_income": {
+  "2025": 208000000.0,
+  "2024": 154000000.0,
+  "2023": 1360000000.0,
+  "2022": -92000000.0
+ },
+ "operating_income": {
+  "2025": 473000000.0,
+  "2024": 436000000.0,
+  "2023": 473000000.0,
+  "2022": -112000000.0
+ },
+ "ebitda": {
+  "2025": 1200000000.0,
+  "2024": 1046000000.0,
+  "2023": 907000000.0,
+  "2022": 165000000.0
+ },
+ "total_debt": {
+  "2025": 4635000000.0,
+  "2024": 3725000000.0,
+  "2023": 2787000000.0,
+  "2022": 2402000000.0
+ },
+ "cash": {
+  "2025": 6318000000.0,
+  "2024": 5879000000.0,
+  "2023": 5243000000.0,
+  "2022": 3509000000.0
+ },
+ "equity": {
+  "2025": 4623000000.0,
+  "2024": 4103000000.0,
+  "2023": 4089000000.0,
+  "2022": 2414000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 23.59,
+  "end": 18.29,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2247
+ }
+}

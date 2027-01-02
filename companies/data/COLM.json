@@ -1,0 +1,75 @@
+{
+ "ticker": "COLM",
+ "name": "Columbia Sportswear Company",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Manufacturing",
+ "summary": "Columbia Sportswear Company, together with its subsidiaries, engages in the design, development, marketing, and distribution of outdoor, active, and lifestyle products in the United States, Latin America, the Asia Pacific, Europe, the Middle East, Africa, and Canada. It provides apparel, accessories, and equipment for hiking, trail running, snow, fishing, hunting, and outdoor activities. The company also offers footwear products that include hiking boots; trail running shoes; rugged cold weather boots; sandals and shoes for use in water activities; and footwear for lifestyle wear. It serves its products through wholesale distribution channel comprising small independently operated specialty outdoor and sporting goods stores, sporting goods chains, department store chains, internet retailers, and international distributors, as well as through direct-to-consumer distribution channel, including a network of branded, outlet, temporary clearance and employee retail stores, brand-specific e-commerce sites, and shop-in-shop retail locations. It sells its products under the Columbia, Mountain Hardwear, PRANA, and SOREL brands. Columbia Sportswear Company was founded in 1938 and is headquartered in Portland, Oregon.",
+ "market_cap": 3312231424,
+ "price": 65.76,
+ "dividend_yield": 1.82,
+ "employees": 9620,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 3397351000.0,
+  "2024": 3368582000.0,
+  "2023": 3487203000.0,
+  "2022": 3464152000.0
+ },
+ "gross_profit": {
+  "2025": 1716722000.0,
+  "2024": 1691085000.0,
+  "2023": 1729932000.0,
+  "2022": 1711078000.0
+ },
+ "pretax_income": {
+  "2025": 229624000.0,
+  "2024": 298187000.0,
+  "2023": 326192000.0,
+  "2022": 397410000.0
+ },
+ "net_income": {
+  "2025": 177224000.0,
+  "2024": 223273000.0,
+  "2023": 251400000.0,
+  "2022": 311440000.0
+ },
+ "operating_income": {
+  "2025": 236039000.0,
+  "2024": 270741000.0,
+  "2023": 335284000.0,
+  "2022": 428704000.0
+ },
+ "ebitda": {
+  "2025": 321874000.0,
+  "2024": 326685000.0,
+  "2023": 418347000.0,
+  "2022": 519056000.0
+ },
+ "total_debt": {
+  "2025": 477689000.0,
+  "2024": 449185000.0,
+  "2023": 407858000.0,
+  "2022": 379310000.0
+ },
+ "cash": {
+  "2025": 442028000.0,
+  "2024": 531869000.0,
+  "2023": 350319000.0,
+  "2022": 430241000.0
+ },
+ "equity": {
+  "2025": 1710143000.0,
+  "2024": 1780039000.0,
+  "2023": 1938610000.0,
+  "2022": 1935789000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 55.09,
+  "end": 65.76,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1937
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "ILMN",
+ "name": "Illumina, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Diagnostics & Research",
+ "summary": "Illumina, Inc. provides sequencing- and array-based solutions for genetic and genomic analysis in the Americas, Europe, Greater China, the Asia Pacific, the Middle East, and Africa. The company offers sequencing- and array-based instruments and consumables, which include reagents, flow cells, and library preparation; whole-genome sequencing kits, which sequence entire genomes of various size and complexity; and targeted resequencing kits, which sequence exomes, specific genes, and RNA or other genomic regions of interest. It also provides whole-genome sequencing, genotyping, noninvasive prenatal testing, and product support services. The company serves genomic research centers, academic institutions, government laboratories, and hospitals, as well as pharmaceutical, biotechnology, commercial molecular diagnostic laboratories, and consumer genomics companies. The company markets and distributes its products directly to customers, as well as through life-science distributors. The company has a collaboration with Labcorp Holdings Inc. for the development of oncology treatments through applications of sequencing solutions across the healthcare ecosystem; and strategic collaboration with Integrated DNA Technologies to enable a DRAGEN, secondary analysis pipeline for IDT xGena, FFPE and cfDNA next generation sequencing (NGS) library preparation with custom panels, delivering an integrated, end-to-end solution for somatic oncology research. It also has a data partnership with Center",
+ "market_cap": 35156267008,
+ "price": 232.515,
+ "dividend_yield": 0.0,
+ "employees": 8600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4343000000.0,
+  "2024": 4372000000.0,
+  "2023": 4504000000.0,
+  "2022": 4584000000.0
+ },
+ "gross_profit": {
+  "2025": 2870000000.0,
+  "2024": 2861000000.0,
+  "2023": 2744000000.0,
+  "2022": 2972000000.0
+ },
+ "pretax_income": {
+  "2025": 1086000000.0,
+  "2024": -1179000000.0,
+  "2023": -1117000000.0,
+  "2022": -4336000000.0
+ },
+ "net_income": {
+  "2025": 850000000.0,
+  "2024": -1223000000.0,
+  "2023": -1161000000.0,
+  "2022": -4404000000.0
+ },
+ "operating_income": {
+  "2025": 817000000.0,
+  "2024": 600000000.0,
+  "2023": -222000000.0,
+  "2022": 354000000.0
+ },
+ "ebitda": {
+  "2025": 1467000000.0,
+  "2024": 708000000.0,
+  "2023": 239000000.0,
+  "2022": 617000000.0
+ },
+ "total_debt": {
+  "2025": 2553000000.0,
+  "2024": 2622000000.0,
+  "2023": 2262000000.0,
+  "2022": 3555000000.0
+ },
+ "cash": {
+  "2025": 1418000000.0,
+  "2024": 1127000000.0,
+  "2023": 1048000000.0,
+  "2022": 2011000000.0
+ },
+ "equity": {
+  "2025": 2723000000.0,
+  "2024": 2373000000.0,
+  "2023": 5745000000.0,
+  "2022": 6599000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 131.16,
+  "end": 232.52,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.7728
+ }
+}

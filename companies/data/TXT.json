@@ -1,0 +1,75 @@
+{
+ "ticker": "TXT",
+ "name": "Textron Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "Textron Inc. operates in the aircraft, defense, industrial, and finance businesses worldwide. It operates in six segments: Textron Aviation, Bell, Textron Systems, Industrial, Textron eAviation, and Finance. The Textron Aviation segment manufactures, sells, and services business jets, turboprop and piston engine aircraft, and military trainer and defense aircraft, as well as offers maintenance, inspection, and repair services; commercial parts; and advanced flight training devices. The Bell segment supplies military and commercial helicopters, tiltrotor aircraft, and related spare parts and services. The Textron Systems segment offers unmanned aircraft systems, electronic systems and solutions, advanced marine crafts, piston aircraft engines, live military air-to-air and air-to-ship training, weapons and related components, and armored and specialty vehicles. The Industrial segment offers blow-molded solutions, including conventional plastic fuel tanks and pressurized fuel tanks; plastic tanks for catalytic reduction systems and other fuel system components; lightweight and composite pentatonic battery systems for use in electric vehicles primarily to automobile original equipment manufacturers; and golf cars, off-road utility vehicles, powersports products, light transportation vehicles, aviation ground support equipment, professional turf-maintenance equipment, and turf-care vehicles to golf courses and resorts, government agencies and municipalities, consumers, outdoor ent",
+ "market_cap": 13494403072,
+ "price": 79.66,
+ "dividend_yield": 0.1,
+ "employees": 34000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 14799000000.0,
+  "2024": 13702000000.0,
+  "2023": 13683000000.0,
+  "2022": 12869000000.0
+ },
+ "gross_profit": {
+  "2025": 2695000000.0,
+  "2024": 2502000000.0,
+  "2023": 2848000000.0,
+  "2022": 2670000000.0
+ },
+ "pretax_income": {
+  "2025": 1137000000.0,
+  "2024": 943000000.0,
+  "2023": 1087000000.0,
+  "2022": 1016000000.0
+ },
+ "net_income": {
+  "2025": 921000000.0,
+  "2024": 824000000.0,
+  "2023": 921000000.0,
+  "2022": 861000000.0
+ },
+ "operating_income": {
+  "2025": 1001000000.0,
+  "2024": 855000000.0,
+  "2023": 1053000000.0,
+  "2022": 883000000.0
+ },
+ "ebitda": {
+  "2025": 1668000000.0,
+  "2024": 1500000000.0,
+  "2023": 1685000000.0,
+  "2022": 1520000000.0
+ },
+ "total_debt": {
+  "2025": 3878000000.0,
+  "2024": 3588000000.0,
+  "2023": 3874000000.0,
+  "2022": 3557000000.0
+ },
+ "cash": {
+  "2025": 2025000000.0,
+  "2024": 1441000000.0,
+  "2023": 2181000000.0,
+  "2022": 2035000000.0
+ },
+ "equity": {
+  "2025": 7875000000.0,
+  "2024": 7204000000.0,
+  "2023": 6987000000.0,
+  "2022": 7113000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 87.17,
+  "end": 79.66,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0862
+ }
+}

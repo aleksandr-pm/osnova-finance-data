@@ -1,0 +1,75 @@
+{
+ "ticker": "ELF",
+ "name": "e.l.f. Beauty, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "e.l.f. Beauty, Inc., a beauty company, provides cosmetics and skin care products worldwide. The company offers eye, lip, face, and skin care products. It offers products under the e.l.f. Cosmetics, e.l.f. Skin, Well People, Naturium, and Rhode brand names. The company sells its products through national and international retailers and direct-to-consumer through its e-commerce channel. The company was formerly known as J.A. Cosmetics Holdings, Inc. and changed its name to e.l.f. Beauty, Inc. in April 2016. e.l.f. Beauty, Inc. was founded in 2004 and is headquartered in Oakland, California.",
+ "market_cap": 5675215360,
+ "price": 95.95,
+ "dividend_yield": 0.0,
+ "employees": 849,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 1636472000.0,
+  "2025": 1313517000.0,
+  "2024": 1023932000.0,
+  "2023": 578844000.0
+ },
+ "gross_profit": {
+  "2026": 1157347000.0,
+  "2025": 935686000.0,
+  "2024": 724096000.0,
+  "2023": 390396000.0
+ },
+ "pretax_income": {
+  "2026": 40459000.0,
+  "2025": 145495000.0,
+  "2024": 140990000.0,
+  "2023": 64074000.0
+ },
+ "net_income": {
+  "2026": 26318000.0,
+  "2025": 112089000.0,
+  "2024": 127663000.0,
+  "2023": 61530000.0
+ },
+ "operating_income": {
+  "2026": 131281000.0,
+  "2025": 158027000.0,
+  "2024": 149678000.0,
+  "2023": 68143000.0
+ },
+ "ebitda": {
+  "2026": 218924000.0,
+  "2025": 206261000.0,
+  "2024": 185442000.0,
+  "2023": 85490000.0
+ },
+ "total_debt": {
+  "2026": 916900000.0,
+  "2025": 313018000.0,
+  "2024": 290601000.0,
+  "2023": 82167000.0
+ },
+ "cash": {
+  "2026": 289685000.0,
+  "2025": 148692000.0,
+  "2024": 108183000.0,
+  "2023": 120778000.0
+ },
+ "equity": {
+  "2026": 1130530000.0,
+  "2025": 760855000.0,
+  "2024": 642572000.0,
+  "2023": 411017000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 76.04,
+  "end": 95.95,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2618
+ }
+}

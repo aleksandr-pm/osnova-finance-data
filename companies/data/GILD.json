@@ -1,0 +1,75 @@
+{
+ "ticker": "GILD",
+ "name": "Gilead Sciences, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "summary": "Gilead Sciences, Inc., a biopharmaceutical company, discovers, develops, and commercializes medicines in the areas of unmet medical need in the United States, Europe, and internationally. The company provides Biktarvy, Descovy, Genvoya, Odefsey, Sunlenca, Symtuza, and YeztugoFor the treatment of HIV-1 infection in patients. It also provides Epclusa, Livdelzi, and Vemlidy to treat chronic hepatitis C virus, primary biliary cholangitis, and chronic hepatitis B virus; Tecartus, a T-cell therapy for the treatment of adult patients; Trodelvy, an injection for intravenous use; and Yescarta, a suspension for intravenous infusion, is a CAR T-cell therapy for the treatment of adult patients. Further, it provides AmBisome, for the treatment of serious invasive fungal infections; and Veklury for the treatment of COVID-19. Additionally, the company engages in the development of various immunotherapies for patients with cancer and other incurable diseases. The company has collaboration agreements with Shenzhen Pregene Biopharma Co., Ltd.; Abingworth; Arcus Biosciences, Inc.; Merck Sharp & Dohme Corp.; Janssen Sciences Ireland Unlimited Company; Japan Tobacco, Inc.; Everest Medicines; Merck & Co, Inc.; Tentarix Biotherapeutics Inc.; and Assembly Biosciences, Inc. It also has research collaboration, option, and license agreement with Merus N.V. for the discovery of novel dual tumor-associated antigens (TAA) targeting trispecific antibodies. The company has a collaboration with Terray Therap",
+ "market_cap": 203217059840,
+ "price": 163.84,
+ "dividend_yield": 2.0,
+ "employees": 17000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 29443000000.0,
+  "2024": 28754000000.0,
+  "2023": 27116000000.0,
+  "2022": 27281000000.0
+ },
+ "gross_profit": {
+  "2025": 23208000000.0,
+  "2024": 22503000000.0,
+  "2023": 20618000000.0,
+  "2022": 21624000000.0
+ },
+ "pretax_income": {
+  "2025": 9796000000.0,
+  "2024": 690000000.0,
+  "2023": 6859000000.0,
+  "2022": 5814000000.0
+ },
+ "net_income": {
+  "2025": 8510000000.0,
+  "2024": 480000000.0,
+  "2023": 5665000000.0,
+  "2022": 4592000000.0
+ },
+ "operating_income": {
+  "2025": 11701000000.0,
+  "2024": 10596000000.0,
+  "2023": 8838000000.0,
+  "2022": 10974000000.0
+ },
+ "ebitda": {
+  "2025": 14809000000.0,
+  "2024": 13642000000.0,
+  "2023": 11896000000.0,
+  "2022": 13153000000.0
+ },
+ "total_debt": {
+  "2025": 24936000000.0,
+  "2024": 26711000000.0,
+  "2023": 24987000000.0,
+  "2022": 25230000000.0
+ },
+ "cash": {
+  "2025": 7564000000.0,
+  "2024": 9991000000.0,
+  "2023": 6085000000.0,
+  "2022": 5412000000.0
+ },
+ "equity": {
+  "2025": 22702000000.0,
+  "2024": 19330000000.0,
+  "2023": 22833000000.0,
+  "2022": 21240000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 122.74,
+  "end": 163.84,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3349
+ }
+}

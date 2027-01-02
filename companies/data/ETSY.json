@@ -1,0 +1,75 @@
+{
+ "ticker": "ETSY",
+ "name": "Etsy, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Internet Retail",
+ "summary": "Etsy, Inc., together with its subsidiaries, operates two-sided online marketplaces that connect buyers and sellers in the United States, the United Kingdom, and internationally. It operates through Etsy and Depop segments. The company operates Etsy marketplace that connects artisans with various consumers; and Depop, a fashion resale marketplace. It also provides marketplace activities, including transaction offsite advertising, payments processing, and listing fees, as well as from optional seller services, which include on-site advertising and shipping labels. The company was formerly known as Indieco, Inc changed its name to Etsy, Inc. in June 2006. Etsy, Inc. was founded in 2005 and is headquartered in Brooklyn, New York.",
+ "market_cap": 6076653056,
+ "price": 70.49,
+ "dividend_yield": 0.0,
+ "employees": 2375,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2883501000.0,
+  "2024": 2808332000.0,
+  "2023": 2748377000.0,
+  "2022": 2566111000.0
+ },
+ "gross_profit": {
+  "2025": 2065701000.0,
+  "2024": 2033778000.0,
+  "2023": 1919702000.0,
+  "2022": 1821519000.0
+ },
+ "pretax_income": {
+  "2025": 246665000.0,
+  "2024": 410775000.0,
+  "2023": 292820000.0,
+  "2022": -661978000.0
+ },
+ "net_income": {
+  "2025": 162982000.0,
+  "2024": 303281000.0,
+  "2023": 307568000.0,
+  "2022": -694288000.0
+ },
+ "operating_income": {
+  "2025": 367913000.0,
+  "2024": 380208000.0,
+  "2023": 347932000.0,
+  "2022": 386462000.0
+ },
+ "ebitda": {
+  "2025": 514247000.0,
+  "2024": 519264000.0,
+  "2023": 475254000.0,
+  "2022": 494120000.0
+ },
+ "total_debt": {
+  "2025": 3075720000.0,
+  "2024": 2381565000.0,
+  "2023": 2389516000.0,
+  "2022": 2390070000.0
+ },
+ "cash": {
+  "2025": 1395836000.0,
+  "2024": 811178000.0,
+  "2023": 914323000.0,
+  "2022": 921278000.0
+ },
+ "equity": {
+  "2025": -1098095000.0,
+  "2024": -758866000.0,
+  "2023": -543715000.0,
+  "2022": -547274000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 55.44,
+  "end": 70.49,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2715
+ }
+}

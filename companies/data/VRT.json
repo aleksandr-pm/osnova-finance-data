@@ -1,0 +1,75 @@
+{
+ "ticker": "VRT",
+ "name": "Vertiv Holdings Co",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Electrical Equipment & Parts",
+ "summary": "Vertiv Holdings Co designs, manufactures, and services critical digital infrastructure technologies and life cycle services for data centers, communication networks, and commercial and industrial environments in the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company offers AC and DC power management products, low/medium voltage switchgear, busbar, thermal management products, air cooled and liquid cooled thermal management products, integrated modular solutions, racks, single phase UPS, rack power distribution, rack thermal systems, configurable integrated solutions, energy storage solutions, hardware, and software infrastructure that are integral to the technologies used for various services, including artificial intelligence, e-commerce, online banking, file sharing, video on-demand, energy storage, wireless communications, Internet of Things, and online gaming. It also provides lifecycle management services, predictive analytics, and professional services for deploying, maintaining, and optimizing its products and their related systems; and preventative maintenance, acceptance testing, engineering and consulting, fluid management, performance assessments, remote monitoring, training, spare parts, and critical digital infrastructure software services. The company offers its products primarily under the Vertiv, Liebert, NetSure, Geist, Energy Labs, ERS, Albér, and Avocent brands. It serves through a network of direct sales professionals, independent",
+ "market_cap": 67820691456,
+ "price": 176.13,
+ "dividend_yield": 0.16,
+ "employees": 34000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 10229900000.0,
+  "2024": 8011800000.0,
+  "2023": 6863200000.0,
+  "2022": 5691500000.0
+ },
+ "gross_profit": {
+  "2025": 3715200000.0,
+  "2024": 2934200000.0,
+  "2023": 2400500000.0,
+  "2022": 1616100000.0
+ },
+ "pretax_income": {
+  "2025": 1741900000.0,
+  "2024": 765400000.0,
+  "2023": 533700000.0,
+  "2022": 167000000.0
+ },
+ "net_income": {
+  "2025": 1332800000.0,
+  "2024": 495800000.0,
+  "2023": 460200000.0,
+  "2022": 76600000.0
+ },
+ "operating_income": {
+  "2025": 1896200000.0,
+  "2024": 1382000000.0,
+  "2023": 916800000.0,
+  "2022": 227800000.0
+ },
+ "ebitda": {
+  "2025": 2204800000.0,
+  "2024": 1659000000.0,
+  "2023": 1187800000.0,
+  "2022": 530200000.0
+ },
+ "total_debt": {
+  "2025": 3227900000.0,
+  "2024": 3145300000.0,
+  "2023": 3126400000.0,
+  "2022": 3368100000.0
+ },
+ "cash": {
+  "2025": 1728400000.0,
+  "2024": 1227600000.0,
+  "2023": 780400000.0,
+  "2022": 260600000.0
+ },
+ "equity": {
+  "2025": 3941300000.0,
+  "2024": 2434300000.0,
+  "2023": 2014900000.0,
+  "2022": 1441900000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 162.01,
+  "end": 176.13,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0872
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "LH",
+ "name": "Labcorp Holdings Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Diagnostics & Research",
+ "summary": "Labcorp Holdings Inc. provides laboratory services. It operates in Diagnostics Laboratories and Biopharma Laboratory Services segments. The company offers various tests, such as blood chemistry analyses, urinalyses, blood cell counts, thyroid tests, PAP tests, hemoglobin A1C, PSA, tests for sexually transmitted diseases, vitamin D testing, microbiology cultures and procedures, and alcohol and other substance abuse tests. It also provides specialty testing services comprising gene-based and esoteric testing; advanced tests target specific diseases; services related to anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, parentage and donor testing, occupational testing service, medical drug monitoring services, chronic disease programs, and kidney stone prevention tests; and health and wellness services to employers and managed care organizations. In addition, it offers digital pathology solutions, a pathology platforms that support the digitization, centralized review, and sharing of pathology slides; provider and payer digital platforms, an online applications for providers, MCOs, and ACOs; online and mobile applications that enable patients to check offerings, schedule PSC visits, check-in upon PSC arrival, complete documentation, access tests and test results, and manage their accounts; and Generative AI enabled Test Selection, a generative AI enabled tool. It serves clie",
+ "market_cap": 30953441280,
+ "price": 381.2,
+ "dividend_yield": 0.76,
+ "employees": 71000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 13951700000.0,
+  "2024": 13008900000.0,
+  "2023": 12161600000.0,
+  "2022": 11863900000.0
+ },
+ "gross_profit": {
+  "2025": 4012500000.0,
+  "2024": 3624400000.0,
+  "2023": 3364900000.0,
+  "2022": 3708900000.0
+ },
+ "pretax_income": {
+  "2025": 1107500000.0,
+  "2024": 959500000.0,
+  "2023": 568900000.0,
+  "2022": 1237400000.0
+ },
+ "net_income": {
+  "2025": 876500000.0,
+  "2024": 746000000.0,
+  "2023": 418000000.0,
+  "2022": 1279100000.0
+ },
+ "operating_income": {
+  "2025": 1516200000.0,
+  "2024": 1138000000.0,
+  "2023": 1123700000.0,
+  "2022": 1752200000.0
+ },
+ "ebitda": {
+  "2025": 2129000000.0,
+  "2024": 1840300000.0,
+  "2023": 1715100000.0,
+  "2022": 2262600000.0
+ },
+ "total_debt": {
+  "2025": 6526000000.0,
+  "2024": 7272800000.0,
+  "2023": 5954200000.0,
+  "2022": 6246400000.0
+ },
+ "cash": {
+  "2025": 532300000.0,
+  "2024": 1518700000.0,
+  "2023": 536800000.0,
+  "2022": 320600000.0
+ },
+ "equity": {
+  "2025": 8619800000.0,
+  "2024": 8052200000.0,
+  "2023": 7875000000.0,
+  "2022": 10096600000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 250.88,
+  "end": 381.2,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.5195
+ }
+}

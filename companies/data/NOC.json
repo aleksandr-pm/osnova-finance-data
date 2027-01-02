@@ -1,0 +1,75 @@
+{
+ "ticker": "NOC",
+ "name": "Northrop Grumman Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "Northrop Grumman Corporation operates as an aerospace and defense technology company in the United States, Asia/Pacific, Europe, and internationally. It operates through four segments: Aeronautics Systems, Defense Systems, Mission Systems and Space Systems. The Aeronautics Systems segment designs, develops, produces, integrates, sustains, and modernizes aircraft systems. This segment also offers unmanned autonomous aircraft systems, including high-altitude long-endurance strategic, surveillance and reconnaissance systems; and strategic long-range strike aircraft, tactical fighter and air dominance aircraft, and airborne battle management and command and control systems. Its Defense Systems segment designs, develops, integrates, and produces strategic deterrent systems, tactical weapons, and missile defense solutions; and provides sustainment, modernization, and training services for manned and unmanned aircraft and electronics systems. This segment also offers strategic missiles; integrated all-domain command and control systems; precision strike weapons; tactical solid rocket motors, and high-speed air-breathing and hypersonic systems; high-performance gun systems, ammunition, precision munitions, and advanced fuzes; and sustainment, operation, and modernization. The Mission Systems segment provides command, control, communication and computer, intelligence, surveillance, and reconnaissance systems; radar, electro-optical/infrared, and acoustic sensors; electronic warfare sy",
+ "market_cap": 83281043456,
+ "price": 586.22,
+ "dividend_yield": 1.69,
+ "employees": 95000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 41954000000.0,
+  "2024": 41033000000.0,
+  "2023": 39290000000.0,
+  "2022": 36602000000.0
+ },
+ "gross_profit": {
+  "2025": 8313000000.0,
+  "2024": 8362000000.0,
+  "2023": 6551000000.0,
+  "2022": 7474000000.0
+ },
+ "pretax_income": {
+  "2025": 5068000000.0,
+  "2024": 5016000000.0,
+  "2023": 2346000000.0,
+  "2022": 5836000000.0
+ },
+ "net_income": {
+  "2025": 4182000000.0,
+  "2024": 4174000000.0,
+  "2023": 2056000000.0,
+  "2022": 4896000000.0
+ },
+ "operating_income": {
+  "2025": 4280000000.0,
+  "2024": 4370000000.0,
+  "2023": 2537000000.0,
+  "2022": 3601000000.0
+ },
+ "ebitda": {
+  "2025": 6974000000.0,
+  "2024": 7007000000.0,
+  "2023": 4229000000.0,
+  "2022": 7684000000.0
+ },
+ "total_debt": {
+  "2025": 17019000000.0,
+  "2024": 16490000000.0,
+  "2023": 15678000000.0,
+  "2022": 13629000000.0
+ },
+ "cash": {
+  "2025": 4403000000.0,
+  "2024": 4353000000.0,
+  "2023": 3109000000.0,
+  "2022": 2577000000.0
+ },
+ "equity": {
+  "2025": 16674000000.0,
+  "2024": 15290000000.0,
+  "2023": 14795000000.0,
+  "2022": 15312000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 570.21,
+  "end": 586.22,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0281
+ }
+}

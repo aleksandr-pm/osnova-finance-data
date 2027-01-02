@@ -1,0 +1,75 @@
+{
+ "ticker": "SNAP",
+ "name": "Snap Inc.",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "summary": "Snap Inc. operates as a technology company in North America, Europe, and internationally. The company offers Snapchat, a visual messaging application with various tabs, such as camera, visual messaging, snap map, stories, and spotlight that enable people to communicate visually through short videos and snaps. It also provides Snapchat+, Lens+, and Snapchat Platinum, a subscription service that provides subscribers access to exclusive, experimental, and pre-release features; Spectacles, an augmented reality (AR) glasses; and advertising products, including AR ads and Snap ads comprises a single image or video ads, collection ads, dynamic ads, story ads, commercials, sponsored snaps, and promoted places. In addition, the company offers campaign management and delivery, an advertising platform that provides automated, sophisticated, and scalable ad buying and campaign management; and measuring advertising effectiveness solutions. The company was formerly known as Snapchat, Inc. and changed its name to Snap Inc. in September 2016. Snap Inc. was founded in 2010 and is headquartered in Santa Monica, California.",
+ "market_cap": 9772424192,
+ "price": 5.66,
+ "dividend_yield": 0.0,
+ "employees": 4540,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5931447000.0,
+  "2024": 5361398000.0,
+  "2023": 4606115000.0,
+  "2022": 4601847000.0
+ },
+ "gross_profit": {
+  "2025": 3261872000.0,
+  "2024": 2887161000.0,
+  "2023": 2491998000.0,
+  "2022": 2786505000.0
+ },
+ "pretax_income": {
+  "2025": -451136000.0,
+  "2024": -672226000.0,
+  "2023": -1294423000.0,
+  "2022": -1400697000.0
+ },
+ "net_income": {
+  "2025": -460489000.0,
+  "2024": -697856000.0,
+  "2023": -1322485000.0,
+  "2022": -1429653000.0
+ },
+ "operating_income": {
+  "2025": -532167000.0,
+  "2024": -787294000.0,
+  "2023": -1398379000.0,
+  "2022": -1395306000.0
+ },
+ "ebitda": {
+  "2025": -165505000.0,
+  "2024": -492600000.0,
+  "2023": -1103958000.0,
+  "2022": -1177065000.0
+ },
+ "total_debt": {
+  "2025": 4143131000.0,
+  "2024": 4243896000.0,
+  "2023": 4345000000.0,
+  "2022": 4175276000.0
+ },
+ "cash": {
+  "2025": 1030435000.0,
+  "2024": 1046534000.0,
+  "2023": 1780400000.0,
+  "2022": 1423121000.0
+ },
+ "equity": {
+  "2025": 2281495000.0,
+  "2024": 2450761000.0,
+  "2023": 2414112000.0,
+  "2022": 2580698000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 8.07,
+  "end": 5.66,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2986
+ }
+}

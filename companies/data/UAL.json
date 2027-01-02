@@ -1,0 +1,75 @@
+{
+ "ticker": "UAL",
+ "name": "United Airlines Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Airlines",
+ "summary": "United Airlines Holdings, Inc., through its subsidiaries, provides air transportation services in the United States, Canada, Atlantic, the Pacific, and Latin America. It transports people and cargo through its mainline and regional fleets. The company also offers ground handling, flight academy, frequent flyer award non-travel redemptions, and maintenance services for third parties. In addition, it provides freight and mail transportation services to commercial businesses, freight forwarders, logistics firms, and national postal services, as well as loyalty programs. The company distributes its products through direct channels, such as the Company's website and the Company's mobile app; and traditional travel agencies, online travel agencies, and other intermediaries. The company was formerly known as United Continental Holdings, Inc. and changed its name to United Airlines Holdings, Inc. in June 2019. United Airlines Holdings, Inc. was incorporated in 1968 and is based in Chicago, Illinois.",
+ "market_cap": 34214625280,
+ "price": 105.31,
+ "dividend_yield": 0.0,
+ "employees": 117900,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 59070000000.0,
+  "2024": 57063000000.0,
+  "2023": 53717000000.0,
+  "2022": 44955000000.0
+ },
+ "gross_profit": {
+  "2025": 17000000000.0,
+  "2024": 16492000000.0,
+  "2023": 15199000000.0,
+  "2022": 10640000000.0
+ },
+ "pretax_income": {
+  "2025": 4306000000.0,
+  "2024": 4168000000.0,
+  "2023": 3387000000.0,
+  "2022": 990000000.0
+ },
+ "net_income": {
+  "2025": 3353000000.0,
+  "2024": 3149000000.0,
+  "2023": 2618000000.0,
+  "2022": 737000000.0
+ },
+ "operating_income": {
+  "2025": 4972000000.0,
+  "2024": 5208000000.0,
+  "2023": 5160000000.0,
+  "2022": 2477000000.0
+ },
+ "ebitda": {
+  "2025": 8666000000.0,
+  "2024": 8809000000.0,
+  "2023": 8754000000.0,
+  "2022": 5239000000.0
+ },
+ "total_debt": {
+  "2025": 31036000000.0,
+  "2024": 33633000000.0,
+  "2023": 36739000000.0,
+  "2022": 36433000000.0
+ },
+ "cash": {
+  "2025": 5942000000.0,
+  "2024": 8769000000.0,
+  "2023": 6058000000.0,
+  "2022": 7166000000.0
+ },
+ "equity": {
+  "2025": 15282000000.0,
+  "2024": 12675000000.0,
+  "2023": 9324000000.0,
+  "2022": 6896000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 111.82,
+  "end": 105.31,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0582
+ }
+}

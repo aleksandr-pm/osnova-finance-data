@@ -1,0 +1,75 @@
+{
+ "ticker": "NTAP",
+ "name": "NetApp, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the United States, Canada, Latin America, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Hybrid Cloud and Public Cloud. The company offers data management software, such as NetApp ONTAP, ONTAP One, NetApp Snapshot, NetApp SnapCenter Backup Management, NetApp SnapMirror Data Replication, and NetApp SnapLock Data Compliance; and storage infrastructure solutions, including NetApp AFF and ASA A-Series and C-Series, NetApp AFX, NetApp Fabric Attached Storage (FAS), NetApp E/EF series, and NetApp StorageGRID. It also provides cloud storage services comprising Azure NetApp Files, Amazon FSx for NetApp ONTAP, and Google Cloud NetApp Volumes, as well as NetApp Cloud Volumes ONTAP. In addition, the company offers operational services, such as NetApp Data Infrastructure Insights and Instaclustr; and professional and support services include storage-as-a-service (STaaS), strategic consulting, professional, managed, and support services, as well as assessment, design, implementation, migration, and proactive support services to optimize the performance and efficiency of their on-premises and hybrid multicloud storage environments. Further, it offers ransomware protection, data backup and recovery, and disaster recovery. It serves various industries comprising energy, financial services, government, technology, internet, life sciences, healthcare s",
+ "market_cap": 39548776448,
+ "price": 202.35,
+ "dividend_yield": 1.03,
+ "employees": 11700,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 6925000000.0,
+  "2025": 6572000000.0,
+  "2024": 6268000000.0,
+  "2023": 6362000000.0
+ },
+ "gross_profit": {
+  "2026": 4899000000.0,
+  "2025": 4613000000.0,
+  "2024": 4433000000.0,
+  "2023": 4209000000.0
+ },
+ "pretax_income": {
+  "2026": 1648000000.0,
+  "2025": 1383000000.0,
+  "2024": 1263000000.0,
+  "2023": 1066000000.0
+ },
+ "net_income": {
+  "2026": 1276000000.0,
+  "2025": 1186000000.0,
+  "2024": 986000000.0,
+  "2023": 1274000000.0
+ },
+ "operating_income": {
+  "2026": 1695000000.0,
+  "2025": 1425000000.0,
+  "2024": 1268000000.0,
+  "2023": 1159000000.0
+ },
+ "ebitda": {
+  "2026": 1978000000.0,
+  "2025": 1778000000.0,
+  "2024": 1636000000.0,
+  "2023": 1522000000.0
+ },
+ "total_debt": {
+  "2026": 2733000000.0,
+  "2025": 3491000000.0,
+  "2024": 2652000000.0,
+  "2023": 2684000000.0
+ },
+ "cash": {
+  "2026": 2070000000.0,
+  "2025": 2742000000.0,
+  "2024": 1903000000.0,
+  "2023": 2316000000.0
+ },
+ "equity": {
+  "2026": 1351000000.0,
+  "2025": 1040000000.0,
+  "2024": 1146000000.0,
+  "2023": 1159000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 107.09,
+  "end": 202.35,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.8895
+ }
+}

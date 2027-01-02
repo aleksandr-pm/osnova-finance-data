@@ -1,0 +1,75 @@
+{
+ "ticker": "STLD",
+ "name": "Steel Dynamics, Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Steel",
+ "summary": "Steel Dynamics, Inc., together with its subsidiaries, operates as a steel producer and metal recycler in the United States. It operates through four segments: Steel Operations, Metals Recycling Operations, Steel Fabrication Operations, and Aluminum Operations. The Steel Operations segment offers hot rolled, cold rolled, and coated steel products; parallel flange beams and channel sections, large unequal leg angles, and reinforcing steel bars, standard strength carbon, intermediate alloy hardness, and premium grade rail products; engineered special-bar-quality products, merchant-bar-quality products, and other engineered round steel bars; channels, angles, flats, merchant rounds, and reinforcing steel bars; and specialty shapes and light structural steel products. This segment also engages in turning, polishing, straightening, chamfering, precision saw-cutting, and heat treating of bar products. Its products are used in construction, automotive, manufacturing, transportation, heavy and agricultural equipment, energy, and pipe and tube markets. The Metals Recycling Operations segment is involved in the ferrous and nonferrous scrap metal processing, transportation, marketing, brokerage, and scrap management services. Its ferrous products include heavy melting steel, busheling, bundled scrap, shredded scrap, steel turnings, and cast-iron products; and nonferrous products comprise aluminum, brass, copper, stainless steel, and other nonferrous metals. The Steel Fabrication Operatio",
+ "market_cap": 31609257984,
+ "price": 222.26,
+ "dividend_yield": 0.95,
+ "employees": 14400,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 18176581000.0,
+  "2024": 17540390000.0,
+  "2023": 18795316000.0,
+  "2022": 22260774000.0
+ },
+ "gross_profit": {
+  "2025": 2392183000.0,
+  "2024": 2802586000.0,
+  "2023": 4045883000.0,
+  "2022": 6117831000.0
+ },
+ "pretax_income": {
+  "2025": 1492971000.0,
+  "2024": 1982881000.0,
+  "2023": 3218943000.0,
+  "2022": 5021069000.0
+ },
+ "net_income": {
+  "2025": 1185595000.0,
+  "2024": 1537134000.0,
+  "2023": 2450882000.0,
+  "2022": 3862674000.0
+ },
+ "operating_income": {
+  "2025": 1598972000.0,
+  "2024": 2107941000.0,
+  "2023": 3423214000.0,
+  "2022": 5544373000.0
+ },
+ "ebitda": {
+  "2025": 2114404000.0,
+  "2024": 2518135000.0,
+  "2023": 3733231000.0,
+  "2022": 5496809000.0
+ },
+ "total_debt": {
+  "2025": 4211163000.0,
+  "2024": 3231007000.0,
+  "2023": 3071056000.0,
+  "2022": 3070575000.0
+ },
+ "cash": {
+  "2025": 769878000.0,
+  "2024": 589464000.0,
+  "2023": 1400887000.0,
+  "2022": 1628417000.0
+ },
+ "equity": {
+  "2025": 8957182000.0,
+  "2024": 8934287000.0,
+  "2023": 8866666000.0,
+  "2022": 8130357000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 169.45,
+  "end": 222.26,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3117
+ }
+}

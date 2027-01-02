@@ -1,0 +1,75 @@
+{
+ "ticker": "CLX",
+ "name": "The Clorox Company",
+ "currency": "USD",
+ "sector": "Consumer Defensive",
+ "industry": "Household & Personal Products",
+ "summary": "The Clorox Company manufactures and markets consumer and professional products worldwide. It operates through four segments: Health and Wellness, Household, Lifestyle, and International. The company home care cleaning and disinfecting products and laundry additives, skin sanitization and cleaning products, professional cleaning and disinfecting products, and professional food service products under the Clorox, Clorox2, Pine-Sol, Scentiva, Tilex, Liquid-Plumr, Formula 409, Purell, GOJO, CloroxPro, Clorox Healthcare, Hidden Valley, Poett, Clorinda, and Chux brands. It also provides bags and wraps, cat litter, and grilling products under the Glad, Fresh Step, Scoop Away, Kingsford, and Ever Clean brands; and dressings, dips, seasonings, sauces, water-filtration products, and natural personal care products under the Brita and Burt's Bees brands. The company sells its products through mass retailers; grocery outlets; warehouse clubs; dollar stores; home hardware centers; drug, pet, and military stores; third-party and owned e-commerce channels; distributors; and other retail outlets through direct sales force. The company was founded in 1913 and is headquartered in Oakland, California.",
+ "market_cap": 12306152448,
+ "price": 101.58,
+ "dividend_yield": 4.92,
+ "employees": 9200,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 6720000000.0,
+  "2025": 7104000000.0,
+  "2024": 7093000000.0,
+  "2023": 7389000000.0
+ },
+ "gross_profit": {
+  "2026": 2844000000.0,
+  "2025": 3213000000.0,
+  "2024": 3048000000.0,
+  "2023": 2908000000.0
+ },
+ "pretax_income": {
+  "2026": 791000000.0,
+  "2025": 1078000000.0,
+  "2024": 398000000.0,
+  "2023": 238000000.0
+ },
+ "net_income": {
+  "2026": 587000000.0,
+  "2025": 810000000.0,
+  "2024": 280000000.0,
+  "2023": 149000000.0
+ },
+ "operating_income": {
+  "2026": 886000000.0,
+  "2025": 1177000000.0,
+  "2024": 723000000.0,
+  "2023": 823000000.0
+ },
+ "ebitda": {
+  "2026": 1147000000.0,
+  "2025": 1422000000.0,
+  "2024": 968000000.0,
+  "2023": 1060000000.0
+ },
+ "total_debt": {
+  "2026": 5520000000.0,
+  "2025": 2880000000.0,
+  "2024": 2903000000.0,
+  "2023": 2924000000.0
+ },
+ "cash": {
+  "2026": 143000000.0,
+  "2025": 167000000.0,
+  "2024": 202000000.0,
+  "2023": 367000000.0
+ },
+ "equity": {
+  "2026": 90000000.0,
+  "2025": 321000000.0,
+  "2024": 328000000.0,
+  "2023": 220000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 100.83,
+  "end": 101.58,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0074
+ }
+}

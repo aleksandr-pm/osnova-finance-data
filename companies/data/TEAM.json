@@ -1,0 +1,75 @@
+{
+ "ticker": "TEAM",
+ "name": "Atlassian Corporation",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Atlassian Corporation provides a collaboration software that enables organizations to connect all teams through a system of work that unlocks productivity at scale worldwide. The company's product portfolio includes Jira, Confluence, Loom, Jira Service Management, Rovo, Bitbucket, Compass, Jira Product Discovery, Focus, Talent, Trello, and Guard. It also offers Collections, a curated sets of apps and agents built on the Atlassian cloud platform and designed to solve cross-functional customer workflows, including teamwork, service, strategy, software, and product collections. The company was founded in 2002 and is headquartered in Sydney, Australia.",
+ "market_cap": 32179253248,
+ "price": 127.77,
+ "dividend_yield": 0.0,
+ "employees": 13301,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 6572308000.0,
+  "2025": 5215304000.0,
+  "2024": 4358603000.0,
+  "2023": 3534647000.0
+ },
+ "gross_profit": {
+  "2026": 5575478000.0,
+  "2025": 4320453000.0,
+  "2024": 3555108000.0,
+  "2023": 2900882000.0
+ },
+ "pretax_income": {
+  "2026": 22050000.0,
+  "2025": -98895000.0,
+  "2024": -85407000.0,
+  "2023": -311136000.0
+ },
+ "net_income": {
+  "2026": -53828000.0,
+  "2025": -256687000.0,
+  "2024": -300519000.0,
+  "2023": -486761000.0
+ },
+ "operating_income": {
+  "2026": 10355000.0,
+  "2025": -130392000.0,
+  "2024": -117077000.0,
+  "2023": -345222000.0
+ },
+ "ebitda": {
+  "2026": 212168000.0,
+  "2025": 24030000.0,
+  "2024": 27408000.0,
+  "2023": -220066000.0
+ },
+ "total_debt": {
+  "2026": 1232910000.0,
+  "2025": 1239331000.0,
+  "2024": 1249338000.0,
+  "2023": 1282358000.0
+ },
+ "cash": {
+  "2026": 1239512000.0,
+  "2025": 2512874000.0,
+  "2024": 2176930000.0,
+  "2023": 2102550000.0
+ },
+ "equity": {
+  "2026": 1058442000.0,
+  "2025": 1345654000.0,
+  "2024": 1032851000.0,
+  "2023": 654672000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 162.14,
+  "end": 127.77,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.212
+ }
+}

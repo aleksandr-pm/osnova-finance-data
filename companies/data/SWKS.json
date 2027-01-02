@@ -1,0 +1,75 @@
+{
+ "ticker": "SWKS",
+ "name": "Skyworks Solutions, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Skyworks Solutions, Inc., together with its subsidiaries, develops, manufactures, and markets analog and mixed-signal semiconductor products and solutions in the United States, Taiwan, China, South Korea, Europe, the Middle East, Africa, and the Asia Pacific. The company offers amplifiers, antenna tuners, attenuators, automotive tuners and digital radios, wireless ASoC, Beamformers and antenna solutions, DC/DC converters, demodulators, detectors, digital power isolators, diodes, directional couplers, diversity receive modules, filters, front-end modules, hybrids, light emitting diode drivers, low noise amplifiers, led drivers, mixers, modulators, and optocouplers/optoisolators. It also provides phase locked loops, phase shifters, power dividers/combiners, power over ethernet, power isolators, power management and motor control solutions, ProSLIC family of subscriber line interface circuits, receivers, system in package, switches, synthesizers, timing devices, voltage-controlled oscillators/synthesizers, and voltage regulators. The company sells its products through direct sales force, electronic component distributors, and independent sales representatives. Its products are used in aerospace, automotive, broadband, cellular infrastructure, connected home, defense, industrial, medical, smartphone, and tablet applications. The company was founded in 1962 and is headquartered in Irvine, California.",
+ "market_cap": 17968728064,
+ "price": 76.51,
+ "dividend_yield": 0.0,
+ "employees": 10000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 3959600000.0,
+  "2025": 4086900000.0,
+  "2024": 4178000000.0,
+  "2023": 4772400000.0
+ },
+ "gross_profit": {
+  "2026": 1614900000.0,
+  "2025": 1682100000.0,
+  "2024": 1720800000.0,
+  "2023": 2107300000.0
+ },
+ "pretax_income": {
+  "2026": 213700000.0,
+  "2025": 526700000.0,
+  "2024": 636400000.0,
+  "2023": 1078800000.0
+ },
+ "net_income": {
+  "2026": 172100000.0,
+  "2025": 477100000.0,
+  "2024": 596000000.0,
+  "2023": 982800000.0
+ },
+ "operating_income": {
+  "2026": 340900000.0,
+  "2025": 524200000.0,
+  "2024": 787400000.0,
+  "2023": 1153300000.0
+ },
+ "ebitda": {
+  "2026": 841700000.0,
+  "2025": 1041000000.0,
+  "2024": 1268400000.0,
+  "2023": 1785200000.0
+ },
+ "total_debt": {
+  "2026": 2651200000.0,
+  "2025": 1203100000.0,
+  "2024": 1200400000.0,
+  "2023": 1509300000.0
+ },
+ "cash": {
+  "2026": 2606100000.0,
+  "2025": 1161300000.0,
+  "2024": 1368600000.0,
+  "2023": 718800000.0
+ },
+ "equity": {
+  "2026": 5715700000.0,
+  "2025": 5757100000.0,
+  "2024": 6336700000.0,
+  "2023": 6082700000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 63.41,
+  "end": 76.51,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2066
+ }
+}

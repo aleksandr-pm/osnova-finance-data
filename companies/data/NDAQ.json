@@ -1,0 +1,75 @@
+{
+ "ticker": "NDAQ",
+ "name": "Nasdaq, Inc.",
+ "currency": "USD",
+ "sector": "Financial Services",
+ "industry": "Financial Data & Stock Exchanges",
+ "summary": "Nasdaq, Inc. operates as a technology company that serves capital markets and other industries in the United States and internationally. It operates through three segments: Capital Access Platforms, Financial Technology, and Market Services. The company distributes historical and real-time market data; develops and licenses Nasdaq-branded indices and financial products; provides investor relations intelligence, governance solutions, and sustainability solution products for public and private companies, and organizations, as well as insights and workflow solutions; and operates listing platforms. It also offers Verafin, a cloud-based platform to detect, investigate, and report money laundering and financial frauds; AxiomSL, a risk data management and regulatory reporting solution; cloud-enabled and on-premises surveillance solutions to assist in complying with market rules, regulations, and internal market surveillance policies; Calypso, a platform providing cross-asset, front-to-back trading, treasury, risk, and collateral management solutions; and trade management and colocation services, as well as handles assets comprising cash equities, equity derivatives, currencies, various interest-bearing securities, commodities, energy products, and digital currencies. In addition, the company provides equity derivative trading and clearing, cash equity trading and fixed income, currency and commodities trading, and fixed income trading and clearing services, as well as tape plan dat",
+ "market_cap": 63593181184,
+ "price": 114.59,
+ "dividend_yield": 1.05,
+ "employees": 9593,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 8262000000.0,
+  "2024": 7400000000.0,
+  "2023": 6064000000.0,
+  "2022": 6226000000.0
+ },
+ "gross_profit": {
+  "2025": 3489000000.0,
+  "2024": 2989000000.0,
+  "2023": 2546000000.0,
+  "2022": 2339000000.0
+ },
+ "pretax_income": {
+  "2025": 2145000000.0,
+  "2024": 1449000000.0,
+  "2023": 1401000000.0,
+  "2022": 1475000000.0
+ },
+ "net_income": {
+  "2025": 1788000000.0,
+  "2024": 1117000000.0,
+  "2023": 1059000000.0,
+  "2022": 1125000000.0
+ },
+ "operating_income": {
+  "2025": 2433000000.0,
+  "2024": 1949000000.0,
+  "2023": 1806000000.0,
+  "2022": 1661000000.0
+ },
+ "ebitda": {
+  "2025": 3147000000.0,
+  "2024": 2611000000.0,
+  "2023": 2224000000.0,
+  "2022": 1950000000.0
+ },
+ "total_debt": {
+  "2025": 9466000000.0,
+  "2024": 9868000000.0,
+  "2023": 10871000000.0,
+  "2022": 5851000000.0
+ },
+ "cash": {
+  "2025": 604000000.0,
+  "2024": 592000000.0,
+  "2023": 453000000.0,
+  "2022": 502000000.0
+ },
+ "equity": {
+  "2025": 12227000000.0,
+  "2024": 11191000000.0,
+  "2023": 10816000000.0,
+  "2022": 6151000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 97.13,
+  "end": 114.59,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1798
+ }
+}

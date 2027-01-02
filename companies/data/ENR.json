@@ -1,0 +1,75 @@
+{
+ "ticker": "ENR",
+ "name": "Energizer Holdings, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Electrical Equipment & Parts",
+ "summary": "Energizer Holdings, Inc., together with its subsidiaries, manufactures, markets, and distributes household batteries, specialty batteries, and lighting products worldwide. It offers household batteries, including primary, rechargeable, specialty, and hearing aid under the Energizer, Eveready, Rayovac, and Varta brands; and protectants, wipes, tire and wheel care products, glass cleaners, leather care products, air fresheners, and washes under the Armor All, Nu Finish, Refresh Your Car!, LEXOL, Eagle One, NEVR-DULL, California Scents, Driven, Bahama & Co, Carnu, Grand Prix, Kit, Tempo, and Centralsul brands. The company also provides fuel and oil additives, functional fluids, and other performance chemical products under the STP brand; automotive air conditioning recharge products, other refrigerant and recharge kits, sealants, and accessories under the A/C PRO brand name. In addition, it distributes and markets lighting products comprising handheld, headlights, lanterns, and area lights; flashlights under the Hard Case, Dolphin, and WeatherReady brands; and licenses brands to developing consumer solutions in solar, automotive batteries, portable power for critical devices, generators, power tools, household light bulbs, and other lighting products. The company sells its products through direct sales force, distributors, and wholesalers, as well as retail locations, mass merchandisers and warehouse clubs, food, drug and convenience stores, electronics specialty stores and depa",
+ "market_cap": 1753834624,
+ "price": 25.44,
+ "dividend_yield": 4.72,
+ "employees": 5560,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 2949500000.0,
+  "2025": 2952700000.0,
+  "2024": 2887000000.0,
+  "2023": 2959700000.0
+ },
+ "gross_profit": {
+  "2026": 1111300000.0,
+  "2025": 1232700000.0,
+  "2024": 1104300000.0,
+  "2023": 1124000000.0
+ },
+ "pretax_income": {
+  "2026": 148000000.0,
+  "2025": 284100000.0,
+  "2024": 53800000.0,
+  "2023": 175700000.0
+ },
+ "net_income": {
+  "2026": 115600000.0,
+  "2025": 239000000.0,
+  "2024": 38100000.0,
+  "2023": 140500000.0
+ },
+ "operating_income": {
+  "2026": 343300000.0,
+  "2025": 457300000.0,
+  "2024": 344500000.0,
+  "2023": 400000000.0
+ },
+ "ebitda": {
+  "2026": 474600000.0,
+  "2025": 584900000.0,
+  "2024": 471700000.0,
+  "2023": 533100000.0
+ },
+ "total_debt": {
+  "2026": 3342000000.0,
+  "2025": 3532700000.0,
+  "2024": 3308300000.0,
+  "2023": 3454600000.0
+ },
+ "cash": {
+  "2026": 191100000.0,
+  "2025": 236200000.0,
+  "2024": 216900000.0,
+  "2023": 223300000.0
+ },
+ "equity": {
+  "2026": 267000000.0,
+  "2025": 169900000.0,
+  "2024": 135800000.0,
+  "2023": 210700000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 19.89,
+  "end": 25.44,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.279
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "RTX",
+ "name": "RTX Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "RTX Corporation, an aerospace and defense company, provides systems and services for commercial, military, and government customers worldwide. It operates through three segments: Collins Aerospace (Collins), Pratt & Whitney, and Raytheon. The Collins segment offers aerospace and defense products, and aftermarket services for civil and military aircraft manufacturers and commercial airlines, as well as regional, business, and general aviation, defense, and commercial space operations. This segment designs, manufactures, and supplies electric power generation and management and distribution, environmental control, flight control, air data and aircraft sensing, engine control, and engine nacelle systems, as well as engine components; cabin interiors, including seating, oxygen, food and beverage preparation, storage and galley, lavatory, and wastewater management systems; connected aviation solutions and services; and systems solutions for connected battlespace, test and training range systems, crew escape systems, and simulation and training. It also provides spare parts, overhaul and repair, engineering and technical support, training and fleet management solutions, and asset and information management services. The Pratt & Whitney segment supplies aircraft engines for commercial, military, business jet, and general aviation customers; and produces, sells, and services military and commercial auxiliary power units, as well as offers fleet management and aftermarket maintenance,",
+ "market_cap": 280224825344,
+ "price": 207.66,
+ "dividend_yield": 1.41,
+ "employees": 180000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 88603000000.0,
+  "2024": 80738000000.0,
+  "2023": 68920000000.0,
+  "2022": 67074000000.0
+ },
+ "gross_profit": {
+  "2025": 17789000000.0,
+  "2024": 15410000000.0,
+  "2023": 12089000000.0,
+  "2022": 13668000000.0
+ },
+ "pretax_income": {
+  "2025": 8733000000.0,
+  "2024": 6194000000.0,
+  "2023": 3836000000.0,
+  "2022": 6117000000.0
+ },
+ "net_income": {
+  "2025": 6732000000.0,
+  "2024": 4774000000.0,
+  "2023": 3195000000.0,
+  "2022": 5197000000.0
+ },
+ "operating_income": {
+  "2025": 9300000000.0,
+  "2024": 6538000000.0,
+  "2023": 3561000000.0,
+  "2022": 5504000000.0
+ },
+ "ebitda": {
+  "2025": 14946000000.0,
+  "2024": 12528000000.0,
+  "2023": 9700000000.0,
+  "2022": 11525000000.0
+ },
+ "total_debt": {
+  "2025": 39506000000.0,
+  "2024": 42893000000.0,
+  "2023": 45239000000.0,
+  "2022": 33500000000.0
+ },
+ "cash": {
+  "2025": 7435000000.0,
+  "2024": 5578000000.0,
+  "2023": 6587000000.0,
+  "2022": 6220000000.0
+ },
+ "equity": {
+  "2025": 65245000000.0,
+  "2024": 60156000000.0,
+  "2023": 59798000000.0,
+  "2022": 72632000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 183.4,
+  "end": 207.66,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1323
+ }
+}

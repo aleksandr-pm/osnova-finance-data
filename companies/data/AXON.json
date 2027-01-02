@@ -1,0 +1,73 @@
+{
+ "ticker": "AXON",
+ "name": "Axon Enterprise, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "Axon Enterprise, Inc. provides public safety technology solutions in the United States and internationally. The company operates in two segments, Software and Services, and Connected Devices. The Software and Services segment develops, manufactures, and sells cloud-based software-as-a-service solutions to capture, store, manage, share, and analyze video and other digital evidence. This segment also offers Axon Evidence, Draft One, Axon Records, Axon Standards, Axon Fusus, Axon Assistant, and others. The Connected Devices segment engages in the development, manufacture, and sale of integrated hardware solutions, such as conducted energy devices under the TASER brand, body cameras, fixed and in-car cameras, drone and counter-drone technologies, accessories, extended warranties, and related hardware products, as well as virtual reality training hardware. The company serves first responders across international, federal, state, and local governments, international governmental entities, commercial enterprises, and consumers through direct sales, distribution partners, and third-party resellers. The company was formerly known as TASER International, Inc. and changed its name to Axon Enterprise, Inc. in April 2017. Axon Enterprise, Inc. was incorporated in 1993 and is headquartered in Scottsdale, Arizona.",
+ "market_cap": 34452549632,
+ "price": 423.08,
+ "dividend_yield": 0.0,
+ "employees": 5100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 2779536000.0,
+  "2024": 2082526000.0,
+  "2023": 1560699000.0,
+  "2022": 1187143000.0
+ },
+ "gross_profit": {
+  "2023": 955453000.0,
+  "2022": 726113000.0
+ },
+ "pretax_income": {
+  "2025": 18974000.0,
+  "2024": 381504000.0,
+  "2023": 157061000.0,
+  "2022": 196238000.0
+ },
+ "net_income": {
+  "2025": 124656000.0,
+  "2024": 377034000.0,
+  "2023": 175783000.0,
+  "2022": 146930000.0
+ },
+ "operating_income": {
+  "2025": -62076000.0,
+  "2024": 58540000.0,
+  "2023": 156850000.0,
+  "2022": 92973000.0
+ },
+ "ebitda": {
+  "2025": 57857000.0,
+  "2024": 150347000.0,
+  "2023": 183371000.0,
+  "2022": 116089000.0
+ },
+ "total_debt": {
+  "2025": 1909664000.0,
+  "2024": 721672000.0,
+  "2023": 710663000.0,
+  "2022": 711110000.0
+ },
+ "cash": {
+  "2025": 1201147000.0,
+  "2024": 454844000.0,
+  "2023": 598545000.0,
+  "2022": 353684000.0
+ },
+ "equity": {
+  "2025": 3242658000.0,
+  "2024": 2327665000.0,
+  "2023": 1615765000.0,
+  "2022": 1268491000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 567.93,
+  "end": 423.08,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.255
+ }
+}

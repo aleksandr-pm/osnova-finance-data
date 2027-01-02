@@ -1,0 +1,75 @@
+{
+ "ticker": "PH",
+ "name": "Parker-Hannifin Corporation",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Specialty Industrial Machinery",
+ "summary": "Parker-Hannifin Corporation engages in the manufacture and sale of motion and control technologies and systems for aerospace and defense, in-plant and industrial equipment, transportation, off-highway, energy, and HVAC and refrigeration markets in North America, EMEA, Asia Pacific, and Latin America. It operates through two segments: Diversified Industrial and Aerospace Systems. The company offers various motion-control systems and components, such as active and passive vibration control, high purity sealing, coatings, high temperature sealing, cryogenic valves and fittings, HVAC/R controls and monitoring, elastomeric, fabric reinforced, metal, precision cut seals, hydrogen and natural gas filters, electric and hydraulic pumps and motors, industrial air, gas filtration, electric and hydraulic valves, miniature pumps and valves, electromagnetic interface shielding, pneumatic actuators, regulators and valves, electromechanical and hydraulic actuators, power take offs, electronics, drives and controllers, process filtration solutions, engine filtration solutions, rubber to substrate adhesives, fluid condition monitoring, sensors and diagnostics, fluid conveyance hose and tubing, structural adhesives, high pressure connectors, fittings, valves and regulators, thermal management, high purity fittings. The company also provides products for use in commercial and defense airframe and engine programs, such as avionics, electric and hydraulic braking systems, electric power, electrome",
+ "market_cap": 117375942656,
+ "price": 930.84,
+ "dividend_yield": 0.86,
+ "employees": 59850,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 21499000000.0,
+  "2025": 19850000000.0,
+  "2024": 19930000000.0,
+  "2023": 19065000000.0
+ },
+ "gross_profit": {
+  "2026": 8102000000.0,
+  "2025": 7315000000.0,
+  "2024": 7128000000.0,
+  "2023": 6429000000.0
+ },
+ "pretax_income": {
+  "2026": 4563000000.0,
+  "2025": 4107000000.0,
+  "2024": 3595000000.0,
+  "2023": 2680000000.0
+ },
+ "net_income": {
+  "2026": 3648000000.0,
+  "2025": 3531000000.0,
+  "2024": 2844000000.0,
+  "2023": 2083000000.0
+ },
+ "operating_income": {
+  "2026": 4634000000.0,
+  "2025": 4052000000.0,
+  "2024": 3813000000.0,
+  "2023": 3075000000.0
+ },
+ "ebitda": {
+  "2026": 5838000000.0,
+  "2025": 5216000000.0,
+  "2024": 4966000000.0,
+  "2023": 4145000000.0
+ },
+ "total_debt": {
+  "2026": 8520000000.0,
+  "2025": 9285000000.0,
+  "2024": 10560000000.0,
+  "2023": 12559459000.0
+ },
+ "cash": {
+  "2026": 501000000.0,
+  "2025": 467000000.0,
+  "2024": 422000000.0,
+  "2023": 475182000.0
+ },
+ "equity": {
+  "2026": 15404000000.0,
+  "2025": 13682000000.0,
+  "2024": 12072000000.0,
+  "2023": 10326888000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 878.96,
+  "end": 930.84,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.059
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "BMY",
+ "name": "Bristol-Myers Squibb Company",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "summary": "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide. The company offers products for oncology, hematology, immunology, cardiovascular, and neuroscience indications. Its products include Opdivo for anti-cancer indications; Opdivo Qvantig, a subcutaneous PD-1 inhibitor for solid tumors; Orencia for active rheumatoid arthritis and psoriatic arthritis; Yervoy for the treatment of unresectable or metastatic melanoma; Reblozyl to treat anemia; Breyanzi for the treatment of relapsed or refractory large B-cell lymphoma; Opdualag to treat unresectable or metastatic melanoma; and Camzyos for the treatment of symptomatic obstructive HCM. The company also offers Zeposia to treat relapsing forms of multiple sclerosis; Abecma for the treatment of patients with relapsed or refractory multiple myeloma; Sotyktu to treat moderate-to-severe plaque psoriasis; Krazati for the treatment of KRASG12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC); and Cobenfy to treat schizophrenia. In addition, it offers Eliquis for the reduction of risk of stroke/systemic embolism and for the treatment of DVT/PE; Revlimid, an oral immunomodulatory drug for multiple myeloma; Pomalyst/Imnovid for multiple myeloma; Sprycel for Philadelphia chromosome-positive chronic myeloid leukemia; and Abraxane to treat breast cancer. Further, the company provides Augtyro for the treatment of locally advanced or me",
+ "market_cap": 113037950976,
+ "price": 55.3,
+ "dividend_yield": 4.59,
+ "employees": 32500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 48194000000.0,
+  "2024": 48300000000.0,
+  "2023": 45006000000.0,
+  "2022": 46159000000.0
+ },
+ "gross_profit": {
+  "2025": 34259000000.0,
+  "2024": 34332000000.0,
+  "2023": 34313000000.0,
+  "2022": 36022000000.0
+ },
+ "pretax_income": {
+  "2025": 9328000000.0,
+  "2024": -8379000000.0,
+  "2023": 8440000000.0,
+  "2022": 7713000000.0
+ },
+ "net_income": {
+  "2025": 7054000000.0,
+  "2024": -8948000000.0,
+  "2023": 8025000000.0,
+  "2022": 6327000000.0
+ },
+ "operating_income": {
+  "2025": 13724000000.0,
+  "2024": 5887000000.0,
+  "2023": 8195000000.0,
+  "2022": 9104000000.0
+ },
+ "ebitda": {
+  "2025": 19945000000.0,
+  "2024": 17100000000.0,
+  "2023": 20239000000.0,
+  "2022": 21414000000.0
+ },
+ "total_debt": {
+  "2025": 47139000000.0,
+  "2024": 51200000000.0,
+  "2023": 41464000000.0,
+  "2022": 40717000000.0
+ },
+ "cash": {
+  "2025": 10209000000.0,
+  "2024": 10346000000.0,
+  "2023": 11464000000.0,
+  "2022": 9123000000.0
+ },
+ "equity": {
+  "2025": 18473000000.0,
+  "2024": 16335000000.0,
+  "2023": 29430000000.0,
+  "2022": 31061000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 53.94,
+  "end": 55.3,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0252
+ }
+}

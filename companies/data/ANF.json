@@ -1,0 +1,75 @@
+{
+ "ticker": "ANF",
+ "name": "Abercrombie & Fitch Co.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "summary": "Abercrombie & Fitch Co., through its subsidiaries, operates as an omnichannel retailer in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. It offers an assortment of apparel, personal care products, and accessories for men, women, and kids under the Abercrombie & Fitch, abercrombie kids, Your Personal Best, Hollister, and Gilly Hicks brands. The company sells products through its stores, various wholesale, franchise, and licensing arrangements, as well as e-commerce platforms. Abercrombie & Fitch Co. was founded in 1892 and is headquartered in New Albany, Ohio.",
+ "market_cap": 7724025856,
+ "price": 185.14,
+ "dividend_yield": 0.0,
+ "employees": 6600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 5266292000.0,
+  "2025": 4948587000.0,
+  "2024": 4280677000.0,
+  "2023": 3697751000.0
+ },
+ "gross_profit": {
+  "2026": 3237408000.0,
+  "2025": 3174661000.0,
+  "2024": 2693412000.0,
+  "2023": 2104538000.0
+ },
+ "pretax_income": {
+  "2026": 720772000.0,
+  "2025": 768677000.0,
+  "2024": 484299000.0,
+  "2023": 67016000.0
+ },
+ "net_income": {
+  "2026": 506921000.0,
+  "2025": 566223000.0,
+  "2024": 328123000.0,
+  "2023": 2816000.0
+ },
+ "operating_income": {
+  "2026": 699143000.0,
+  "2025": 740820000.0,
+  "2024": 484671000.0,
+  "2023": 92648000.0
+ },
+ "ebitda": {
+  "2026": 878168000.0,
+  "2025": 934527000.0,
+  "2024": 655755000.0,
+  "2023": 229495000.0
+ },
+ "total_debt": {
+  "2026": 1168095000.0,
+  "2025": 951613000.0,
+  "2024": 1048368000.0,
+  "2023": 1224192000.0
+ },
+ "cash": {
+  "2026": 759540000.0,
+  "2025": 772727000.0,
+  "2024": 900884000.0,
+  "2023": 517602000.0
+ },
+ "equity": {
+  "2026": 1403895000.0,
+  "2025": 1335628000.0,
+  "2024": 1035160000.0,
+  "2023": 694841000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 125.87,
+  "end": 185.14,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4709
+ }
+}

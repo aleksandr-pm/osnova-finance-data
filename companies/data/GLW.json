@@ -1,0 +1,75 @@
+{
+ "ticker": "GLW",
+ "name": "Corning Incorporated",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Electronic Components",
+ "summary": "Corning Incorporated operates in optical communications, display, specialty materials, automotive, and life sciences businesses in the United States, Canada, Mexico, Japan, Taiwan, China, South Korea, Germany, and internationally. The company provides optical fibers and cables; and hardware and equipment products, such as cable assemblies, fiber optic hardware and connectors, optical components and couplers, closures, network interface devices, and other accessories for the telecommunications industry, businesses, governments, and individuals. It also offers glass substrates for flat panel displays, including liquid crystal displays and organic light-emitting diodes that are used in televisions, notebook computers, desktop monitors, tablets, and handheld devices. In addition, it manufactures products that offer material formulations for glass, glass ceramics, crystals, precision metrology instruments, and software, as well as glass wafers and substrates, tinted sunglasses, and radiation shielding products for markets, such as mobile consumer electronics, semiconductor equipment optics and consumables, aerospace and defense optics, radiation shielding products, sunglasses, and telecommunications components. Further, the company provides ceramic substrates and filter products for emissions control in mobile, gasoline, and diesel applications, as well as technical glass and optic products and solutions for the interior and exterior of vehicles. Additionally, it offers laboratory",
+ "market_cap": 88241930240,
+ "price": 102.44,
+ "dividend_yield": 1.09,
+ "employees": 67200,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 15629000000.0,
+  "2024": 13118000000.0,
+  "2023": 12588000000.0,
+  "2022": 14189000000.0
+ },
+ "gross_profit": {
+  "2025": 5621000000.0,
+  "2024": 4276000000.0,
+  "2023": 3931000000.0,
+  "2022": 4506000000.0
+ },
+ "pretax_income": {
+  "2025": 2052000000.0,
+  "2024": 813000000.0,
+  "2023": 816000000.0,
+  "2022": 1797000000.0
+ },
+ "net_income": {
+  "2025": 1596000000.0,
+  "2024": 506000000.0,
+  "2023": 581000000.0,
+  "2022": 1316000000.0
+ },
+ "operating_income": {
+  "2025": 2279000000.0,
+  "2024": 1135000000.0,
+  "2023": 890000000.0,
+  "2022": 1438000000.0
+ },
+ "ebitda": {
+  "2025": 3585000000.0,
+  "2024": 2409000000.0,
+  "2023": 2353000000.0,
+  "2022": 3190000000.0
+ },
+ "total_debt": {
+  "2025": 9377000000.0,
+  "2024": 8091000000.0,
+  "2023": 8484000000.0,
+  "2022": 7817000000.0
+ },
+ "cash": {
+  "2025": 1526000000.0,
+  "2024": 1768000000.0,
+  "2023": 1779000000.0,
+  "2022": 1671000000.0
+ },
+ "equity": {
+  "2025": 11807000000.0,
+  "2024": 10686000000.0,
+  "2023": 11551000000.0,
+  "2022": 12008000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 87.56,
+  "end": 102.44,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1699
+ }
+}

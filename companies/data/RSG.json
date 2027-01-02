@@ -1,0 +1,75 @@
+{
+ "ticker": "RSG",
+ "name": "Republic Services, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Waste Management",
+ "summary": "Republic Services, Inc., together with its subsidiaries, offers environmental services in the United States and Canada. It is involved in the collection and processing of recyclable, solid waste, and industrial waste materials; transportation and disposal of non-hazardous and hazardous waste streams; and other environmental solutions. Its residential collection services include curbside collection of material for transport to transfer stations, landfills, recycling centers, and organics processing facilities; supply of recycling and waste containers; and renting of compactors. The company also engages in the processing and sale of old corrugated containers, old newsprint, aluminum, glass, and other materials; and provision of landfill services. It serves small-container, large-container, and residential customers. The company was incorporated in 1996 and is based in Phoenix, Arizona.",
+ "market_cap": 76175147008,
+ "price": 250.05,
+ "dividend_yield": 1.07,
+ "employees": 42000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 16591000000.0,
+  "2024": 16032000000.0,
+  "2023": 14965000000.0,
+  "2022": 13511000000.0
+ },
+ "gross_profit": {
+  "2025": 6961000000.0,
+  "2024": 6682000000.0,
+  "2023": 6022000000.0,
+  "2022": 5306000000.0
+ },
+ "pretax_income": {
+  "2025": 2594000000.0,
+  "2024": 2432000000.0,
+  "2023": 2191000000.0,
+  "2022": 1832000000.0
+ },
+ "net_income": {
+  "2025": 2139000000.0,
+  "2024": 2043000000.0,
+  "2023": 1731000000.0,
+  "2022": 1488000000.0
+ },
+ "operating_income": {
+  "2025": 3322000000.0,
+  "2024": 3224000000.0,
+  "2023": 2809000000.0,
+  "2022": 2413000000.0
+ },
+ "ebitda": {
+  "2025": 5116000000.0,
+  "2024": 4785000000.0,
+  "2023": 4327000000.0,
+  "2022": 3689000000.0
+ },
+ "total_debt": {
+  "2025": 13806000000.0,
+  "2024": 12957000000.0,
+  "2023": 13069000000.0,
+  "2022": 12081400000.0
+ },
+ "cash": {
+  "2025": 76000000.0,
+  "2024": 74000000.0,
+  "2023": 140000000.0,
+  "2022": 143400000.0
+ },
+ "equity": {
+  "2025": 11968000000.0,
+  "2024": 11405000000.0,
+  "2023": 10542000000.0,
+  "2022": 9686000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 211.93,
+  "end": 250.05,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1799
+ }
+}

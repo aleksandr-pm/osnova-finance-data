@@ -1,0 +1,75 @@
+{
+ "ticker": "LOGI",
+ "name": "Logitech International S.A.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Computer Hardware",
+ "summary": "Logitech International S.A., through its subsidiaries, designs, manufactures, and markets software-enabled hardware solutions that connect people to working, creating, and gaming worldwide. The company offers products for gamers and streamers, including mice, steering wheels, headsets, keyboards, console gaming headsets, microphones, and streaming services; corded and cordless keyboards and keyboard-and-mouse combinations; pointing devices, such as wireless mouse; conference room cameras, such as ConferenceCams; controllers for video conferencing room solutions; webcams, including streaming cameras; tablet accessories that includes tablet keyboards; headsets, including in-ear headphones and premium wireless earbuds; and mobile speakers and PC speakers, as well as portable wireless Bluetooth speakers. It sells its products to retailers, large and small businesses, end consumers, and e-tailers who resell to retailers, value-added resellers, systems integrators, and other distributors. The company sells its products under the Logitech and Logitech G brand names. Logitech International S.A. was incorporated in 1981 and is headquartered in Lausanne, Switzerland.",
+ "market_cap": 13859927040,
+ "price": 97.73,
+ "dividend_yield": 1.7,
+ "employees": 7300,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 4840761000.0,
+  "2025": 4554900000.0,
+  "2024": 4298467000.0,
+  "2023": 4538818000.0
+ },
+ "gross_profit": {
+  "2026": 2091337000.0,
+  "2025": 1962601000.0,
+  "2024": 1778021000.0,
+  "2023": 1719515000.0
+ },
+ "pretax_income": {
+  "2026": 826519000.0,
+  "2025": 706872000.0,
+  "2024": 621596000.0,
+  "2023": 463522000.0
+ },
+ "net_income": {
+  "2026": 711187000.0,
+  "2025": 631529000.0,
+  "2024": 612143000.0,
+  "2023": 364575000.0
+ },
+ "operating_income": {
+  "2026": 785054000.0,
+  "2025": 664470000.0,
+  "2024": 594478000.0,
+  "2023": 493042000.0
+ },
+ "ebitda": {
+  "2026": 872999000.0,
+  "2025": 760146000.0,
+  "2024": 705490000.0,
+  "2023": 651702000.0
+ },
+ "total_debt": {
+  "2026": 88155000.0,
+  "2025": 92402000.0,
+  "2024": 77027000.0,
+  "2023": 71016000.0
+ },
+ "cash": {
+  "2026": 1741546000.0,
+  "2025": 1503205000.0,
+  "2024": 1520842000.0,
+  "2023": 1149023000.0
+ },
+ "equity": {
+  "2026": 2211394000.0,
+  "2025": 2127420000.0,
+  "2024": 2233653000.0,
+  "2023": 2257560000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 100.22,
+  "end": 97.73,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0248
+ }
+}

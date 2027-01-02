@@ -1,0 +1,75 @@
+{
+ "ticker": "TWLO",
+ "name": "Twilio Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "Twilio Inc., together with its subsidiaries, provides customer engagement platform solutions in the United States and internationally. The company provides various application programming interfaces and software solutions for communications between customers and end users, including messaging, voice, email, video interactions, digital engagement centers, marketing campaigns, and user authentication and identity solutions. It also offers software products to build direct and personalized relationships with their end users, such as Segment, a platform that provides tools to harness the power of contextual data by unifying real-time information collected throughout each customer's journey into a unique profile. Twilio Inc. was incorporated in 2008 and is headquartered in San Francisco, California.",
+ "market_cap": 26982520832,
+ "price": 174.38,
+ "dividend_yield": 0.0,
+ "employees": 5625,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 5067220000.0,
+  "2024": 4458036000.0,
+  "2023": 4153945000.0,
+  "2022": 3826321000.0
+ },
+ "gross_profit": {
+  "2025": 2478734000.0,
+  "2024": 2278212000.0,
+  "2023": 2043930000.0,
+  "2022": 1813577000.0
+ },
+ "pretax_income": {
+  "2025": 55094000.0,
+  "2024": -88613000.0,
+  "2023": -996729000.0,
+  "2022": -1243632000.0
+ },
+ "net_income": {
+  "2025": 33834000.0,
+  "2024": -109403000.0,
+  "2023": -1015441000.0,
+  "2022": -1256145000.0
+ },
+ "operating_income": {
+  "2025": 174681000.0,
+  "2024": -40435000.0,
+  "2023": -390304000.0,
+  "2022": -1030950000.0
+ },
+ "ebitda": {
+  "2025": 467633000.0,
+  "2024": 187042000.0,
+  "2023": 426500000.0,
+  "2022": -577465000.0
+ },
+ "total_debt": {
+  "2025": 1081572000.0,
+  "2024": 1110147000.0,
+  "2023": 1159595000.0,
+  "2022": 1239316000.0
+ },
+ "cash": {
+  "2025": 682335000.0,
+  "2024": 421297000.0,
+  "2023": 655931000.0,
+  "2022": 651752000.0
+ },
+ "equity": {
+  "2025": 7821546000.0,
+  "2024": 7952966000.0,
+  "2023": 9732552000.0,
+  "2022": 10559042000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 142.24,
+  "end": 174.38,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.226
+ }
+}

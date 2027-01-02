@@ -1,0 +1,75 @@
+{
+ "ticker": "DOW",
+ "name": "Dow Inc.",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Chemicals",
+ "summary": "Dow Inc., through its subsidiaries, provides various materials science solutions for packaging, infrastructure, mobility, and consumer applications in the United States, Canada, Europe, the Middle East, Africa, India, the Asia Pacific, and Latin America. The company operates through Packaging & Specialty Plastics, Industrial Intermediates & Infrastructure, and Performance Materials & Coatings segments. The Packaging & Specialty Plastics segment provides ethylene, propylene, polyethylene, and aromatics products; and other ethylene derivatives, such as polyolefin elastomers, ethylene vinyl acetate, and ethylene propylene diene monomer rubber. The Industrial Intermediates & Infrastructure segment offers polyurethanes, including propylene oxide, propylene glycol, and polyether polyols; aromatic isocyanates and fully formulated polyurethane systems; and chlor-alkali and vinyl comprising chlorine and caustic soda, ethylene dichloride, and vinyl chloride monomer; and construction chemicals consisting of cellulose ethers, redispersible latex powders, and acrylic emulsions, as well as coatings, adhesives, sealants, elastomers, and composites. The Performance Materials & Coatings segment provides architectural paints and coatings, and industrial coatings; and acrylics-based building blocks, silicon metals, siloxanes, and intermediates. The company also engages in the property and casualty insurance, as well as reinsurance business. The company was founded in 1897 and is headquartered i",
+ "market_cap": 19103244288,
+ "price": 26.39,
+ "dividend_yield": 5.31,
+ "employees": 31600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 39968000000.0,
+  "2024": 42964000000.0,
+  "2023": 44622000000.0,
+  "2022": 56902000000.0
+ },
+ "gross_profit": {
+  "2025": 2533000000.0,
+  "2024": 4606000000.0,
+  "2023": 4880000000.0,
+  "2022": 8564000000.0
+ },
+ "pretax_income": {
+  "2025": -2511000000.0,
+  "2024": 1600000000.0,
+  "2023": 656000000.0,
+  "2022": 6090000000.0
+ },
+ "net_income": {
+  "2025": -2634000000.0,
+  "2024": 1104000000.0,
+  "2023": 578000000.0,
+  "2022": 4558000000.0
+ },
+ "operating_income": {
+  "2025": 158000000.0,
+  "2024": 1905000000.0,
+  "2023": 2100000000.0,
+  "2022": 5702000000.0
+ },
+ "ebitda": {
+  "2025": 2847000000.0,
+  "2024": 5357000000.0,
+  "2023": 4788000000.0,
+  "2022": 9671000000.0
+ },
+ "total_debt": {
+  "2025": 19598000000.0,
+  "2024": 17645000000.0,
+  "2023": 16447000000.0,
+  "2022": 16706000000.0
+ },
+ "cash": {
+  "2025": 3816000000.0,
+  "2024": 2189000000.0,
+  "2023": 2987000000.0,
+  "2022": 3886000000.0
+ },
+ "equity": {
+  "2025": 16008000000.0,
+  "2024": 17355000000.0,
+  "2023": 18607000000.0,
+  "2022": 20718000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 23.38,
+  "end": 26.39,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1287
+ }
+}

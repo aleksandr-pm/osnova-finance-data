@@ -1,0 +1,75 @@
+{
+ "ticker": "PII",
+ "name": "Polaris Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Recreational Vehicles",
+ "summary": "Polaris Inc. designs, engineers, manufactures, and markets powersports vehicles in the United States, Canada, and internationally. It operates through three segments: Off Road, On Road, and Marine. The company offers off-road vehicles (ORVs), including all-terrain vehicles and side-by-side vehicles; military and commercial ORVs; snowmobiles; motorcycles; moto-roadsters; quadricycles; and pontoon and deck boats. It also provides source parts, garments, and accessories, such as helmets, jackets, gloves, pants, and hats; and snowmobile accessories comprising covers, traction products, reverse kits, electric starters, tracks, pull-behinds, bags, and windshields, as well as gear and apparel for its snowmobiles consisting of helmets, jackets, goggles, gloves, boots, bibs, pants, and hats. In addition, the company offers ORV accessories, including winches, bumper/brushguards, plows, racks, wheels and tires, cab systems, lighting and audio systems, cargo box accessories, and tracks, as well as replacement parts and lubricants. Further, it provides motorcycle accessories, such as performance enhancements, saddle bags, handlebars, backrests, exhausts, windshields, seats, and various chrome accessories, as well as light duty hauling and passenger vehicles. The company sells its products through dealers and distributors, as well as online. The company was formerly known as Polaris Industries Inc. Polaris Inc. was founded in 1945 and is headquartered in Medina, Minnesota.",
+ "market_cap": 3238518272,
+ "price": 56.89,
+ "dividend_yield": 4.78,
+ "employees": 14500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 7152000000.0,
+  "2024": 7175400000.0,
+  "2023": 8934400000.0,
+  "2022": 8589000000.0
+ },
+ "gross_profit": {
+  "2025": 1368700000.0,
+  "2024": 1466800000.0,
+  "2023": 1959900000.0,
+  "2022": 1959500000.0
+ },
+ "pretax_income": {
+  "2025": -532700000.0,
+  "2024": 140800000.0,
+  "2023": 620400000.0,
+  "2022": 761400000.0
+ },
+ "net_income": {
+  "2025": -465500000.0,
+  "2024": 110800000.0,
+  "2023": 502800000.0,
+  "2022": 447100000.0
+ },
+ "operating_income": {
+  "2025": 34300000.0,
+  "2024": 290600000.0,
+  "2023": 700900000.0,
+  "2022": 804500000.0
+ },
+ "ebitda": {
+  "2025": 268200000.0,
+  "2024": 564100000.0,
+  "2023": 1004300000.0,
+  "2022": 1065900000.0
+ },
+ "total_debt": {
+  "2025": 1664700000.0,
+  "2024": 2200900000.0,
+  "2023": 2053000000.0,
+  "2022": 2168900000.0
+ },
+ "cash": {
+  "2025": 138000000.0,
+  "2024": 287800000.0,
+  "2023": 367800000.0,
+  "2022": 324500000.0
+ },
+ "equity": {
+  "2025": 828400000.0,
+  "2024": 1289900000.0,
+  "2023": 1418400000.0,
+  "2022": 1099000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 63.25,
+  "end": 56.89,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1006
+ }
+}

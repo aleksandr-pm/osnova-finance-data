@@ -1,0 +1,75 @@
+{
+ "ticker": "OKTA",
+ "name": "Okta, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access Management, which enables organizations to secure APIs as systems; Access Gateway, which extends the Okta platform to hybrid IT environments; Okta Device Access, which extends Okta platform's secure access management to the device login experience; Universal Directory for a cloud-based system of record. The company also provides Identity Threat Protection; Identity Security Posture Management for security measures and safeguards digital assets; Okta for AI Agents to discover, register, authenticate, govern, and manage AI Agents; Identity Governance and Administration products, including Lifecycle Management, Okta Workflows, Okta Identity Governance, and Cross App Access; Advanced Server Access for continuous and contextual access management to secure cloud infrastructure; and Okta Privileged Access to reduce risk with unified access and governance management. In addition, it provides Universal Login, a standards-based login infrastructure; Attack Protection Suite to minimize risks associated with identity-targeted attacks; Adaptive MFA; Passwordless, which enables users to login without a password; Machine-to-Machine Tokens for authentication and authorization with NHIs; Private Cl",
+ "market_cap": 43560972288,
+ "price": 248.97,
+ "dividend_yield": 0.0,
+ "employees": 6366,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 2919000000.0,
+  "2025": 2610000000.0,
+  "2024": 2263000000.0,
+  "2023": 1858000000.0
+ },
+ "gross_profit": {
+  "2026": 2258000000.0,
+  "2025": 1992000000.0,
+  "2024": 1682000000.0,
+  "2023": 1312000000.0
+ },
+ "pretax_income": {
+  "2026": 255000000.0,
+  "2025": 46000000.0,
+  "2024": -337000000.0,
+  "2023": -801000000.0
+ },
+ "net_income": {
+  "2026": 235000000.0,
+  "2025": 28000000.0,
+  "2024": -355000000.0,
+  "2023": -815000000.0
+ },
+ "operating_income": {
+  "2026": 153000000.0,
+  "2025": -63000000.0,
+  "2024": -460000000.0,
+  "2023": -783000000.0
+ },
+ "ebitda": {
+  "2026": 359000000.0,
+  "2025": 141000000.0,
+  "2024": -280000000.0,
+  "2023": -647000000.0
+ },
+ "total_debt": {
+  "2026": 422000000.0,
+  "2025": 952000000.0,
+  "2024": 1266000000.0,
+  "2023": 2367000000.0
+ },
+ "cash": {
+  "2026": 858000000.0,
+  "2025": 409000000.0,
+  "2024": 334000000.0,
+  "2023": 264000000.0
+ },
+ "equity": {
+  "2026": 6999000000.0,
+  "2025": 6405000000.0,
+  "2024": 5888000000.0,
+  "2023": 5466000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 86.47,
+  "end": 248.97,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.8793
+ }
+}

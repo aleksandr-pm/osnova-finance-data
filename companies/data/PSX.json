@@ -1,0 +1,75 @@
+{
+ "ticker": "PSX",
+ "name": "Phillips 66",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Refining & Marketing",
+ "summary": "Phillips 66 operates as an integrated downstream energy provider in the United States, the United Kingdom, Germany, and internationally. It operates through five segments: Midstream, Chemicals, Refining, Marketing and Specialties (M&S), and Renewable Fuels. The Midstream segment provides crude oil and refined petroleum product transportation, terminaling, and storage services, as well as natural gas and natural gas liquids (NGL) gathering, processing, transportation, fractionation, storage and marketing services. It also exports liquefied petroleum gas. The Chemicals segment produces and markets ethylene and other olefin products; aromatics and styrenics products, such as benzene, cyclohexane, styrene, and polystyrene; various specialty chemical products, including organosulfur chemicals, solvents, catalysts, and chemicals used in drilling and mining; and petrochemicals and plastics. The Refining segment refines crude oil and other feedstocks into petroleum products, such as gasolines and distillates, including aviation fuels. The M&S segment purchases for resale and markets refined products, including gasolines, distillates, and aviation fuels. This segment also manufactures and markets specialty products, such as automotive, commercial, industrial, and specialty lubricants, as well as base oils. The Renewable Fuels segment processes renewable feedstocks into renewable products, as well as supplies sustainable aviation fuel. This segment also procures renewable feedstocks, m",
+ "market_cap": 101528035328,
+ "price": 260.28,
+ "dividend_yield": 2.04,
+ "employees": 12600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 132376000000.0,
+  "2024": 143153000000.0,
+  "2023": 147399000000.0,
+  "2022": 169990000000.0
+ },
+ "gross_profit": {
+  "2025": 13032000000.0,
+  "2024": 10828000000.0,
+  "2023": 17336000000.0,
+  "2022": 18429000000.0
+ },
+ "pretax_income": {
+  "2025": 5420000000.0,
+  "2024": 2675000000.0,
+  "2023": 9469000000.0,
+  "2022": 14639000000.0
+ },
+ "net_income": {
+  "2025": 4394000000.0,
+  "2024": 2107000000.0,
+  "2023": 7004000000.0,
+  "2022": 11014000000.0
+ },
+ "operating_income": {
+  "2025": 3381000000.0,
+  "2024": 1746000000.0,
+  "2023": 7950000000.0,
+  "2022": 9620000000.0
+ },
+ "ebitda": {
+  "2025": 7760000000.0,
+  "2024": 6083000000.0,
+  "2023": 12242000000.0,
+  "2022": 14295000000.0
+ },
+ "total_debt": {
+  "2025": 19716000000.0,
+  "2024": 20062000000.0,
+  "2023": 19359000000.0,
+  "2022": 17190000000.0
+ },
+ "cash": {
+  "2025": 1116000000.0,
+  "2024": 1738000000.0,
+  "2023": 3323000000.0,
+  "2022": 6133000000.0
+ },
+ "equity": {
+  "2025": 29093000000.0,
+  "2024": 27408000000.0,
+  "2023": 30583000000.0,
+  "2022": 29494000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 129.04,
+  "end": 260.28,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.017
+ }
+}

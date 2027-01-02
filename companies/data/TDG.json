@@ -1,0 +1,75 @@
+{
+ "ticker": "TDG",
+ "name": "TransDigm Group Incorporated",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "summary": "TransDigm Group Incorporated designs, produces, and supplies aircraft components in the United States and internationally. The Power & Control segment offers mechanical/electro-mechanical actuators and controls, ignition systems and engine technology, specialized pumps and valves, power conditioning devices, specialized AC/DC electric motors and generators, batteries and chargers, databus and power controls, sensor products, switches and relay panels, hoists, winches and lifting devices, cargo loading and handling and delivery systems, and electronic components. Its Airframe segment provides engineered latching and locking devices, engineered rods, engineered connectors and elastomer sealing solutions, cockpit security components and systems, cockpit displays, lavatory components, seat belts and safety restraints, engineered and customized interior surfaces and related components, thermal protection and insulation products, lighting and control technology, parachutes, specialized flight, wind tunnel and jet engine testing services and equipment, and testing and instrumentation solutions, as well as engineered audio, radio, and antenna systems. The Non-Aviation segment offers seat belts and safety restraints; mechanical/electromechanical actuators and controls; hydraulic/electromechanical actuators and fuel valves; refueling systems; and turbine controls. It serves engine and power system and subsystem suppliers, airlines, third party maintenance suppliers, military buying age",
+ "market_cap": 68967161856,
+ "price": 1263.37,
+ "dividend_yield": 0.0,
+ "employees": 19100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 10557000000.0,
+  "2025": 8831000000.0,
+  "2024": 7940000000.0,
+  "2023": 6585000000.0
+ },
+ "gross_profit": {
+  "2026": 6254000000.0,
+  "2025": 5311000000.0,
+  "2024": 4672000000.0,
+  "2023": 3842000000.0
+ },
+ "pretax_income": {
+  "2026": 2764000000.0,
+  "2025": 2629000000.0,
+  "2024": 2215000000.0,
+  "2023": 1716000000.0
+ },
+ "net_income": {
+  "2026": 2048000000.0,
+  "2025": 1866000000.0,
+  "2024": 1481000000.0,
+  "2023": 1260000000.0
+ },
+ "operating_income": {
+  "2026": 4867000000.0,
+  "2025": 4189000000.0,
+  "2024": 3531000000.0,
+  "2023": 2923000000.0
+ },
+ "ebitda": {
+  "2026": 5273000000.0,
+  "2025": 4592000000.0,
+  "2024": 3813000000.0,
+  "2023": 3148000000.0
+ },
+ "total_debt": {
+  "2026": 34785000000.0,
+  "2025": 30030000000.0,
+  "2024": 24899000000.0,
+  "2023": 19766000000.0
+ },
+ "cash": {
+  "2026": 2279000000.0,
+  "2025": 2808000000.0,
+  "2024": 6261000000.0,
+  "2023": 3472000000.0
+ },
+ "equity": {
+  "2026": -10000000000.0,
+  "2025": -9686000000.0,
+  "2024": -6290000000.0,
+  "2023": -1984000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 1329.85,
+  "end": 1263.37,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.05
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "HAL",
+ "name": "Halliburton Company",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Equipment & Services",
+ "summary": "Halliburton Company provides products and services to the energy industry worldwide. It operates in two segments, Completion and Production, and Drilling and Evaluation. The Completion and Production segment offers production enhancement services that include stimulation and sand control services; cementing services, such as well bonding and casing, and casing equipment; and completion tools that offer downhole solutions and services, including well completion products and services, intelligent well completions, liner hanger systems, sand control systems, multilateral systems, and service tools. This segment also provides electrical submersible pumps, as well as artificial lift services; production solutions comprising coiled tubing, hydraulic workover units, downhole tools, and pumping and nitrogen services; pipeline and process services, such as pre-commissioning, commissioning, maintenance, and decommissioning; and specialty chemicals and services. The Drilling and Evaluation segment offers drilling fluid systems, performance additives, completion fluids, solids control, specialized testing equipment, and waste management services; drilling systems and services; wireline and perforating services consisting of open-hole logging, and cased-hole and slickline; and drill bits and services comprising roller cone bits, fixed cutter bits, hole enlargement, and related downhole tools and services, as well as coring equipment and services. This segment also provides cloud based dig",
+ "market_cap": 25740171264,
+ "price": 31.12,
+ "dividend_yield": 2.19,
+ "employees": 46000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 22184000000.0,
+  "2024": 22944000000.0,
+  "2023": 23018000000.0,
+  "2022": 20297000000.0
+ },
+ "gross_profit": {
+  "2025": 3484000000.0,
+  "2024": 4301000000.0,
+  "2023": 4360000000.0,
+  "2022": 3313000000.0
+ },
+ "pretax_income": {
+  "2025": 1771000000.0,
+  "2024": 3234000000.0,
+  "2023": 3363000000.0,
+  "2022": 2110000000.0
+ },
+ "net_income": {
+  "2025": 1283000000.0,
+  "2024": 2501000000.0,
+  "2023": 2638000000.0,
+  "2022": 1572000000.0
+ },
+ "operating_income": {
+  "2025": 3091000000.0,
+  "2024": 3938000000.0,
+  "2023": 4083000000.0,
+  "2022": 3073000000.0
+ },
+ "ebitda": {
+  "2025": 4099000000.0,
+  "2024": 4790000000.0,
+  "2023": 4997000000.0,
+  "2022": 3980000000.0
+ },
+ "total_debt": {
+  "2025": 8133000000.0,
+  "2024": 8602000000.0,
+  "2023": 8809000000.0,
+  "2022": 8943000000.0
+ },
+ "cash": {
+  "2025": 2206000000.0,
+  "2024": 2618000000.0,
+  "2023": 2264000000.0,
+  "2022": 2346000000.0
+ },
+ "equity": {
+  "2025": 10461000000.0,
+  "2024": 10506000000.0,
+  "2023": 9391000000.0,
+  "2022": 7948000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 28.26,
+  "end": 31.12,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1012
+ }
+}

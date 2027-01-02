@@ -1,0 +1,75 @@
+{
+ "ticker": "IP",
+ "name": "International Paper Company",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Packaging & Containers",
+ "summary": "International Paper Company produces and sells renewable fiber-based packaging in North America, Latin America, Europe, South America, and North Africa. It operates through two segments, Packaging Solutions North America and Packaging Solutions EMEA. The company offers linerboard, medium, whitetop, and saturating kraft; and converts containerboard into corrugated boxes, bulk bins, shipping containers and specialty packaging through its converting facilities. Its products support customers in various industries, such as food and beverage, agriculture, industrial manufacturing, personal care pharmaceuticals and consumer goods. The company was founded in 1898 and is headquartered in Memphis, Tennessee.",
+ "market_cap": 15432616960,
+ "price": 29.14,
+ "dividend_yield": 6.35,
+ "employees": 62602,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 23634000000.0,
+  "2024": 15835000000.0,
+  "2023": 16033000000.0,
+  "2022": 21161000000.0
+ },
+ "gross_profit": {
+  "2025": 6997000000.0,
+  "2024": 4438000000.0,
+  "2023": 4521000000.0,
+  "2022": 6018000000.0
+ },
+ "pretax_income": {
+  "2025": -3368000000.0,
+  "2024": 369000000.0,
+  "2023": 402000000.0,
+  "2022": 1511000000.0
+ },
+ "net_income": {
+  "2025": -3516000000.0,
+  "2024": 557000000.0,
+  "2023": 288000000.0,
+  "2022": 1504000000.0
+ },
+ "operating_income": {
+  "2025": -10000000.0,
+  "2024": 585000000.0,
+  "2023": 751000000.0,
+  "2022": 1754000000.0
+ },
+ "ebitda": {
+  "2025": 3063000000.0,
+  "2024": 2150000000.0,
+  "2023": 2317000000.0,
+  "2022": 3064000000.0
+ },
+ "total_debt": {
+  "2025": 10317000000.0,
+  "2024": 5822000000.0,
+  "2023": 5905000000.0,
+  "2022": 5862000000.0
+ },
+ "cash": {
+  "2025": 1145000000.0,
+  "2024": 1062000000.0,
+  "2023": 1113000000.0,
+  "2022": 804000000.0
+ },
+ "equity": {
+  "2025": 14827000000.0,
+  "2024": 8173000000.0,
+  "2023": 8355000000.0,
+  "2022": 8497000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 39.39,
+  "end": 29.14,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2602
+ }
+}

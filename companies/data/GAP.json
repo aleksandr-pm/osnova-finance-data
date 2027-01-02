@@ -1,0 +1,75 @@
+{
+ "ticker": "GAP",
+ "name": "The Gap, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "summary": "The Gap, Inc. operates as an apparel retail company in the United States, Canada, Japan, Taiwan, and internationally. The company offers apparel, accessories, and personal care products for men, women, and children under the Old Navy, Gap, Banana Republic, and Athleta brands. The company offers its products through company-operated stores, franchise stores, websites, and third-party arrangements, as well as licensing partnerships. It has franchise agreements to operate Old Navy, Gap, Banana Republic, and Athleta in Asia, Europe, Latin America, the Middle East, and Africa. The Gap, Inc. was incorporated in 1969 and is headquartered in San Francisco, California.",
+ "market_cap": 6497504768,
+ "price": 18.45,
+ "dividend_yield": 3.79,
+ "employees": 79000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 15366000000.0,
+  "2025": 15086000000.0,
+  "2024": 14889000000.0,
+  "2023": 15616000000.0
+ },
+ "gross_profit": {
+  "2026": 6268000000.0,
+  "2025": 6227000000.0,
+  "2024": 5775000000.0,
+  "2023": 5359000000.0
+ },
+ "pretax_income": {
+  "2026": 1132000000.0,
+  "2025": 1137000000.0,
+  "2024": 556000000.0,
+  "2023": -139000000.0
+ },
+ "net_income": {
+  "2026": 816000000.0,
+  "2025": 844000000.0,
+  "2024": 502000000.0,
+  "2023": -202000000.0
+ },
+ "operating_income": {
+  "2026": 1115000000.0,
+  "2025": 1112000000.0,
+  "2024": 560000000.0,
+  "2023": -69000000.0
+ },
+ "ebitda": {
+  "2026": 1721000000.0,
+  "2025": 1724000000.0,
+  "2024": 1168000000.0,
+  "2023": 489000000.0
+ },
+ "total_debt": {
+  "2026": 5611000000.0,
+  "2025": 5475000000.0,
+  "2024": 5441000000.0,
+  "2023": 6020000000.0
+ },
+ "cash": {
+  "2026": 2616000000.0,
+  "2025": 2335000000.0,
+  "2024": 1873000000.0,
+  "2023": 1215000000.0
+ },
+ "equity": {
+  "2026": 3801000000.0,
+  "2025": 3264000000.0,
+  "2024": 2595000000.0,
+  "2023": 2233000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 25.6,
+  "end": 18.45,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2793
+ }
+}

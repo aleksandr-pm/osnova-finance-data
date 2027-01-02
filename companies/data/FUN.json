@@ -1,0 +1,75 @@
+{
+ "ticker": "FUN",
+ "name": "Six Flags Entertainment Corporation",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Leisure",
+ "summary": "Six Flags Entertainment Corporation operates amusement parks and resort properties in North America. It operates amusement parks, water parks, and resorts in the United States, Mexico, and Canada. The company was formerly known as Cedar Fair, L.P. and changed its name to Six Flags Entertainment Corporation in July 2024. The company was founded in 1983 and is based in Arlington, Texas.",
+ "market_cap": 900326464,
+ "price": 8.8,
+ "dividend_yield": 0.0,
+ "employees": 4225,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 3100289000.0,
+  "2024": 2708926000.0,
+  "2023": 1798668000.0,
+  "2022": 1817383000.0
+ },
+ "gross_profit": {
+  "2025": 2830585000.0,
+  "2024": 2476370000.0,
+  "2023": 1638838000.0,
+  "2022": 1653137000.0
+ },
+ "pretax_income": {
+  "2025": -1713446000.0,
+  "2024": 34178000.0,
+  "2023": 172602000.0,
+  "2022": 371657000.0
+ },
+ "net_income": {
+  "2025": -1599098000.0,
+  "2024": -231164000.0,
+  "2023": 124559000.0,
+  "2022": 307668000.0
+ },
+ "operating_income": {
+  "2025": 184553000.0,
+  "2024": 371032000.0,
+  "2023": 324231000.0,
+  "2022": 374967000.0
+ },
+ "ebitda": {
+  "2025": 692455000.0,
+  "2024": 655561000.0,
+  "2023": 487616000.0,
+  "2022": 504444000.0
+ },
+ "total_debt": {
+  "2025": 5400400000.0,
+  "2024": 5163515000.0,
+  "2023": 2347402000.0,
+  "2022": 2349912000.0
+ },
+ "cash": {
+  "2025": 91134000.0,
+  "2024": 83174000.0,
+  "2023": 65488000.0,
+  "2022": 101189000.0
+ },
+ "equity": {
+  "2025": 549757000.0,
+  "2024": 2041863000.0,
+  "2023": 0.0,
+  "2022": 0.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 15.34,
+  "end": 8.8,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4263
+ }
+}

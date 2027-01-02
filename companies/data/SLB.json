@@ -1,0 +1,75 @@
+{
+ "ticker": "SLB",
+ "name": "SLB N.V.",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Equipment & Services",
+ "summary": "SLB N.V. engages in the provision of technology for the energy industry worldwide. The company operates through four divisions: Digital & Integration, Reservoir Performance, Well Construction, and Production Systems. The company provides field development and hydrocarbon production, carbon management, and integration of adjacent energy systems; reservoir interpretation and data processing services for exploration data; and well construction and production improvement services and products. It also offers subsurface geology and fluids evaluation information; stimulation services to restore or enhance well productivity through hydraulic fracturing, matrix stimulation, and water treatment; and intervention services to oil and gas operators. In addition, the company offers mud logging, directional drilling, measurement-while-drilling, and logging-while-drilling services, as well as engineering support services; supplies drilling fluid systems; designs, manufactures, and markets roller cone and fixed cutter drill bits; bottom-hole-assembly and borehole enlargement technologies; well planning, well drilling, engineering, supervision, logistics, procurement, and contracting of third parties, as well as drilling rig management solutions; and drilling equipment and services, as well as land drilling rigs and related services. Further, it provides artificial lift; supplies packers, safety valves, sand control technology, and various intelligent systems; midstream production systems; va",
+ "market_cap": 68856782848,
+ "price": 46.65,
+ "dividend_yield": 2.53,
+ "employees": 109000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 35708000000.0,
+  "2024": 36289000000.0,
+  "2023": 33135000000.0,
+  "2022": 28091000000.0
+ },
+ "gross_profit": {
+  "2025": 6507000000.0,
+  "2024": 7460000000.0,
+  "2023": 6563000000.0,
+  "2022": 5161000000.0
+ },
+ "pretax_income": {
+  "2025": 4291000000.0,
+  "2024": 5672000000.0,
+  "2023": 5282000000.0,
+  "2022": 4271000000.0
+ },
+ "net_income": {
+  "2025": 3374000000.0,
+  "2024": 4461000000.0,
+  "2023": 4203000000.0,
+  "2022": 3441000000.0
+ },
+ "operating_income": {
+  "2025": 5458000000.0,
+  "2024": 6326000000.0,
+  "2023": 5488000000.0,
+  "2022": 4151000000.0
+ },
+ "ebitda": {
+  "2025": 7899000000.0,
+  "2024": 8567000000.0,
+  "2023": 7553000000.0,
+  "2022": 6083000000.0
+ },
+ "total_debt": {
+  "2025": 11636000000.0,
+  "2024": 12074000000.0,
+  "2023": 11965000000.0,
+  "2022": 12226000000.0
+ },
+ "cash": {
+  "2025": 3036000000.0,
+  "2024": 3544000000.0,
+  "2023": 2900000000.0,
+  "2022": 1655000000.0
+ },
+ "equity": {
+  "2025": 26109000000.0,
+  "2024": 21130000000.0,
+  "2023": 20189000000.0,
+  "2022": 17685000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 38.38,
+  "end": 46.65,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2155
+ }
+}

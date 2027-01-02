@@ -1,0 +1,75 @@
+{
+ "ticker": "RH",
+ "name": "RH",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Specialty Retail",
+ "summary": "RH, together with its subsidiaries, operates as a retailer and lifestyle brand in the home furnishings market in the United States, Canada, the United Kingdom, Germany, Belgium, and Spain. The company operates in three segments: RH Segment, Waterworks, and Real Estate. It offers merchandise in various categories, including furniture, lighting, textiles, bath ware, décor, and outdoor and garden furnishings, as well as baby, child, and teen furnishings. The company also operates galleries, interior design studios, outlets, guesthouses, and showrooms. It sells its products through hospitality, websites, sourcebooks, and trade and contract channels, as well as retail locations and outlets. The company was formerly known as Restoration Hardware Holdings, Inc. and changed its name to RH in January 2017. RH was founded in 1980 and is headquartered in Corte Madera, California.",
+ "market_cap": 978119680,
+ "price": 51.66,
+ "dividend_yield": 0.0,
+ "employees": 6510,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 3439536000.0,
+  "2025": 3180753000.0,
+  "2024": 3029126000.0,
+  "2023": 3590477000.0
+ },
+ "gross_profit": {
+  "2026": 1515757000.0,
+  "2025": 1414932000.0,
+  "2024": 1389019000.0,
+  "2023": 1811985000.0
+ },
+ "pretax_income": {
+  "2026": 166938000.0,
+  "2025": 88591000.0,
+  "2024": 166697000.0,
+  "2023": 439339000.0
+ },
+ "net_income": {
+  "2026": 124787000.0,
+  "2025": 72412000.0,
+  "2024": 127561000.0,
+  "2023": 528642000.0
+ },
+ "operating_income": {
+  "2026": 387268000.0,
+  "2025": 322587000.0,
+  "2024": 366071000.0,
+  "2023": 722157000.0
+ },
+ "ebitda": {
+  "2026": 538567000.0,
+  "2025": 456679000.0,
+  "2024": 523585000.0,
+  "2023": 869235000.0
+ },
+ "total_debt": {
+  "2026": 3969318000.0,
+  "2025": 3937889000.0,
+  "2024": 3716368000.0,
+  "2023": 3748353000.0
+ },
+ "cash": {
+  "2026": 41191000.0,
+  "2025": 30413000.0,
+  "2024": 123688000.0,
+  "2023": 1508101000.0
+ },
+ "equity": {
+  "2026": 60600000.0,
+  "2025": -163589000.0,
+  "2024": -297394000.0,
+  "2023": 784661000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 179.15,
+  "end": 51.66,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.7116
+ }
+}

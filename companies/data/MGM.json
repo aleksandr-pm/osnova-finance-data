@@ -1,0 +1,75 @@
+{
+ "ticker": "MGM",
+ "name": "MGM Resorts International",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Resorts & Casinos",
+ "summary": "MGM Resorts International, through its subsidiaries, operates as a gaming and entertainment company in the United States, China, and internationally. It operates through four segments: Las Vegas Strip Resorts, Regional Operations, MGM China, and MGM Digital. The company operates casino resorts that offer gaming, hotel, convention, dining, entertainment, retail, and other resort amenities, as well as online/digital games through its online platforms. Its casino operations include slots and table games, as well as live dealer, online sports betting, and iGaming through BetMGM. The company's customers include premium gaming customers; leisure and wholesale travel customers; business travelers; and group customers, including conventions, trade associations, and small meetings. The company was formerly known as MGM MIRAGE and changed its name to MGM Resorts International in June 2010. MGM Resorts International was incorporated in 1986 and is based in Las Vegas, Nevada.",
+ "market_cap": 8043205632,
+ "price": 31.79,
+ "dividend_yield": 0.0,
+ "employees": 60000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 17537683000.0,
+  "2024": 17240545000.0,
+  "2023": 16164249000.0,
+  "2022": 13127485000.0
+ },
+ "gross_profit": {
+  "2025": 7790131000.0,
+  "2024": 7847004000.0,
+  "2023": 7610687000.0,
+  "2022": 6474502000.0
+ },
+ "pretax_income": {
+  "2025": 280779000.0,
+  "2024": 1117065000.0,
+  "2023": 1472763000.0,
+  "2022": 903799000.0
+ },
+ "net_income": {
+  "2025": 211090000.0,
+  "2024": 743652000.0,
+  "2023": 1144308000.0,
+  "2022": 1441205000.0
+ },
+ "operating_income": {
+  "2025": 1337847000.0,
+  "2024": 1670397000.0,
+  "2023": 1583503000.0,
+  "2022": -1713283000.0
+ },
+ "ebitda": {
+  "2025": 1997628000.0,
+  "2024": 2399364000.0,
+  "2023": 2348812000.0,
+  "2022": 1638148000.0
+ },
+ "total_debt": {
+  "2025": 31375801000.0,
+  "2024": 31610449000.0,
+  "2023": 31555428000.0,
+  "2022": 33994990000.0
+ },
+ "cash": {
+  "2025": 2062994000.0,
+  "2024": 2415532000.0,
+  "2023": 2927833000.0,
+  "2022": 5911893000.0
+ },
+ "equity": {
+  "2025": 2429917000.0,
+  "2024": 3023481000.0,
+  "2023": 3811170000.0,
+  "2022": 4831529000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 36.49,
+  "end": 31.79,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1288
+ }
+}

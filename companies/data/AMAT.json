@@ -1,0 +1,75 @@
+{
+ "ticker": "AMAT",
+ "name": "Applied Materials, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductor Equipment & Materials",
+ "summary": "Applied Materials, Inc. provides materials engineering solutions, equipment, services, and software to the semiconductor and related industries in the United States, China, Korea, Taiwan, Japan, Southeast Asia, Europe, and internationally. The company operates through Semiconductor Systems and Applied Global Services (AGS) segments. The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps, including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation. The AGS segment offers integrated solutions to optimize equipment and fab performance and productivity comprising spares, upgrades, services, and 200 millimeter and other equipment and factory automation software for semiconductor and other products. It serves manufacturers of semiconductor wafers and chips, and other electronic devices. Applied Materials, Inc. was incorporated in 1967 and is headquartered in Santa Clara, California.",
+ "market_cap": 225307377664,
+ "price": 286.24,
+ "dividend_yield": 0.74,
+ "employees": 41500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 34446000000.0,
+  "2025": 28368000000.0,
+  "2024": 27176000000.0,
+  "2023": 26517000000.0
+ },
+ "gross_profit": {
+  "2025": 13808000000.0,
+  "2024": 12897000000.0,
+  "2023": 12384000000.0,
+  "2022": 11993000000.0
+ },
+ "pretax_income": {
+  "2025": 9271000000.0,
+  "2024": 8152000000.0,
+  "2023": 7716000000.0,
+  "2022": 7599000000.0
+ },
+ "net_income": {
+  "2025": 6998000000.0,
+  "2024": 7177000000.0,
+  "2023": 6856000000.0,
+  "2022": 6525000000.0
+ },
+ "operating_income": {
+  "2025": 8470000000.0,
+  "2024": 7867000000.0,
+  "2023": 7654000000.0,
+  "2022": 7784000000.0
+ },
+ "ebitda": {
+  "2025": 10156000000.0,
+  "2024": 8791000000.0,
+  "2023": 8469000000.0,
+  "2022": 8267000000.0
+ },
+ "total_debt": {
+  "2025": 7050000000.0,
+  "2024": 6606000000.0,
+  "2023": 5999000000.0,
+  "2022": 5829000000.0
+ },
+ "cash": {
+  "2025": 7241000000.0,
+  "2024": 8022000000.0,
+  "2023": 6132000000.0,
+  "2022": 1995000000.0
+ },
+ "equity": {
+  "2025": 20415000000.0,
+  "2024": 19001000000.0,
+  "2023": 16349000000.0,
+  "2022": 12194000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 256.99,
+  "end": 286.24,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1138
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "ticker": "PVH",
+ "name": "PVH Corp.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Manufacturing",
+ "summary": "PVH Corp., together with its subsidiaries, operates as an apparel company in the United States and internationally. The company operates through Tommy Hilfiger North America, Tommy Hilfiger International, Calvin Klein North America, Calvin Klein International, and Heritage Brands Wholesale segments. It designs and markets men's, women's, and children's branded apparel, footwear and accessories, underwear, home furnishings, luggage, dresses, suits and swimwear, activewear, sportswear, socks and accessories, outerwear, golf products, watches and jewelry, eyeglasses and non-ophthalmic sunglasses, jeans wear, performance apparel, intimate apparel, dress shirts, handbags, fragrance, small leather goods, and other related products. The company offers its products under its own brands, such as TOMMY HILFIGER, TOMMY JEANS, Calvin Klein, Calvin Klein Jeans, Calvin Klein Underwear, Calvin Klein collection, and Calvin Klein sport, as well as various other owned, licensed, and private label brands. It distributes its products at wholesale in department, chain, and specialty stores; through warehouse clubs, mass market, and off-price and independent retailers; and through company-operated full-price, outlet stores, and concession locations; and through digital commerce sites. PVH Corp. was formerly known as Phillips-Van Heusen Corporation and changed its name to PVH Corp. in June 2011. The company was founded in 1881 and is based in New York, New York.",
+ "market_cap": 3878814464,
+ "price": 88.76,
+ "dividend_yield": 0.17,
+ "employees": 15000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 8950200000.0,
+  "2025": 8652900000.0,
+  "2024": 9217700000.0,
+  "2023": 9024200000.0
+ },
+ "gross_profit": {
+  "2026": 5148600000.0,
+  "2025": 5142500000.0,
+  "2024": 5363200000.0,
+  "2023": 5122900000.0
+ },
+ "pretax_income": {
+  "2026": 151300000.0,
+  "2025": 705700000.0,
+  "2024": 841000000.0,
+  "2023": 388200000.0
+ },
+ "net_income": {
+  "2026": 25300000.0,
+  "2025": 598500000.0,
+  "2024": 663600000.0,
+  "2023": 200400000.0
+ },
+ "operating_income": {
+  "2026": 656500000.0,
+  "2025": 731200000.0,
+  "2024": 820600000.0,
+  "2023": 745500000.0
+ },
+ "ebitda": {
+  "2026": 997300000.0,
+  "2025": 1077700000.0,
+  "2024": 1238900000.0,
+  "2023": 1196400000.0
+ },
+ "total_debt": {
+  "2026": 4298900000.0,
+  "2025": 3391100000.0,
+  "2024": 3533900000.0,
+  "2023": 3828800000.0
+ },
+ "cash": {
+  "2026": 701500000.0,
+  "2025": 748000000.0,
+  "2024": 707600000.0,
+  "2023": 550700000.0
+ },
+ "equity": {
+  "2026": 4792300000.0,
+  "2025": 5140500000.0,
+  "2024": 5118900000.0,
+  "2023": 5012700000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 67.02,
+  "end": 88.76,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3244
+ }
+}

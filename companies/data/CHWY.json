@@ -1,0 +1,75 @@
+{
+ "ticker": "CHWY",
+ "name": "Chewy, Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Internet Retail",
+ "summary": "Chewy, Inc., together with its subsidiaries, engages in the e-commerce business in the United States. It offers pet food and treats, pet supplies and pet medications, and other pet-health products, as well as pet services. The company serves its customer through its retail websites and mobile applications, including Autoship subscription program. Chewy, Inc. was founded in 2010 and is based in Plantation, Florida.",
+ "market_cap": 10021064704,
+ "price": 25.51,
+ "dividend_yield": 0.0,
+ "employees": 18000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 12601500000.0,
+  "2025": 11861300000.0,
+  "2024": 11147700000.0,
+  "2023": 10119000000.0
+ },
+ "gross_profit": {
+  "2026": 3753900000.0,
+  "2025": 3467700000.0,
+  "2024": 3161500000.0,
+  "2023": 2834495000.0
+ },
+ "pretax_income": {
+  "2026": 263300000.0,
+  "2025": 151700000.0,
+  "2024": 48300000.0,
+  "2023": 52545000.0
+ },
+ "net_income": {
+  "2026": 222800000.0,
+  "2025": 392700000.0,
+  "2024": 39600000.0,
+  "2023": 49899000.0
+ },
+ "operating_income": {
+  "2026": 254300000.0,
+  "2025": 112600000.0,
+  "2024": -23600000.0,
+  "2023": 56421000.0
+ },
+ "ebitda": {
+  "2026": 403400000.0,
+  "2025": 267800000.0,
+  "2024": 148200000.0,
+  "2023": 151726000.0
+ },
+ "total_debt": {
+  "2026": 518700000.0,
+  "2025": 502400000.0,
+  "2024": 527795000.0,
+  "2023": 471821000.0
+ },
+ "cash": {
+  "2026": 860100000.0,
+  "2025": 595800000.0,
+  "2024": 602232000.0,
+  "2023": 331641000.0
+ },
+ "equity": {
+  "2026": 497900000.0,
+  "2025": 261500000.0,
+  "2024": 510244000.0,
+  "2023": 160268000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 33.05,
+  "end": 25.51,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2281
+ }
+}

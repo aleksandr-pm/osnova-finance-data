@@ -1,0 +1,70 @@
+{
+ "ticker": "ISRG",
+ "name": "Intuitive Surgical, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Instruments & Supplies",
+ "summary": "Intuitive Surgical, Inc. develops, manufactures, and markets products that enable physicians and healthcare providers to enhance the quality of and access to minimally invasive care in the United States and internationally. It offers the da Vinci Surgical System that enables surgical procedures using a minimally invasive approach; and Ion endoluminal system, which extends its commercial offerings beyond surgery into diagnostic endoluminal procedures enabling minimally invasive biopsies in the lung. The company also provides a suite of stapling, energy, and core instrumentation for its multi-port da Vinci surgical systems; progressive learning pathways to support the use of its technology; infrastructure of customer service and support specialists, a complement of services to its customers, including installation, repair, maintenance, 24/7 technical support, and proactive system health monitoring; and integrated digital capabilities providing connected offerings, streamlining performance for hospitals with program-enhancing insights. It sells its products through direct sales organizations, such as capital and clinical sales teams. Intuitive Surgical, Inc. was incorporated in 1995 and is headquartered in Sunnyvale, California.",
+ "market_cap": 149209317376,
+ "price": 430.44,
+ "dividend_yield": 0.0,
+ "employees": 17021,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 10064700000.0,
+  "2024": 8352100000.0,
+  "2023": 7124100000.0,
+  "2022": 6222200000.0
+ },
+ "gross_profit": {
+  "2025": 6642300000.0,
+  "2024": 5634200000.0,
+  "2023": 4729500000.0,
+  "2022": 4196000000.0
+ },
+ "pretax_income": {
+  "2025": 3311400000.0,
+  "2024": 2673800000.0,
+  "2023": 1958900000.0,
+  "2022": 1606800000.0
+ },
+ "net_income": {
+  "2025": 2856000000.0,
+  "2024": 2322600000.0,
+  "2023": 1798000000.0,
+  "2022": 1322300000.0
+ },
+ "operating_income": {
+  "2025": 2945500000.0,
+  "2024": 2348900000.0,
+  "2023": 1766800000.0,
+  "2022": 1577100000.0
+ },
+ "ebitda": {
+  "2025": 3622600000.0,
+  "2024": 2848600000.0,
+  "2023": 2221600000.0,
+  "2022": 1942900000.0
+ },
+ "total_debt": {},
+ "cash": {
+  "2025": 3368000000.0,
+  "2024": 2027400000.0,
+  "2023": 2750100000.0,
+  "2022": 1581200000.0
+ },
+ "equity": {
+  "2025": 17824000000.0,
+  "2024": 16433700000.0,
+  "2023": 13307600000.0,
+  "2022": 11041900000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 566.36,
+  "end": 430.44,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.24
+ }
+}

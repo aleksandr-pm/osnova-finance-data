@@ -1,0 +1,75 @@
+{
+ "ticker": "ZM",
+ "name": "Zoom Communications, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Zoom Communications, Inc. provides an Artificial Intelligence-first open work platform for human connection in the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company offers Zoom Meetings that offers HD video, voice, chat, and content sharing through mobile devices, desktops, laptops, telephones, and conference room systems; Zoom Phone, a cloud phone system; and Zoom Team Chat enables users to share messages, images, files, and content in desktop, laptop, tablet, and mobile devices. It also provides Zoom Docs, a modular workspace; Zoom Whiteboard, an interactive canvas; Zoom Clips for capturing video and screen content; Zoom Rooms, a software-based conference room system; and Workspace Reservation. In addition, the company offers Zoom Contact Center, an omnichannel solution; Zoom Revenue Accelerator, a conversation intelligence software for Zoom Meetings and Zoom Phone; Zoom Events to manage, host, market, and report on all of virtual and hybrid events; Zoom Webinars Plus; and Zoom Webinars which supports interactive video presentations to large audiences. Further, it provides Workvivo, an all-in-one employee experience platform; Zoom Developer Platform and App Marketplace which integrates platform with other applications, platforms, websites, and services; and Zoom Apps. It serves individuals; and education, entertainment/media, enterprise infrastructure, finance, government, healthcare, manufacturing, non-profit/not for profit and social impact, ret",
+ "market_cap": 25556086784,
+ "price": 88.25,
+ "dividend_yield": 1.13,
+ "employees": 7438,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 4868769000.0,
+  "2025": 4665433000.0,
+  "2024": 4527224000.0,
+  "2023": 4392960000.0
+ },
+ "gross_profit": {
+  "2026": 3749733000.0,
+  "2025": 3535806000.0,
+  "2024": 3449423000.0,
+  "2023": 3292509000.0
+ },
+ "pretax_income": {
+  "2026": 2422285000.0,
+  "2025": 1315584000.0,
+  "2024": 832312000.0,
+  "2023": 249276000.0
+ },
+ "net_income": {
+  "2026": 1900148000.0,
+  "2025": 1010238000.0,
+  "2024": 637462000.0,
+  "2023": 103704000.0
+ },
+ "operating_income": {
+  "2026": 1123633000.0,
+  "2025": 813295000.0,
+  "2024": 525279000.0,
+  "2023": 245429000.0
+ },
+ "ebitda": {
+  "2026": 286642000.0,
+  "2025": 758785000.0,
+  "2024": 519960000.0,
+  "2023": 365321000.0
+ },
+ "total_debt": {
+  "2026": 58475000.0,
+  "2025": 64432000.0,
+  "2024": 72953000.0,
+  "2023": 96477000.0
+ },
+ "cash": {
+  "2026": 1272877000.0,
+  "2025": 1349380000.0,
+  "2024": 1558252000.0,
+  "2023": 1086830000.0
+ },
+ "equity": {
+  "2026": 9808258000.0,
+  "2025": 8935084000.0,
+  "2024": 8019406000.0,
+  "2023": 6206607000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 86.29,
+  "end": 88.25,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0227
+ }
+}

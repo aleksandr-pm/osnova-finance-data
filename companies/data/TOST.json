@@ -1,0 +1,75 @@
+{
+ "ticker": "TOST",
+ "name": "Toast, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "Toast, Inc. operates a cloud-based digital technology platform for the restaurant industry in the United States, Ireland, India, and internationally. It offers a platform of software-as-a-service for restaurant operations and point of sale, such as Toast POS; Toast IQ, a conversational artificial intelligence; vendor management; multi-location management; kitchen display system; online ordering and delivery. It offers payroll and team management; inventory and supply chain tools; xtraCHEF by toast, a set of back-office tools for restaurants, including accounts payable automation, inventory management, ingredient price tracking, and recipe costing; financial technology solutions, including integrated payment processing, and restaurant-grade hardware. The company was formerly known as Opti Systems, Inc. and changed its name to Toast, Inc. in May 2012. Toast, Inc. was incorporated in 2011 and is headquartered in Boston, Massachusetts.",
+ "market_cap": 19422830592,
+ "price": 33.43,
+ "dividend_yield": 0.0,
+ "employees": 6500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 6153000000.0,
+  "2024": 4960000000.0,
+  "2023": 3865000000.0,
+  "2022": 2731000000.0
+ },
+ "gross_profit": {
+  "2025": 1593000000.0,
+  "2024": 1190000000.0,
+  "2023": 834000000.0,
+  "2022": 511000000.0
+ },
+ "pretax_income": {
+  "2025": 346000000.0,
+  "2024": 22000000.0,
+  "2023": -244000000.0,
+  "2022": -277000000.0
+ },
+ "net_income": {
+  "2025": 342000000.0,
+  "2024": 19000000.0,
+  "2023": -246000000.0,
+  "2022": -275000000.0
+ },
+ "operating_income": {
+  "2025": 304000000.0,
+  "2024": 62000000.0,
+  "2023": -287000000.0,
+  "2022": -384000000.0
+ },
+ "ebitda": {
+  "2025": 377000000.0,
+  "2024": 203000000.0,
+  "2023": -258000000.0,
+  "2022": -455000000.0
+ },
+ "total_debt": {
+  "2025": 20000000.0,
+  "2024": 24000000.0,
+  "2023": 33000000.0,
+  "2022": 94000000.0
+ },
+ "cash": {
+  "2025": 1353000000.0,
+  "2024": 903000000.0,
+  "2023": 605000000.0,
+  "2022": 547000000.0
+ },
+ "equity": {
+  "2025": 2124000000.0,
+  "2024": 1545000000.0,
+  "2023": 1194000000.0,
+  "2022": 1098000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 35.51,
+  "end": 33.43,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0586
+ }
+}

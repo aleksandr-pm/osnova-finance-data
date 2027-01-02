@@ -1,0 +1,75 @@
+{
+ "ticker": "SMG",
+ "name": "The Scotts Miracle-Gro Company",
+ "currency": "USD",
+ "sector": "Basic Materials",
+ "industry": "Agricultural Inputs",
+ "summary": "The Scotts Miracle-Gro Company, together with its subsidiaries, engages in the manufacture, marketing, and sale of products for lawn and garden care in the United States and internationally. The company provides lawn care products, comprising lawn fertilizers, clover and grass seed products, spreaders, and other durable products, as well as lawn-related weed, pest, and disease control products; and gardening and landscape products, which include water-soluble and continuous-release plant foods, potting mixes, garden soils, mulches and ground cover products, plant-related pest and disease control products, organic garden products, and live goods and seeding solutions. It also offers insect, rodent, and weed control products for home areas; and non-selective weed killer products. The company sells its products under the Scotts, Turf Builder, Grower's Edge, EZ Seed, PatchMaster, Thick'R Lawn, GrubEx, EdgeGuard, Whirl, Wizz, Miracle-Gro, LiquaFeed, Shake N Feed, Hyponex, Earthgro, Miracle-Gro Organic, CAN-FAN, CAN-FILTERS, EcoPlus, Bug B Gon, Nature Scapes, Ortho, Miracle-Gro Performance Organics, Miracle-Gro Organic Choice, Whitney Farms, Ortho Max, Home Defense, Mother Earth, Botanicare, General Hydroponics, CYCO, Gavita, Agrolux, HydroLogic Purification System, Gro Pro, AeroGarden, Titan, Tomcat, Ortho Weed B Gon, Roundup, Groundclear, and Alchemist brands. It serves home centers, mass merchandisers, warehouse clubs, large hardware chains, independent hardware stores, nurseri",
+ "market_cap": 2865897472,
+ "price": 49.22,
+ "dividend_yield": 5.36,
+ "employees": 5100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 3288900000.0,
+  "2025": 3255800000.0,
+  "2024": 3268400000.0,
+  "2023": 3551300000.0
+ },
+ "gross_profit": {
+  "2025": 1044200000.0,
+  "2024": 850500000.0,
+  "2023": 657300000.0,
+  "2022": 872900000.0
+ },
+ "pretax_income": {
+  "2025": 221700000.0,
+  "2024": -23600000.0,
+  "2023": -453300000.0,
+  "2022": -558100000.0
+ },
+ "net_income": {
+  "2025": 145200000.0,
+  "2024": -34900000.0,
+  "2023": -380100000.0,
+  "2022": -437500000.0
+ },
+ "operating_income": {
+  "2025": 422000000.0,
+  "2024": 271600000.0,
+  "2023": 106100000.0,
+  "2022": 259100000.0
+ },
+ "ebitda": {
+  "2025": 489000000.0,
+  "2024": 278600000.0,
+  "2023": 97700000.0,
+  "2022": 358200000.0
+ },
+ "total_debt": {
+  "2025": 2380200000.0,
+  "2024": 2517900000.0,
+  "2023": 2906200000.0,
+  "2022": 3269900000.0
+ },
+ "cash": {
+  "2025": 36600000.0,
+  "2024": 71600000.0,
+  "2023": 31900000.0,
+  "2022": 86800000.0
+ },
+ "equity": {
+  "2025": -357500000.0,
+  "2024": -390600000.0,
+  "2023": -267300000.0,
+  "2022": 147700000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 58.35,
+  "end": 49.22,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1565
+ }
+}

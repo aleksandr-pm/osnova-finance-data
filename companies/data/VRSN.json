@@ -1,0 +1,75 @@
+{
+ "ticker": "VRSN",
+ "name": "VeriSign, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "summary": "VeriSign, Inc., together with its subsidiaries, provides internet infrastructure and domain name registry services that enable internet navigation for various recognized domain names worldwide. The company provides root zone maintainer services operating two of thirteen internet root servers; and registration services and authoritative resolution for the .com and .net domains, which support global e-commerce. It also operates directory for .name and .cc; and back-end systems for .edu domain names. The company was incorporated in 1995 and is headquartered in Reston, Virginia.",
+ "market_cap": 31393206272,
+ "price": 349.98,
+ "dividend_yield": 0.93,
+ "employees": 926,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1656600000.0,
+  "2024": 1557400000.0,
+  "2023": 1493100000.0,
+  "2022": 1424900000.0
+ },
+ "gross_profit": {
+  "2025": 1460300000.0,
+  "2024": 1366000000.0,
+  "2023": 1295800000.0,
+  "2022": 1224200000.0
+ },
+ "pretax_income": {
+  "2025": 1068500000.0,
+  "2024": 1021900000.0,
+  "2023": 976500000.0,
+  "2022": 880200000.0
+ },
+ "net_income": {
+  "2025": 825700000.0,
+  "2024": 785700000.0,
+  "2023": 817600000.0,
+  "2022": 673800000.0
+ },
+ "operating_income": {
+  "2025": 1121000000.0,
+  "2024": 1058200000.0,
+  "2023": 1000600000.0,
+  "2022": 943100000.0
+ },
+ "ebitda": {
+  "2025": 1176700000.0,
+  "2024": 1134100000.0,
+  "2023": 1095900000.0,
+  "2022": 1002400000.0
+ },
+ "total_debt": {
+  "2025": 1798000000.0,
+  "2024": 1801500000.0,
+  "2023": 1797500000.0,
+  "2022": 1795000000.0
+ },
+ "cash": {
+  "2025": 307900000.0,
+  "2024": 206700000.0,
+  "2023": 240100000.0,
+  "2022": 373600000.0
+ },
+ "equity": {
+  "2025": -2154200000.0,
+  "2024": -1957900000.0,
+  "2023": -1581000000.0,
+  "2022": -1562200000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 242.95,
+  "end": 349.98,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4405
+ }
+}

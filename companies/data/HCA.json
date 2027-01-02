@@ -1,0 +1,75 @@
+{
+ "ticker": "HCA",
+ "name": "HCA Healthcare, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Care Facilities",
+ "summary": "HCA Healthcare, Inc., through its subsidiaries, provides health care services in the United States. The company owns, manages, and operates hospitals, ASCs, freestanding emergency care facilities, urgent care facilities, walk-in clinics, diagnostic and imaging centers, radiation and oncology therapy centers, as well as rehabilitation and physical therapy centers, physician practices, home health agencies, hospices, outpatient physical therapy providers, home and community-based services providers, and various other facilities. Its general and acute care hospitals offer medical and surgical services, including inpatient care, intensive care, cardiac care, diagnostic services, and emergency services; and outpatient services, such as outpatient surgery, laboratory, radiology, respiratory therapy, cardiology, and physical therapy. The company was formerly known as HCA Holdings, Inc. HCA Healthcare, Inc. was founded in 1968 and is headquartered in Nashville, Tennessee.",
+ "market_cap": 106276151296,
+ "price": 508.76,
+ "dividend_yield": 0.61,
+ "employees": 230000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 75600000000.0,
+  "2024": 70603000000.0,
+  "2023": 64968000000.0,
+  "2022": 60233000000.0
+ },
+ "gross_profit": {
+  "2025": 31374000000.0,
+  "2024": 28678000000.0,
+  "2023": 25579000000.0,
+  "2022": 23177000000.0
+ },
+ "pretax_income": {
+  "2025": 9832000000.0,
+  "2024": 8523000000.0,
+  "2023": 7706000000.0,
+  "2022": 8580000000.0
+ },
+ "net_income": {
+  "2025": 6784000000.0,
+  "2024": 5760000000.0,
+  "2023": 5242000000.0,
+  "2022": 5643000000.0
+ },
+ "operating_income": {
+  "2025": 11965000000.0,
+  "2024": 10547000000.0,
+  "2023": 9627000000.0,
+  "2022": 9053000000.0
+ },
+ "ebitda": {
+  "2025": 15566000000.0,
+  "2024": 13882000000.0,
+  "2023": 12726000000.0,
+  "2022": 12067000000.0
+ },
+ "total_debt": {
+  "2025": 48697000000.0,
+  "2024": 45237000000.0,
+  "2023": 41859000000.0,
+  "2022": 40200000000.0
+ },
+ "cash": {
+  "2025": 1040000000.0,
+  "2024": 1933000000.0,
+  "2023": 935000000.0,
+  "2022": 908000000.0
+ },
+ "equity": {
+  "2025": -6027000000.0,
+  "2024": -2499000000.0,
+  "2023": -1774000000.0,
+  "2022": -2767000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 466.86,
+  "end": 508.76,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0897
+ }
+}

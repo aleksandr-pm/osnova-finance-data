@@ -1,0 +1,75 @@
+{
+ "ticker": "ACN",
+ "name": "Accenture plc",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Information Technology Services",
+ "summary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is based in Dublin, Ireland.",
+ "market_cap": 138034282496,
+ "price": 234.04,
+ "dividend_yield": 2.92,
+ "employees": 815000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 74183445000.0,
+  "2025": 69672977000.0,
+  "2024": 64896464000.0,
+  "2023": 64111745000.0
+ },
+ "gross_profit": {
+  "2026": 23775598000.0,
+  "2025": 22235401000.0,
+  "2024": 21162317000.0,
+  "2023": 20731607000.0
+ },
+ "pretax_income": {
+  "2026": 11372215000.0,
+  "2025": 10270393000.0,
+  "2024": 9699323000.0,
+  "2023": 9139332000.0
+ },
+ "net_income": {
+  "2026": 8367056000.0,
+  "2025": 7678433000.0,
+  "2024": 7264787000.0,
+  "2023": 6871557000.0
+ },
+ "operating_income": {
+  "2026": 11405960000.0,
+  "2025": 10225664000.0,
+  "2024": 9595847000.0,
+  "2023": 8809889000.0
+ },
+ "ebitda": {
+  "2026": 12914769000.0,
+  "2025": 11867333000.0,
+  "2024": 10836289000.0,
+  "2023": 10248473000.0
+ },
+ "total_debt": {
+  "2026": 13396990000.0,
+  "2025": 8182866000.0,
+  "2024": 4120549000.0,
+  "2023": 3149034000.0
+ },
+ "cash": {
+  "2026": 12831471000.0,
+  "2025": 11478729000.0,
+  "2024": 5004469000.0,
+  "2023": 9045032000.0
+ },
+ "equity": {
+  "2026": 31567256000.0,
+  "2025": 31195446000.0,
+  "2024": 28288646000.0,
+  "2023": 25692839000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 268.3,
+  "end": 234.04,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1277
+ }
+}

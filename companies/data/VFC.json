@@ -1,0 +1,75 @@
+{
+ "ticker": "VFC",
+ "name": "V.F. Corporation",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Manufacturing",
+ "summary": "V.F. Corporation, together with its subsidiaries, offers branded apparel, footwear, and accessories for men, women, and children in the Americas, Europe, and the Asia-Pacific. The company operates through two segments: Outdoor and Active. The company provides outdoor apparel, footwear, equipment, accessories; and style-forward and weather-ready footwear, apparel, and accessories under the Timberland, Timberland PRO, and The North Face brands. It also offers youth culture/action sports-inspired and apparel, footwear, and accessories; handbags, luggage, backpacks, totes, and accessories; and backpacks and luggage under the Vans, Kipling, Eastpak, and JanSport brands. In addition, the company provides performance-based footwear; performance merino wool and other natural fibers-based apparel and accessories; performance-based footwear; and high-performance apparel and accessories based on natural fibers under the Smartwool, Napapijri, Icebreaker, and Altra brands. The company sells its products primarily to specialty stores, department stores, national chains, independently operated partnership stores, and mass merchants, as well as sells through direct-to-consumer operations, including retail stores, concession retail stores, and e-commerce sites, and other digital platforms. V.F. Corporation was incorporated in 1899 and is headquartered in Denver, Colorado.",
+ "market_cap": 6743036928,
+ "price": 17.13,
+ "dividend_yield": 2.1,
+ "employees": 14560,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 9605207000.0,
+  "2025": 9504691000.0,
+  "2024": 9915678000.0,
+  "2023": 11089359000.0
+ },
+ "gross_profit": {
+  "2026": 5261715000.0,
+  "2025": 5083865000.0,
+  "2024": 5112300000.0,
+  "2023": 5796432000.0
+ },
+ "pretax_income": {
+  "2026": 341218000.0,
+  "2025": 145161000.0,
+  "2024": -284921000.0,
+  "2023": 737790000.0
+ },
+ "net_income": {
+  "2026": 254920000.0,
+  "2025": -189716000.0,
+  "2024": -968882000.0,
+  "2023": 118584000.0
+ },
+ "operating_income": {
+  "2026": 607285000.0,
+  "2025": 393015000.0,
+  "2024": 363631000.0,
+  "2023": 998737000.0
+ },
+ "ebitda": {
+  "2026": 819234000.0,
+  "2025": 668155000.0,
+  "2024": 716098000.0,
+  "2023": 1142236000.0
+ },
+ "total_debt": {
+  "2026": 4983354000.0,
+  "2025": 5366068000.0,
+  "2024": 7349282000.0,
+  "2023": 8150973000.0
+ },
+ "cash": {
+  "2026": 823943000.0,
+  "2025": 429382000.0,
+  "2024": 656376000.0,
+  "2023": 814887000.0
+ },
+ "equity": {
+  "2026": 1849878000.0,
+  "2025": 1487359000.0,
+  "2024": 1658365000.0,
+  "2023": 2910713000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 18.08,
+  "end": 17.13,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0525
+ }
+}

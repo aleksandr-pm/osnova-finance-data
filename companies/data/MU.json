@@ -1,0 +1,75 @@
+{
+ "ticker": "MU",
+ "name": "Micron Technology, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "summary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. It also develops silicon carbide (SiC) solutions for advanced packaging. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
+ "market_cap": 768879427584,
+ "price": 680.03,
+ "dividend_yield": 0.09,
+ "employees": 61000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 133188000000.0,
+  "2025": 37378000000.0,
+  "2024": 25111000000.0,
+  "2023": 15540000000.0
+ },
+ "gross_profit": {
+  "2026": 107504000000.0,
+  "2025": 14873000000.0,
+  "2024": 5613000000.0,
+  "2023": -1416000000.0
+ },
+ "pretax_income": {
+  "2026": 99671000000.0,
+  "2025": 9654000000.0,
+  "2024": 1240000000.0,
+  "2023": -5658000000.0
+ },
+ "net_income": {
+  "2026": 84969000000.0,
+  "2025": 8539000000.0,
+  "2024": 778000000.0,
+  "2023": -5833000000.0
+ },
+ "operating_income": {
+  "2026": 99340000000.0,
+  "2025": 9770000000.0,
+  "2024": 1304000000.0,
+  "2023": -5405000000.0
+ },
+ "ebitda": {
+  "2026": 109280000000.0,
+  "2025": 18483000000.0,
+  "2024": 9582000000.0,
+  "2023": 2816000000.0
+ },
+ "total_debt": {
+  "2026": 5179000000.0,
+  "2025": 14577000000.0,
+  "2024": 14007000000.0,
+  "2023": 13933000000.0
+ },
+ "cash": {
+  "2026": 38364000000.0,
+  "2025": 9642000000.0,
+  "2024": 7041000000.0,
+  "2023": 8577000000.0
+ },
+ "equity": {
+  "2026": 138378000000.0,
+  "2025": 54165000000.0,
+  "2024": 45131000000.0,
+  "2023": 44120000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 285.41,
+  "end": 680.03,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.3826
+ }
+}

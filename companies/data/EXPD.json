@@ -1,0 +1,75 @@
+{
+ "ticker": "EXPD",
+ "name": "Expeditors International of Washington, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Integrated Freight & Logistics",
+ "summary": "Expeditors International of Washington, Inc., together with its subsidiaries, provides logistics services in the Americas, North Asia, South Asia, Europe, and Middle East, Africa, and India. The company offers airfreight services, such as air freight consolidation and forwarding; ocean freight and ocean services, including ocean freight consolidation, direct ocean forwarding, and order management; customs brokerage and other services, import, intra-continental ground transportation and delivery, and warehousing and distribution services; and customs clearance, purchase order management, vendor consolidation, time-definite transportation services, temperature-controlled transit, cargo insurance, specialized cargo monitoring and tracking, and other logistics solutions. It also provides optimization, trade compliance consulting, cargo insurance, cargo security, and solutions. In addition, it acts as a freight consolidator or as an agent for the airline that carries the shipment. Further, the company provides ancillary services that include preparation of shipping and customs documentation, packing, crating, insurance services, and the preparation of documentation to comply with local export and import laws. The company was incorporated in 1979 and is headquartered in Bellevue, Washington.",
+ "market_cap": 26277894144,
+ "price": 203.53,
+ "dividend_yield": 0.8,
+ "employees": 20463,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 11069009000.0,
+  "2024": 10600515000.0,
+  "2023": 9300110000.0,
+  "2022": 17071284000.0
+ },
+ "gross_profit": {
+  "2025": 1430336000.0,
+  "2024": 1349040000.0,
+  "2023": 1245476000.0,
+  "2022": 2171130000.0
+ },
+ "pretax_income": {
+  "2025": 1094063000.0,
+  "2024": 1094800000.0,
+  "2023": 1015028000.0,
+  "2022": 1835891000.0
+ },
+ "net_income": {
+  "2025": 810332000.0,
+  "2024": 810073000.0,
+  "2023": 752883000.0,
+  "2022": 1357399000.0
+ },
+ "operating_income": {
+  "2025": 1052546000.0,
+  "2024": 1041323000.0,
+  "2023": 939933000.0,
+  "2022": 1824371000.0
+ },
+ "ebitda": {
+  "2025": 1109315000.0,
+  "2024": 1102413000.0,
+  "2023": 1007693000.0,
+  "2022": 1881709000.0
+ },
+ "total_debt": {
+  "2025": 570589000.0,
+  "2024": 568937000.0,
+  "2023": 527733000.0,
+  "2022": 518465000.0
+ },
+ "cash": {
+  "2025": 1314285000.0,
+  "2024": 1148320000.0,
+  "2023": 1512883000.0,
+  "2022": 2034131000.0
+ },
+ "equity": {
+  "2025": 2355633000.0,
+  "2024": 2223012000.0,
+  "2023": 2390350000.0,
+  "2022": 3110021000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 149.01,
+  "end": 203.53,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3659
+ }
+}

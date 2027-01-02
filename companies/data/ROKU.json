@@ -1,0 +1,68 @@
+{
+ "ticker": "ROKU",
+ "name": "Roku Inc",
+ "currency": "USD",
+ "sector": "Communication Services",
+ "industry": "Entertainment",
+ "summary": "Roku, Inc., together with its subsidiaries, operates a TV streaming platform in the United States and internationally. The company operates in two segments, Platform and Devices. Its streaming platform allows users to find and access TV shows, movies, news, sports, and others, as well as offers digital advertising services. The company also sells streaming players, Roku-branded TVs, smart home products and services, audio products, and related accessories. Roku, Inc. was incorporated in 2002 and is headquartered in San Jose, California. As of November 6, 2026, Roku, Inc. operates as a subsidiary of Fox Corporation.",
+ "market_cap": 23933745152,
+ "price": 160.52,
+ "dividend_yield": 0.0,
+ "employees": 3600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4737251000.0,
+  "2024": 4112898000.0,
+  "2023": 3484619000.0,
+  "2022": 3126534000.0
+ },
+ "gross_profit": {
+  "2025": 2074424000.0,
+  "2024": 1805645000.0,
+  "2023": 1522615000.0,
+  "2022": 1441122000.0
+ },
+ "pretax_income": {
+  "2025": 93898000.0,
+  "2024": -119958000.0,
+  "2023": -699430000.0,
+  "2022": -492283000.0
+ },
+ "net_income": {
+  "2025": 88361000.0,
+  "2024": -129386000.0,
+  "2023": -709561000.0,
+  "2022": -498005000.0
+ },
+ "operating_income": {
+  "2025": -5624000.0,
+  "2024": -218167000.0,
+  "2023": -792377000.0,
+  "2022": -530888000.0
+ },
+ "ebitda": {
+  "2025": 436403000.0,
+  "2024": 219878000.0,
+  "2023": -362822000.0,
+  "2022": -148609000.0
+ },
+ "total_debt": {
+  "2025": 523324000.0,
+  "2024": 591927000.0,
+  "2023": 654273000.0,
+  "2022": 719325000.0
+ },
+ "cash": {
+  "2025": 1587068000.0,
+  "2024": 2160236000.0,
+  "2023": 2025891000.0,
+  "2022": 1961956000.0
+ },
+ "equity": {
+  "2025": 2657945000.0,
+  "2024": 2492737000.0,
+  "2023": 2326333000.0,
+  "2022": 2646556000.0
+ },
+ "price_year": null
+}

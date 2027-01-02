@@ -1,0 +1,75 @@
+{
+ "ticker": "URI",
+ "name": "United Rentals, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Rental & Leasing Services",
+ "summary": "United Rentals, Inc., through its subsidiaries, operates as an equipment rental company in the United States, Canada, Europe, Australia, and New Zealand. It operates through two segments, General Rentals and Specialty. The General Rentals segment rents general construction and industrial equipment, such as backhoes, skid-steer loaders, forklifts, earthmoving equipment, and material handling equipment; aerial work platforms, including boom and scissor lifts; and general tools and light equipment comprising pressure washers, water pumps, and power tools for construction and industrial companies, manufacturers, utilities, municipalities, homeowners, and government entities. The specialty segment rents trench safety equipment consists of trench shields, aluminum hydraulic shoring systems, slide rails, crossing plates, construction lasers, and line testing equipment for underground work; power and heating, ventilating, and air conditioning equipment, such as portable diesel generators, electrical distribution equipment, and temperature control equipment; fluid solutions equipment for fluid containment, transfer, and treatment; surface protection mats; and mobile storage equipment and modular office space. This segment serves construction companies involved in infrastructure projects, and municipalities and industrial companies. The company also sells aerial lifts, reach forklifts, telehandlers, compressors, and generators; construction consumables, tools, small equipment, and safe",
+ "market_cap": 67502702592,
+ "price": 1090.22,
+ "dividend_yield": 0.72,
+ "employees": 28600,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 16099000000.0,
+  "2024": 15345000000.0,
+  "2023": 14332000000.0,
+  "2022": 11642000000.0
+ },
+ "gross_profit": {
+  "2025": 6144000000.0,
+  "2024": 6150000000.0,
+  "2023": 5813000000.0,
+  "2022": 4996000000.0
+ },
+ "pretax_income": {
+  "2025": 3338000000.0,
+  "2024": 3388000000.0,
+  "2023": 3211000000.0,
+  "2022": 2802000000.0
+ },
+ "net_income": {
+  "2025": 2494000000.0,
+  "2024": 2575000000.0,
+  "2023": 2424000000.0,
+  "2022": 2105000000.0
+ },
+ "operating_income": {
+  "2025": 3974000000.0,
+  "2024": 4068000000.0,
+  "2023": 3855000000.0,
+  "2022": 3232000000.0
+ },
+ "ebitda": {
+  "2025": 7163000000.0,
+  "2024": 6985000000.0,
+  "2023": 6655000000.0,
+  "2022": 5464000000.0
+ },
+ "total_debt": {
+  "2025": 15670000000.0,
+  "2024": 14789000000.0,
+  "2023": 12662000000.0,
+  "2022": 12223000000.0
+ },
+ "cash": {
+  "2025": 459000000.0,
+  "2024": 457000000.0,
+  "2023": 363000000.0,
+  "2022": 106000000.0
+ },
+ "equity": {
+  "2025": 8968000000.0,
+  "2024": 8622000000.0,
+  "2023": 8130000000.0,
+  "2022": 7062000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 809.32,
+  "end": 1090.22,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3471
+ }
+}

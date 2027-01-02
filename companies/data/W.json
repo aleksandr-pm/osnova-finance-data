@@ -1,0 +1,75 @@
+{
+ "ticker": "W",
+ "name": "Wayfair Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Internet Retail",
+ "summary": "Wayfair Inc. engages in the e-commerce business in the United States and internationally. It provides online selections of furniture, décor, housewares, and home improvement products through its sites comprising Wayfair, Joss & Main, AllModern, Birch Lane, Perigold, and Wayfair Professional. The company offers its products under the Three Posts and Mercury Row brands. Wayfair Inc. was founded in 2002 and is headquartered in Boston, Massachusetts.",
+ "market_cap": 12548221952,
+ "price": 91.7,
+ "dividend_yield": 0.0,
+ "employees": 11800,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 12457000000.0,
+  "2024": 11851000000.0,
+  "2023": 12003000000.0,
+  "2022": 12218000000.0
+ },
+ "gross_profit": {
+  "2025": 3765000000.0,
+  "2024": 3574000000.0,
+  "2023": 3667000000.0,
+  "2022": 3416000000.0
+ },
+ "pretax_income": {
+  "2025": -304000000.0,
+  "2024": -482000000.0,
+  "2023": -729000000.0,
+  "2022": -1319000000.0
+ },
+ "net_income": {
+  "2025": -313000000.0,
+  "2024": -492000000.0,
+  "2023": -738000000.0,
+  "2022": -1331000000.0
+ },
+ "operating_income": {
+  "2025": 93000000.0,
+  "2024": -345000000.0,
+  "2023": -734000000.0,
+  "2022": -1314000000.0
+ },
+ "ebitda": {
+  "2025": 398000000.0,
+  "2024": 42000000.0,
+  "2023": -317000000.0,
+  "2022": -943000000.0
+ },
+ "total_debt": {
+  "2025": 4297000000.0,
+  "2024": 4221000000.0,
+  "2023": 4204000000.0,
+  "2022": 4155000000.0
+ },
+ "cash": {
+  "2025": 1476000000.0,
+  "2024": 1316000000.0,
+  "2023": 1322000000.0,
+  "2022": 1050000000.0
+ },
+ "equity": {
+  "2025": -2782000000.0,
+  "2024": -2755000000.0,
+  "2023": -2707000000.0,
+  "2022": -2550000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 100.41,
+  "end": 91.7,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0867
+ }
+}

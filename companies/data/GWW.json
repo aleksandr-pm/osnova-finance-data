@@ -1,0 +1,75 @@
+{
+ "ticker": "GWW",
+ "name": "W.W. Grainger, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Industrial Distribution",
+ "summary": "W.W. Grainger, Inc., together with its subsidiaries, distributes maintenance, repair, and operating products and services primarily in North America, Japan, and the United Kingdom. The company operates through two segments, High-Touch Solutions North America and Endless Assortment. It provides safety, security, material handling and storage equipment, pumps and plumbing equipment, cleaning and maintenance, and metalworking and hand tools. The company also offers technical support and inventory management services. It serves smaller businesses to large corporations, government entities, and other institutions, as well as commercial, healthcare, and manufacturing industries through sales and service representatives, and electronic and ecommerce channels. W.W. Grainger, Inc. was founded in 1927 and is headquartered in Lake Forest, Illinois.",
+ "market_cap": 65280921600,
+ "price": 1394.47,
+ "dividend_yield": 0.71,
+ "employees": 22100,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 17942000000.0,
+  "2024": 17168000000.0,
+  "2023": 16478000000.0,
+  "2022": 15228000000.0
+ },
+ "gross_profit": {
+  "2025": 7009000000.0,
+  "2024": 6758000000.0,
+  "2023": 6496000000.0,
+  "2022": 5849000000.0
+ },
+ "pretax_income": {
+  "2025": 2430000000.0,
+  "2024": 2584000000.0,
+  "2023": 2500000000.0,
+  "2022": 2146000000.0
+ },
+ "net_income": {
+  "2025": 1706000000.0,
+  "2024": 1909000000.0,
+  "2023": 1829000000.0,
+  "2022": 1547000000.0
+ },
+ "operating_income": {
+  "2025": 2495000000.0,
+  "2024": 2637000000.0,
+  "2023": 2565000000.0,
+  "2022": 2215000000.0
+ },
+ "ebitda": {
+  "2025": 2765000000.0,
+  "2024": 2898000000.0,
+  "2023": 2807000000.0,
+  "2022": 2444000000.0
+ },
+ "total_debt": {
+  "2025": 2862000000.0,
+  "2024": 3183000000.0,
+  "2023": 2752000000.0,
+  "2022": 2705000000.0
+ },
+ "cash": {
+  "2025": 585000000.0,
+  "2024": 1036000000.0,
+  "2023": 660000000.0,
+  "2022": 325000000.0
+ },
+ "equity": {
+  "2025": 3736000000.0,
+  "2024": 3358000000.0,
+  "2023": 3115000000.0,
+  "2022": 2440000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 1009.05,
+  "end": 1394.47,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.382
+ }
+}

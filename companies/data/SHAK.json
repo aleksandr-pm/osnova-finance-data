@@ -1,0 +1,75 @@
+{
+ "ticker": "SHAK",
+ "name": "Shake Shack Inc.",
+ "currency": "USD",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "summary": "Shake Shack Inc. owns, operates, and licenses Shake Shack restaurants (Shacks) in the United States and internationally. It offers burger, chicken, hot dogs, crinkle cut fries, shakes, frozen custard, beer, wine, and other products. The company was founded in 2001 and is based in New York, New York.",
+ "market_cap": 2722494720,
+ "price": 63.54,
+ "dividend_yield": 0.0,
+ "employees": 13873,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 1445306000.0,
+  "2024": 1252608000.0,
+  "2023": 1087533000.0,
+  "2022": 900486000.0
+ },
+ "gross_profit": {
+  "2025": 687899000.0,
+  "2024": 573918000.0,
+  "2023": 478238000.0,
+  "2022": 381544000.0
+ },
+ "pretax_income": {
+  "2025": 72609000.0,
+  "2024": 14244000.0,
+  "2023": 16980000.0,
+  "2022": -24285000.0
+ },
+ "net_income": {
+  "2025": 45725000.0,
+  "2024": 10207000.0,
+  "2023": 20264000.0,
+  "2022": -21229000.0
+ },
+ "operating_income": {
+  "2025": 85757000.0,
+  "2024": 50953000.0,
+  "2023": 28159000.0,
+  "2022": -9419000.0
+ },
+ "ebitda": {
+  "2025": 206805000.0,
+  "2024": 168810000.0,
+  "2023": 133975000.0,
+  "2022": 69004000.0
+ },
+ "total_debt": {
+  "2025": 902126000.0,
+  "2024": 809623000.0,
+  "2023": 771329000.0,
+  "2022": 720509000.0
+ },
+ "cash": {
+  "2025": 360123000.0,
+  "2024": 320714000.0,
+  "2023": 224653000.0,
+  "2022": 230521000.0
+ },
+ "equity": {
+  "2025": 525327000.0,
+  "2024": 470018000.0,
+  "2023": 443417000.0,
+  "2022": 412204000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 81.17,
+  "end": 63.54,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2172
+ }
+}

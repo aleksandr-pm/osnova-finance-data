@@ -1,0 +1,75 @@
+{
+ "ticker": "MPC",
+ "name": "Marathon Petroleum Corporation",
+ "currency": "USD",
+ "sector": "Energy",
+ "industry": "Oil & Gas Refining & Marketing",
+ "summary": "Marathon Petroleum Corporation, together with its subsidiaries, operates as an integrated downstream energy company in the United States. The company operates through three segments: Refining & Marketing; Midstream; and Renewable Diesel. The Refining & Marketing segment refines crude oil and other feedstocks at its refineries in the Gulf Coast, Mid-Continent, and West Coast regions of the United States; and purchases refined products and ethanol for resale and distributes refined products through transportation, storage, distribution, and marketing services. Its refined products include transportation fuels, such as reformulated gasolines and blend-grade gasolines; heavy fuel oil; and asphalt. This segment also manufactures propane and petrochemicals. The company sells refined products to wholesale marketing customers in the United States and internationally, buyers on the spot market, and independent entrepreneurs who operate primarily Marathon branded outlets, as well as through long-term fuel supply contracts to direct dealer locations primarily under the ARCO brand. The Midstream segment gathers, transports, stores, distributes, and markets crude oil and refined products, including renewable diesel and other hydrocarbon-based products through refining logistics assets, pipelines, terminals, towboats, and barges; gathers, processes, and transports natural gas; and transports, fractionates, stores, and markets natural gas liquids. The Renewable Diesel segment processes rene",
+ "market_cap": 103227654144,
+ "price": 379.12,
+ "dividend_yield": 1.16,
+ "employees": 18500,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 132699000000.0,
+  "2024": 138864000000.0,
+  "2023": 148379000000.0,
+  "2022": 177453000000.0
+ },
+ "gross_profit": {
+  "2025": 10002000000.0,
+  "2024": 9287000000.0,
+  "2023": 16506000000.0,
+  "2022": 22567000000.0
+ },
+ "pretax_income": {
+  "2025": 7015000000.0,
+  "2024": 5957000000.0,
+  "2023": 13989000000.0,
+  "2022": 20469000000.0
+ },
+ "net_income": {
+  "2025": 4043000000.0,
+  "2024": 3442000000.0,
+  "2023": 9672000000.0,
+  "2022": 14508000000.0
+ },
+ "operating_income": {
+  "2025": 5768000000.0,
+  "2024": 5248000000.0,
+  "2023": 12586000000.0,
+  "2022": 18970000000.0
+ },
+ "ebitda": {
+  "2025": 11505000000.0,
+  "2024": 10574000000.0,
+  "2023": 18344000000.0,
+  "2022": 23823000000.0
+ },
+ "total_debt": {
+  "2025": 34358000000.0,
+  "2024": 28758000000.0,
+  "2023": 28501000000.0,
+  "2022": 27909000000.0
+ },
+ "cash": {
+  "2025": 3672000000.0,
+  "2024": 3210000000.0,
+  "2023": 5443000000.0,
+  "2022": 8625000000.0
+ },
+ "equity": {
+  "2025": 17314000000.0,
+  "2024": 17745000000.0,
+  "2023": 24404000000.0,
+  "2022": 27715000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 162.63,
+  "end": 379.12,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 1.3312
+ }
+}

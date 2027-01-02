@@ -1,0 +1,75 @@
+{
+ "ticker": "ADP",
+ "name": "Automatic Data Processing, Inc.",
+ "currency": "USD",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "summary": "Automatic Data Processing, Inc. provides cloud-based human capital management (HCM) solutions worldwide. It operates in two segments, Employer Services and Professional Employer Organization (PEO). The Employer Services segment offers strategic, cloud-based platforms, and human resources (HR) outsourcing solutions. This segment's offerings include RUN Powered by ADP, a software platform for small business payroll, HR, and compliance; ADP Workforce Now, a HCM solution used across mid-sized and large businesses to manage employees; and ADP Lyric HCM, a solution for HR management, payroll, workforce management, talent, and data analytics. Its PEO Services segment provides HR outsourcing solutions under ADP TotalSource name to businesses through a co-employment model. This segment also provides guidance, user-friendly technology, comprehensive employee benefits, and a risk management, safety, and workers' compensation program. The company was founded in 1949 and is headquartered in Roseland, New Jersey.",
+ "market_cap": 125438754816,
+ "price": 317.76,
+ "dividend_yield": 2.39,
+ "employees": 67000,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2026": 21947400000.0,
+  "2025": 20560900000.0,
+  "2024": 19202600000.0,
+  "2023": 18012200000.0
+ },
+ "gross_profit": {
+  "2026": 10187200000.0,
+  "2025": 9463600000.0,
+  "2024": 8725900000.0,
+  "2023": 8058800000.0
+ },
+ "pretax_income": {
+  "2026": 5730300000.0,
+  "2025": 5310100000.0,
+  "2024": 4872300000.0,
+  "2023": 4437600000.0
+ },
+ "net_income": {
+  "2026": 4413500000.0,
+  "2025": 4079700000.0,
+  "2024": 3752000000.0,
+  "2023": 3412000000.0
+ },
+ "operating_income": {
+  "2026": 5779000000.0,
+  "2025": 5411900000.0,
+  "2024": 4947000000.0,
+  "2023": 4507400000.0
+ },
+ "ebitda": {
+  "2026": 6772600000.0,
+  "2025": 6345100000.0,
+  "2024": 5784400000.0,
+  "2023": 5257000000.0
+ },
+ "total_debt": {
+  "2026": 5270800000.0,
+  "2025": 9065400000.0,
+  "2024": 3319900000.0,
+  "2023": 3338900000.0
+ },
+ "cash": {
+  "2026": 4230100000.0,
+  "2025": 3347800000.0,
+  "2024": 2913400000.0,
+  "2023": 2083500000.0
+ },
+ "equity": {
+  "2026": 6031200000.0,
+  "2025": 6188000000.0,
+  "2024": 4547600000.0,
+  "2023": 3509100000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 257.23,
+  "end": 317.76,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2353
+ }
+}

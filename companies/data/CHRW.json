@@ -1,0 +1,75 @@
+{
+ "ticker": "CHRW",
+ "name": "C.H. Robinson Worldwide, Inc.",
+ "currency": "USD",
+ "sector": "Industrials",
+ "industry": "Integrated Freight & Logistics",
+ "summary": "C.H. Robinson Worldwide, Inc., together with its subsidiaries, provides freight transportation and related logistics and supply chain services in the United States and internationally. It operates in two segments, North American Surface Transportation and Global Forwarding. The company offers transportation and logistics services, such as truckload; less than truckload transportation brokerage services, which include the shipment of single or multiple pallets of freight; intermodal transportation that comprises the shipment service of freight in containers or trailers by a combination of truck and rail; and non-vessel operating common carrier and freight forwarding services, as well as organizes indirect air carrier and freight forwarder providing door-to-door services. It also provides customs brokerage services; and other logistics services, such as fee-based managed, warehousing, supply chain consulting and optimization services, and other services. In addition, the company is involved in the buying, selling, and/or marketing of fresh fruits, vegetables, and other value-added perishable items under the Robinson Fresh trade name. Further, the company offers transportation management and other surface transportation services. It provides fresh produce to grocery retailers, restaurants, produce wholesalers. C.H. Robinson Worldwide, Inc. was founded in 1905 and is headquartered in Eden Prairie, Minnesota.",
+ "market_cap": 17425098752,
+ "price": 150.23,
+ "dividend_yield": 1.7,
+ "employees": 11479,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 16232763000.0,
+  "2024": 17724956000.0,
+  "2023": 17596443000.0,
+  "2022": 24696625000.0
+ },
+ "gross_profit": {
+  "2025": 1359252000.0,
+  "2024": 1308765000.0,
+  "2023": 1138873000.0,
+  "2022": 1870197000.0
+ },
+ "pretax_income": {
+  "2025": 722457000.0,
+  "2024": 579204000.0,
+  "2023": 409186000.0,
+  "2022": 1166765000.0
+ },
+ "net_income": {
+  "2025": 587081000.0,
+  "2024": 465690000.0,
+  "2023": 325129000.0,
+  "2022": 940524000.0
+ },
+ "operating_income": {
+  "2025": 794961000.0,
+  "2024": 669141000.0,
+  "2023": 514607000.0,
+  "2022": 1266782000.0
+ },
+ "ebitda": {
+  "2025": 897779000.0,
+  "2024": 766301000.0,
+  "2023": 613592000.0,
+  "2022": 1359558000.0
+ },
+ "total_debt": {
+  "2025": 1395386000.0,
+  "2024": 1741132000.0,
+  "2023": 1952501000.0,
+  "2022": 2361168000.0
+ },
+ "cash": {
+  "2025": 160871000.0,
+  "2024": 145762000.0,
+  "2023": 145524000.0,
+  "2022": 217482000.0
+ },
+ "equity": {
+  "2025": 1845647000.0,
+  "2024": 1722051000.0,
+  "2023": 1418697000.0,
+  "2022": 1353422000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 160.76,
+  "end": 150.23,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0655
+ }
+}

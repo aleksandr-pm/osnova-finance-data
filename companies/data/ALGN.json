@@ -1,0 +1,75 @@
+{
+ "ticker": "ALGN",
+ "name": "Align Technology, Inc.",
+ "currency": "USD",
+ "sector": "Healthcare",
+ "industry": "Medical Instruments & Supplies",
+ "summary": "Align Technology, Inc. provides Invisalign clear aligners, Vivera retainers, and iTero intraoral scanners and services in the United States, Switzerland, and internationally. The company's Clear Aligner segment offers Invisalign comprehensive package to treat adults and teens malocclusion and features, and orthodontic needs of teenage or younger patients; and Invisalign First Phase I and Invisalign First Comprehensive Phase 2 package for younger patients between the ages of six and ten years with a mixture of primary/baby and permanent teeth. This segment also provides Invisalign express, Invisalign lite, and Invisalign moderate; Invisalign Go, Invisalign Go express, and Invisalign Go Plus; retention products, Invisalign training, adjusting tools used by dental professionals during treatment, ancillary Invisalign accessory products, and other oral health products; Invisalign Professional Whitening system; Invisalign Palatal Expander, a 3D printed orthodontic device; and 3D printing solutions. Its Imaging Systems and CAD/CAM Services segment offers iTero intraoral scanning system, a single hardware platform for restorative or orthodontic procedures; exocad, a computer-aided design and computer-aided manufacturing software; orthodontist software for digital records storage, orthodontic diagnosis, and fabrication of printed models and retainers; and restorative software for general practitioner dentists, prosthodontists, periodontists, and oral surgeons. This segment also offers",
+ "market_cap": 10053569536,
+ "price": 142.63,
+ "dividend_yield": 0.0,
+ "employees": 20180,
+ "source": "Yahoo Finance",
+ "revenue": {
+  "2025": 4034964000.0,
+  "2024": 3999012000.0,
+  "2023": 3862260000.0,
+  "2022": 3734635000.0
+ },
+ "gross_profit": {
+  "2025": 2711013000.0,
+  "2024": 2799159000.0,
+  "2023": 2706863000.0,
+  "2022": 2633775000.0
+ },
+ "pretax_income": {
+  "2025": 585287000.0,
+  "2024": 608959000.0,
+  "2023": 641204000.0,
+  "2022": 599057000.0
+ },
+ "net_income": {
+  "2025": 410351000.0,
+  "2024": 421362000.0,
+  "2023": 445053000.0,
+  "2022": 361573000.0
+ },
+ "operating_income": {
+  "2025": 585311000.0,
+  "2024": 671764000.0,
+  "2023": 656654000.0,
+  "2022": 654048000.0
+ },
+ "ebitda": {
+  "2025": 862303000.0,
+  "2024": 880934000.0,
+  "2023": 812371000.0,
+  "2022": 791294000.0
+ },
+ "total_debt": {
+  "2025": 114446000.0,
+  "2024": 119277000.0,
+  "2023": 126619000.0,
+  "2022": 126908000.0
+ },
+ "cash": {
+  "2025": 1094908000.0,
+  "2024": 1043887000.0,
+  "2023": 937438000.0,
+  "2022": 942050000.0
+ },
+ "equity": {
+  "2025": 4049147000.0,
+  "2024": 3851985000.0,
+  "2023": 3630489000.0,
+  "2022": 3601358000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 156.15,
+  "end": 142.63,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0866
+ }
+}
