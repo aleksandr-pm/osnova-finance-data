@@ -1,23 +1,3 @@
-Слот reel: в очереди 20 из 176; LIVE=да
-Ждём 09:00, 299 с
-Следующий: v6_ls6_psf (media/v6_ls6_psf.mp4)
----
-AED 8,440 per sq ft: the most expensive square foot of office space in Dubai in 2026.
-
-The most expensive office deals per sq ft in Dubai in 2026.
-
-Boulevard Plaza, Downtown · 3,673 sq ft: AED 8,440 per sq ft
-Enara by Omniyat, Business Bay · 6,050 sq ft: AED 7,647 per sq ft
-Enara by Omniyat, Business Bay · 2,465 sq ft: AED 7,509 per sq ft
-Enara by Omniyat, Business Bay · 4,449 sq ft: AED 7,494 per sq ft
-Lumena by Omniyat, Business Bay · 4,329 sq ft: AED 7,182 per sq ft
-
-Prices by building: osnova.property/offices (link in bio). Questions? Send us a DM.
-
-Source: DLD sales to 4 Dec 2026, Ejari leases to 13 Nov 2026. Market statistics, not an offer or investment advice.
-
-#dubairealestate #dubaioffice #dubaiproperty #dubaiinvestment #commercialrealestate
----
-Контейнер 17935762944242274, загрузка 0.3 МБ, попытка 1
-Опубликовано: v6_ls6_psf → 17953028226366051
-exit=0 2027-01-02T05:00:55.700468+00:00
+Слот reel: в очереди 19 из 176; LIVE=да
+Пропуск: прошлый ролик 0 ч назад
+exit=0 2027-01-02T05:43:31.277773+00:00
