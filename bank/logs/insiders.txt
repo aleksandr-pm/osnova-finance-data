@@ -1,5 +1,5 @@
 каталог индексов: 0 файлов, последние: []
-2026-12-31: отчётов 621, покупок 151
+2027-01-01 индекса нет
 дней прочитано: 17, покупок за 90 дней: 4105, серий: 270, кластеров: 36
   19 дн.   66,028,395 TEAM   Atlassian Corp               Cannon-Brookes Michael     CEO, Co-Founder
   18 дн.    3,034,684 API    Agora, Inc.                  Zhao Bin                   Chief Executive Offi
