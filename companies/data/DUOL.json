@@ -5,8 +5,8 @@
  "sector": "Technology",
  "industry": "Software - Application",
  "summary": "Duolingo, Inc. operates as a mobile learning platform in the United States, the United Kingdom, and internationally. The company offers 250 language courses, including Spanish, English, French, German, Italian, Portuguese, Japanese, and Chinese through its Duolingo app. It also provides a digital English language proficiency assessment exam. The company was incorporated in 2011 and is headquartered in Pittsburgh, Pennsylvania.",
- "market_cap": 7568336384,
- "price": 160.42,
+ "market_cap": 8198638080,
+ "price": 173.78,
  "dividend_yield": 0.0,
  "employees": 900,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 748024000.0,
   "2023": 531109000.0,
   "2022": 369495000.0
+ },
+ "gross_profit": {
+  "2025": 749457000.0,
+  "2024": 544379000.0,
+  "2023": 389004000.0,
+  "2022": 270064000.0
+ },
+ "pretax_income": {
+  "2025": 182410000.0,
+  "2024": 102306000.0,
+  "2023": 17777000.0,
+  "2022": -58636000.0
  },
  "net_income": {
   "2025": 414065000.0,
@@ -51,5 +63,13 @@
   "2024": 824550000.0,
   "2023": 655501000.0,
   "2022": 542078000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 175.5,
+  "end": 173.78,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0098
  }
 }

@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Specialty Retail",
  "summary": "Build-A-Bear Workshop, Inc. operates as a mall-based, experiential specialty retailer for children in the United States, Canada, the United Kingdom, Ireland, North America, and Europe. It operates through three segments: Direct-to-Consumer, Commercial, and International Franchising. The company offers various styles of plush products to be stuffed, pre-stuffed plush products, and sounds and scents that can be added to the stuffed animals, as well as range of clothing, shoes and accessories, and other toy and novelty items. It operates its stores under the Build-A-Bear Workshop brand name; and sells its products through its e-commerce sites and third-party marketplace sites. Build-A-Bear Workshop, Inc. was founded in 1997 and is headquartered in Saint Louis, Missouri.",
- "market_cap": 350361888,
- "price": 28.44,
- "dividend_yield": 3.23,
+ "market_cap": 223947952,
+ "price": 18.69,
+ "dividend_yield": 4.92,
  "employees": 1200,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2025": 496404000.0,
   "2024": 486114000.0,
   "2023": 467937000.0
+ },
+ "gross_profit": {
+  "2026": 295629000.0,
+  "2025": 272518000.0,
+  "2024": 264392000.0,
+  "2023": 245872000.0
+ },
+ "pretax_income": {
+  "2026": 67227000.0,
+  "2025": 67141000.0,
+  "2024": 66329000.0,
+  "2023": 61924000.0
  },
  "net_income": {
   "2026": 52203000.0,
@@ -51,5 +63,13 @@
   "2025": 139082000.0,
   "2024": 129662000.0,
   "2023": 119117000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 61.27,
+  "end": 18.69,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.695
  }
 }

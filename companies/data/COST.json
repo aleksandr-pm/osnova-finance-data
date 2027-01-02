@@ -5,16 +5,16 @@
  "sector": "Consumer Defensive",
  "industry": "Discount Stores",
  "summary": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the company operates e-commerce sites; and offers branded and private-label products in various categories. The company was formerly known as Costco Companies, Inc. and changed its name to Costco Wholesale Corporation in August 1999. Costco Wholesale Corporation was founded in 1976 and is based in Issaquah, Washington.",
- "market_cap": 465493983232,
- "price": 1048.88,
+ "market_cap": 466569887744,
+ "price": 1051.37,
  "dividend_yield": 0.56,
  "employees": 355000,
  "source": "Yahoo Finance",
  "revenue": {
-  "2026": 303154000000.0,
   "2025": 275235000000.0,
   "2024": 254453000000.0,
-  "2023": 242290000000.0
+  "2023": 242290000000.0,
+  "2022": 226954000000.0
  },
  "gross_profit": {
   "2026": 38875000000.0,
@@ -63,5 +63,13 @@
   "2025": 29164000000.0,
   "2024": 23622000000.0,
   "2023": 25058000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 862.34,
+  "end": 1051.37,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2192
  }
 }

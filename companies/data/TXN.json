@@ -5,9 +5,9 @@
  "sector": "Technology",
  "industry": "Semiconductors",
  "summary": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers, processors, wireless connectivity, and radar products; and applications processors for specific computing activity. It also provides DLP products primarily for use in projecting high-definition images; calculators; and application-specific integrated circuits. Its products are used in various markets, such as industrial, automotive, personal electronics, communications equipment, enterprise systems, calculators, and others. The company markets and sells its semiconductor products through direct sales and",
- "market_cap": 274039701504,
- "price": 299.9,
- "dividend_yield": 2.09,
+ "market_cap": 259163521024,
+ "price": 283.62,
+ "dividend_yield": 2.14,
  "employees": 33000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 16903000000.0,
   "2023": 16897000000.0,
   "2022": 14577000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 173.49,
+  "end": 283.62,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.6348
  }
 }

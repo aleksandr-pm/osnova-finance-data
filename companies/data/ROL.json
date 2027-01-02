@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Personal Services",
  "summary": "Rollins, Inc., through its subsidiaries, provides pest and wildlife control services and protection to residential and commercial customers in the United States and internationally. The company offers pest control services to residential properties protecting from common pests, including rodents, insects, and wildlife. It also provides workplace pest control solutions for customers across various end markets, such as healthcare, food service, and logistics. In addition, the company offers termite protection and ancillary services for both residential and commercial customers. It serves clients directly, as well as through franchisee operations. The company was formerly known as Rollins Broadcasting, Inc and changed its name to Rollins, Inc. in 1965. Rollins, Inc. was founded in 1901 and is headquartered in Atlanta, Georgia.",
- "market_cap": 18259468288,
- "price": 37.95,
- "dividend_yield": 2.11,
+ "market_cap": 18309134336,
+ "price": 38.3,
+ "dividend_yield": 2.09,
  "employees": 22000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2024": 3388708000.0,
   "2023": 3073278000.0,
   "2022": 2695823000.0
+ },
+ "gross_profit": {
+  "2025": 1984044000.0,
+  "2024": 1785511000.0,
+  "2023": 1603407000.0,
+  "2022": 1387424000.0
+ },
+ "pretax_income": {
+  "2025": 700926000.0,
+  "2024": 630230000.0,
+  "2023": 586257000.0,
+  "2022": 498917000.0
  },
  "net_income": {
   "2025": 526705000.0,
@@ -31,7 +43,7 @@
  "ebitda": {
   "2025": 854228000.0,
   "2024": 771127000.0,
-  "2023": 705064000.0,
+  "2023": 710260000.0,
   "2022": 592881000.0
  },
  "total_debt": {
@@ -51,5 +63,13 @@
   "2024": 1330593000.0,
   "2023": 1155567000.0,
   "2022": 1267197000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 60.02,
+  "end": 38.3,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3619
  }
 }

@@ -5,8 +5,8 @@
  "sector": "Consumer Cyclical",
  "industry": "Apparel Retail",
  "summary": "lululemon athletica inc., together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the United States, Canada, Mexico, China, Hong Kong, Taiwan, Macau, Greece, and internationally. It offers pants, shorts, tops, and jackets for athletic activities, such as yoga, running, training, and other activities. The company also provides fitness-inspired accessories. It sells its products through company-operated stores; seasonal stores, pop-ups, university campus retailers, and yoga and fitness studios; outlets; Like New, a re-commerce program; and its e-commerce website. The company was founded in 1998 and is based in Vancouver, Canada.",
- "market_cap": 12832360448,
- "price": 110.79,
+ "market_cap": 10647148544,
+ "price": 98.66,
  "dividend_yield": 0.0,
  "employees": 39000,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2025": 10588126000.0,
   "2024": 9619278000.0,
   "2023": 8110518000.0
+ },
+ "gross_profit": {
+  "2026": 6284132000.0,
+  "2025": 6270811000.0,
+  "2024": 5609405000.0,
+  "2023": 4492340000.0
+ },
+ "pretax_income": {
+  "2026": 2238967000.0,
+  "2025": 2576077000.0,
+  "2024": 2175735000.0,
+  "2023": 1332571000.0
  },
  "net_income": {
   "2026": 1579183000.0,
@@ -31,8 +43,8 @@
  "ebitda": {
   "2026": 2706843000.0,
   "2025": 2952221000.0,
-  "2024": 2586561000.0,
-  "2023": 2017932000.0
+  "2024": 2661062000.0,
+  "2023": 2415665000.0
  },
  "total_debt": {
   "2026": 1798441000.0,
@@ -51,5 +63,13 @@
   "2025": 4324047000.0,
   "2024": 4232081000.0,
   "2023": 3148799000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 207.81,
+  "end": 98.66,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5252
  }
 }

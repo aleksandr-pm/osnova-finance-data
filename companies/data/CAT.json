@@ -5,9 +5,9 @@
  "sector": "Industrials",
  "industry": "Farm & Heavy Construction Machinery",
  "summary": "Caterpillar Inc. provides construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives in the United States and internationally. The Construction Industries segment offers asphalt pavers, cold planers, compactors, forestry machines, material handlers, motor graders, pipelayers, road reclaimers, telehandlers, track-type tractors, and track and wheel excavators; backhoe, compact track, skid steer, track-type, and wheel loaders; and related parts and work tools. Its Resource Industries segment provides electric rope and hydraulic shovels, draglines, rotary drills, hard rock vehicles, mining trucks, wheel loaders, off-highway and articulated trucks, wide-body trucks, wheel tractor scrapers and dozers, and landfill and soil compactors; machinery components, and wear and maintenance components; and technology products and services for fleet management, equipment management analytics, autonomous machine capabilities, safety services, and mining performance solutions. The Energy & Transportation segment offers reciprocating engine powered generator sets; reciprocating engines, drivetrain, and integrated systems and solutions; centrifugal gas compressors and related services; and diesel-electric locomotive components, and other rail-related products. Its Financial Products segment provides operating and finance leases, revolving charge accounts, installment sale contracts, repair/rebuild financing, working capi",
- "market_cap": 261336596480,
- "price": 571.11,
- "dividend_yield": 1.14,
+ "market_cap": 259794518016,
+ "price": 567.74,
+ "dividend_yield": 1.15,
  "employees": 118000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 19491000000.0,
   "2023": 19494000000.0,
   "2022": 15869000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 572.87,
+  "end": 567.74,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.009
  }
 }

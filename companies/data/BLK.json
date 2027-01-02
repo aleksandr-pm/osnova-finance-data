@@ -5,9 +5,9 @@
  "sector": "Financial Services",
  "industry": "Asset Management",
  "summary": "BlackRock, Inc. is a publicly owned investment manager. The firm primarily provides its services to institutional, intermediary, and individual investors including corporate, public, union, and industry pension plans, insurance companies, third-party mutual funds, endowments, public institutions, governments, foundations, charities, sovereign wealth funds, corporations, official institutions, and banks. It also provides global risk management and advisory services. The firm manages separate client-focused equity, fixed income, and balanced portfolios. It also launches and manages open-end and closed-end mutual funds, offshore funds, unit trusts, and alternative investment vehicles including structured funds. The firm launches equity, fixed income, balanced, and real estate mutual funds. It also launches equity, fixed income, balanced, currency, commodity, and multi-asset exchange traded funds. The firm also launches and manages hedge funds. It invests in the public equity, fixed income, real estate, currency, commodity, and alternative markets across the globe. The firm primarily invests in growth and value stocks of small-cap, mid-cap, SMID-cap, large-cap, and multi-cap companies. It also invests in dividend-paying equity securities. The firm invests in investment grade municipal securities, government securities including securities issued or guaranteed by a government or a government agency or instrumentality, corporate bonds, and asset-backed and mortgage-backed securitie",
- "market_cap": 170840195072,
- "price": 1106.31,
- "dividend_yield": 2.1,
+ "market_cap": 170574561280,
+ "price": 1104.59,
+ "dividend_yield": 2.08,
  "employees": 26000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 47495000000.0,
   "2023": 39347000000.0,
   "2022": 37744000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 1070.34,
+  "end": 1104.59,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.032
  }
 }

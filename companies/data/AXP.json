@@ -5,8 +5,8 @@
  "sector": "Financial Services",
  "industry": "Credit Services",
  "summary": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand, Latin America, Canada, the Caribbean, and internationally. It operates through four segments: U.S. Consumer Services, Commercial Services, International Card Services, and Global Merchant and Network Services. The company offers credit and charge cards and complementary products and services, including travel, dining, and lifestyle and expense management products and services; and banking and other payment and financing products and services, including deposits and non-card lending. It also provides merchant acquisition and processing, servicing and settlement, fraud prevention, and point-of-sale marketing and information products and services, as well as network services. The company offers its products and services to consumers, small businesses, mid-sized companies, and large corporations through mobile and online applications, affiliate marketing, customer referral programs, third-party service providers and business partners, in-house sales teams, direct mail, telephone, and direct response advertising. American Express Company was founded in 1850 and is headquartered in New York, New York.",
- "market_cap": 202654220288,
- "price": 302.22,
+ "market_cap": 200354234368,
+ "price": 298.79,
  "dividend_yield": 1.27,
  "employees": 76800,
  "source": "Yahoo Finance",
@@ -48,5 +48,13 @@
   "2024": 30264000000.0,
   "2023": 28057000000.0,
   "2022": 24711000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 369.95,
+  "end": 298.79,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1924
  }
 }

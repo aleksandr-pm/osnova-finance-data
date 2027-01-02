@@ -5,9 +5,9 @@
  "sector": "Industrials",
  "industry": "Aerospace & Defense",
  "summary": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Middle East, and internationally. The company operates through four segments: Aeronautics; Missiles and Fire Control (MFC); Rotary and Mission Systems (RMS); and Space. The Aeronautics segment offers combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment provides air and missile defense systems; tactical missiles and precision strike weapon systems; logistics; fire control systems; mission operations support, readiness, engineering support, and integration services; and ground vehicles. The RMS segment offers military and commercial helicopters, surface ships, sea- and land-based missile defense systems, radar and laser systems, sea- and air-based mission and combat systems, command and control mission solutions, cyber solutions, simulation and training solutions, and services and support for surface ships. The Space segment provides satellites; space transportation systems; strategic, advanced strike, and defensive systems; and classified systems and services in support of national security systems. This segment also provides network-enabled situational awareness; and integrates space and ground global systems to help its customers gather, analyze, and securely distribute critical intelligence data.",
- "market_cap": 138870751232,
- "price": 601.16,
- "dividend_yield": 2.47,
+ "market_cap": 145271881728,
+ "price": 628.87,
+ "dividend_yield": 2.29,
  "employees": 123000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 6333000000.0,
   "2023": 6835000000.0,
   "2022": 9266000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 483.67,
+  "end": 628.87,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3002
  }
 }

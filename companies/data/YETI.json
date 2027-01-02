@@ -5,8 +5,8 @@
  "sector": "Consumer Cyclical",
  "industry": "Leisure",
  "summary": "YETI Holdings, Inc. designs, retails, and distributes outdoor products under the YETI brand name in the United States, Canada, Australia, New Zealand, Europe, and Japan. It offers hard coolers, including the YETI Tundra, YETI Roadie, YETI V Series hard coolers, YETI TANK ice bucket, and YETI Silo 6G water cooler, as well as related accessories comprising locks, dry baskets, beverage holders, and dividers. The company also provides soft cooler bags, such as under the Hopper collection and Daytrip collection; duffel bags, backpacks, luggage, and packing cubes comprising the Panga collection, Crossroads collection, Camino Caryall, SideKick Dry gear case, Cayo collection, and Ranchero collection; cargo and storage solutions that include the LoadOut GoBox, LoadOut bucket, and LoadOut swivel seat names; and outdoor living products, which consist of Trailhead camp chair, Lowlands blanket, Boomer dog bowls, Hondo beach chair, can crusher, and the YETI Fire Pit. In addition, it offers bottles and jugs under the Rambler, Yonder, and Silo collections; cups, mugs, and tumblers under the Rambler collection; Rambler products, including tableware, coffeeware, barware, and containers, as well as insulated bowls and food jars, ceramic-lined mugs and stackable cups, French presses, pitchers, wine chillers, wine tumblers, the beverage bucket, colsters, and cocktail shakers; and cookware. Further, the company provides apparel, such as hats, shirts, and sweatshirts, as well as ice substitutes and",
- "market_cap": 2791427840,
- "price": 38.38,
+ "market_cap": 2249579520,
+ "price": 30.93,
  "dividend_yield": 0.0,
  "employees": 1390,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 1829873000.0,
   "2023": 1658713000.0,
   "2022": 1595222000.0
+ },
+ "gross_profit": {
+  "2025": 1072684000.0,
+  "2024": 1063284000.0,
+  "2023": 943186000.0,
+  "2022": 763401000.0
+ },
+ "pretax_income": {
+  "2025": 220281000.0,
+  "2024": 232848000.0,
+  "2023": 225946000.0,
+  "2022": 116177000.0
  },
  "net_income": {
   "2025": 165387000.0,
@@ -51,5 +63,13 @@
   "2024": 740107000.0,
   "2023": 723610000.0,
   "2022": 526477000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 44.17,
+  "end": 30.93,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2998
  }
 }

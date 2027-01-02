@@ -5,9 +5,9 @@
  "sector": "Industrials",
  "industry": "Conglomerates",
  "summary": "3M Company provides diversified technology services in the America, the Asia Pacific, Europe, the Middle East, Africa, and internationally. It operates through three segments: Safety and Industrial, Transportation and Electronics, and Consumer. The Safety and Industrial segment provides industrial abrasives and finishing for metalworking applications; autobody repair solutions; industrial specialty products, such as personal hygiene products, masking, and packaging materials; electrical products and materials for construction and maintenance, power distribution, and electrical original equipment manufacturers; structural adhesives and tapes; respiratory, hearing, eye, and fall protection solutions; and natural and color-coated mineral granules for shingles. The Transportation and Electronics segment provides ceramic solutions; attachment and bonding, films, sound, and temperature management for transportation vehicles; format graphic films for advertising and fleet signage; reflective signage for highway and vehicle safety; light management films and electronics assembly solutions; chip packaging and interconnection solutions; semiconductor production materials; and data center solutions. The Consumer segment offers cleaning products for the home; consumer air quality products; picture hanging accessories; retail abrasives, paint accessories, and safety products; stationery and office products; automotive appearance products; and consumer bandages, tapes, braces, and supports",
- "market_cap": 95817162752,
- "price": 185.43,
- "dividend_yield": 1.72,
+ "market_cap": 95951511552,
+ "price": 185.69,
+ "dividend_yield": 1.68,
  "employees": 60500,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 3842000000.0,
   "2023": 4807000000.0,
   "2022": 14722000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 160.1,
+  "end": 185.69,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1598
  }
 }

@@ -5,9 +5,9 @@
  "sector": "Energy",
  "industry": "Oil & Gas Integrated",
  "summary": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas. The Energy Products segment offers fuels, aromatics, and catalysts, as well as licensing services. Its Chemical Products segment manufactures and sells olefins, polyolefins, and intermediates. The Specialty Products segment offers finished lubricants, basestocks, waxes, synthetics, elastomers, and resins. It is also involved in the manufacture, trade, transport, and sale of crude oil, natural gas, petroleum products, petrochemicals, and other specialty products; and pursuit of lower-emission and business opportunities, including carbon capture and storage, hydrogen, lower-emission fuels, Proxxima resin systems, carbon materials, low-carbon data center, and lithium. In addition, the company offers aviation fuel. It sells its products under the Exxon, Esso, and Mobil brands. The company was formerly known as Exxon Mobil Corporation and changed its name to ExxonMobil Holdings Corporation in July 2026. ExxonMobil Holdings Corporation was founded in 1870 and is headquartered in Spring, Texas.",
- "market_cap": 629464825856,
- "price": 154.31,
- "dividend_yield": 2.85,
+ "market_cap": 667891073024,
+ "price": 163.73,
+ "dividend_yield": 2.61,
  "employees": 57900,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 263705000000.0,
   "2023": 204802000000.0,
   "2022": 195049000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 120.34,
+  "end": 163.73,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.3606
  }
 }

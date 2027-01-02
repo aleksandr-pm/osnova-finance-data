@@ -5,8 +5,8 @@
  "sector": "Consumer Defensive",
  "industry": "Beverages - Non-Alcoholic",
  "summary": "Monster Beverage Corporation, through its subsidiaries, engages in development, marketing, sale, and distribution of energy drink beverages and concentrates in the United States and internationally. The company operates through four segments: Monster Energy Drinks, Strategic Brands, Alcohol Brands, and Other. It offers carbonated non-carbonated energy drinks, ready-to-drink iced teas, lemonades, juice cocktails, single-serve juices and fruit beverages, ready-to-drink dairy and coffee drinks, energy drinks, sports drinks and single-serve still waters, and sodas that are considered natural, sparkling juices, and flavored sparkling beverages. In addition, the company provides its products under the Monster Energy, Monster Energy Ultra, Rehab Monster, Monster Energy Nitro, Java Monster, Punch Monster, Juice Monster, Monster Tour Water, Reign Total Body Fuel, Reign Storm, Bang Energy, NOS, Full Throttle, Burn, Mother, Nalu, Ultra Energy, Play and Power Play, Relentless, BPM, BU, Samurai, Live+, Predator, and Fury brands. Further, it offers craft beers, flavored malt beverages,and hard seltzers under the Jai Alai IPA, Florida Man IPA, Dale's Pale Ale, Wild Basin Hard Seltzers, Dallas Blonde, Deep Ellum IPA, Perrin Brewing Company Black Ale, Hop Rising Double IPA, Wasatch Apricot Hefeweizen, The Beast, and Beast Tea, Blind Lemon, and Blinder Lemon brands. The company engages in the concentrates and/or beverage bases to authorized bottling, and canning operations. It sells its produc",
- "market_cap": 89497444352,
- "price": 45.72,
+ "market_cap": 85836898304,
+ "price": 43.85,
  "dividend_yield": 0.0,
  "employees": 5773,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 7492709000.0,
   "2023": 7140027000.0,
   "2022": 6311050000.0
+ },
+ "gross_profit": {
+  "2025": 4632195000.0,
+  "2024": 4048878000.0,
+  "2023": 3794206000.0,
+  "2022": 3174567000.0
+ },
+ "pretax_income": {
+  "2025": 2482529000.0,
+  "2024": 1989459000.0,
+  "2023": 2068482000.0,
+  "2022": 1571964000.0
  },
  "net_income": {
   "2025": 1905432000.0,
@@ -48,5 +60,13 @@
   "2024": 5957718000.0,
   "2023": 8228744000.0,
   "2022": 7025041000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 38.335,
+  "end": 43.85,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1439
  }
 }

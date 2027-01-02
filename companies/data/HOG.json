@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Recreational Vehicles",
  "summary": "Harley-Davidson, Inc. manufactures and sells motorcycles in the United States and internationally. The company operates in three segments: Harley-Davidson Motor Company, LiveWire, and Harley-Davidson Financial Services. The Harley-Davidson Motor Company segment designs, manufactures, and sells motorcycles, including cruiser, trike, Grand American touring, standard, sportbike, adventure touring, and dual sport, as well as motorcycle parts, accessories, and apparel, as well as licenses its trademarks and related services. This segment sells its products to retail customers through a network of independent dealers, as well as e-commerce channels. The LiveWire segment sells electric motorcycles, balance bikes for kids, electric bikes, parts and accessories, apparel, and related parts and services. The Harley-Davidson Financial Services segment provides wholesale financing services, such as floorplan and open-account financing of motorcycles, and parts and accessories; and retail financing services, such as installment lending for the purchase of new and used Harley-Davidson motorcycles, as well as point-of-sale insurance and voluntary protection products. This segment also licenses third-party financial institutions that issue credit cards bearing the Harley-Davidson brand. Harley-Davidson, Inc. was founded in 1903 and is based in Milwaukee, Wisconsin.",
- "market_cap": 3298410240,
- "price": 32.66,
- "dividend_yield": 2.3,
+ "market_cap": 2942917120,
+ "price": 29.14,
+ "dividend_yield": 2.57,
  "employees": 5500,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2024": 5186802000.0,
   "2023": 5836478000.0,
   "2022": 5755130000.0
+ },
+ "gross_profit": {
+  "2025": 1342718000.0,
+  "2024": 1809096000.0,
+  "2023": 2181792000.0,
+  "2022": 2133749000.0
+ },
+ "pretax_income": {
+  "2025": 458731000.0,
+  "2024": 517138000.0,
+  "2023": 866876000.0,
+  "2022": 931233000.0
  },
  "net_income": {
   "2025": 338738000.0,
@@ -29,10 +41,10 @@
   "2022": 909278000.0
  },
  "ebitda": {
-  "2025": 664546000.0,
-  "2024": 708559000.0,
-  "2023": 1055775000.0,
-  "2022": 1114410000.0
+  "2025": 620276000.0,
+  "2024": 649595000.0,
+  "2023": 1009004000.0,
+  "2022": 1109872000.0
  },
  "total_debt": {
   "2025": 3053696000.0,
@@ -51,5 +63,13 @@
   "2024": 3166047000.0,
   "2023": 3252808000.0,
   "2022": 2903519000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 20.49,
+  "end": 29.14,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.4222
  }
 }

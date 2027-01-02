@@ -5,8 +5,8 @@
  "sector": "Communication Services",
  "industry": "Electronic Gaming & Multimedia",
  "summary": "Take-Two Interactive Software, Inc. develops, publishes, and markets interactive entertainment solutions for consumers worldwide. The company develops and publishes action/adventure products under the Grand Theft Auto, LA Noire, Max Payne, Midnight Club, and Red Dead Redemption names, as well as other franchises. It also publishes various entertainment properties across various platforms and a range of genres, such as shooter, action, role-playing, strategy, sports, and family/casual entertainment under the BioShock, Mafia, Sid Meier's Civilization, XCOM series, Borderlands, and Tiny Tina's Wonderland names. In addition, the company publishes sports simulation titles comprising NBA 2K series, a basketball video game; the WWE 2K professional wrestling series; mobile titles, including WWE SuperCard; and PGA TOUR 2K. Further, it offers free-to-play mobile games, such as CSR Racing, Dragon City, Empires & Puzzles, FarmVille 3, Game of Thrones: Legends, Golf Rival, Harry Potter: Puzzles & Spells, Hit It Rich!, Match Factory!, Merge Dragons!, Merge Magic!, Monster Legends, NBA 2K, Toon Blast, Top Eleven, Wizard Of Oz Slots Casino, Toy Blast, Words With Friends, and Zynga Poker; and Color Block Jam. The company's products are designed for console gaming systems; and mobiles, such as smartphones, tablets, and personal computers. It provides its products through physical retail, digital download, online platforms, and cloud streaming services. Take-Two Interactive Software, Inc. was i",
- "market_cap": 43100291072,
- "price": 230.22,
+ "market_cap": 38350684160,
+ "price": 204.85,
  "dividend_yield": 0.0,
  "employees": 12909,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2025": 5633600000.0,
   "2024": 5349600000.0,
   "2023": 5349900000.0
+ },
+ "gross_profit": {
+  "2026": 3809700000.0,
+  "2025": 3062200000.0,
+  "2024": 2241800000.0,
+  "2023": 2285300000.0
+ },
+ "pretax_income": {
+  "2026": -197800000.0,
+  "2025": -4491300000.0,
+  "2024": -3702800000.0,
+  "2023": -1338100000.0
  },
  "net_income": {
   "2026": -298200000.0,
@@ -29,10 +41,10 @@
   "2023": -1150600000.0
  },
  "ebitda": {
-  "2026": 1241500000.0,
-  "2025": -2972900000.0,
-  "2024": -1800600000.0,
-  "2023": 582500000.0
+  "2026": 1254500000.0,
+  "2025": 701400000.0,
+  "2024": 683300000.0,
+  "2023": 659900000.0
  },
  "total_debt": {
   "2026": 2958300000.0,
@@ -51,5 +63,13 @@
   "2025": 2137700000.0,
   "2024": 5667900000.0,
   "2023": 9042500000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 256.03,
+  "end": 204.85,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.1999
  }
 }

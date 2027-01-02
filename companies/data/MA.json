@@ -5,9 +5,9 @@
  "sector": "Financial Services",
  "industry": "Credit Services",
  "summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting an",
- "market_cap": 570446118912,
- "price": 654.8,
- "dividend_yield": 0.62,
+ "market_cap": 578112454656,
+ "price": 663.6,
+ "dividend_yield": 0.6,
  "employees": 39800,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 6485000000.0,
   "2023": 6929000000.0,
   "2022": 6298000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 570.88,
+  "end": 663.6,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1624
  }
 }

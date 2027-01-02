@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Resorts & Casinos",
  "summary": "Vail Resorts, Inc., together with its subsidiaries, operates mountain resorts and regional ski areas in the United States and internationally. The company operates in three segments: Mountain, Lodging, and Real Estate. The Mountain segment operates destination mountain resorts and regional ski areas. This segment is also involved in ancillary activities, including ski school, dining, and retail/rental operations, as well as real estate brokerage activities. The lodging segment owns and manages various luxury hotels and condominiums under the RockResorts brand; operates other lodging properties and various condominiums; and offers resort ground transportation services. The Real Estate segment owns, develops, and sells real estate properties. Vail Resorts, Inc. was founded in 1962 and is based in Broomfield, Colorado.",
- "market_cap": 5110110208,
- "price": 143.07,
- "dividend_yield": 6.21,
+ "market_cap": 4333456384,
+ "price": 121.32,
+ "dividend_yield": 7.32,
  "employees": 6500,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2025": 2964347000.0,
   "2024": 2885191000.0,
   "2023": 2889364000.0
+ },
+ "gross_profit": {
+  "2026": 1173056000.0,
+  "2025": 1268153000.0,
+  "2024": 1229254000.0,
+  "2023": 1221127000.0
+ },
+ "pretax_income": {
+  "2026": 226956000.0,
+  "2025": 402397000.0,
+  "2024": 339755000.0,
+  "2023": 370416000.0
  },
  "net_income": {
   "2026": 147535000.0,
@@ -29,10 +41,10 @@
   "2023": 562484000.0
  },
  "ebitda": {
-  "2026": 738189000.0,
-  "2025": 870462000.0,
-  "2024": 783427000.0,
-  "2023": 795040000.0
+  "2026": 739879000.0,
+  "2025": 838358000.0,
+  "2024": 820280000.0,
+  "2023": 832267000.0
  },
  "total_debt": {
   "2026": 3412306000.0,
@@ -51,5 +63,13 @@
   "2025": 424499000.0,
   "2024": 709932000.0,
   "2023": 1003947000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 132.8,
+  "end": 121.32,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0864
  }
 }

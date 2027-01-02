@@ -5,9 +5,9 @@
  "sector": "Industrials",
  "industry": "Integrated Freight & Logistics",
  "summary": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services. It operates through two segments, U.S. Domestic Package and International Package. The U.S. Domestic Package segment offers time-definite delivery services for express letters, documents, packages and palletized freight through air and ground services. The International Package segment provides small package operations in Europe, the Middle East and Africa, Canada and Latin America, and Asia. The company offers a range of guaranteed day- and time-definite international transportation services; day-definite services; cross-border ground package delivery; contract-only, e-commerce solutions for non-urgent, and cross-border shipments; and international service for urgent and palletized shipments. It also provides international air and ocean freight forwarding, contract logistics, customs brokerage and insurance, mail services, healthcare logistics, distribution, and post-sales services. United Parcel Service, Inc. was founded in 1907 and is headquartered in Atlanta, Georgia.",
- "market_cap": 93576486912,
- "price": 109.9,
- "dividend_yield": 6.01,
+ "market_cap": 97110081536,
+ "price": 114.05,
+ "dividend_yield": 5.75,
  "employees": 460000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 16718000000.0,
   "2023": 17306000000.0,
   "2022": 19786000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 99.19,
+  "end": 114.05,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1498
  }
 }

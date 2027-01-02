@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Auto Manufacturers",
  "summary": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide. It operates through GM North America, GM International, and GM Financial segments. The company markets its vehicles primarily under the Buick, Cadillac, Chevrolet, GMC, Baojun, and Wuling brand names. In addition, it sells trucks, crossovers, cars, and automobile parts through retail dealers, distributors and dealers, as well as to fleet customers, including daily rental car companies, commercial fleet customers, leasing companies, and governments. Further, the company offers various range of after-sale services through dealer network, such as maintenance, light repairs, collision repairs, vehicle accessories, and extended service warranties. Additionally, it provides automotive financing; and software-enabled services and subscriptions. General Motors Company was founded in 1908 and is based in Detroit, Michigan.",
- "market_cap": 71786053632,
- "price": 85.1,
- "dividend_yield": 0.86,
+ "market_cap": 76180946944,
+ "price": 90.31,
+ "dividend_yield": 0.8,
  "employees": 156000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 63072000000.0,
   "2023": 64286000000.0,
   "2022": 67792000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 81.32,
+  "end": 90.31,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1106
  }
 }

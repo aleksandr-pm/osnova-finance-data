@@ -5,9 +5,9 @@
  "sector": "Consumer Defensive",
  "industry": "Tobacco",
  "summary": "Philip Morris International Inc. operates as a tobacco company. The company offers cigarettes and smoke-free products, including heat-not-burn, e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and consumer accessories, such as lighters and matches. It also offers wellness products. The company was incorporated in 1987 and is headquartered in Stamford, Connecticut.",
- "market_cap": 282023165952,
- "price": 180.94,
- "dividend_yield": 3.58,
+ "market_cap": 286402969600,
+ "price": 183.75,
+ "dividend_yield": 3.48,
  "employees": 84900,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": -11750000000.0,
   "2023": -11225000000.0,
   "2022": -8957000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 160.4,
+  "end": 183.75,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1456
  }
 }

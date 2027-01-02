@@ -5,9 +5,9 @@
  "sector": "Financial Services",
  "industry": "Financial Data & Stock Exchanges",
  "summary": "Moody's Corporation, together with its subsidiaries, operates as an integrated risk assessment firm in the United States, the rest of the Americas, Europe, the Middle East, Africa, Colombia, and the Asia Pacific. It operates through two segments, Moody's Analytics (MA) and Moody's Investors Service (MIS). The MA segment develops a range of products and services that support the risk management activities of institutional participants in financial markets. This segment also offers credit research, credit models and analytics, economic data and models, and structured finance solutions; data sets on companies and securities; and cloud-based SaaS subscription solutions supporting banking, insurance, and know-your-customer workflows. The MIS segment publishes credit ratings and provides assessment services on various debt obligations, programs and facilities, and entities that issue such obligations, including corporate, financial institution, and governmental obligations, as well as structured finance securities. It also provides ratings, investment research, compliance and third-party risk, supplier risk, trade credit, business intelligence sales and marketing, financial and regulatory reporting, balance sheet management, capital management, credit portfolio management, and model risk and governance solutions; Maxsight, a unified risk platform; lending suite, origination, and monitoring solutions; and property, casualty, and sustainable insurance underwriting solutions. The comp",
- "market_cap": 81258291200,
- "price": 471.27,
- "dividend_yield": 0.88,
+ "market_cap": 81796259840,
+ "price": 474.39,
+ "dividend_yield": 0.87,
  "employees": 15636,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 3565000000.0,
   "2023": 3318000000.0,
   "2022": 2519000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 510.85,
+  "end": 474.39,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0714
  }
 }

@@ -5,9 +5,9 @@
  "sector": "Communication Services",
  "industry": "Telecom Services",
  "summary": "Comcast Corporation operates as a media and technology company worldwide. The company operates through Residential Connectivity & Platforms, Business Services Connectivity, Media, Studios, and Theme Parks segments. Its Residential Connectivity & Platforms segment provides residential broadband and wireless connectivity services, residential and business video services, sky-branded entertainment television networks, and advertising. The Business Services Connectivity segment offers connectivity services for small business locations, which include broadband, wireline voice, and wireless services; and ethernet network services for medium-sized customers and larger enterprises. Its Media segment operates NBCUniversal's national and regional cable networks; the NBC and Telemundo broadcast networks and owned local broadcast television stations; and Peacock, a direct-to-consumer streaming services. The company also operates international television networks comprising the Sky Sports networks, as well as other digital properties. Its Studios segment operates NBCUniversal and Sky film and television studio production and distribution operations. The Theme Parks segment operates Universal theme parks in Orlando, Florida; Hollywood, California; Osaka, Japan; and Beijing, China. It also offers a consolidated streaming platforms under the Philadelphia Flyers and the Xfinity Mobile Arena in Philadelphia, Pennsylvania; and Xumo. Comcast Corporation was founded in 1963 and is headquartered i",
- "market_cap": 94527791104,
- "price": 26.62,
- "dividend_yield": 5.17,
+ "market_cap": 96853696512,
+ "price": 27.275,
+ "dividend_yield": 4.84,
  "employees": 179000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 85560000000.0,
   "2023": 82703000000.0,
   "2022": 80943000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 28.0131,
+  "end": 27.28,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0262
  }
 }

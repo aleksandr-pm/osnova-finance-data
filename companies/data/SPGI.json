@@ -5,9 +5,9 @@
  "sector": "Financial Services",
  "industry": "Financial Data & Stock Exchanges",
  "summary": "S&P Global Inc., together with its subsidiaries, provides benchmarks, data, analytics, and workflow solutions in the global capital, energy and commodity, and automotive markets. It operates through four segments: S&P Global Market Intelligence, S&P Global Ratings, S&P Global Energy, and S&P Dow Jones Indices. The S&P Global Market Intelligence segment provides multi-asset-class data and analytics integrated with purpose-built workflow solutions. This segment offers Data, Analytics & Insights, a desktop product suite that provides data, analytics, and third-party research for global finance and corporate professionals; research, reference data, market data, derived analytics, and valuation services; enterprise solutions, such as software and workflow solutions; and credit and risk solutions for selling Ratings' credit ratings and related data and research, analytics, and financial risk solutions. The S&P Global Ratings segment operates as an independent provider of credit ratings, research, and analytics offering investors information and independent benchmarks for their investment and financial decisions as well as access to the capital markets. The S&P Global Energy segment provides information and benchmark prices for the energy and commodity markets. The S&P Dow Jones Indices segment operates as an index provider that maintains various valuation and index benchmarks for investment advisors, wealth managers, and institutional investors. It has operations in the United Stat",
- "market_cap": 133739560960,
- "price": 461.33,
- "dividend_yield": 0.85,
+ "market_cap": 135313727488,
+ "price": 466.76,
+ "dividend_yield": 0.83,
  "employees": 44500,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 33159000000.0,
   "2023": 34200000000.0,
   "2022": 36388000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 494.4087,
+  "end": 466.76,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0559
  }
 }

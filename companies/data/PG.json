@@ -5,9 +5,9 @@
  "sector": "Consumer Defensive",
  "industry": "Household & Personal Products",
  "summary": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners, shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences, Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing products under the Native, Old Spice, Safeguard, and Secret brands; and facial moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also provides blades, razors, shave products, appliances, and other grooming products under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes, toothpastes, and other oral care products under the Crest and Oral-B brands; and gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements, and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol, and Vicks brands. Further, it provides fabric enhancers, and laundry additives and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze, Mr. Clean, and Swiffer brands. Additionally, the company offers baby wipes, taped diapers, and pants under the Luvs and Pampers brands; adult incontinence and menstrual care products under the Always, Always Discreet, and Tampax brands; and paper towels, tissues, and t",
- "market_cap": 403943227392,
- "price": 174.28,
- "dividend_yield": 2.53,
+ "market_cap": 400118906880,
+ "price": 172.63,
+ "dividend_yield": 2.52,
  "employees": 104000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2025": 52012000000.0,
   "2024": 50286000000.0,
   "2023": 46777000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 143.31,
+  "end": 172.63,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.2046
  }
 }

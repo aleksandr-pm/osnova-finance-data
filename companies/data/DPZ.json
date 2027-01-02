@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Restaurants",
  "summary": "Domino's Pizza, Inc. operates as a pizza company worldwide. The company operates through three segments: U.S. Stores, International Franchise, and Supply Chain. It offers pizzas under the Domino's brand name through company-owned and franchised stores. The company also provides bread products, wings, boneless chicken, pastas, oven-baked sandwiches, soft drink products and desserts. In addition, it offers parmesan stuffed crust pizza; spicy chicken bacon ranch specialty pizza; and garlic, and cinnamon bread bites, as well as croissant, chocolate volcano, and chicken burst pizzas. Domino's Pizza, Inc. was founded in 1960 and is based in Ann Arbor, Michigan.",
- "market_cap": 10996493312,
- "price": 334.28,
- "dividend_yield": 2.38,
+ "market_cap": 12438327296,
+ "price": 378.11,
+ "dividend_yield": 2.11,
  "employees": 6200,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2024": 4706416000.0,
   "2023": 4479358000.0,
   "2022": 4537158000.0
+ },
+ "gross_profit": {
+  "2025": 1973560000.0,
+  "2024": 1848502000.0,
+  "2023": 1727417000.0,
+  "2022": 1648606000.0
+ },
+ "pretax_income": {
+  "2025": 770338000.0,
+  "2024": 722215000.0,
+  "2023": 652440000.0,
+  "2022": 572833000.0
  },
  "net_income": {
   "2025": 601704000.0,
@@ -29,10 +41,10 @@
   "2022": 746752000.0
  },
  "ebitda": {
-  "2025": 1055137000.0,
-  "2024": 1005817000.0,
-  "2023": 929555000.0,
-  "2022": 851338000.0
+  "2025": 1051109000.0,
+  "2024": 1005975000.0,
+  "2023": 929704000.0,
+  "2022": 830165000.0
  },
  "total_debt": {
   "2025": 5048284000.0,
@@ -51,5 +63,13 @@
   "2024": -3962291000.0,
   "2023": -4070367000.0,
   "2022": -4189065000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 416.82,
+  "end": 378.11,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0929
  }
 }

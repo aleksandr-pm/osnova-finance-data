@@ -5,8 +5,8 @@
  "sector": "Consumer Cyclical",
  "industry": "Footwear & Accessories",
  "summary": "Crocs, Inc. together with its subsidiaries, designs, develops, manufactures, markets, distributes, and sells casual lifestyle footwear and accessories for men, women, and kids under the Crocs and HEYDUDE Brands in the United States and internationally. The company offers various footwear products, including clogs, sandals, loafers, classics, fuzz, platforms, boots, sandals, slides, slippers, sneakers, flip flops, and flats, as well as totes, backpacks, belt bags, socks, bag charms, cases, attachments, cartoon characters products, and touchland and other accessories. It sells its products through wholesalers, retail stores, e-commerce sites, third-party marketplaces, outlet stores, and kiosks/store-in-store locations. Crocs, Inc. was founded in 1999 and is headquartered in Broomfield, Colorado.",
- "market_cap": 6943804416,
- "price": 151.86,
+ "market_cap": 6226149888,
+ "price": 136.165,
  "dividend_yield": 0.0,
  "employees": 8010,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 4102108000.0,
   "2023": 3962347000.0,
   "2022": 3554985000.0
+ },
+ "gross_profit": {
+  "2025": 2357055000.0,
+  "2024": 2410258000.0,
+  "2023": 2210010000.0,
+  "2022": 1860282000.0
+ },
+ "pretax_income": {
+  "2025": 72978000.0,
+  "2024": 910585000.0,
+  "2023": 876272000.0,
+  "2022": 718508000.0
  },
  "net_income": {
   "2025": -81198000.0,
@@ -29,10 +41,10 @@
   "2022": 850756000.0
  },
  "ebitda": {
-  "2025": 240547000.0,
-  "2024": 1089689000.0,
-  "2023": 1091927000.0,
-  "2022": 893895000.0
+  "2025": 968819000.0,
+  "2024": 1120548000.0,
+  "2023": 1102454000.0,
+  "2022": 890667000.0
  },
  "total_debt": {
   "2025": 1613849000.0,
@@ -51,5 +63,13 @@
   "2024": 1835732000.0,
   "2023": 1453923000.0,
   "2022": 817931000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 85.52,
+  "end": 136.17,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.5923
  }
 }

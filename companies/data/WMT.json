@@ -5,9 +5,9 @@
  "sector": "Consumer Defensive",
  "industry": "Discount Stores",
  "summary": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash and carry stores, and discount stores under Walmart and Walmart Neighborhood Market brands; membership-only warehouse clubs; and ecommerce websites, such as walmart.com.mx, walmart.ca, flipkart.com, PhonePe and other sites. It offers grocery items, including dry grocery, snacks, dairy, meat, produce, deli and bakery, frozen foods, alcoholic and nonalcoholic beverages, as well as consumables, such as health and beauty aids, pet supplies, household chemicals, paper goods, and baby products; and fuel and other categories. In addition, it is involved in the provision of health and wellness products covering pharmacy, optical and hearing services, over-the-counter drugs, and protein and nutrition products; and home, hardlines, and seasonal items, including home improvement, outdoor living, gardening, furniture, apparel, jewelry, tools and power equipment, housewares, toys, and mattresses. Further, the company offers consumer electronics and accessories, software, video games, office supplies, appliances, and third-party gift cards. Additionally, it operates digital payment platforms; offers financial services and related products, including money transfers, bill payments, money orders, c",
- "market_cap": 964311252992,
- "price": 121.78,
- "dividend_yield": 0.82,
+ "market_cap": 975634694144,
+ "price": 123.21,
+ "dividend_yield": 0.8,
  "employees": 2100000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2025": 91013000000.0,
   "2024": 83861000000.0,
   "2023": 76693000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 111.41,
+  "end": 123.21,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1059
  }
 }

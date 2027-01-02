@@ -5,9 +5,9 @@
  "sector": "Industrials",
  "industry": "Airlines",
  "summary": "Delta Air Lines, Inc. provides scheduled air transportation for passengers and cargo in the United States and internationally. The company operates through two segments, Airline and Refinery. Its domestic network centered on core hubs in Atlanta, Detroit, Minneapolis-St. Paul, and Salt Lake City, as well as coastal hub positions in Boston, Los Angeles, New York-LaGuardia, New York-JFK, and Seattle; and international network centered on hubs and market presence in Amsterdam, Bogota, Lima, Mexico City, London-Heathrow, Paris-Charles de Gaulle, Santiago (Chile), Sao Paulo, Seoul-Incheon, and Tokyo. It also provides aircraft maintenance and engineering support, repair, and overhaul services; and vacation packages. The company operates through a fleet of approximately 1,314 aircraft. Delta Air Lines, Inc. was founded in 1924 and is headquartered in Atlanta, Georgia.",
- "market_cap": 53718548480,
- "price": 81.65,
- "dividend_yield": 1.07,
+ "market_cap": 53758021632,
+ "price": 81.71,
+ "dividend_yield": 1.05,
  "employees": 100000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 15293000000.0,
   "2023": 11105000000.0,
   "2022": 6582000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 69.4,
+  "end": 81.71,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1774
  }
 }

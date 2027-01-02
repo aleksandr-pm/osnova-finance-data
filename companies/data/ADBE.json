@@ -5,8 +5,8 @@
  "sector": "Technology",
  "industry": "Software - Application",
  "summary": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com. It markets and distributes its products through distributors, retailers, software developers, mobile app stores, systems integrators, independent software vendors, value-added resellers, and original equi",
- "market_cap": 79821029376,
- "price": 205.09,
+ "market_cap": 78696235008,
+ "price": 202.2,
  "dividend_yield": 0.0,
  "employees": null,
  "source": "Yahoo Finance",
@@ -63,5 +63,13 @@
   "2024": 14105000000.0,
   "2023": 16518000000.0,
   "2022": 14051000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 349.99,
+  "end": 202.2,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.4223
  }
 }

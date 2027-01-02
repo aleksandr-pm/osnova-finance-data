@@ -5,8 +5,8 @@
  "sector": "Industrials",
  "industry": "Aerospace & Defense",
  "summary": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and markets commercial jet aircraft for passenger and cargo requirements. The Defense, Space & Security segment engages in the research, development, production, and modification of manned and unmanned military aircraft and weapons systems; strategic defense and intelligence systems, which include strategic missile and defense systems, command, control, communications, computers, intelligence, surveillance and reconnaissance, cyber and information solutions, and intelligence systems; and satellite systems, such as government and commercial satellites, and space exploration. The Global Services segment offers products and services, including supply chain and logistics management, engineering, maintenance and modifications, upgrades and conversions, spare parts, pilot and maintenance training systems and services, technical and maintenance documents, and data analytics and digital services to commercial and defense customers. The Boeing Company was incorporated in 1916 and is based in Arlington, Virginia.",
- "market_cap": 123891613696,
- "price": 156.34,
+ "market_cap": 125983686656,
+ "price": 158.98,
  "dividend_yield": 0.0,
  "employees": 182000,
  "source": "Yahoo Finance",
@@ -63,5 +63,13 @@
   "2024": -3908000000.0,
   "2023": -17233000000.0,
   "2022": -15883000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 217.12,
+  "end": 158.98,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2678
  }
 }

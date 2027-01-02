@@ -5,8 +5,8 @@
  "sector": "Consumer Cyclical",
  "industry": "Leisure",
  "summary": "Planet Fitness, Inc., together with its subsidiaries, franchises and operates fitness centers under the Planet Fitness brand. The company operates through three segments: Franchise, Corporate-Owned Clubs, and Equipment. The Franchise segment includes operations related to the franchising business in the United States, Puerto Rico, Canada, Panama, Mexico and Australia. The Corporate-owned clubs segment includes operations with corporate-owned clubs in the United States, Canada, Portugal, and Spain. The Equipment segment includes the sale of equipment to franchisee-owned clubs; and the sale of fitness equipment to franchisee-owned clubs in the United States, Canada, and Mexico. Planet Fitness, Inc. was founded in 1992 and is headquartered in Hampton, New Hampshire.",
- "market_cap": 4360772608,
- "price": 58.48,
+ "market_cap": 4043856128,
+ "price": 54.23,
  "dividend_yield": 0.0,
  "employees": 4393,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 1181654000.0,
   "2023": 1071326000.0,
   "2022": 936772000.0
+ },
+ "gross_profit": {
+  "2025": 687711000.0,
+  "2024": 615016000.0,
+  "2023": 557586000.0,
+  "2022": 474034000.0
+ },
+ "pretax_income": {
+  "2025": 308978000.0,
+  "2024": 246728000.0,
+  "2023": 207541000.0,
+  "2022": 161438000.0
  },
  "net_income": {
   "2025": 219104000.0,
@@ -51,5 +63,13 @@
   "2024": -215380000.0,
   "2023": -115649000.0,
   "2022": -199012000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 108.47,
+  "end": 54.23,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.5
  }
 }

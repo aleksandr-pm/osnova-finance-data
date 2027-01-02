@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Leisure",
  "summary": "Acushnet Holdings Corp. designs, develops, manufactures, and distributes golf products in the United States, Europe, the Middle East, Asia, Africa, Japan, Korea, and internationally. It operates through three segments: Titleist Golf Equipment, FootJoy Golf Wear, and Golf Wear. The company offers golf equipment comprising golf clubs, such as drivers, fairways, hybrids, and iron, as well as wedges; and golf bags, headwear, and golf gloves under the Titleist, Vokey Design, and Scotty Cameron brands. It provides golf shoes, gloves, travel hear, golf outerwear, men's and women's golf apparel under the FootJoy brands; golf gear products, including golf bags, headwear, accessories; golf travel bags, luggage and other travel products under the Club Glove brand; and luxury leather golf goods under the Links & Kings brand. In addition, the company offers ski, golf, and lifestyle apparel under the KJUS brand. It sells its products through on-course golf shops and golf specialty retailers, as well as through representatives, other retailers, and online. Acushnet Holdings Corp. was formerly known as Alexandria Holdings Corp. and changed its name to Acushnet Holdings Corp. in March 2016. The company was founded in 1910 and is headquartered in Fairhaven, Massachusetts. Acushnet Holdings Corp. operates as a subsidiary of Misto Holdings Corp.",
- "market_cap": 4846388224,
- "price": 84.72,
- "dividend_yield": 1.2,
+ "market_cap": 4604983808,
+ "price": 80.5,
+ "dividend_yield": 1.27,
  "employees": 7300,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2024": 2457091000.0,
   "2023": 2381995000.0,
   "2022": 2270336000.0
+ },
+ "gross_profit": {
+  "2025": 1221254000.0,
+  "2024": 1187727000.0,
+  "2023": 1120037000.0,
+  "2022": 1048689000.0
+ },
+ "pretax_income": {
+  "2025": 239526000.0,
+  "2024": 249667000.0,
+  "2023": 241600000.0,
+  "2022": 259435000.0
  },
  "net_income": {
   "2025": 188545000.0,
@@ -29,9 +41,9 @@
   "2022": 281533000.0
  },
  "ebitda": {
-  "2025": 354225000.0,
-  "2024": 360266000.0,
-  "2023": 336586000.0,
+  "2025": 350305000.0,
+  "2024": 359394000.0,
+  "2023": 335896000.0,
   "2022": 315153000.0
  },
  "total_debt": {
@@ -51,5 +63,13 @@
   "2024": 765247000.0,
   "2023": 864235000.0,
   "2022": 939056000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 79.82,
+  "end": 80.5,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0085
  }
 }

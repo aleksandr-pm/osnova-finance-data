@@ -5,9 +5,9 @@
  "sector": "Technology",
  "industry": "Semiconductors",
  "summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
- "market_cap": 3060719943680,
- "price": 127.53,
- "dividend_yield": 0.78,
+ "market_cap": 3236400201728,
+ "price": 134.85,
+ "dividend_yield": 0.74,
  "employees": 42000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2025": 79327000000.0,
   "2024": 42978000000.0,
   "2023": 22101000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 186.5,
+  "end": 134.85,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2769
  }
 }

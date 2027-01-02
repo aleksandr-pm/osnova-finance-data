@@ -5,9 +5,9 @@
  "sector": "Communication Services",
  "industry": "Entertainment",
  "summary": "TKO Group Holdings, Inc. operates as a sports and entertainment company. The company operates through three segments: UFC, WWE and IMG. The UFC segment distributes programming content; ticket sales and site fees associated with the business's global live events; partnerships and marketing; and consumer products licensing agreements of UFC-branded products. The WWE segment consists of media rights fees associated with the distribution of its programming content; ticket sales and site fees associated with the business's global live events; partnerships and marketing; and consumer products licensing agreements of WWE-branded products. The IMG segment specializing in media rights management and sales, multi-channel content production and distribution, brand partnerships, strategic consulting, digital services, and event management. This segment also offers hospitality business, offering ticketing, curated guest experiences, live event production and travel management services. It is also involved in the merchandising of video games, apparel, equipment, trading cards, memorabilia, digital goods, and toys. In addition, the company engages in the sponsorships and advertising business, which offers sale of in-venue and in-broadcast advertising assets, content product integration, and digital impressions. The company was incorporated in 2023 and is based in New York, New York. TKO Group Holdings, Inc. is a subsidiary of WME Group, Inc.",
- "market_cap": 36022378496,
- "price": 191.0,
- "dividend_yield": 1.65,
+ "market_cap": 41514377216,
+ "price": 220.12,
+ "dividend_yield": 1.45,
  "employees": 4000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -15,6 +15,18 @@
   "2024": 4884241000.0,
   "2023": 3224796000.0,
   "2022": 1140147000.0
+ },
+ "gross_profit": {
+  "2025": 2831998000.0,
+  "2024": 2260384000.0,
+  "2023": 1648037000.0,
+  "2022": 814561000.0
+ },
+ "pretax_income": {
+  "2025": 606624000.0,
+  "2024": -210205000.0,
+  "2023": 166983000.0,
+  "2022": 403549000.0
  },
  "net_income": {
   "2025": 195403000.0,
@@ -31,7 +43,7 @@
  "ebitda": {
   "2025": 1320595000.0,
   "2024": 511034000.0,
-  "2023": 645611000.0,
+  "2023": 667140000.0,
   "2022": 603148000.0
  },
  "total_debt": {
@@ -51,5 +63,13 @@
   "2024": 4091023000.0,
   "2023": 4108980000.0,
   "2022": 568916000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 209.0,
+  "end": 220.12,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.0532
  }
 }

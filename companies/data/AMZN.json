@@ -5,8 +5,8 @@
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "summary": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington.",
- "market_cap": 2729127968768,
- "price": 252.39,
+ "market_cap": 2919763279872,
+ "price": 270.02,
  "dividend_yield": 0.0,
  "employees": 1638000,
  "source": "Yahoo Finance",
@@ -63,5 +63,13 @@
   "2024": 285970000000.0,
   "2023": 201875000000.0,
   "2022": 146043000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 230.82,
+  "end": 270.02,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": 0.1698
  }
 }

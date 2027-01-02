@@ -5,9 +5,9 @@
  "sector": "Consumer Cyclical",
  "industry": "Home Improvement Retail",
  "summary": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and décor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers. It sells its products through websites and its mobile applications, including homedepot.com; homedepot.ca and homedepot.com.mx; blinds.com, justblinds.com, and americanblinds.com for custom window coverings; constructionresourcesusa.com or design-oriented surfaces, appliances, and architectural specialty products; thecompanystore.com, an online site for textiles and décor products; hdsupply.com for maintenance, repair, and operations products and related services; and srsdistribution.com, heritagelandscapesupplygroup.co",
- "market_cap": 331486527488,
- "price": 332.2,
- "dividend_yield": 2.82,
+ "market_cap": 319173001216,
+ "price": 319.86,
+ "dividend_yield": 2.91,
  "employees": 470000,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2025": 6640000000.0,
   "2024": 1044000000.0,
   "2023": 1562000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 344.1,
+  "end": 319.86,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0704
  }
 }

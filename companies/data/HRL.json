@@ -4,17 +4,29 @@
  "currency": "USD",
  "sector": "Consumer Defensive",
  "industry": "Packaged Foods",
- "summary": "Hormel Foods Corporation develops, processes, and distributes various meat, nut, and other food products to foodservice, convenience stores, and commercial customers in the United States and internationally. It operates through three segments: Retail, Foodservice, and International. The company provides perishable products, including fresh meats, frozen items, refrigerated meal solutions, bacon, sausages, hams, guacamole, and other items that require refrigeration, as well as shelf-stable products, such as canned luncheon meats, nut butters, snack nuts, chili, shelf-stable microwaveable meals, hash, stews, tortillas, salsas, tortilla chips, and other items that do not require refrigeration. It sells its products under the HORMEL, ALWAYS TENDER, APPLEGATE, AUSTIN BLUES, BACON 1, BLACK LABEL, BREAD READY, BURKE, CAFÉ H, CERATTI, CHI-CHI'S, COLUMBUS, COMPLEATS, CORN NUTS, CURE 81, DAN'S PRIZE, DI LUSSO, DINTY MOORE, DON MIGUEL, DOÑA MARIA, EMBASA, FAST N EASY, FIRE BRAISED, FONTANINI, HERDEZ, HORMEL GATHERINGS, HOUSE OF TSANG, JENNIE-O, JUSTIN'S, LA VICTORIA, LAYOUT, LLOYD'S, MARY KITCHEN, MR. PEANUT, NATURAL CHOICE, NUT-RITION, OLD SMOKEHOUSE, OVEN READY, PILLOW PACK, PLANTERS, ROSA GRANDE, SADLER'S SMOKEHOUSE, SKIPPY, SPAM, SQUARE TABLE, SPECIAL RECIPE, VALLEY FRESH, and WHOLLY brands through sales personnel, independent brokers, and distributors. The company was formerly known as Geo. A. Hormel & Company and changed its name to Hormel Foods Corporation in January 1995. Horme",
- "market_cap": 12503969792,
- "price": 22.72,
- "dividend_yield": 5.19,
- "employees": 20000,
+ "summary": "Hormel Foods Corporation develops, processes, and distributes various meat, nut, and other food products to foodservice, convenience stores, and commercial customers in the United States and internationally. It operates through Retail, Foodservice, and Internatd and other items that require refrigeration, as well as shelf-stable products, such as canned luncheon meats, nut butters, snack nuts, chili, shelf-stable microwaveable meals, hash, stews, tortillas, salsas, tortilla chips, and other items that do not require refrigeration. It sells its products under the HORMEL, ALWAYS TENDER, APPLEGATE, AUSTIN BLUES, BACON 1, BLACK LABEL, BREAD READY, BURKE, CAFÉ H, CERATTI, CHI-CHI'S, COLUMBUS, COMPLEATS, CORN NUTS, CURE 81, DAN'S PRIZE, DI LUSSO, DINTY MOORE, DON MIGUEL, DOÑA MARIA, EMBASA, FAST N EASY, FIRE BRAISED, FONTANINI, HERDEZ, HORMEL GATHERINGS, HOUSE OF TSANG, JENNIE-O, JUSTIN'S, LA VICTORIA, LAYOUT, LLOYD'S, MARY KITCHEN, MR. PEANUT, NATURAL CHOICE, NUT-RITION, OLD SMOKEHOUSE, OVEN READY, PILLOW PACK, PLANTERS, ROSA GRANDE, SADLER'S SMOKEHOUSE, SKIPPY, SPAM, SQUARE TABLE, SPECIAL RECIPE, VALLEY FRESH, and WHOLLY brands through sales personnel, independent brokers, and distributors. The company was formerly known as Geo. A. Hormel & Company and changed its name to Hormel Foods Corporation in January 1995. Hormel Foods Corporation was founded in 1891 and is headquartered in Austin, Minnesota.",
+ "market_cap": 10259084288,
+ "price": 18.64,
+ "dividend_yield": 6.33,
+ "employees": 18000,
  "source": "Yahoo Finance",
  "revenue": {
+  "2026": 12063194000.0,
   "2025": 12106160000.0,
   "2024": 11920797000.0,
-  "2023": 12110010000.0,
-  "2022": 12458806000.0
+  "2023": 12110010000.0
+ },
+ "gross_profit": {
+  "2025": 1891816000.0,
+  "2024": 2022138000.0,
+  "2023": 1999841000.0,
+  "2022": 2164686000.0
+ },
+ "pretax_income": {
+  "2025": 663449000.0,
+  "2024": 1035434000.0,
+  "2023": 1013472000.0,
+  "2022": 1278103000.0
  },
  "net_income": {
   "2025": 478197000.0,
@@ -29,9 +41,9 @@
   "2022": 1285421000.0
  },
  "ebitda": {
-  "2025": 1005388000.0,
+  "2025": 1076139000.0,
   "2024": 1374084000.0,
-  "2023": 1340185000.0,
+  "2023": 1368568000.0,
   "2022": 1576503000.0
  },
  "total_debt": {
@@ -51,5 +63,13 @@
   "2024": 7993420000.0,
   "2023": 7734885000.0,
   "2022": 7535284000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 23.7,
+  "end": 18.64,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.2135
  }
 }

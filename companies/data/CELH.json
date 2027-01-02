@@ -5,8 +5,8 @@
  "sector": "Consumer Defensive",
  "industry": "Beverages - Non-Alcoholic",
  "summary": "Celsius Holdings, Inc. develops, processes, manufactures, markets, sells, and distributes functional energy drinks in the United States, North America, Europe, the Asia Pacific, and internationally. The company offers CELSIUS ESSENTIALS, a functional energy drink formulated with aminos; and CELSIUS Hydration, a line of zero-sugar hydration powders featuring electrolytes in various fruit-forward flavors, as well as ready-to-drink energy beverages, on-the-go powder and hydration sticks, and nutrition and wellness products under CELSIUS, Alani Nu, and Rockstar brand names. It distributes its products through direct-to-store delivery, independent distributors, supermarkets, convenience stores, drug stores, nutritional stores, food service providers, and mass merchants, as well as natural food stores, fitness centers, mass market retailers, vitamin specialty stores, club stores, gyms, and e-commerce platforms. The company was formerly known as Vector Ventures, Inc. and changed its name to Celsius Holdings, Inc. in January 2007. Celsius Holdings, Inc. was founded in 2004 and is headquartered in Boca Raton, Florida.",
- "market_cap": 7569305600,
- "price": 30.21,
+ "market_cap": 7996504576,
+ "price": 31.915,
  "dividend_yield": 0.0,
  "employees": 1497,
  "source": "Yahoo Finance",
@@ -15,6 +15,18 @@
   "2024": 1355630000.0,
   "2023": 1318014000.0,
   "2022": 653604000.0
+ },
+ "gross_profit": {
+  "2025": 1267333000.0,
+  "2024": 680207000.0,
+  "2023": 633139000.0,
+  "2022": 270869000.0
+ },
+ "pretax_income": {
+  "2025": 125033000.0,
+  "2024": 195050000.0,
+  "2023": 291749000.0,
+  "2022": -152664000.0
  },
  "net_income": {
   "2025": 63837000.0,
@@ -29,10 +41,10 @@
   "2022": -157801000.0
  },
  "ebitda": {
-  "2025": 203461000.0,
+  "2025": 530922000.0,
   "2024": 202324000.0,
   "2023": 294975000.0,
-  "2022": -155884000.0
+  "2022": -155492000.0
  },
  "total_debt": {
   "2025": 669926000.0,
@@ -51,5 +63,13 @@
   "2024": 1224417000.0,
   "2023": 1088528000.0,
   "2022": 864579000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 45.74,
+  "end": 31.92,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.3021
  }
 }

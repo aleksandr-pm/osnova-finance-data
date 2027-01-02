@@ -5,9 +5,9 @@
  "sector": "Technology",
  "industry": "Information Technology Services",
  "summary": "International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate. The Consulting segment delivers strategy and technology services and intelligent operations, providing business transformation, technology implementation, managed services, application modernization, and AI-powered solutions. The Infrastructure segment provides on-premises and cloud-based server, and storage solutions, as well as life-cycle services for hybrid cloud infrastructure deployment. The Financing segment offers client and commercial financing, and facilitates IBM clients' acquisition of hardware, software, and services. It operates a data streaming platform. The company has partnerships with various companies, including hyperscalers, service providers, global system integrators, and software and hardware vendors that include Adobe, Amazon Web Services, Microsoft, Oracle, Salesforce, Samsung Electronics and SAP, and others. It also has a collaboration with Arm Holdings plc to develop new dual-architecture hardware for AI and data intensive workloads; partnership with three.ws to advance ai-powered 3d agent",
- "market_cap": 261401509888,
- "price": 276.58,
- "dividend_yield": 2.5,
+ "market_cap": 263896645632,
+ "price": 279.22,
+ "dividend_yield": 2.42,
  "employees": 264300,
  "source": "Yahoo Finance",
  "revenue": {
@@ -63,5 +63,13 @@
   "2024": 27307000000.0,
   "2023": 22533000000.0,
   "2022": 21944000000.0
+ },
+ "price_year": {
+  "year": 2026,
+  "start": 296.21,
+  "end": 279.22,
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-31",
+  "change": -0.0574
  }
 }
