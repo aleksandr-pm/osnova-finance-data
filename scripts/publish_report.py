@@ -106,11 +106,27 @@ def to_telegram(p, path):
     json.dump(box, open(OUTBOX, "w"), ensure_ascii=False, indent=1)
 
 
+def run_text(p, todo, st):
+    print("текстовый пост:", p["id"], "осталось после него:", len(todo) - 1)
+    if DRY:
+        print(p["text"]); return
+    pid = threads_post(os.environ["THREADS_TOKEN_REPORT"], p["text"])
+    st["done"].append(p["id"])
+    st.setdefault("log", []).append({"id": p["id"], "post": pid, "t": time.strftime("%Y-%m-%d %H:%M"), "ts": int(time.time()), "link": False})
+    json.dump(st, open(STATE, "w"), ensure_ascii=False, indent=1)
+    git_push([STATE], f"report: опубликован {p['id']} [skip ci]")
+    print("опубликовано:", pid)
+    if len(todo) - 1 < 3:
+        sys.exit(f"в банке осталось {len(todo) - 1} поста: пополнить companies/posts.json")
+
+
 def run_report(posts, st):
     todo = [p for p in posts if p["id"] not in st["done"]]
     if not todo:
         sys.exit("банк постов пуст: нужно пополнить companies/posts.json")
     p = todo[0]
+    if p.get("chart") == "text":  # 02.01.2027: итоги года, пост без карточки и без дубля в Telegram
+        return run_text(p, todo, st)
     os.makedirs("companies/cards", exist_ok=True)
     path = f"companies/cards/{p['id']}.jpg"
     render(card_for(p), path)
@@ -141,7 +157,7 @@ def run_finance(posts, st):
     by = {p["id"]: p for p in posts}
     done = set(st.setdefault("finance_done", []))
     now = time.time()
-    ready = [x for x in st.get("log", []) if x["id"] not in done and x["id"] in by
+    ready = [x for x in st.get("log", []) if x["id"] not in done and x["id"] in by and by[x["id"]].get("chart") != "text"
              and now - x.get("ts", time.mktime(time.strptime(x["t"], "%Y-%m-%d %H:%M"))) >= 20 * 3600]
     if not ready:
         print("для @osnova_finance нет разбора старше 20 часов"); return
