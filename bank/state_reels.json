@@ -2216,6 +2216,17 @@
    "slot": "markets",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "mkt_country_cap_ch",
+   "block": "companies",
+   "fmt": "bars",
+   "at": "2027-01-02T11:51:10.201321+00:00",
+   "post": "18117346940099106",
+   "music": "sub_clair-trap-instrumental-629686.mp3",
+   "slot": "stocks",
+   "prog": "company_top",
+   "voice": false
   }
  ]
 }
