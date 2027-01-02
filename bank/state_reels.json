@@ -2194,6 +2194,17 @@
    "slot": "cis",
    "prog": "growth",
    "voice": false
+  },
+  {
+   "id": "cty_br",
+   "block": "country",
+   "fmt": "country",
+   "at": "2027-01-02T04:53:34.964376+00:00",
+   "post": "17965948881275673",
+   "music": "nastelbom-breaking-news-news-629327.mp3",
+   "slot": "world",
+   "prog": "country",
+   "voice": false
   }
  ]
 }
