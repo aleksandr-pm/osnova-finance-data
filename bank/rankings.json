@@ -662,10 +662,10 @@
   "card": "cards/wdi_sl_uem_totl_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 647400,
+   "pixabay_id": 9620082,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-skyline-city-lights-647400/",
-   "author": "zephylwer0"
+   "page": "https://pixabay.com/photos/bridge-city-dark-japan-japanese-9620082/",
+   "author": "Michael_Pointner"
   },
   "cover": "covers/wdi_sl_uem_totl_zs_desc.jpg"
  },
@@ -934,10 +934,10 @@
   "card": "cards/wdi_ny_gns_ictr_zs_desc.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9620082,
+   "pixabay_id": 647400,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/bridge-city-dark-japan-japanese-9620082/",
-   "author": "Michael_Pointner"
+   "page": "https://pixabay.com/photos/buildings-skyline-city-lights-647400/",
+   "author": "zephylwer0"
   },
   "cover": "covers/wdi_ny_gns_ictr_zs_desc.jpg"
  },
@@ -5784,10 +5784,10 @@
   "card": "cards/fao_prod_867.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9668452,
+   "pixabay_id": 10595158,
    "query": "cattle pasture",
-   "page": "https://pixabay.com/photos/allg%C3%A4u-alps-alpine-landscape-9668452/",
-   "author": "StudioFriluma"
+   "page": "https://pixabay.com/photos/cow-snow-winter-animal-pasture-10595158/",
+   "author": "hansbenn"
   },
   "cover": "covers/fao_prod_867.jpg"
  },
@@ -62292,10 +62292,10 @@
   "card": "cards/fao_exp_667.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1850217,
+   "pixabay_id": 5419527,
    "query": "tea plantation",
-   "page": "https://pixabay.com/photos/tea-plantation-plantation-field-1850217/",
-   "author": "Pexels"
+   "page": "https://pixabay.com/photos/hill-green-nature-mountain-5419527/",
+   "author": "Oliver_Nguyen"
   },
   "cover": "covers/fao_exp_667.jpg"
  },
@@ -64602,10 +64602,10 @@
   "card": "cards/fao_imp_667.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5419527,
+   "pixabay_id": 1850217,
    "query": "tea plantation",
-   "page": "https://pixabay.com/photos/hill-green-nature-mountain-5419527/",
-   "author": "Oliver_Nguyen"
+   "page": "https://pixabay.com/photos/tea-plantation-plantation-field-1850217/",
+   "author": "Pexels"
   },
   "cover": "covers/fao_imp_667.jpg"
  },
@@ -65770,10 +65770,10 @@
   "card": "cards/fao_imp_767.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2807360,
+   "pixabay_id": 4220654,
    "query": "cotton field",
-   "page": "https://pixabay.com/photos/cotton-south-alabama-agriculture-2807360/",
-   "author": "bobbycrim"
+   "page": "https://pixabay.com/photos/cotton-bt-cotton-gmo-biotech-cotton-4220654/",
+   "author": "isaaakc"
   },
   "cover": "covers/fao_imp_767.jpg"
  },
@@ -66802,10 +66802,10 @@
   "card": "cards/share_exp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 9743627,
+   "pixabay_id": 5447420,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/drink-caffeine-espresso-beverage-9743627/",
-   "author": "indraprojects"
+   "page": "https://pixabay.com/photos/coffee-coffee-beans-roasted-aroma-5447420/",
+   "author": "NickyPe"
   },
   "cover": "covers/share_exp_656.jpg"
  },
@@ -68242,10 +68242,10 @@
   "card": "cards/share_exp_767.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 4220654,
+   "pixabay_id": 2807360,
    "query": "cotton field",
-   "page": "https://pixabay.com/photos/cotton-bt-cotton-gmo-biotech-cotton-4220654/",
-   "author": "isaaakc"
+   "page": "https://pixabay.com/photos/cotton-south-alabama-agriculture-2807360/",
+   "author": "bobbycrim"
   },
   "cover": "covers/share_exp_767.jpg"
  },
@@ -71216,10 +71216,10 @@
   "card": "cards/line_agro_exp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2549245,
+   "pixabay_id": 194840,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/wheat-field-wheat-field-barley-2549245/",
-   "author": "KaiPilger"
+   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
+   "author": "Alois_Wonaschuetz"
   },
   "cover": "covers/line_agro_exp_15.jpg"
  },
@@ -74190,10 +74190,10 @@
   "card": "cards/line_agro_imp_15.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 194840,
+   "pixabay_id": 1846341,
    "query": "wheat field",
-   "page": "https://pixabay.com/photos/clouds-wheat-fields-fields-overcast-194840/",
-   "author": "Alois_Wonaschuetz"
+   "page": "https://pixabay.com/photos/agriculture-wheat-field-clouds-1846341/",
+   "author": "Pexels"
   },
   "cover": "covers/line_agro_imp_15.jpg"
  },
@@ -95569,10 +95569,10 @@
   "card": "cards/line_agro_exp_656.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5447420,
+   "pixabay_id": 9743627,
    "query": "coffee beans",
-   "page": "https://pixabay.com/photos/coffee-coffee-beans-roasted-aroma-5447420/",
-   "author": "NickyPe"
+   "page": "https://pixabay.com/photos/drink-caffeine-espresso-beverage-9743627/",
+   "author": "indraprojects"
   },
   "cover": "covers/line_agro_exp_656.jpg"
  },
@@ -238419,10 +238419,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd_turkic.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 936589,
+   "pixabay_id": 5772121,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/buildings-city-illuminated-936589/",
-   "author": "Jorge2015"
+   "page": "https://pixabay.com/photos/city-buildings-night-city-lights-5772121/",
+   "author": "xegxef"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd_turkic.jpg"
  },
@@ -245118,10 +245118,10 @@
   "card": "cards/line_cis_ny_gdp_mktp_cd_east.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 5772121,
+   "pixabay_id": 936589,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/city-buildings-night-city-lights-5772121/",
-   "author": "xegxef"
+   "page": "https://pixabay.com/photos/buildings-city-illuminated-936589/",
+   "author": "Jorge2015"
   },
   "cover": "covers/line_cis_ny_gdp_mktp_cd_east.jpg"
  },
@@ -250364,9 +250364,9 @@
   "card": "cards/line_cis_ne_exp_gnfs_cd_east.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1869214,
+   "pixabay_id": 2178705,
    "query": "city skyline night",
-   "page": "https://pixabay.com/photos/skyline-buildings-illuminated-1869214/",
+   "page": "https://pixabay.com/photos/city-aerial-view-illuminated-2178705/",
    "author": "Pexels"
   },
   "cover": "covers/line_cis_ne_exp_gnfs_cd_east.jpg"
@@ -270585,10 +270585,10 @@
   "card": "cards/duel_ny_gdp_mktp_cd_by_uz.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1634109,
+   "pixabay_id": 196500,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/tashkent-uzbekistan-middle-asia-1634109/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/tashkent-monument-earthquake-196500/",
+   "author": "LoggaWiggler"
   },
   "cover": "covers/duel_ny_gdp_mktp_cd_by_uz.jpg"
  },
@@ -277132,10 +277132,10 @@
   "card": "cards/duel_sp_pop_totl_uz_kz_az.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 196500,
+   "pixabay_id": 1634109,
    "query": "tashkent city",
-   "page": "https://pixabay.com/photos/tashkent-monument-earthquake-196500/",
-   "author": "LoggaWiggler"
+   "page": "https://pixabay.com/photos/tashkent-uzbekistan-middle-asia-1634109/",
+   "author": "xusenru"
   },
   "cover": "covers/duel_sp_pop_totl_uz_kz_az.jpg"
  },
@@ -283271,10 +283271,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 3934585,
+   "pixabay_id": 1741759,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-russia-office-3934585/",
-   "author": "ColorsLife777"
+   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
+   "author": "xusenru"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_us.jpg"
  },
@@ -284374,10 +284374,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_de_fr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1741759,
+   "pixabay_id": 3934585,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/moscow-city-big-size-moscow-glass-1741759/",
-   "author": "xusenru"
+   "page": "https://pixabay.com/photos/moscow-city-russia-office-3934585/",
+   "author": "ColorsLife777"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_de_fr.jpg"
  },
@@ -285473,10 +285473,10 @@
   "card": "cards/duel_ny_gdp_pcap_pp_cd_ru_cn_br.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2352080,
+   "pixabay_id": 6571901,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
-   "author": "Evgeny_Ovchinnikov"
+   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
+   "author": "soultrain"
   },
   "cover": "covers/duel_ny_gdp_pcap_pp_cd_ru_cn_br.jpg"
  },
@@ -286225,10 +286225,10 @@
   "card": "cards/duel_ny_gdp_pcap_cd_ru_us.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 6571901,
+   "pixabay_id": 2352080,
    "query": "moscow city skyline",
-   "page": "https://pixabay.com/photos/buildings-skyscrapers-towers-6571901/",
-   "author": "soultrain"
+   "page": "https://pixabay.com/photos/pigeons-gloomy-sky-moscow-2352080/",
+   "author": "Evgeny_Ovchinnikov"
   },
   "cover": "covers/duel_ny_gdp_pcap_cd_ru_us.jpg"
  },
@@ -292069,10 +292069,10 @@
   "card": "cards/duel_ne_exp_gnfs_cd_ru_sa_ae.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 1767540,
+   "pixabay_id": 2212978,
    "query": "dubai skyline",
-   "page": "https://pixabay.com/photos/dubai-skyscraper-city-lights-1767540/",
-   "author": "bulletrain743"
+   "page": "https://pixabay.com/photos/burj-khalifa-emirates-dubai-uae-2212978/",
+   "author": "JESHOOTS-com"
   },
   "cover": "covers/duel_ne_exp_gnfs_cd_ru_sa_ae.jpg"
  },
@@ -293860,10 +293860,10 @@
   "card": "cards/duel_fi_res_totl_cd_ru_sa_kr.png",
   "photo": {
    "source": "Pixabay",
-   "pixabay_id": 2020767,
+   "pixabay_id": 163553,
    "query": "gold bars",
-   "page": "https://pixabay.com/photos/gold-is-money-gold-business-luxury-2020767/",
-   "author": "Global_Intergold"
+   "page": "https://pixabay.com/photos/gold-bullion-bank-finance-savings-163553/",
+   "author": "PublicDomainPictures"
   },
   "cover": "covers/duel_fi_res_totl_cd_ru_sa_kr.jpg"
  },
