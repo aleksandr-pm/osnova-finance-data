@@ -3,7 +3,7 @@
 Данные: companies/data/<тикер>.json, поле price_year (пишет fetch_companies.py: последнее закрытие прошлого года
 и последнее закрытие этого, без дивидендов). Посты текстовые (chart = "text"), числа считает код.
 Запуск: python scripts/build_itogi.py [--dry]. Новые посты ставятся в начало очереди вперемешку с разборами:
-после каждых двух неопубликованных разборов один пост с итогами.
+разбор и пост с итогами чередуются, пока итоги не закончатся.
 """
 import json
 import os
@@ -118,7 +118,7 @@ def main():
         mix, q = [], list(add)
         for i, p in enumerate(todo):
             mix.append(p)
-            if i % 2 == 1 and q:
+            if q:
                 mix.append(q.pop(0))
         json.dump(done + mix + q, open("companies/posts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return add

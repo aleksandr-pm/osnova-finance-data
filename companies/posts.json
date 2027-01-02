@@ -1867,6 +1867,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-top",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: 10 акций, которые выросли сильнее всего",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: 10 акций, которые выросли сильнее всего\n\n1. Moderna: +765%\n2. Okta: +188%\n3. Dell: +184%\n4. Palo Alto Networks: +179%\n5. Fortinet: +169%\n6. Micron: +138%\n7. Marathon Petroleum: +133%\n8. AMC Entertainment: +133%\n9. Valero: +133%\n10. CrowdStrike: +130%\n\nСчитали 430 известных компаний США: подорожали 237, подешевели 190.\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 10,
+  "lead": "Moderna"
+ },
+ {
   "id": "mcdonalds",
   "ticker": "MCD",
   "chart": "rev_ni",
@@ -1882,6 +1897,21 @@
   ],
   "text": "McDonald's: большинством ресторанов управляют партнёры по франшизе, а компания получает с них аренду и роялти\n\nВыручка: $26,9 млрд, +4% за год, +16% за три года\nЧистая прибыль: $8,6 млрд, +4%\n\nИз каждого доллара выручки в прибыли остаются 32 цента\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-bottom",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: 10 акций, которые упали сильнее всего",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: 10 акций, которые упали сильнее всего\n\n1. Hertz: −84%\n2. Beyond Meat: −78%\n3. Lucid: −73%\n4. Whirlpool: −73%\n5. RH: −71%\n6. Build-A-Bear: −70%\n7. FICO: −65%\n8. FIS: −64%\n9. Hims & Hers: −63%\n10. HubSpot: −60%\n\nСчитали 430 известных компаний США.\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 10,
+  "lead": "Hertz"
  },
  {
   "id": "starbucks",
@@ -1901,6 +1931,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-giants",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: крупнейшие технологические компании",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: крупнейшие технологические компании\n\n1. Apple: +24%\n2. Amazon: +17%\n3. Broadcom: +12%\n4. Meta: +7%\n5. Microsoft: −5%\n6. Alphabet: −10%\n7. Tesla: −13%\n8. NVIDIA: −28%\n9. Netflix: −34%\n10. Oracle: −43%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 10,
+  "lead": "Apple"
+ },
+ {
   "id": "yum",
   "ticker": "YUM",
   "chart": "rev_ni",
@@ -1916,6 +1961,21 @@
   ],
   "text": "Yum! Brands владеет сетями KFC, Taco Bell и Pizza Hut и зарабатывает в основном на роялти по франшизе\n\nВыручка: $8,2 млрд, +9% за год, +20% за три года\nЧистая прибыль: $1,6 млрд, +5%\n\nИз каждого доллара выручки в прибыли остаются 19 центов\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-chips",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: производители чипов",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: производители чипов\n\n1. Micron: +138%\n2. AMD: +118%\n3. Marvell: +83%\n4. Texas Instruments: +63%\n5. Intel: +50%\n6. Analog Devices: +29%\n7. onsemi: +21%\n8. NXP: +21%\n9. Broadcom: +12%\n10. Microchip: +2%\n11. Qualcomm: −7%\n12. NVIDIA: −28%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Micron"
  },
  {
   "id": "darden",
@@ -1935,6 +1995,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-chipgear",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: оборудование для выпуска чипов",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: оборудование для выпуска чипов\n\n1. Applied Materials: +11%\n2. Teradyne: +11%\n3. KLA: +10%\n4. Lam Research: +1%\n5. Synopsys: −14%\n6. Cadence: −14%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 6,
+  "lead": "Applied Materials"
+ },
+ {
   "id": "cava",
   "ticker": "CAVA",
   "chart": "rev_ni",
@@ -1950,6 +2025,21 @@
   ],
   "text": "CAVA: быстрорастущая сеть ресторанов средиземноморской кухни в США\n\nВыручка: $1,2 млрд, +22% за год, +109% за три года\nЧистая прибыль: $63,7 млн, −51%\n\nИз каждого доллара выручки в прибыли остаются 5 центов, годом раньше было 14\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-software",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: корпоративные программы",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: корпоративные программы\n\n1. Datadog: +48%\n2. Snowflake: +43%\n3. Palantir: +18%\n4. Atlassian: −21%\n5. Workday: −22%\n6. Autodesk: −26%\n7. MongoDB: −33%\n8. Adobe: −42%\n9. Salesforce: −42%\n10. ServiceNow: −47%\n11. Intuit: −58%\n12. HubSpot: −60%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Datadog"
  },
  {
   "id": "dutchbros",
@@ -1969,6 +2059,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-cyber",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: защита сетей и данных",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: защита сетей и данных\n\n1. Okta: +188%\n2. Palo Alto Networks: +179%\n3. Fortinet: +169%\n4. CrowdStrike: +130%\n5. Cloudflare: +108%\n6. Zscaler: +34%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 6,
+  "lead": "Okta"
+ },
+ {
   "id": "sweetgreen",
   "ticker": "SG",
   "chart": "rev_ni",
@@ -1984,6 +2089,21 @@
   ],
   "text": "Sweetgreen: сеть ресторанов, где основное блюдо: салаты и боулы\n\nВыручка: $679 млн, без изменений за год, +45% за три года\nЧистый убыток: $134 млн, годом раньше убыток был $90,4 млн\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-hardware",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: компьютеры и серверы",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: компьютеры и серверы\n\n1. Dell: +184%\n2. Seagate: +118%\n3. Hewlett Packard Enterprise: +103%\n4. Western Digital: +101%\n5. NetApp: +89%\n6. Cisco: +74%\n7. Arista Networks: +74%\n8. HP: +43%\n9. IBM: −6%\n10. Super Micro Computer: −12%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 10,
+  "lead": "Dell"
  },
  {
   "id": "keurigdrpepper",
@@ -2003,6 +2123,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-social",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: соцсети и интернет-сервисы",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: соцсети и интернет-сервисы\n\n1. Bumble: +69%\n2. Match Group: +30%\n3. Meta: +7%\n4. Duolingo: −1%\n5. Roblox: −3%\n6. Pinterest: −24%\n7. Snap: −30%\n8. Yelp: −42%\n9. Reddit: −54%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 9,
+  "lead": "Bumble"
+ },
+ {
   "id": "constellation",
   "ticker": "STZ",
   "chart": "rev_ni",
@@ -2018,6 +2153,21 @@
   ],
   "text": "Constellation Brands продаёт в США пиво Corona и Modelo, а также вино и крепкий алкоголь\n\nВыручка: $9,1 млрд, −10% за год, −3% за три года\nЧистая прибыль: $1,7 млрд, годом раньше был убыток\n\nИз каждого доллара выручки в прибыли остаются 18 центов\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-ecom",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: интернет-торговля",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: интернет-торговля\n\n1. Etsy: +27%\n2. Amazon: +17%\n3. eBay: +10%\n4. Shopify: +7%\n5. Carvana: −8%\n6. Wayfair: −9%\n7. Coupang: −22%\n8. Chewy: −23%\n9. MercadoLibre: −27%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 9,
+  "lead": "Etsy"
  },
  {
   "id": "bostonbeer",
@@ -2037,6 +2187,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-fintech",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: платежи и финтех",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: платежи и финтех\n\n1. Visa: +24%\n2. Mastercard: +16%\n3. Global Payments: +12%\n4. Block: +10%\n5. Toast: −6%\n6. PayPal: −7%\n7. Affirm: −12%\n8. Robinhood: −38%\n9. Coinbase: −58%\n10. FIS: −64%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 10,
+  "lead": "Visa"
+ },
+ {
   "id": "coty",
   "ticker": "COTY",
   "chart": "rev_ni",
@@ -2052,6 +2217,21 @@
   ],
   "text": "Coty выпускает парфюмерию по лицензиям модных домов и массовую косметику\n\nВыручка: $5,8 млрд, −1% за год, +5% за три года\nЧистый убыток: $618 млн, годом раньше убыток был $381 млн\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-crypto",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: компании, связанные с криптовалютой",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: компании, связанные с криптовалютой\n\n1. Riot Platforms: +34%\n2. Robinhood: −38%\n3. MARA: −50%\n4. Strategy: −58%\n5. Coinbase: −58%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 5,
+  "lead": "Riot Platforms"
  },
  {
   "id": "elf",
@@ -2071,6 +2251,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-fastfood",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: сети быстрого питания",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: сети быстрого питания\n\n1. Starbucks: +26%\n2. Wendy's: +22%\n3. Restaurant Brands: +17%\n4. Yum! Brands: +8%\n5. Chipotle: −1%\n6. McDonald's: −6%\n7. Domino's: −9%\n8. CAVA: −10%\n9. Shake Shack: −22%\n10. Wingstop: −32%\n11. Dutch Bros: −48%\n12. Papa John's: −57%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Starbucks"
+ },
+ {
   "id": "ulta",
   "ticker": "ULTA",
   "chart": "rev_ni",
@@ -2086,6 +2281,21 @@
   ],
   "text": "Ulta Beauty: крупнейшая в США сеть магазинов косметики с салонами красоты внутри\n\nВыручка: $12,4 млрд, +10% за год, +21% за три года\nЧистая прибыль: $1,2 млрд, −4%\n\nИз каждого доллара выручки в прибыли остаются 9 центов\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-restaurants",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: рестораны",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: рестораны\n\n1. Sweetgreen: +91%\n2. Cheesecake Factory: +83%\n3. Darden Restaurants: +33%\n4. Texas Roadhouse: +10%\n5. Chipotle: −1%\n6. CAVA: −10%\n7. Shake Shack: −22%\n8. Wingstop: −32%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 8,
+  "lead": "Sweetgreen"
  },
  {
   "id": "bathbodyworks",
@@ -2105,6 +2315,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-drinks",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: напитки",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: напитки\n\n1. Coca-Cola: +33%\n2. Keurig Dr Pepper: +18%\n3. Monster: +14%\n4. Boston Beer: +5%\n5. PepsiCo: −3%\n6. Constellation Brands: −8%\n7. Molson Coors: −24%\n8. Celsius: −30%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 8,
+  "lead": "Coca-Cola"
+ },
+ {
   "id": "gap",
   "ticker": "GAP",
   "chart": "rev_ni",
@@ -2120,6 +2345,21 @@
   ],
   "text": "Gap владеет марками одежды Gap, Old Navy, Banana Republic и Athleta\n\nВыручка: $15,4 млрд, +2% за год, −2% за три года\nЧистая прибыль: $816 млн, −3%\n\nИз каждого доллара выручки в прибыли остаются 5 центов\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-food",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: продукты питания",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: продукты питания\n\n1. J.M. Smucker: +31%\n2. Lamb Weston: +17%\n3. Mondelez: +17%\n4. Tyson Foods: +10%\n5. Kraft Heinz: −1%\n6. Hershey: −3%\n7. Hormel: −21%\n8. Conagra: −22%\n9. Campbell's: −25%\n10. Post: −27%\n11. McCormick: −31%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 11,
+  "lead": "J.M. Smucker"
  },
  {
   "id": "abercrombie",
@@ -2139,6 +2379,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-household",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: бытовые товары и косметика",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: бытовые товары и косметика\n\n1. Church & Dwight: +28%\n2. e.l.f. Beauty: +26%\n3. Procter & Gamble: +20%\n4. Colgate-Palmolive: +19%\n5. Coty: +9%\n6. Clorox: +1%\n7. Kimberly-Clark: −2%\n8. Ulta Beauty: −4%\n9. Estée Lauder: −4%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 9,
+  "lead": "Church & Dwight"
+ },
+ {
   "id": "urban",
   "ticker": "URBN",
   "chart": "rev_ni",
@@ -2154,6 +2409,21 @@
   ],
   "text": "Urban Outfitters владеет сетями Urban Outfitters, Anthropologie и Free People\n\nВыручка: $6,2 млрд, +11% за год, +29% за три года\nЧистая прибыль: $465 млн, +16%\n\nИз каждого доллара выручки в прибыли остаются 8 центов\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-clothes",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: одежда и обувь",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: одежда и обувь\n\n1. Crocs: +59%\n2. Abercrombie & Fitch: +47%\n3. PVH: +32%\n4. Ralph Lauren: +4%\n5. Levi's: +4%\n6. Tapestry: +3%\n7. VF Corp: −5%\n8. Under Armour: −15%\n9. American Eagle: −28%\n10. Gap: −28%\n11. Deckers: −30%\n12. Nike: −49%\n13. Lululemon: −53%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 13,
+  "lead": "Crocs"
  },
  {
   "id": "ross",
@@ -2173,6 +2443,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-discount",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: магазины низких цен",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: магазины низких цен\n\n1. Target: +61%\n2. Costco: +22%\n3. Dollar Tree: +20%\n4. Walmart: +11%\n5. Ross Stores: +9%\n6. Dollar General: +6%\n7. BJ's Wholesale: +5%\n8. TJX: −10%\n9. Ollie's: −11%\n10. Five Below: −12%\n11. Burlington: −25%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 11,
+  "lead": "Target"
+ },
+ {
   "id": "tjx",
   "ticker": "TJX",
   "chart": "rev_ni",
@@ -2188,6 +2473,21 @@
   ],
   "text": "TJX владеет сетями TJ Maxx и Marshalls: одежда и товары для дома известных марок со скидкой\n\nВыручка: $60,4 млрд, +7% за год, +21% за три года\nЧистая прибыль: $5,5 млрд, +13%\n\nИз каждого доллара выручки в прибыли остаются 9 центов\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-grocery",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: продуктовые сети",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: продуктовые сети\n\n1. Costco: +22%\n2. Walmart: +11%\n3. Kroger: +9%\n4. BJ's Wholesale: +5%\n5. Albertsons: −38%\n6. Sprouts: −39%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 6,
+  "lead": "Costco"
  },
  {
   "id": "burlington",
@@ -2207,6 +2507,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-shops",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: специализированные магазины",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: специализированные магазины\n\n1. Best Buy: +40%\n2. GameStop: +4%\n3. O'Reilly Automotive: −3%\n4. Ulta Beauty: −4%\n5. Williams-Sonoma: −5%\n6. Home Depot: −7%\n7. Advance Auto Parts: −9%\n8. AutoZone: −11%\n9. Lowe's: −12%\n10. Tractor Supply: −30%\n11. Dick's Sporting Goods: −38%\n12. RH: −71%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Best Buy"
+ },
+ {
   "id": "dollargeneral",
   "ticker": "DG",
   "chart": "rev_ni",
@@ -2222,6 +2537,21 @@
   ],
   "text": "Dollar General: сеть небольших магазинов низких цен, в основном в малых городах США\n\nВыручка: $42,7 млрд, +5% за год, +13% за три года\nЧистая прибыль: $1,5 млрд, +34%\n\nИз каждого доллара выручки в прибыли остаются 4 цента\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-airlines",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: авиакомпании",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: авиакомпании\n\n1. Delta Air Lines: +18%\n2. Southwest Airlines: +2%\n3. United Airlines: −6%\n4. American Airlines: −22%\n5. Alaska Air: −32%\n6. JetBlue: −36%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 6,
+  "lead": "Delta Air Lines"
  },
  {
   "id": "dollartree",
@@ -2241,6 +2571,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-travel",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: отели, круизы и бронирование",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: отели, круизы и бронирование\n\n1. Marriott: +29%\n2. Hilton: +22%\n3. Hyatt: +10%\n4. Royal Caribbean: +6%\n5. Carnival: −5%\n6. Expedia: −21%\n7. Norwegian Cruise Line: −24%\n8. Booking: −32%\n9. Tripadvisor: −51%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 9,
+  "lead": "Marriott"
+ },
+ {
   "id": "fivebelow",
   "ticker": "FIVE",
   "chart": "rev_ni",
@@ -2256,6 +2601,21 @@
   ],
   "text": "Five Below: сеть магазинов недорогих товаров для подростков\n\nВыручка: $4,8 млрд, +23% за год, +55% за три года\nЧистая прибыль: $359 млн, +41%\n\nИз каждого доллара выручки в прибыли остаются 8 центов\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-casino",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: казино и ставки",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: казино и ставки\n\n1. Caesars: +27%\n2. Penn Entertainment: +16%\n3. MGM Resorts: −13%\n4. Wynn Resorts: −35%\n5. Las Vegas Sands: −45%\n6. DraftKings: −49%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 6,
+  "lead": "Caesars"
  },
  {
   "id": "ollies",
@@ -2275,6 +2635,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-fun",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: развлечения и спорт",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: развлечения и спорт\n\n1. AMC Entertainment: +133%\n2. Cinemark: +65%\n3. Life Time: +61%\n4. Live Nation: +31%\n5. IMAX: +31%\n6. Disney: +17%\n7. WWE и UFC: +5%\n8. Vail Resorts: −9%\n9. United Parks: −15%\n10. Six Flags: −43%\n11. Planet Fitness: −50%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 11,
+  "lead": "AMC Entertainment"
+ },
+ {
   "id": "bjs",
   "ticker": "BJ",
   "chart": "rev_ni",
@@ -2290,6 +2665,21 @@
   ],
   "text": "BJ's Wholesale Club: сеть складов-магазинов с платной членской картой на востоке США\n\nВыручка: $21,5 млрд, +5% за год, +11% за три года\nЧистая прибыль: $578 млн, +8%\n\nИз каждого доллара выручки в прибыли остаются 3 цента\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-games",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: игры и игрушки",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: игры и игрушки\n\n1. Hasbro: +29%\n2. Unity: +19%\n3. GameStop: +4%\n4. Roblox: −3%\n5. Take-Two: −20%\n6. Mattel: −30%\n7. Build-A-Bear: −70%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 7,
+  "lead": "Hasbro"
  },
  {
   "id": "kroger",
@@ -2309,6 +2699,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-media",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: медиа и связь",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: медиа и связь\n\n1. Sirius XM: +66%\n2. Disney: +17%\n3. New York Times: +13%\n4. Fox: +1%\n5. News Corp: без изменений\n6. Comcast: −3%\n7. Charter: −15%\n8. T-Mobile US: −17%\n9. Netflix: −34%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 9,
+  "lead": "Sirius XM"
+ },
+ {
   "id": "bestbuy",
   "ticker": "BBY",
   "chart": "rev_ni",
@@ -2324,6 +2729,21 @@
   ],
   "text": "Best Buy: крупнейшая в США сеть магазинов электроники\n\nВыручка: $41,7 млрд, без изменений за год, −10% за три года\nЧистая прибыль: $1,1 млрд, +15%\n\nИз каждого доллара выручки в прибыли остаются 3 цента\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-pharma",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: фармацевтика",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: фармацевтика\n\n1. Moderna: +765%\n2. Biogen: +72%\n3. Amgen: +44%\n4. Gilead: +33%\n5. Regeneron: +33%\n6. Merck: +31%\n7. AbbVie: +27%\n8. Eli Lilly: +23%\n9. Vertex: +13%\n10. Pfizer: +6%\n11. Bristol Myers Squibb: +3%\n12. Abbott: −12%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Moderna"
  },
  {
   "id": "dicks",
@@ -2343,6 +2763,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-medtech",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: медицинская техника",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: медицинская техника\n\n1. Becton Dickinson: +38%\n2. Dexcom: +23%\n3. Edwards Lifesciences: +22%\n4. Zimmer Biomet: +15%\n5. ResMed: −1%\n6. Medtronic: −4%\n7. GE HealthCare: −4%\n8. Align Technology: −9%\n9. Stryker: −18%\n10. Intuitive Surgical: −24%\n11. Insulet: −51%\n12. Boston Scientific: −52%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Becton Dickinson"
+ },
+ {
   "id": "academy",
   "ticker": "ASO",
   "chart": "rev_ni",
@@ -2358,6 +2793,21 @@
   ],
   "text": "Academy Sports + Outdoors: сеть магазинов товаров для спорта и отдыха на природе\n\nВыручка: $6,1 млрд, +2% за год, −5% за три года\nЧистая прибыль: $377 млн, −10%\n\nИз каждого доллара выручки в прибыли остаются 6 центов\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-healthcare",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: медицинские страховщики и клиники",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: медицинские страховщики и клиники\n\n1. Humana: +72%\n2. Centene: +56%\n3. Cardinal Health: +37%\n4. McKesson: +33%\n5. Elevance Health: +12%\n6. HCA Healthcare: +9%\n7. Cencora: +8%\n8. UnitedHealth: +6%\n9. CVS Health: без изменений\n10. Cigna: −4%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 10,
+  "lead": "Humana"
  },
  {
   "id": "tractorsupply",
@@ -2377,6 +2827,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-defense",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: оборонные компании",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: оборонные компании\n\n1. Lockheed Martin: +30%\n2. Howmet Aerospace: +17%\n3. RTX: +13%\n4. General Dynamics: +13%\n5. Northrop Grumman: +3%\n6. TransDigm: −5%\n7. Huntington Ingalls: −6%\n8. L3Harris: −7%\n9. Textron: −9%\n10. Axon: −26%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 10,
+  "lead": "Lockheed Martin"
+ },
+ {
   "id": "oreilly",
   "ticker": "ORLY",
   "chart": "rev_ni",
@@ -2392,6 +2857,21 @@
   ],
   "text": "O'Reilly Automotive: сеть магазинов автозапчастей для автовладельцев и мастерских\n\nВыручка: $17,8 млрд, +6% за год, +23% за три года\nЧистая прибыль: $2,5 млрд, +6%\n\nИз каждого доллара выручки в прибыли остаются 14 центов\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-industry",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: промышленность",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: промышленность\n\n1. Generac: +73%\n2. Deere: +32%\n3. Emerson: +20%\n4. 3M: +16%\n5. Honeywell: +11%\n6. Illinois Tool Works: +11%\n7. Parker Hannifin: +6%\n8. Eaton: +2%\n9. Rockwell Automation: без изменений\n10. Caterpillar: −1%\n11. Paccar: −4%\n12. Cummins: −13%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Generac"
  },
  {
   "id": "autozone",
@@ -2411,6 +2891,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-transport",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: перевозки грузов",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: перевозки грузов\n\n1. Expeditors: +37%\n2. CSX: +36%\n3. Union Pacific: +25%\n4. J.B. Hunt: +15%\n5. UPS: +15%\n6. Norfolk Southern: +14%\n7. Old Dominion: +8%\n8. C.H. Robinson: −7%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 8,
+  "lead": "Expeditors"
+ },
+ {
   "id": "genuineparts",
   "ticker": "GPC",
   "chart": "rev_ni",
@@ -2426,6 +2921,21 @@
   ],
   "text": "Genuine Parts продаёт автозапчасти под маркой NAPA и промышленные комплектующие\n\nВыручка: $24,3 млрд, +3% за год, +10% за три года\nЧистая прибыль: $65,9 млн, −93%\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-cars",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: автомобили",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: автомобили\n\n1. CarMax: +49%\n2. Harley-Davidson: +42%\n3. Ford: −6%\n4. Carvana: −8%\n5. Polaris: −10%\n6. Tesla: −13%\n7. Rivian: −36%\n8. Thor Industries: −37%\n9. Lucid: −73%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 9,
+  "lead": "CarMax"
  },
  {
   "id": "williamssonoma",
@@ -2445,6 +2955,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-oil",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: нефть и газ",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: нефть и газ\n\n1. Marathon Petroleum: +133%\n2. Valero: +133%\n3. Phillips 66: +102%\n4. Cheniere: +60%\n5. ConocoPhillips: +49%\n6. EOG Resources: +42%\n7. Occidental: +29%\n8. SLB: +22%\n9. Kinder Morgan: +21%\n10. Williams: +21%\n11. Halliburton: +10%\n12. Baker Hughes: +5%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 12,
+  "lead": "Marathon Petroleum"
+ },
+ {
   "id": "rh",
   "ticker": "RH",
   "chart": "rev_ni",
@@ -2460,6 +2985,21 @@
   ],
   "text": "RH продаёт дорогую мебель и открывает галереи с ресторанами\n\nВыручка: $3,4 млрд, +8% за год, −4% за три года\nЧистая прибыль: $125 млн, +72%\n\nИз каждого доллара выручки в прибыли остаются 4 цента\n\nФинансовый год компании закончился в 2026.\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-metals",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: металлы и сырьё",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: металлы и сырьё\n\n1. Nucor: +68%\n2. CF Industries: +42%\n3. Steel Dynamics: +31%\n4. Freeport-McMoRan: +11%\n5. Newmont: +6%\n6. Cleveland-Cliffs: −1%\n7. Mosaic: −10%\n8. Alcoa: −34%\n9. Albemarle: −43%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 9,
+  "lead": "Nucor"
  },
  {
   "id": "whirlpool",
@@ -2479,6 +3019,21 @@
   "auto": true
  },
  {
+  "id": "itogi2026-energy",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: электроэнергетика и солнечные панели",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: электроэнергетика и солнечные панели\n\n1. Generac: +73%\n2. Vertiv: +9%\n3. Duke Energy: +8%\n4. Southern Company: +6%\n5. NextEra Energy: +2%\n6. Enphase: −33%\n7. First Solar: −44%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 7,
+  "lead": "Generac"
+ },
+ {
   "id": "newell",
   "ticker": "NWL",
   "chart": "rev_ni",
@@ -2494,6 +3049,21 @@
   ],
   "text": "Newell Brands выпускает ручки Sharpie и Parker, контейнеры Rubbermaid и детские товары Graco\n\nВыручка: $7,2 млрд, −5% за год, −24% за три года\nЧистый убыток: $285 млн, годом раньше убыток был $216 млн\n\nРазборы компаний и рынки 24/7 в Telegram @osnovafin",
   "auto": true
+ },
+ {
+  "id": "itogi2026-exchanges",
+  "ticker": "",
+  "chart": "text",
+  "hook": [
+   [
+    "Итоги 2026: биржи и рейтинги",
+    true
+   ]
+  ],
+  "text": "Итоги 2026: биржи и рейтинги\n\n1. Cboe: +53%\n2. CME Group: +19%\n3. Nasdaq: +18%\n4. MSCI: +13%\n5. Intercontinental Exchange: +11%\n6. S&P Global: −6%\n7. Moody's: −7%\n8. FICO: −65%\n\nЦена акции на конец 2026 года против конца 2025, без дивидендов.",
+  "auto": true,
+  "n": 8,
+  "lead": "Cboe"
  },
  {
   "id": "toro",
