@@ -231,6 +231,15 @@
    "post": "18146516275712158",
    "link": true,
    "img": false
+  },
+  {
+   "id": "mkt_country_cap_at",
+   "block": "companies",
+   "type": "bars",
+   "at": "2027-01-02T12:06:52.245529+00:00",
+   "post": "17917899885669326",
+   "link": false,
+   "img": true
   }
  ]
 }

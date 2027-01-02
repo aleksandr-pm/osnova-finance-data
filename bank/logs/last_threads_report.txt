@@ -1,21 +1,21 @@
-threads_report: mkt_country_earn_sa (companies, bars)
-https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/eef3641090c9/bank/cards_markets/mkt_country_earn_sa.jpg
+threads_report: mkt_country_cap_at (companies, bars)
+https://raw.githubusercontent.com/aleksandr-pm/osnova-finance-data/a397f877440e/bank/cards_markets/mkt_country_cap_at.jpg
 ---
-Самые прибыльные компании Саудовской Аравии, декабрь 2026:
-1. 🇸🇦 Saudi Aramco · $224 млрд
-2. 🇸🇦 Аль-Раджхи Банк · $8,1 млрд
-3. 🇸🇦 Национальный банк Саудовской Аравии · $7,9 млрд
-4. 🇸🇦 Saudi Telecom (STC) · $4,2 млрд
-5. 🇸🇦 Saudi Electricity · $3,7 млрд
-6. 🇸🇦 Riyad Bank · $3,3 млрд
-7. 🇸🇦 Bahri · $3,1 млрд
-8. 🇸🇦 SABIC · $3 млрд
-9. 🇸🇦 The Saudi British Bank · $2,6 млрд
-10. 🇸🇦 Ma'aden · $2,6 млрд
-Saudi Aramco: прибыль $224 млрд за год.
+Самые дорогие компании Австрии, декабрь 2026:
+1. 🇦🇹 Erste Group Bank · $43,9 млрд
+2. 🇦🇹 Verbund · $24,7 млрд
+3. 🇦🇹 OMV · $24,4 млрд
+4. 🇦🇹 Raiffeisen Bank International · $21,5 млрд
+5. 🇦🇹 Strabag · $14 млрд
+6. 🇦🇹 BAWAG Group · $12,4 млрд
+7. 🇦🇹 Vienna Insurance Group · $12 млрд
+8. 🇦🇹 Andritz · $9 млрд
+9. 🇦🇹 Uniqa Insurance Group · $7,4 млрд
+10. 🇦🇹 A1 Telekom Austria · $6,4 млрд
+№1: Erste Group Bank, $43,9 млрд.
 Главное на рынках утром и вечером: Telegram @osnovafin
 ---
-Threads: текстом
-Ответ со ссылкой: 17925267771467751
-Опубликовано: 18146516275712158. Осталось новых рейтингов: 32
-exit=0 2027-01-01T21:18:46Z
+Threads: с картинкой
+Threads: без ссылки на Telegram
+Опубликовано: 17917899885669326. Осталось новых рейтингов: 31
+exit=0 2027-01-02T12:06:52Z
