@@ -2205,6 +2205,17 @@
    "slot": "world",
    "prog": "country",
    "voice": false
+  },
+  {
+   "id": "line_cis_agro_exp_44",
+   "block": "cis",
+   "fmt": "line",
+   "at": "2027-01-02T08:53:10.506181+00:00",
+   "post": "18193195288424551",
+   "music": "nastelbom-cinematic-cinematic-music-623748.mp3",
+   "slot": "markets",
+   "prog": "growth",
+   "voice": false
   }
  ]
 }
