@@ -23,7 +23,8 @@
   "people_exussr_7",
   "deal_one_1103804_2026-09-30",
   "deal_exit_1103804_2026-09-30",
-  "people_exussr_9"
+  "people_exussr_9",
+  "deal_buys_1167483_2026-09-30"
  ],
  "log": [
   {
@@ -215,6 +216,14 @@
    "kind": "people",
    "post": "17924812098500344",
    "t": "2027-01-01 22:51",
+   "link": true,
+   "img": true
+  },
+  {
+   "id": "deal_buys_1167483_2026-09-30",
+   "kind": "buys",
+   "post": "17990948499125813",
+   "t": "2027-01-02 11:39",
    "link": true,
    "img": true
   }
